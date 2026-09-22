@@ -1,0 +1,44 @@
+{
+  "date": "2026-09-22",
+  "method": "targeted web searches and local source reconciliation, not a systematic update",
+  "historical_search_cutoff_unchanged": "2026-08-24",
+  "queries": [
+    {
+      "query": "\"The Effect of Playing an Interactive Computer Game\" \"Ebrahimpour\"",
+      "purpose": "trial identity",
+      "result": "local retained full text used; no unique useful search result"
+    },
+    {
+      "query": "\"Delivering a Smartphone Serious Game-Based Intervention\" \"Wu\"",
+      "purpose": "WeCan original abstract/full-text route",
+      "result": "PubMed PMID38935014 and publisher identified; no full text acquired"
+    },
+    {
+      "query": "\"A Serious Game (MyDiabetic)\" \"49478\"",
+      "purpose": "author and source identity",
+      "result": "Novak article identified; retained full text independently inspected"
+    },
+    {
+      "query": "\"DiaPed\" \"29.8\"",
+      "purpose": "quantitative outcome report",
+      "result": "Atitallah report identified; retained full HTML inspected"
+    },
+    {
+      "query": "\"Educational video game for juvenile diabetes\" Brown 1997 full text",
+      "purpose": "foundational trial full text",
+      "result": "PubMed abstract and author-upload lead; no validated full text acquired"
+    },
+    {
+      "query": "\"10.1016/j.pedn.2025.01.023\" full text",
+      "purpose": "Turkish game/video trial full text",
+      "result": "PubMed abstract and publisher; full text unresolved"
+    },
+    {
+      "query": "\"How Serious Games for Health Enhance Empowerment\" \"124\"",
+      "purpose": "Tako Dojo study design",
+      "result": "publisher abstract explicitly post-session questionnaires/regressions; full text subscription-restricted"
+    }
+  ],
+  "technical_checks": "url-checks.json",
+  "note": "URL success, article identity, full-text acquisition and claim support are distinct. HTTP200 redirect shells and browser challenges were not accepted as full texts."
+}

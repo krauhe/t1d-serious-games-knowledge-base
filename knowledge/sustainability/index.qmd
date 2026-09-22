@@ -1,12 +1,13 @@
 ---
-title: "Sustainability and Maintenance"
-description: "How serious games can remain available, trustworthy and maintainable after a study ends"
+title: "Adoption, Sustainability and Maintenance"
+description: "Separate research completion, public release, routine educational use and continued support."
+date: "2026-09-22"
 ---
 
-A study, a public product and a maintained service are different objects. An article can remain available after its software stops working; an app can remain downloadable after its evaluated version has changed.
+A study, a public product and a maintained educational service are different objects. This section asks which transitions have been observed, what might explain limited uptake or continuity, and what records would make those explanations testable. It does not assume that every research prototype should become a permanent service.
 
 1. [Availability](../games/availability.qmd) documents whether research games could be obtained.
-2. [Why games disappear](why-games-disappear.qmd) separates documented barriers from hypotheses about funding, staff turnover and clinical adoption.
-3. [Maintenance patterns](maintenance-patterns.qmd) specifies ownership, reproducible releases, testing, handover and retirement.
+2. [Why games disappear](why-games-disappear.qmd) compares direct T1D project histories with adjacent implementation research and examines the resource, continuity, familiarity and fit hypotheses.
+3. [Maintenance patterns](maintenance-patterns.qmd) distinguishes preserving code from preserving an intervention, with proposed handover, reassessment and retirement practices.
 
-Not every prototype needs an indefinite service life. A time-limited experiment should state that status and preserve the version and records needed to interpret its findings.
+An app can remain downloadable after its evaluated version has changed. Conversely, a time-limited experiment can preserve a useful research record without promising continued clinical delivery. The [overall discussion](../discussion.qmd#hypothesis-assessment) assesses these distinctions alongside educational value and responsibility.

@@ -1,0 +1,37 @@
+{
+  "date": "2026-09-22",
+  "mode": "Targeted revision searches, not a systematic update or reconstructed historical search",
+  "interface": "web search",
+  "queries": [
+    "\"type 1 diabetes\" \"serious games\" implementation clinicians adoption barriers",
+    "\"diabetes\" \"game\" \"discontinued\" \"bant\"",
+    "\"diabetes\" \"Packy\" \"commercial\" \"Glucoboy\" discontinued",
+    "\"MyDiabetic\" game deployment healthcare professionals",
+    "Glucoboy DIDGET discontinued Bayer official",
+    "bant app University Health Network ended diabetes app",
+    "\"type 1 diabetes\" \"serious game\" \"implementation\" \"professionals\" -site:researchgate.net",
+    "\"MyDiabetic\" \"2016\" \"2022\" game Novak",
+    "site:mysugr.com \"Junior\" \"discontinued\"",
+    "site:diabetes.ascensia.com DIDGET discontinued",
+    "\"DIDGET\" \"discontinued\" Bayer",
+    "\"type 1\" \"game\" \"no longer available\" developer",
+    "KARLOTTA diabetes Pappa implementation 2024 serious game app",
+    "\"type 1 diabetes\" \"game\" \"clinicians\" \"adoption\" familiarity",
+    "\"diabetes\" \"serious games\" \"implementation\" \"barriers\" healthcare professionals",
+    "\"mySugr Junior\" \"no longer\""
+  ],
+  "retained_for_claim_appraisal": [
+    {"id": "novak2024", "reason": "Direct T1D project development and contribution history; existing PDF also present under an inaccurate filename, so new correctly identified XML retained."},
+    {"id": "pappa2023", "reason": "Direct T1D clinic-linked pilot workflow; original letter available in full."},
+    {"id": "stenov2021", "reason": "Adjacent T2D analogue-game clinician facilitation and workflow findings; not relabelled as digital T1D evidence."},
+    {"id": "reinders2024", "reason": "Primary scoping review used for access gap; newly working institutional PDF route verified locally."}
+  ],
+  "investigated_but_not_used_as_causal_evidence": [
+    {"candidate": "DIDGET/Glucoboy retirement", "reason": "Search located third-party discontinued listings and a technical assessment saying the device might be discontinued, not an inspected provider withdrawal account establishing a cause. No cause of retirement asserted."},
+    {"candidate": "mySugr Junior", "reason": "Third-party store-history claim located, not an inspected first-party retirement explanation. No discontinued-project case claim added."},
+    {"candidate": "bant", "reason": "A current Google Play listing surfaced; did not establish installation, current support or equivalence with the evaluated version. No catalogue refresh or discontinuation assertion made."},
+    {"candidate": "KARLOTTA 2024 conference abstract", "reason": "Original 2023 T1D letter preferred for bounded directly inspected workflow example; abstract not appraised for outcomes."},
+    {"candidate": "Support-t/OPEN-D conference abstracts", "reason": "Search leads only; did not supply an isolated T1D-game familiarisation-to-referral comparison."}
+  ],
+  "limits": "Sixteen targeted web queries and existing local-source inspection; no database-wide export, prospective project follow-up, clinician interview, store installation or playtest. Unresolved project histories remain unresolved; search non-identification is not proof of absence. No new clinical, legal or adoption status assigned to any catalogue product."
+}

@@ -1,15 +1,13 @@
 ---
 title: "Sleep and sleep deprivation"
 description: "Detailed physiological reference: mechanisms, quantitative evidence and limitations."
-source-version: "2026-09-22-v1"
+source-version: "2026-09-22-v2"
 status: "Canonical physiology reference; source appraisal varies by claim"
 ---
 
 <!-- Generated from BG-SCIENCE.md; make scientific changes in the canonical source. -->
 
-[Physiology contents](../index.qmd)
-
-> **Reference status:** source version 2026-09-22-v1. Automatic transfer is not a new literature search or independent verification of every claim. Quantities describe the cited populations and protocols, not personal treatment parameters.
+[Physiology contents and evidence scope](../index.qmd) · Source version 2026-09-22-v2.
 
 <a id="sleep-deprivation"></a>
 
@@ -25,7 +23,7 @@ The classical evidence base for "sleep loss as a metabolic stressor" comes from 
 
 ### Replication and dose–response in independent cohorts
 
-Subsequent independent groups have largely replicated the direction of effect with smaller magnitudes under more moderate restriction. Buxton et al. (2010, *Diabetes*) restricted 20 healthy men to 5 h/night for 7 nights after an 8-night 10 h baseline and observed a 20 ± 24 % fall in ivGTT-derived insulin sensitivity (P = 0.001) and an 11 ± 5.5 % fall in clamp-measured insulin sensitivity (P < 0.04), without proportionate changes in salivary cortisol or catecholamines — implicating mechanisms beyond classical stress hormones. Nedeltcheva et al. (2009, *J Clin Endocrinol Metab*) showed that even in middle-aged adults, 14 nights of 5.5 h time-in-bed (versus 8.5 h) reduced glucose tolerance and the disposition index, raised evening cortisol, and produced sustained increases in hunger ratings. Selective SWS suppression — sparing total sleep time but eliminating slow-wave activity using acoustic stimuli — independently impaired insulin sensitivity by ~25 % over only 3 nights (Tasali 2008, *PNAS*), demonstrating that sleep *quality*, not just total duration, is metabolically relevant. The dose–response across studies suggests roughly a 5–15 % reduction in insulin sensitivity per hour of chronic sleep curtailment below ~7 h, but the curve is non-linear and confounded by adiposity, age, and baseline sleep need.
+Subsequent independent groups have largely replicated the direction of effect with smaller magnitudes under more moderate restriction. Buxton et al. (2010, *Diabetes*) restricted 20 healthy men to 5 h/night for 7 nights after an 8-night 10 h baseline and observed a 20 ± 24 % fall in ivGTT-derived insulin sensitivity (P = 0.001) and an 11 ± 5.5 % fall in clamp-measured insulin sensitivity (P < 0.04), without proportionate changes in salivary cortisol or catecholamines — implicating mechanisms beyond classical stress hormones. Nedeltcheva et al. (2009, *J Clin Endocrinol Metab*) showed that even in middle-aged adults, 14 nights of 5.5 h time-in-bed (versus 8.5 h) reduced glucose tolerance and the disposition index, raised evening cortisol, and produced sustained increases in hunger ratings. Selective SWS suppression — sparing total sleep time but eliminating slow-wave activity using acoustic stimuli — independently impaired insulin sensitivity by ~25 % over only 3 nights (Tasali 2008, *PNAS*), demonstrating that sleep *quality*, not just total duration, is metabolically relevant. These different interventions and populations do not establish a common insulin-sensitivity reduction per hour of lost sleep. Chronic restriction, circadian misalignment and selective slow-wave suppression require separate interpretation.
 
 ### Molecular and circadian mechanisms
 
@@ -33,7 +31,7 @@ Several non-mutually-exclusive pathways connect sleep loss to insulin resistance
 
 ### Sleep restriction in T1D specifically
 
-The only direct experimental data come from Donga et al. (2010, *Diabetes Care*). Seven adults with T1D (age 44 ± 7 y, mean HbA1c well-controlled) underwent hyperinsulinaemic-euglycaemic clamps with [6,6-²H₂]glucose tracer after a normal night (~469 min sleep) and after a single night of restriction (~222 min). Peripheral glucose disposal fell from 25.5 ± 2.6 to 22.0 ± 2.1 µmol·kg⁻¹·min⁻¹ (P = 0.04, ~14–21 % reduction), and the steady-state glucose-infusion rate fell ~21 %. Endogenous glucose production was *not* significantly different (6.2 ± 0.8 vs 6.9 ± 0.6 µmol·kg⁻¹·min⁻¹, NS) — a notable contrast to non-diabetic literature, although the small sample limits power to detect a hepatic component. (*Caveat:* a single-night, single-cohort, n = 7 study cannot establish chronic-restriction kinetics in T1D; claims of "sleep loss universally raises hepatic glucose production in T1D" overreach the evidence. Reduced peripheral disposal is the robust finding.)
+[Donga et al. (2010)](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2890361/fullTextXML) obtained paired clamp data in seven adults with T1D after normal sleep and sleep restricted to four hours. Nine participants enrolled; two were excluded from analysis because of nocturnal hypoglycaemia/hyperglycaemia or previously undetected sleep apnea. Glucose disposal fell from 25.5 ± 2.6 to 22.0 ± 2.1 μmol·kg lean body mass⁻¹·min⁻¹ (approximately 14%; P=0.04). Glucose infusion required to maintain euglycaemia fell from 19.0 ± 2.9 to 14.9 ± 2.1 in the same units (approximately 21%; P=0.04). Values are means ± SEM. Basal endogenous glucose production and its suppression during the clamp did not differ significantly. The experiment supports an acute reduction in peripheral insulin action under its conditions; it does not establish a proportional change in daily insulin dose, an effect per hour of lost sleep, or chronic-restriction kinetics.
 
 ### Counterregulatory blunting during sleep
 
@@ -53,7 +51,7 @@ Forced desynchrony protocols — in which subjects live on a 28-h "day" so their
 
 ### Sleep extension as an intervention
 
-Pilot trials of sleep extension (typically increasing time-in-bed by 60–90 min/night for 1–6 weeks) in habitually short-sleeping adults without diabetes show modest improvements in fasting glucose, HOMA-IR, and appetite-hormone profiles, and meaningful reductions in spontaneous energy intake (~270 kcal/day in So-ngern 2019). Direct extension trials in T1D are essentially absent; the available evidence supports sleep hygiene and the optimisation of CGM alarm thresholds (e.g. wider hypo-alert bands, smart predictive alarms, partner-shared alerts) as plausible — but unproven — adjuncts to glycaemic management.
+Pilot trials of sleep extension (typically increasing time-in-bed by 60–90 min/night for 1–6 weeks) in habitually short-sleeping adults without diabetes show modest improvements in fasting glucose, HOMA-IR, and appetite-hormone profiles, and meaningful reductions in spontaneous energy intake (~270 kcal/day in So-ngern 2019). Direct extension trials in T1D are essentially absent; the available evidence supports sleep hygiene and device-appropriate management of alarm burden without compromising hypoglycaemia detection as plausible — but unproven — adjuncts to glycaemic management.
 
 > **Sources:**
 > - Spiegel K, Leproult R, Van Cauter E (1999). "Impact of sleep debt on metabolic and endocrine function." *Lancet*, 354(9188):1435-1439. [PubMed](https://pubmed.ncbi.nlm.nih.gov/10543671/)

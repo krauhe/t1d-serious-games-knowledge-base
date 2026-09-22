@@ -11,6 +11,21 @@ import os from 'node:os';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import assert from 'node:assert/strict';
+
+// Pure classification checks run without network access or report writes.
+if (process.argv.includes('--self-test')) {
+  assert.match(suspiciousReason(200, '', ''), /empty/i);
+  assert.match(suspiciousReason(204, '', '   '), /empty/i);
+  assert.match(suspiciousReason(202, '', '<p>Request accepted</p>'), /not completed/i);
+  assert.equal(suspiciousReason(200, 'Article title', '<p>Article body</p>'), '');
+  assert.equal(suspiciousReason(200, '', '%PDF-1.7 document'), '');
+  assert.match(suspiciousReason(200, 'Page not found', '<p>Missing</p>'), /error/i);
+  assert.match(restrictionReason(200, 'https://example.org/article', 'Checking your browser', ''), /challenge/i);
+  assert.match(restrictionReason(403, 'https://example.org/article', '', ''), /restricted/i);
+  console.log('External-link classification: 8 offline checks passed.');
+  process.exit(0);
+}
 
 const projectRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const reportDirectory = path.join(projectRoot, '.validation');
@@ -316,6 +331,8 @@ function restrictionReason(status, finalUrl, title, sample) {
 
 function suspiciousReason(status, title, sample) {
   if (status < 200 || status >= 300) return '';
+  if (!sample.trim()) return 'The server returned success with an empty body; the resource content was not verified.';
+  if (status === 202) return 'The request was accepted but retrieval was not completed (HTTP 202); resource content requires verification.';
   const evidence = `${title}\n${sample.slice(0, 12_000)}`;
   if (/\b(?:404|410)\b.{0,35}(?:not found|gone)|page not found|domain (?:is )?for sale|website is parked|site (?:is )?unavailable/i.test(evidence)) {
     return 'The server returned success, but the page content resembles an error or parked-domain page.';

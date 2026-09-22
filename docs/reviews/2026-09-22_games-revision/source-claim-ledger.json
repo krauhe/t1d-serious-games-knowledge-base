@@ -1,0 +1,307 @@
+{
+  "review_date": "2026-09-22",
+  "source_count": 16,
+  "full_text_reuse_count": 12,
+  "abstract_only_count": 4,
+  "sources": [
+    {
+      "id": "Novak2024",
+      "doi": "10.2196/49478",
+      "kind": "primary",
+      "access": "previously retained full text reused; not newly acquired",
+      "path": "private-literature/articles/Koutna 2024 - MyDiabetic Co-design and Feasibility.pdf",
+      "bytes": 1883344,
+      "sha256": "EF11347107FBEB3B407A117EF6CCE0600A3B270A2B91B266FF81572F5681B837",
+      "identity_verified_against_article_content": true,
+      "inspected_locations": "PDF pp. 1, 3–5, 9–10, 12–14; methods, phase tables, learning results and limitations",
+      "claim_boundary": "Daniel Novak is sole author; filename is wrong. Beta n=6; T1D >=1 year; alpha12 includes5 peers; phase totals not deduplicated."
+    },
+    {
+      "id": "Ahmadi2025",
+      "doi": "10.1177/19322968231223759",
+      "kind": "primary",
+      "access": "previously retained full text reused; not newly acquired",
+      "path": "private-literature/articles/Ahmadi 2025 - Gaming the System A Fun Continuous Glucose Monitor Interface Improves Glycemic Outcomes f - 61a1c36fd2237280.xml",
+      "bytes": 55027,
+      "sha256": "7CAB707F67BB17C4E566C752F74C9B39BA54F5E2209B0DC82F70DEA534D17C49",
+      "identity_verified_against_article_content": true,
+      "inspected_locations": "XML article body: Methods, Results/Table2, Discussion, author contributions and disclosures",
+      "claim_boundary": "92 randomised/70 analysed; 3 non-random replacements; six-week effect; further4weeks continued app use; sponsor/employee conflicts."
+    },
+    {
+      "id": "Ebrahimpour2015",
+      "doi": "10.5812/ijp.25(3)2015.427",
+      "kind": "primary",
+      "access": "previously retained full text reused; not newly acquired",
+      "path": "private-literature/articles/Ebrahimpour 2015 - Insulin Injection Distress Trial.pdf",
+      "bytes": 141136,
+      "sha256": "D8D372AFF783A011BF007274E2F4845C6E1702B2FA15717870FB41380FD7D903",
+      "identity_verified_against_article_content": true,
+      "inspected_locations": "All six PDF pages; pp.2–3 methods/results/Table2, p.4 flow",
+      "claim_boundary": "One-week exposure; parent OSBD-R; repeated-measures P=.033; pointwise P=.87/.17/.19/.18; within-group P=.001 text versus .01 table."
+    },
+    {
+      "id": "CalleBustos2017",
+      "doi": "10.1371/journal.pone.0184645",
+      "kind": "primary",
+      "access": "previously retained full text reused; not newly acquired",
+      "path": "private-literature/articles/Calle-Bustos 2017 - Augmented Reality Diabetes Education.pdf",
+      "bytes": 3141584,
+      "sha256": "DD5D9B8CAB8BD18E87D784763D9AFFFCE6E8498AF877D6C220433459C2A40C1B",
+      "identity_verified_against_article_content": true,
+      "inspected_locations": "PDF pp.1–21; methods, expert design input, Tables3–7 and discussion; reference-only final pages not required",
+      "claim_boundary": "n70 aged5–14; everyone receivesgame; randomisation alters post-test foods; trained foods in both groups; no independent delayed transfer."
+    },
+    {
+      "id": "Baghaei2016",
+      "doi": "10.1089/g4h.2015.0038",
+      "kind": "primary",
+      "access": "previously retained full text reused; not newly acquired",
+      "path": "private-literature/articles/Baghaei 2016 - Diabetic Mario.pdf",
+      "bytes": 442562,
+      "sha256": "B4C64D8A3CEAC512090858623B5F9A0B8F7DAC317785EB4EAA037E03B1C5B31C",
+      "identity_verified_against_article_content": true,
+      "inspected_locations": "PDF pp.1,5–7; abstract, recruitment, knowledge instrument and limitations",
+      "claim_boundary": "n12 age9–13; diabetes not required; one-week adapted knowledge questionnaire. Existing study boundary retained."
+    },
+    {
+      "id": "Gu2026",
+      "doi": "10.1038/s41598-025-30114-1",
+      "kind": "primary",
+      "access": "previously retained full text reused; not newly acquired",
+      "path": "private-literature/articles/Gu 2025 - Tangbao VR Serious Game.pdf",
+      "bytes": 3277480,
+      "sha256": "F72FEB19CC3F3B6EAEFC5802BD9607C54ABD65D63274F841649605F792BDBCFE",
+      "identity_verified_against_article_content": true,
+      "inspected_locations": "PDF abstract p.1; methods pp.4–6; Tables2–7 and results pp.8–10; qualitative/discussion excerpts pp.11–12",
+      "claim_boundary": "n54 age4–9; four weeks; attendance denominator mismatch; Table4 d1.03–1.27 differs abstract; SUS86/100 not reconciled with item-direction presentation."
+    },
+    {
+      "id": "Atitallah2025",
+      "doi": "10.1177/30502225251357044",
+      "kind": "primary",
+      "access": "previously retained full text reused; not newly acquired",
+      "path": "private-literature/articles/Atitallah 2025 - DiaPed Therapeutic Education.html",
+      "bytes": 187780,
+      "sha256": "9120AB9A3DD39A6036879EE1141692CF048BB6269946F1BB809BC0283550B51C",
+      "identity_verified_against_article_content": true,
+      "inspected_locations": "Retained full HTML title/authors, Methods, Results and Discussion",
+      "claim_boundary": "40 aged6–12; Tunisian Arabic not Arabic/French; same70-point instrument immediate retest; 20–30min exposure."
+    },
+    {
+      "id": "MartinAvila2025",
+      "doi": "10.3389/fendo.2025.1668398",
+      "kind": "primary",
+      "access": "previously retained full text reused; not newly acquired",
+      "path": "private-literature/articles/Reig-Ferrer 2025 - emoTICare Outcomes.pdf",
+      "bytes": 1609533,
+      "sha256": "85C17724CE25E9CDE67257C9F04C7D5B08C39D3C9CCF0BC281CD7022724671D9",
+      "identity_verified_against_article_content": true,
+      "inspected_locations": "PDF pp.1–6,9–12; temporal design, sample, Tables1/4 and discussion",
+      "claim_boundary": "Authors Martín-Ávila et al., not filename attribution. Six-week observation then six-week intervention; 44 analysed/73baseline; threat T2–T3P=.018; verbal exchange T2–T3P=1; broad null results."
+    },
+    {
+      "id": "Norlev2022design",
+      "doi": "10.2196/33955",
+      "kind": "primary",
+      "access": "previously retained full text reused; not newly acquired",
+      "path": "private-literature/articles/Norlev 2022 - Participatory Smartphone Game Design.pdf",
+      "bytes": 1286734,
+      "sha256": "1BFB7F64A761AC864D6D5F57BA675EB1287152C86978C81D1AF14CAE3BFF0124",
+      "identity_verified_against_article_content": true,
+      "inspected_locations": "PDF pp.1–8; recruitment, workshop procedures, prototype description, qualitative results and limitations",
+      "claim_boundary": "4child–parentdyads;2testers; intended8–14; PowerPoint interface not released app; existingknowledge mismatch."
+    },
+    {
+      "id": "Reinders2024",
+      "doi": "10.1016/j.diabres.2024.111833",
+      "kind": "review benchmark",
+      "access": "previously retained full text reused; not newly acquired",
+      "path": "private-literature/articles/Reinders 2024 - RW - Serious Digital Games Accessibility.pdf",
+      "bytes": 1850484,
+      "sha256": "F0E797A3C360830F972AE4DEE9F9A56E709C6F96C4F1DF07ABAE52EA9F539C56",
+      "identity_verified_against_article_content": true,
+      "inspected_locations": "PDF pp.1–2,8–11; accessibility findings, Table2, discussion and limitations",
+      "claim_boundary": "21studies/23researchgames/13storegames;21/23unavailable pointintime not disappearance; mixedT1D/T2D; secondary descriptions of5catalogueproducts."
+    },
+    {
+      "id": "Yao2024",
+      "doi": "10.2196/43574",
+      "kind": "review benchmark",
+      "access": "previously retained full text reused; not newly acquired",
+      "path": "private-literature/articles/Yao 2024 - RW - Electronic Games Diabetes Meta-analysis.pdf",
+      "bytes": 1185204,
+      "sha256": "02EE69BA1E6F82807177AFDF2DDC39D4DF8EE9072463BC2CF1ECD2EB5186A28C",
+      "identity_verified_against_article_content": true,
+      "inspected_locations": "PDF pp.1–7; eligibility, population, meta-analysis, forest plots and discussion",
+      "claim_boundary": "9studies913participants747T2D; HbA1c7studies607 MD−.09pp CI−.29to.10; avoid favourable conclusion beyond null pooled result."
+    },
+    {
+      "id": "Guan2026",
+      "doi": "10.1186/s12887-026-07142-5",
+      "kind": "review benchmark",
+      "access": "previously retained full text reused; not newly acquired",
+      "path": "private-literature/articles/Guan 2026 - RW - Gamified Interventions in Pediatric T1D.pdf",
+      "bytes": 1534540,
+      "sha256": "2B5AE29D41E549A69202946728A41944A86368C598F307A0174A43970F68E555",
+      "identity_verified_against_article_content": true,
+      "inspected_locations": "PDF pp.1–8; scope/eligibility, descriptive inventory, outcomes and discussion",
+      "claim_boundary": "23includedreports includeprotocols/development; author percentages descriptive; long-term follow-up limited; some counts/percentages internally inconsistent, no new efficacy tally derived."
+    },
+    {
+      "id": "Brown1997",
+      "kind": "primary",
+      "access": "abstract inspected; full text unresolved and already on priority wishlist",
+      "report_citation": "Brown et al. 1997",
+      "report_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/9183781/"
+      ],
+      "inspected_locations": "PubMed primary abstract; identity confirmed through local Europe PMC metadata route",
+      "full_text_appraisal": false
+    },
+    {
+      "id": "DAprile2019",
+      "kind": "primary",
+      "access": "abstract inspected; full text unresolved and already on priority wishlist",
+      "report_citation": "D'Aprile et al. 2019",
+      "report_urls": [
+        "https://doi.org/10.1007/s10758-017-9344-x"
+      ],
+      "inspected_locations": "Springer publisher abstract and subscription access notice",
+      "full_text_appraisal": false
+    },
+    {
+      "id": "Wu2024",
+      "kind": "primary",
+      "access": "abstract inspected; full text unresolved and already on priority wishlist",
+      "report_citation": "Wu et al. (2024), doi:10.1016/j.pedhc.2024.05.009",
+      "report_urls": [
+        "https://doi.org/10.1016/j.pedhc.2024.05.009"
+      ],
+      "inspected_locations": "PubMed primary abstract; identity confirmed through local Europe PMC metadata route",
+      "full_text_appraisal": false
+    },
+    {
+      "id": "Tinmaz2025",
+      "kind": "primary",
+      "access": "abstract inspected; full text unresolved and already on priority wishlist",
+      "report_citation": "Tınmaz and Altundağ (2025), doi:10.1016/j.pedn.2025.01.023",
+      "report_urls": [
+        "https://doi.org/10.1016/j.pedn.2025.01.023"
+      ],
+      "inspected_locations": "PubMed primary abstract; identity confirmed through local Europe PMC metadata route",
+      "full_text_appraisal": false
+    }
+  ],
+  "claim_decisions": [
+    {
+      "id": "G01",
+      "severity": "major",
+      "claim": "Koodak-e-Tavana straightforward significant distress reduction",
+      "source": "Ebrahimpour2015",
+      "decision": "fixed",
+      "locations": [
+        "data/games.json:koodak-e-tavana",
+        "data/studies.json:koodak-e-tavana-1",
+        "knowledge/games/evidence-map.qmd"
+      ],
+      "correction": "distinguish longitudinal P=.033 from all non-significant pointwise tests; parent OSBD-R not skill; one-week exposure and follow-up"
+    },
+    {
+      "id": "G02",
+      "severity": "major",
+      "claim": "2015 injection trial also indexed by PMC4324272",
+      "source": "Ebrahimpour2015",
+      "decision": "fixed",
+      "correction": "study record now links only2015trial DOI; game-level2014design URL retained as product history rather than trial identity"
+    },
+    {
+      "id": "G03",
+      "severity": "major",
+      "claim": "MyDiabetic aggregated32plus5peer sample and implied newlydiagnosed evidence",
+      "source": "Novak2024",
+      "decision": "fixed",
+      "correction": "phase-specific counts; beta6; >=1yearT1D; peer subset not additional efficacy cohort"
+    },
+    {
+      "id": "G04",
+      "severity": "major",
+      "claim": "ARgame generic small prototype and implied randomised learning comparison",
+      "source": "CalleBustos2017",
+      "decision": "fixed",
+      "correction": "n70; questionnaire randomisation; all testfoods trained; expert design input not established child co-design"
+    },
+    {
+      "id": "G05",
+      "severity": "major",
+      "claim": "DiaPed Arabic/French and vague children/adolescents",
+      "source": "Atitallah2025",
+      "decision": "fixed",
+      "correction": "TunisianArabic; ages6–12; supervised immediate same-test score, no comparator"
+    },
+    {
+      "id": "G06",
+      "severity": "major",
+      "claim": "emoTICare broad socioemotional benefit",
+      "source": "MartinAvila2025",
+      "decision": "fixed",
+      "correction": "observationthenintervention44completers; interval-specificthreatfinding; broadnulls; verbalexchangebaselinechange not interventionspecific; protocolseparated"
+    },
+    {
+      "id": "G07",
+      "severity": "major",
+      "claim": "TakoDojo pre/post knowledge improvement",
+      "source": "DAprile2019",
+      "decision": "fixed within abstract support",
+      "correction": "post-session observational questionnaires/regression; T1D-only sample not established; fulltext outstanding"
+    },
+    {
+      "id": "G08",
+      "severity": "major",
+      "claim": "Turkish trial favourable HbA1c between-group difference",
+      "source": "Tinmaz2025",
+      "decision": "fixed within abstract support",
+      "correction": "abstract only within-armHbA1ctests; QoLgroupcontrast; bundledgame/video; fulltext outstanding"
+    },
+    {
+      "id": "G09",
+      "severity": "major",
+      "claim": "Tangbao precise effects and usability accepted without reconciliation",
+      "source": "Gu2026",
+      "decision": "partial",
+      "correction": "reports discrepancies; does not resolve authors' effect-range/attendance/usability presentation"
+    },
+    {
+      "id": "G10",
+      "severity": "minor",
+      "claim": "Nørlev smartphone prototype could imply implemented phoneapp; intended8–12",
+      "source": "Norlev2022design",
+      "decision": "fixed",
+      "correction": "PowerPointinterface; intended8–14;4dyads/2testers; qualitative findings not effects"
+    },
+    {
+      "id": "G11",
+      "severity": "minor",
+      "claim": "eddii four-week post-intervention follow-up could imply withdrawal",
+      "source": "Ahmadi2025",
+      "decision": "fixed",
+      "correction": "continuedassignedapp use; no after-removal retention evidence"
+    },
+    {
+      "id": "G12",
+      "severity": "minor",
+      "claim": "five secondary catalogue profiles lose known audience/language or infer gameplay",
+      "source": "Reinders2024",
+      "decision": "fixed to secondary depth",
+      "correction": "Table2reviewedversion descriptions; adultDiabetesSpel; EnglishadultDiabetesAcademy; SpanishXugarhero/MundoCarakuato; platformformat; currentaccess unknown"
+    },
+    {
+      "id": "G13",
+      "severity": "editorial",
+      "claim": "repeated example-led comparison and paper-by-paper outcome prose",
+      "source": "Reinders2024;Yao2024;Guan2026",
+      "decision": "fixed",
+      "correction": "taskandcomparator-led prose; knowledgecomparison table; nullresults and uncertainclinicalcontrasts adjacenttofindings; no new productranking"
+    }
+  ]
+}

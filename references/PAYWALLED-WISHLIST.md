@@ -2,7 +2,51 @@
 
 **Scope:** Serious games, gamification, simulations, and related physiological, educational and implementation-science sources used in this knowledge base, with priority given to type 1 diabetes (T1D).
 
-**Last checked:** 6 September 2026; individual attempts are recorded in the audit access register.
+**Check dates:** recorded per entry; the latest targeted acquisition update is 22 September 2026. Older entries have not all been rechecked.
+
+## Physiological variability: targeted full-text gaps, 22 September 2026
+
+These originals are cited at abstract level in the revised physiological reference. Access failure is not necessarily a subscription paywall. The next route is an ordinary repository, authorised author manuscript or institutional/library copy.
+
+| Source | Identifier | Outstanding need and observed access |
+|---|---|---|
+| Basu et al. (2015), *Time lag of glucose from intravascular to interstitial compartment in type 1 diabetes* | DOI 10.1177/1932296814554797; PMID 25305282; PMC4495531 | Tracer sampling/detection methods. XML 500, publisher PDF 403, PMC challenge; abstract retained in appraisal. |
+| Beck et al. (2019), *The Relationships Between Time in Range, Hyperglycemia Metrics, and HbA1c* | DOI 10.1177/1932296818822496; PMID 30636519; PMC6610606 | Separate cross-sectional and longitudinal estimates. XML 500, publisher PDF 403, PMC challenge. |
+| Siler et al. (1998), *The inhibition of gluconeogenesis following alcohol in humans* | DOI 10.1152/ajpendo.1998.275.5.E897; PMID 9815011 | Original tracer protocol; gluconeogenesis versus total output. DOI 403. |
+| Garvey et al. (1985), *The effect of insulin treatment on insulin secretion and insulin action in type II diabetes mellitus* | DOI 10.2337/diab.34.3.222; PMID 3882489 | Detailed T2D protocol; cannot calibrate T1D reversibility. Abstract inspected; no full-text retrieval attempt in this pass. |
+| Fisher, Gonzalez and Polonsky (2014), *The confusing tale of depression and distress in patients with diabetes: a call for greater clarity and precision* | DOI 10.1111/dme.12428; PMID 24606397; PMC4065190 | Distress/depression distinction. XML 500, PMC challenge; no local full text found. |
+| Wiesli et al. (2005), *Acute psychological stress affects glucose concentrations in patients with type 1 diabetes following food intake but not in the fasting state* | DOI 10.2337/diacare.28.8.1910; PMID 16043731 | Feeding-context effect. PubMed challenge; no full text located in this pass. |
+| Gonder-Frederick et al. (1990), *Environmental stress and blood glucose change in insulin-dependent diabetes mellitus* | DOI 10.1037//0278-6133.9.5.503; PMID 2226381 | Response variability and repeatability. PubMed challenge; Europe PMC landing 403. |
+| Asp et al. (1996), *Eccentric exercise decreases maximal insulin action in humans: muscle and systemic effects* | DOI 10.1113/jphysiol.1996.sp021541; PMC1160686 | Full clamp methods; retained HTML contains only the abstract. Archive PDF request returned an HTML challenge. |
+
+## Meals, insulin and activity: targeted full-text gaps, 22 September 2026
+
+| Source | Identifier | Outstanding appraisal and local access |
+|---|---|---|
+| Bell et al. (2015), systematic review of fat, protein and glycaemic index in T1D | DOI 10.2337/dc15-0100; PMID 25998293 | DOI 403. A previously named Bell reading copy is actually Paterson et al. (2015); it does not close this gap. |
+| Famulla et al. (2016), insulin injection into lipohypertrophic tissue | DOI 10.2337/dc16-0610; PMID 27411698 | DOI/PDF 403. Abstract-level endpoint and variability extraction; full crossover methods remain unappraised. |
+| Dao et al. (2025), *The Glycemic Impact of Protein Ingestion in People With Type 1 Diabetes* | DOI 10.2337/dci24-0096; PMID 39951019 | DOI 403. This is a review, not the previously attributed five-protein experiment. That experiment and its numerical ranking remain unidentified. |
+| Mikines et al. (1988), exercise and insulin sensitivity | DOI 10.1152/ajpendo.1988.254.3.E248; PMID 3126668 | DOI 403. Original clamp and five-day subgroup methods needed; sparse visits do not establish a decay constant. |
+| Roden et al. (1996), fatty-acid-induced insulin resistance | DOI 10.1172/JCI118742; PMID 8675698 | PDF routes returned HTML. Retained page is an abstract; original methods remain needed. |
+| Romeres et al. (2021), exercise and components of glucose uptake | DOI 10.1152/ajpendo.00084.2021; PMID 33998292; PMC8321821 | PMC challenge. Complete model assumptions and uncertainty needed beyond the abstract and partial online methods. |
+| Qamar and Read (1987), exercise and superior mesenteric artery blood flow | DOI 10.1136/gut.28.5.583; PMID 3596339; PMC1432887 | Indexed abstract inspected; original flow protocol not acquired. Flow change is not measured intestinal glucose absorption. |
+| Frid et al. (2016), *New Insulin Delivery Recommendations* | PMID 27594187 | Full original technique guidance outstanding; no replacement needle-angle prescription inferred from secondary summaries. |
+| McClure et al. (2023), review of high-intensity interval exercise | DOI 10.1016/j.jcjd.2022.11.006; PMID 36549943 | Abstract supports pooled and meal-state estimates, not the previously listed individual-response range. Full trial-level appraisal and that range's original source remain outstanding. |
+
+Six inherited gastric-source identity conflicts and further primary-study gaps are itemised in the [meals, insulin and activity audit](../docs/reviews/2026-09-22_physiology-inputs/audit.md). They are not treated as verified substitute identifiers. Kwiatek is listed once below.
+
+## Organ physiology: targeted full-text gaps, 22 September 2026
+
+| Source | Identifier | Outstanding appraisal |
+|---|---|---|
+| Johansen et al. (1984), *Variations in renal threshold for glucose in Type 1 (insulin-dependent) diabetes mellitus* | DOI 10.1007/BF00252403; PMID 6714538 | Original threshold assay, maximal reabsorption and correlations; abstract only. |
+| Groop et al. (2020), post-hoc renal analysis of the DEPICT trials | DOI 10.1016/S2213-8587(20)30280-1; PMID 32946821 | Renal endpoint methods and missing-data handling; original abstract inspected, full text not acquired. |
+| Boyle et al. (1995), *Brain glucose uptake and unawareness of hypoglycemia in patients with insulin-dependent diabetes mellitus* | DOI 10.1056/NEJM199512283332602; PMID 7491135 | Cerebral uptake method, sampling and prior hypoglycaemia; abstract only. |
+| Jacobson et al. (2021), cognitive performance after 32 years of DCCT/EDIC follow-up | PMID 34051936; PMC8583716 | Adjustment, attrition and severity definitions; PMC challenge and XML 500. |
+| Kuppermann et al. (2018), *Clinical trial of fluid infusion rates for pediatric diabetic ketoacidosis* | PMID 29897851; PMC6051773 | Complete protocol, exclusions and uncertainty for severe outcomes; PMC challenge, XML 500, institutional PDF 403. Abstract and review-level protocol interpretation only. |
+| Tanenberg et al. (2010), hypoglycaemia captured in the “dead-in-bed” syndrome | PMID 19833577; DOI 10.4158/EP09260.CR | Case methods and temporal interpretation; abstract-level use, not proof of an arrhythmic mechanism. |
+| Simpson et al. (2007), *Supply and demand in cerebral energy metabolism: the role of nutrient transporters* | PMID 17579656; PMC2094104 | Correct the historical reading-copy identity. Existing file is an unrelated article; correct XML returned 500 and PMC a challenge. Not used to support new numerical claims. |
+| Kwiatek et al. (2009), *Effect of meal volume and calorie load on postprandial gastric function and emptying* | DOI 10.1152/ajpgi.00117.2009; PMID 19779010 | Original methods/Table 4 and a directional discrepancy between the indexed abstract and publisher extracts. Full/PDF routes returned 403; numerical calorie coefficient withheld pending appraisal. |
 
 **Purpose:** Sources for which a stable, lawfully accessible full text could not be verified. These records may be revisited through institutional library access, interlibrary loan, or direct author contact.
 
@@ -41,16 +85,18 @@ The Nørlev (2022) participatory-design paper and Lauritzen et al. (2012) social
 
 ## Regulatory source gap — 16 September 2026
 
+**Retry, 22 September 2026:** the consolidated MDR PDF and ELI HTML again returned HTTP 202 with empty bodies from this computer. No full text was retained; the access gap below remains open. The [regulatory revision record](../docs/reviews/2026-09-22_regulatory-revision.md) documents this retry and two newly acquired sources used in the chapter.
+
 **European Parliament and Council (2017, consolidated 19 July 2026), Regulation (EU) 2017/745 on medical devices; CELEX 02017R0745-20260719.** High priority before a definitive legal update. The consolidated version was identified through official EUR-Lex search results, but local PDF, HTML and original-law requests returned HTTP 202 with empty content. This is an **open-access retrieval failure**, not a paywall. Direct verification of Articles 2, 10, 52 and 61, Annex VIII Rule 11 and amendments remains outstanding. The regulatory chapter therefore relies on acquired MDCG guidance and explicitly states this limitation. Lawful next route: normal browser access to EUR-Lex or an official institutional legal-library copy. Exact attempted URLs and source-reading boundaries are retained in the [regulatory source record](../docs/reviews/2026-09-16_regulatory-sources.md).
 
 ## 1. Highest acquisition priority
 
 | Priority | Source | Stable identifier | Current full-text status | Why it matters |
 |---:|---|---|---|---|
-| 1 | Brown et al. (1997), *Educational video game for juvenile diabetes: Results of a controlled trial* | [DOI 10.3109/14639239709089835](https://doi.org/10.3109/14639239709089835); [PMID 9183781](https://pubmed.ncbi.nlm.nih.gov/9183781/) | Abstract verified. Publisher full text was not acquired; the discovered author-upload route returned HTTP 403 locally on 6 September 2026. | Six-month randomised controlled evaluation of *Packy & Marlon*; foundational evidence for behaviour, communication, self-efficacy, clinical utilisation, knowledge, and glycated haemoglobin outcomes. |
-| 2 | D'Aprile, Ligorio and Ulloa Severino (2019), *How Serious Games for Health Enhance Empowerment-Related Patient Education: The Impact of Gender* | [DOI 10.1007/s10758-017-9344-x](https://doi.org/10.1007/s10758-017-9344-x) | Springer full text access restricted; abstract and metadata are public. | Evaluation of *Tako Dojo* with 124 adolescents; important for empowerment, adherence, gender, and social learning. |
-| 3 | *Delivering a Smartphone Serious Game-Based Intervention to Promote Resilience for Adolescents With Type 1 Diabetes: A Feasibility Study* (2024) | [DOI 10.1016/j.pedhc.2024.05.009](https://doi.org/10.1016/j.pedhc.2024.05.009); [PMID 38935014](https://pubmed.ncbi.nlm.nih.gov/38935014/) | Elsevier full text access restricted; abstract available. | Primary study of *WeCan* and one of the limited T1D game studies targeting resilience rather than knowledge alone. |
-| 4 | *The Effect of Diabetes Education Given to Children With Type 1 Diabetes Mellitus With Digital Games and Video Animation on Quality of Life* (2025) | [DOI 10.1016/j.pedn.2025.01.023](https://doi.org/10.1016/j.pedn.2025.01.023); [PMID 39904003](https://pubmed.ncbi.nlm.nih.gov/39904003/) | Elsevier full text access restricted; abstract available. | Randomised trial reporting quality-of-life and metabolic outcomes, although the combined intervention prevents isolation of the game component. |
+| 1 | Brown et al. (1997), *Educational video game for juvenile diabetes: Results of a controlled trial* | [DOI 10.3109/14639239709089835](https://doi.org/10.3109/14639239709089835); [PMID 9183781](https://pubmed.ncbi.nlm.nih.gov/9183781/) | 22 September: primary abstract inspected; DOI HTTP 403, PubMed challenge, matching Europe PMC metadata. No full text acquired. Historical author-upload attempt was also restricted. | *Packy & Marlon*: verify outcome instruments, analysed denominators, intervals, attrition and allocation concealment. Seek an authorised author manuscript or library copy. |
+| 2 | D'Aprile, Ligorio and Ulloa Severino (2019; online 2017), *How Serious Games for Health Enhance Empowerment-Related Patient Education: The Impact of Gender* | [DOI 10.1007/s10758-017-9344-x](https://doi.org/10.1007/s10758-017-9344-x) | 22 September: matching Springer abstract page retrieved; full text requires subscription. | *Tako Dojo*: 124-participant post-session observational study. Verify scales, analyses and diabetes-type composition; the abstract does not establish pre/post learning. Seek an authorised manuscript or library copy. |
+| 3 | Wu et al. (2024), *Delivering a Smartphone Serious Game-Based Intervention to Promote Resilience for Adolescents With Type 1 Diabetes: A Feasibility Study* | [DOI 10.1016/j.pedhc.2024.05.009](https://doi.org/10.1016/j.pedhc.2024.05.009); [PMID 38935014](https://pubmed.ncbi.nlm.nih.gov/38935014/) | 22 September: primary abstract inspected; ScienceDirect HTTP 403, DOI redirect shell, matching Europe PMC metadata. No full text acquired. | *WeCan*: verify allocation, instruments, participation flow and the 82% satisfaction denominator. Seek an authorised manuscript or library copy. |
+| 4 | Tınmaz and Altundağ (2025), *The Effect of Diabetes Education Given to Children With Type 1 Diabetes Mellitus With Digital Games and Video Animation on Quality of Life* | [DOI 10.1016/j.pedn.2025.01.023](https://doi.org/10.1016/j.pedn.2025.01.023); [PMID 39904003](https://pubmed.ncbi.nlm.nih.gov/39904003/) | 22 September: primary abstract inspected; DOI redirect shell, PubMed challenge, matching Europe PMC metadata. No full text acquired. | Verify ages, follow-up, attrition, effect sizes and between-group HbA1c contrast. Within-arm significance is not a between-arm benefit. Seek an authorised manuscript or library copy. |
 | 5 | Muñoz-Pardeza et al. (2025), *Effect of Diactive-1 mHealth-Supported Progressive Resistance Training on Insulin Requirements, Glycemic Stability, and Muscular Strength in Children and Adolescents With Type 1 Diabetes* | [DOI 10.2337/dc25-0985](https://doi.org/10.2337/dc25-0985) | American Diabetes Association full text currently available only by purchase or subscription. | Controlled 24-week outcome study of a gamified exercise intervention with insulin, glycaemic, safety, and strength endpoints. |
 
 ## 2. Sources identified through Nørlev et al. without retained full text

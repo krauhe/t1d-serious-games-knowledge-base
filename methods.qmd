@@ -1,7 +1,7 @@
 ---
 title: "Methods and Sources"
 description: "Scope, search provenance, evidence classification and verification limits."
-date: "2026-09-15"
+date: "2026-09-22"
 ---
 
 ## Scope and search provenance
@@ -37,19 +37,17 @@ Official, store, repository, trial and publication links have separate labels. A
 
 ## Updates and remaining gaps
 
-The targeted **6 September 2026** audit corrected selected claims and sources; it was not a comprehensive search or availability refresh. Adjacent reviews added then remain incompletely appraised, and unresolved candidates are listed in the [eligibility ledger](references/ELIGIBILITY-DECISIONS.md).
+September revisions use targeted searches and source checks. They do not replace the historical search, refresh all product-access observations or establish that every inherited citation has been independently appraised.
 
-**15 September 2026:** DEXTRO DASH 2000 was added from a user nomination and developer documentation, without an outcome evaluation. Catalogue restructuring and editorial compression on that date do not refresh the scientific search, product verification or full-text appraisal dates.
+| Date | Work and record |
+|---|---|
+| 6 September 2026 | Selected citation and claim corrections; unresolved candidates remain in the [eligibility ledger](references/ELIGIBILITY-DECISIONS.md). |
+| 15 September 2026 | DEXTRO DASH 2000 added from nomination and developer documentation, without an outcome evaluation; catalogue and editorial restructuring. |
+| 16 September 2026 | Learning, sustainability and regulatory development; restoration of the detailed canonical physiological reference. Records are linked in the [source register](references/SOURCE-INDEX.md). |
+| 22 September 2026 | [Learning-science pilot](docs/reviews/2026-09-22_learning-pilot.md), [research-model revision](docs/reviews/2026-09-22_model-chapters.md) and [initial integrated synthesis](docs/reviews/2026-09-22_integrated-synthesis.md). |
+| 22 September 2026, subsequent pass | [Whole-base revision](docs/reviews/2026-09-22_whole-base-revision.md): corpus inspection, targeted primary-source correction and cross-domain synthesis, with completion and verification tracked separately. |
 
-**22 September 2026:** the two detailed research-model chapters underwent targeted source appraisal and revision, including the Al Ahdab (2021) T2D model. The [revision record](docs/reviews/2026-09-22_model-chapters.md) states source coverage and remaining access limitations; this is not a comprehensive update of all modelling literature.
-
-**16 September 2026:** learning, evaluation and sustainability chapters were expanded through targeted source appraisal; a regulatory chapter was added from official guidance. Detailed physiology was restored from the corrected canonical physiological reference, with source-version and transfer records. This is not a comprehensive search update or independent verification of every transferred claim. The [source register](references/SOURCE-INDEX.md) links the chapter-specific records and unresolved access gaps.
-
-Full-text limitations are recorded in the [wishlist](references/PAYWALLED-WISHLIST.md) and source ledgers. Acquisition, resource identity and scientific appraisal are distinct: retaining a file does not establish that every claim has been checked against it.
-
-**22 September 2026, learning-science pilot:** selected educational reviews and primary experiments were reappraised to strengthen critical synthesis of instructional support, feedback, retention and transfer. The [pilot record](docs/reviews/2026-09-22_learning-pilot.md) documents seven cited full texts, source-reading depth and locally checked links. This was not a comprehensive update of educational or T1D-game evidence.
-
-The [integrated synthesis](knowledge/discussion.qmd), added on **22 September 2026**, revisits four author-proposed working hypotheses and connects findings across chapters. Its [revision record](docs/reviews/2026-09-22_integrated-synthesis.md) documents eight reused full texts and targeted source checks; this integration neither registers the hypotheses prospectively nor updates the comprehensive search boundary.
+Full-text gaps are recorded in the [wishlist](references/PAYWALLED-WISHLIST.md). Source ledgers distinguish bibliographic identity, retained reading copies and the passages actually appraised. The [discussion](knowledge/discussion.qmd) assesses hypotheses developed during this project; they were not prospectively registered or tested in a dedicated causal study.
 
 ## Reference
 

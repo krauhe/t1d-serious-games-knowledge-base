@@ -4,7 +4,7 @@
 
 **Historical search close:** 24 August 2026
 
-**Targeted correction/appraisal:** 6 September 2026. This is not a comprehensive search update. Complete historical database exports, executed query strings and record-level screening decisions were not recovered in the audit. The tables below preserve the earlier reported search summary, not a fully reproducible search log.
+**Targeted correction/appraisal:** 6–22 September 2026, with scope and dates recorded below. These are not a comprehensive search update. Complete historical database exports, executed query strings and record-level screening decisions were not recovered in the audit. The tables below preserve the earlier reported search summary, not a fully reproducible search log.
 
 **Review type:** Structured scoping review and evidence map; not registered or claimed as a formal systematic review.
 
@@ -12,9 +12,26 @@
 
 This register separates bibliographic evidence, product verification and image provenance. A located product page is evidence of point-in-time availability, not evidence of educational or clinical effectiveness. A developer claim is recorded as a claim unless independently measured.
 
+## Whole-base revision — 22 September 2026
+
+The [coverage and integration record](../docs/reviews/2026-09-22_whole-base-revision.md) tracks the current revision. Text inspection and primary-source appraisal have different denominators; neither a retained file nor a complete transfer establishes claim validity.
+
+| Area | Source and claim records |
+|---|---|
+| Games | [Corpus audit](../docs/reviews/2026-09-22_games-revision.md): all 46 games and 23 study records inspected; nine study records reappraised against primary full text, four against abstracts and ten retained at inherited appraisal depth. |
+| Learning and human factors | [Chapter audit](../docs/reviews/2026-09-22_learning-design-revision.md), including newly retained Lazonder and Harmsen (2016), DOI 10.3102/0034654315627366; [acquisition record](../docs/reviews/2026-09-22_learning-design-revision/inquiry-acquisition.json). |
+| Adoption and continuity | [Sustainability audit](../docs/reviews/2026-09-22_sustainability-revision.md): 12-source ledger, including directly inspected MyDiabetic, KARLOTTA and adjacent clinician-use evidence; no causal retirement rate inferred. |
+| Regulation | [Regulatory audit](../docs/reviews/2026-09-22_regulatory-revision.md): FDA's original EndeavorRx decision and Largent et al. (2024), alongside previously appraised guidance; consolidated MDR retrieval remains unresolved. |
+| Physiological foundations, inflammation and relaxation | [Upstream correction record](../docs/reviews/2026-09-22_physiology-foundations.md): transport and hepatic flux, protocol-specific exercise effects, autonomic measures and glycaemic endpoints. |
+| Kidney and brain | [Organ physiology audit](../docs/reviews/2026-09-22_physiology-organs/audit.md): 46 claim groups; population and unit corrections, surrogate versus clinical outcomes, and source-identity repairs. |
+| Meals, insulin and activity | [Input and activity audit](../docs/reviews/2026-09-22_physiology-inputs/audit.md): six upstream sections, 24 correction groups and a 20-entry source–claim ledger; unresolved gastric-source identities remain explicit. |
+| Variability and safety | [Variability audit](../docs/reviews/2026-09-22_physiology-variability/audit.md): sixteen upstream sections inspected, twelve correction groups, and distinctions between measured thresholds, model estimates and treatment guidance. |
+
+Bibliographic corrections from inspected originals: **MyDiabetic is Novak (2024)**, DOI 10.2196/49478, not Koutna; **emoTICare's outcome report is Martín-Ávila et al. (2025)**, DOI 10.3389/fendo.2025.1668398, not Reig-Ferrer as first author. The [game source ledger](../docs/reviews/2026-09-22_games-revision/source-claim-ledger.json) identifies the historical reading-copy filenames and their actual source identities. Earlier acquisition logs remain historical records, not preferred citation metadata.
+
 ## Integrated synthesis — 22 September 2026
 
-The subsequent [integrated Discussion and Conclusions](../knowledge/discussion.qmd) combines chapter findings and assesses the four working hypotheses. Its [revision record](../docs/reviews/2026-09-22_integrated-synthesis.md) and [source ledger](../docs/reviews/2026-09-22_integrated-synthesis/source-records.json) document eight reused full texts, source-reading boundaries and local link checks. It is not a new comprehensive search or a whole-base revalidation.
+The [integrated Discussion and Conclusions](../knowledge/discussion.qmd) combines chapter findings and assesses the four working hypotheses. The [initial revision record](../docs/reviews/2026-09-22_integrated-synthesis.md) and [initial source ledger](../docs/reviews/2026-09-22_integrated-synthesis/source-records.json) document its first eight-source synthesis. The later whole-base revision adds guided-inquiry evidence, bant's outcome/engagement contrast, MyDiabetic, KARLOTTA, the Danish analogue-game evaluation and FDA's historical EndeavorRx decision, using the domain appraisals above. Its 13 cited sources are traced in the [integration record](../docs/reviews/2026-09-22_whole-base-revision.md). Neither stage is a new comprehensive search.
 
 The subsequently approved [introductory rationale](../index.qmd#from-information-to-experience) adds a central hypothesis about guided experimentation and transfer. Its account of existing diabetes education cites [NICE (2022), NG17 section 1.3](https://www.nice.org.uk/guidance/ng17/chapter/recommendations), checked on 22 September 2026 and added to the same source ledger. The guideline supports the description of educational provision, not the proposed game-learning effect.
 

@@ -2,6 +2,8 @@
 
 Date: 22 September 2026. Status: implemented locally; no commit or publication.
 
+**Subsequent status:** this initial synthesis was included in checkpoint `261bdf59720476d932ba7bd256b940f032a02b00`. Its later same-day revision and public-only build policy are recorded in [the whole-base revision](2026-09-22_whole-base-revision.md). The verification and source counts below describe the initial stage, not the current edition. Reinders' institutional PDF was subsequently retrieved and identity-checked; its earlier failed attempts remain historical observations.
+
 ## Scope and decisions
 
 The user requested several explicit working hypotheses, an investigation rather than assumed confirmation, and a final discussion/conclusion returning to the hypotheses and summarising principal findings across the knowledge base. Solutions must not be built into the explanatory hypotheses. Professional familiarity and the difference between potential scale and realised value were specifically requested.

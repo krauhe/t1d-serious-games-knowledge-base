@@ -112,7 +112,9 @@ for (const section of sections) {
   });
   body = body.replace(/\n(?:\s*---\s*\n)+$/g, '\n').trim();
   if (/MODEL-IMPLEMENTATION|Implementation:|this simulator|T1D Simulator|TODO #/.test(body)) throw new Error(`Implementation leakage in section ${section.id}`);
-  const preamble = `---\ntitle: ${JSON.stringify(section.title.replaceAll(' -- ', ' — '))}\ndescription: "Detailed physiological reference: mechanisms, quantitative evidence and limitations."\nsource-version: ${JSON.stringify(sourceVersion)}\nstatus: "Canonical physiology reference; source appraisal varies by claim"\n---\n\n<!-- Generated from BG-SCIENCE.md; make scientific changes in the canonical source. -->\n\n[Physiology contents](../index.qmd)\n\n> **Reference status:** source version ${sourceVersion}. Automatic transfer is not a new literature search or independent verification of every claim. Quantities describe the cited populations and protocols, not personal treatment parameters.\n\n<a id="${section.anchor}"></a>\n\n`;
+  // Fælles metodeforbehold står én gang i oversigten, ikke som samme afsnit
+  // foran alle 30 kapitler. Versionsmærket bevarer sporbarheden på hver side.
+  const preamble = `---\ntitle: ${JSON.stringify(section.title.replaceAll(' -- ', ' — '))}\ndescription: "Detailed physiological reference: mechanisms, quantitative evidence and limitations."\nsource-version: ${JSON.stringify(sourceVersion)}\nstatus: "Canonical physiology reference; source appraisal varies by claim"\n---\n\n<!-- Generated from BG-SCIENCE.md; make scientific changes in the canonical source. -->\n\n[Physiology contents and evidence scope](../index.qmd) · Source version ${sourceVersion}.\n\n<a id="${section.anchor}"></a>\n\n`;
   const result = preamble + body + '\n';
   save(section.source, result);
   ledger.sections.push({id:section.id, title:section.title, source_line:source.slice(0, section.start).split('\n').length, output:section.source, source_words:wordCount(section.raw), restored_words:wordCount(body), output_sha256:textHash(result), coverage:'Transferred without scientific rewriting; source appraisal incomplete'});

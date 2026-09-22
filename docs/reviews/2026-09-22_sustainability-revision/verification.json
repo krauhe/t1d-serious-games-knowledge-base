@@ -1,0 +1,113 @@
+{
+  "date": "2026-09-22",
+  "chapters": [
+    "knowledge\\sustainability\\index.qmd",
+    "knowledge\\sustainability\\maintenance-patterns.qmd",
+    "knowledge\\sustainability\\why-games-disappear.qmd"
+  ],
+  "json_parse": "pass",
+  "verified_external_urls": 12,
+  "unchecked_external_links": [],
+  "missing_internal_files": [],
+  "internal_links": [
+    {
+      "path": "knowledge\\sustainability\\index.qmd",
+      "line": 9,
+      "target": "../games/availability.qmd",
+      "exists": true,
+      "anchor": null
+    },
+    {
+      "path": "knowledge\\sustainability\\index.qmd",
+      "line": 10,
+      "target": "why-games-disappear.qmd",
+      "exists": true,
+      "anchor": null
+    },
+    {
+      "path": "knowledge\\sustainability\\index.qmd",
+      "line": 11,
+      "target": "maintenance-patterns.qmd",
+      "exists": true,
+      "anchor": null
+    },
+    {
+      "path": "knowledge\\sustainability\\index.qmd",
+      "line": 13,
+      "target": "../discussion.qmd#hypothesis-assessment",
+      "exists": true,
+      "anchor": "hypothesis-assessment"
+    },
+    {
+      "path": "knowledge\\sustainability\\maintenance-patterns.qmd",
+      "line": 13,
+      "target": "why-games-disappear.qmd",
+      "exists": true,
+      "anchor": null
+    },
+    {
+      "path": "knowledge\\sustainability\\maintenance-patterns.qmd",
+      "line": 32,
+      "target": "../regulation/regulatory-boundaries.qmd",
+      "exists": true,
+      "anchor": null
+    },
+    {
+      "path": "knowledge\\sustainability\\maintenance-patterns.qmd",
+      "line": 53,
+      "target": "../physiology/model-families.qmd",
+      "exists": true,
+      "anchor": null
+    },
+    {
+      "path": "knowledge\\sustainability\\maintenance-patterns.qmd",
+      "line": 53,
+      "target": "../human-factors/onboarding-and-accessibility.qmd",
+      "exists": true,
+      "anchor": null
+    },
+    {
+      "path": "knowledge\\sustainability\\why-games-disappear.qmd",
+      "line": 11,
+      "target": "../games/availability.qmd",
+      "exists": true,
+      "anchor": null
+    },
+    {
+      "path": "knowledge\\sustainability\\why-games-disappear.qmd",
+      "line": 11,
+      "target": "../regulation/regulatory-boundaries.qmd",
+      "exists": true,
+      "anchor": null
+    },
+    {
+      "path": "knowledge\\sustainability\\why-games-disappear.qmd",
+      "line": 21,
+      "target": "../../index.qmd#working-hypotheses",
+      "exists": true,
+      "anchor": "working-hypotheses"
+    },
+    {
+      "path": "knowledge\\sustainability\\why-games-disappear.qmd",
+      "line": 57,
+      "target": "../design/evaluation.qmd",
+      "exists": true,
+      "anchor": null
+    },
+    {
+      "path": "knowledge\\sustainability\\why-games-disappear.qmd",
+      "line": 63,
+      "target": "maintenance-patterns.qmd",
+      "exists": true,
+      "anchor": null
+    },
+    {
+      "path": "knowledge\\sustainability\\why-games-disappear.qmd",
+      "line": 63,
+      "target": "../discussion.qmd#hypothesis-assessment",
+      "exists": true,
+      "anchor": "hypothesis-assessment"
+    }
+  ],
+  "limitations": "Internal file existence only; final anchor/rendered-site verification and build belong to root integration. URL identity/HTTP results are the actual recorded retrievals, not rerun by this script."
+}

@@ -2,12 +2,12 @@
 title: "Variability and safety"
 description: "Contextual modifiers, acute risks, uncertainty, and educational boundaries for type 1 diabetes serious games."
 status: "Foundational synthesis"
-updated: 2026-09-06
-evidence-cutoff: "Inherited curated synthesis; targeted citation corrections and appraisal on 6 September 2026, not a comprehensive search update"
+updated: 2026-09-22
+evidence-cutoff: "Targeted full-text appraisal of contextual variability, counterregulation and acute safety on 22 September 2026; not an exhaustive update of every cited literature"
 source-note: "This page supports safe educational design and does not replace clinical or emergency guidance."
 ---
 
-==Type 1 diabetes== (T1D) glucose dynamics vary across people, across days, and within a day. Some variation has identifiable physiological drivers; some reflects measurement error or unobserved context; and some remains unexplained. Serious games should make this uncertainty legible without suggesting that outcomes are arbitrary.
+==Type 1 diabetes== (T1D) glucose dynamics vary across people, across days, and within a day. This variation is not adequately represented by adding random noise to an otherwise fixed glucose–insulin response. Context can alter glucose production, nutrient availability, insulin absorption, insulin-mediated disposal, counterregulatory responses, and the measurement process itself. These mechanisms need to remain distinguishable: an unexpectedly high sensor reading does not identify which process changed, and a plausible simulated response is not a prediction about an individual player.
 
 [Back to module index](index.qmd) · [Meals, insulin, and exercise](meals-insulin-exercise.qmd)
 
@@ -15,13 +15,15 @@ source-note: "This page supports safe educational design and does not replace cl
 
 ### Circadian rhythm and sleep
 
-The dawn phenomenon is a pre-awakening rise in glucose or insulin requirement associated with growth hormone, cortisol, changing hepatic glucose output, and changing insulin sensitivity. Its timing and magnitude vary substantially between people and nights ([Porcellati et al., 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3836156/); [Carroll and Schade, 2005](https://pubmed.ncbi.nlm.nih.gov/16033737/)). The classical “Somogyi effect”—routine rebound hyperglycaemia caused by nocturnal hypoglycaemia—is not supported as a common explanation in modern monitoring studies; nocturnal glucose data are needed to distinguish competing causes ([Hirsch et al., 1990](https://pubmed.ncbi.nlm.nih.gov/2190769/); [Choudhary et al., 2013](https://pubmed.ncbi.nlm.nih.gov/23672623/)).
+The dawn phenomenon concerns an early-morning increase in glucose or insulin requirement. Growth-hormone-associated changes in hepatic and peripheral insulin action must be distinguished from a decline in overnight insulin availability: both can contribute to morning hyperglycaemia, but insulin waning is not required for a dawn effect. The synthesis by [Porcellati et al. (2013)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3836156/) illustrates how treatment regimen changes the observed trajectory. Its small illustrative groups and partly unpublished observations should not be interpreted as a universal morning glucose increment.
 
-Sleep restriction and circadian misalignment can reduce insulin sensitivity and alter counterregulation, but effect size and direction depend on protocol and population. T1D-specific datasets remain smaller than those in people without diabetes or with type 2 diabetes ([Reutrakul and Van Cauter, 2014](https://pubmed.ncbi.nlm.nih.gov/24628249/); [Donga et al., 2010](https://pubmed.ncbi.nlm.nih.gov/20357381/)).
+A high morning value also does not establish a preceding hypoglycaemic episode or a hormonal “Somogyi” rebound. Conversely, post-hypoglycaemic hyperglycaemia does occur. In a retrospective, single-centre study of 755 adults with T1D using FreeStyle Libre 2, [González-Vidal et al. (2025)](https://d-nb.info/1373067012/34) found at least one nocturnal low-to-high sequence in 248 participants (32.8%) over 14 days. Such sequences occurred on 405 of 10,268 observed nights (3.9%). The definition accepted sensor glucose below 70 mg/dL followed by a value above 180 mg/dL before 06:00, without a minimum duration. Carbohydrate treatment, exercise and counterregulatory hormones were not measured sufficiently to establish causation. This is evidence for a temporal pattern, not proof that endogenous hormonal overshoot caused it; participant prevalence and the proportion of nights are different quantities.
+
+Sleep restriction provides a more controlled, but much smaller, example of contextual change. In the randomized crossover experiment by [Donga et al. (2010)](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2890361/fullTextXML), seven adults with T1D contributed analyzable paired clamp data after normal sleep and a night restricted to four hours. Insulin-stimulated glucose disposal fell from 25.5 to 22.0 μmol/kg lean body mass/min, approximately 14%; the glucose infusion required to maintain the clamp fell approximately 21%. These are distinct endpoints, not an interchangeable “14–21% reduction.” Endogenous glucose production did not differ significantly. The experiment supports an acute change in peripheral insulin action, but does not establish a dose adjustment per hour of lost sleep, chronic effects, or the response of children.
 
 ### Illness and inflammation
 
-Acute infection can raise counterregulatory hormones and inflammatory cytokines, increasing hepatic glucose production and reducing insulin sensitivity. Gastrointestinal illness can simultaneously reduce nutrient intake or absorption, so glucose direction is not guaranteed. In T1D, severe insulin deficiency during illness also increases lipolysis and ketone production ([Wolfsdorf et al., 2018](https://pubmed.ncbi.nlm.nih.gov/29900641/); [Glaser et al., 2022](https://pubmed.ncbi.nlm.nih.gov/36250645/)).
+Acute infection can increase counterregulatory drive, endogenous glucose production and insulin resistance. Gastrointestinal illness can instead lower glucose through reduced intake, altered gastric emptying or impaired absorption, while insufficient insulin still permits ketone production. The pediatric sick-day guideline explicitly recognizes that insulin requirements may increase or decrease; continued insulin need is not equivalent to an invariably increased basal requirement ([Phelan et al., 2022](https://www.ispad.org/static/6551d05a-156c-4772-a32a6d663fcfc2d4/2022CGCh13PediatricDiabetes-2.pdf), sections 3–4). Consequently, neither “illness always raises glucose” nor “little food means no insulin is needed” is an adequate educational rule. Glucose, ketones, hydration and clinical condition convey different information.
 
 ### Psychological stress
 
@@ -29,31 +31,41 @@ Acute stress activates sympathetic and hypothalamic–pituitary–adrenal respon
 
 ### Menstrual cycle
 
-Some people experience phase-related changes in insulin sensitivity and glucose, particularly in the luteal phase, but the direction, magnitude, and cycle-to-cycle consistency vary. Group averages should not be converted into a deterministic rule for every menstruating person with T1D ([Codner and Escobar-Morreale, 2007](https://pubmed.ncbi.nlm.nih.gov/17284617/); [Gamarra and Trimboli, 2023](https://pubmed.ncbi.nlm.nih.gov/36836608/)).
+Some people experience higher glucose exposure or reduced insulin sensitivity during the luteal phase, but neither the prevalence nor a common effect size is securely established. [Gamarra and Trimboli (2023)](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9962060/fullTextXML) included 14 studies, with individual sample sizes of 4–124 participants and heterogeneous phase definitions, glucose metrics and methods of estimating insulin sensitivity. Risk of bias was generally high, and heterogeneity prevented quantitative meta-analysis. Some studies found phase-related differences and others did not. A menstrual-cycle scenario can therefore represent an individually documented pattern without assigning the same percentage change, cycle timing or dose response to every menstruating character. The glycaemic phenotype—fasting, postprandial or both—also matters.
 
 ### Alcohol
 
-Ethanol metabolism shifts hepatic redox state and can inhibit gluconeogenesis. This can increase delayed hypoglycaemia susceptibility when hepatic glucose production is needed, especially when glycogen availability is limited. Alcohol can also impair recognition and response to hypoglycaemia. The effect depends on amount, food, activity, insulin, and timing; it is not appropriately represented as a fixed glucose decrement ([Turner et al., 2001](https://pubmed.ncbi.nlm.nih.gov/11679452/); [Steiner et al., 2015](https://pubmed.ncbi.nlm.nih.gov/26426068/)).
+Ethanol oxidation increases the hepatic NADH/NAD⁺ ratio and can inhibit gluconeogenesis. Reduced gluconeogenic flux, however, is not equivalent to the same reduction in total endogenous glucose production: glycogenolysis and changes in glucose disposal can modify the net response. [Steiner et al. (2015)](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4693236/fullTextXML) review evidence from humans, animals and isolated tissues and show that nutritional state and experimental conditions materially affect the outcome. The review's findings in well-nourished people without diabetes cannot establish safety in insulin-treated T1D. An educational scenario should distinguish hepatic substrate availability, ongoing insulin action, food intake and the ability to recognize and respond to low glucose. It should not encode a fixed percentage suppression of all glucose production, a universal delay, or a guaranteed glucose decrement.
 
 ### Temperature, site, and tissue
 
-Local heat, exercise of nearby muscle, injection depth, anatomical region, and subcutaneous blood flow can change insulin absorption. Repeated use of the same site can produce lipohypertrophy, where absorption becomes slower and more variable ([Gradel et al., 2018](https://pubmed.ncbi.nlm.nih.gov/30116732/); [Frid et al., 2016](https://pubmed.ncbi.nlm.nih.gov/27594187/)). These factors change timing and uncertainty rather than simply multiplying insulin “strength.”
+Local heat, exercise of nearby muscle, injection depth, anatomical region and subcutaneous blood flow can change insulin absorption. Lipohypertrophic tissue can produce delayed, reduced and more variable exposure after subcutaneous injection ([Gradel et al., 2018](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6079517/fullTextXML)). These are changes in delivery from a depot, not necessarily changes in tissue sensitivity to a given insulin concentration. Whole-body temperature exposure also changes activity, intake and hydration; a local-heating experiment cannot determine the net effect of a hot day. Similarly, a seasonal association does not identify temperature as its cause. Detailed injection-site evidence belongs with [insulin delivery and action](meals-insulin-exercise.qmd), rather than being counted again as an independent sensitivity effect.
 
 ## Acute safety concepts
 
 ### Hypoglycaemia
 
-Hypoglycaemia is a mismatch in which glucose availability becomes insufficient relative to insulin action and tissue demand. Neurogenic symptoms arise from autonomic activation; neuroglycopenic symptoms reflect inadequate glucose delivery to the brain. Repeated episodes can reduce warning responses through ==hypoglycaemia-associated autonomic failure== (HAAF), increasing future risk ([Cryer, 2013](https://pubmed.ncbi.nlm.nih.gov/23883381/)).
+Exogenous insulin cannot be rapidly switched off by suppression of pancreatic secretion. In T1D, impaired glucagon responses and attenuated autonomic responses can further reduce recovery from falling glucose. Recurrent hypoglycaemia can lower subsequent hormone and symptom responses, contributing to ==hypoglycaemia-associated autonomic failure== (HAAF); this is not simply a property of the current glucose concentration ([McCrimmon and Sherwin, 2010](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3279554/fullTextXML)).
+
+Counterregulatory thresholds are distributions measured under specified experimental conditions, not universal biological switches. In the systematic review of stepped hypoglycaemic clamps by [Verhulst et al. (2022)](https://discovery.dundee.ac.uk/ws/files/77405021/Verhulst2022_Article_GlycaemicThresholdsForCounterr.pdf), the median adrenaline threshold was 3.8 mmol/L in people without diabetes and 3.4 mmol/L in T1D—not the reverse. Lower glucose was generally required to elicit responses in T1D, especially with impaired awareness. Autonomic and neuroglycopenic symptom thresholds were not significantly separated within either group. These findings do not justify waiting for symptoms: laboratory response thresholds and clinical action thresholds answer different questions.
 
 Games should neither trivialise hypoglycaemia nor use frightening imagery as a default. The educational goal is to communicate delayed causality, recognition, and the need to follow appropriate real-world guidance outside the game.
 
 ### Ketosis and diabetic ketoacidosis
 
-When insulin is severely deficient relative to counterregulatory drive, adipose lipolysis supplies fatty acids to the liver, where ketone production can accelerate. ==Diabetic ketoacidosis== (DKA) combines ketonaemia, metabolic acidosis, dehydration, and electrolyte disturbance and requires urgent medical assessment and treatment ([Kitabchi et al., 2009](https://pubmed.ncbi.nlm.nih.gov/19564476/); [Glaser et al., 2022](https://pubmed.ncbi.nlm.nih.gov/36250645/)). Nutritional ketosis is not physiologically equivalent to DKA: context, insulin availability, glucose, acid–base state, and clinical symptoms differ.
+When insulin is severely deficient relative to counterregulatory drive, adipose lipolysis increases fatty-acid delivery to the liver and ketone production can accelerate. ==Diabetic ketoacidosis== (DKA) requires ketosis and metabolic acidosis in the appropriate diabetes context; dehydration and electrolyte deficits are important associated disturbances. Hyperglycaemia alone is neither sufficient to diagnose DKA nor necessary at a markedly elevated level: euglycaemic presentations occur. Pediatric and adult guidance must remain separately identified ([Glaser et al., 2022](https://www.ispad.org/static/6dd62eae-c8cb-4b4a-84e1efc768505746/Ch11PediatricDiabetes.pdf); [Umpierrez et al., 2024](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11343900/fullTextXML)).
+
+Nutritional ketosis and DKA are not interchangeable states. Ketone concentration alone does not establish the acid–base disturbance or its cause. Measurement also matters: blood β-hydroxybutyrate and urinary acetoacetate can diverge, and urine ketones may remain elevated during recovery as β-hydroxybutyrate is converted to acetoacetate. A glucose-only simulation cannot claim to diagnose or exclude DKA. A ketone model would require independently justified production, utilization, renal handling and acid–base behavior, rather than a ketone score inferred solely from high glucose.
 
 ::: {.callout-warning title="Educational boundary"}
 For a game intended solely as nonmedical education, simulated glucose and ketone states must not be presented as measurements of the player or used as personal diagnosis or dosing advice. Therapeutic or decision-support games require a separate regulatory and clinical assessment; “serious game” is not a regulatory exemption. See [regulatory boundaries](../regulation/regulatory-boundaries.qmd). Any real-world emergency message should be authored or reviewed against current clinical guidance for the intended country and audience.
 :::
+
+## Distinguish physiology from its measurement
+
+A continuous glucose monitor (CGM) measures a local interstitial signal and estimates glucose through device-specific processing. It does not expose blood glucose without delay or error. Physiological transport, signal processing, calibration and artifacts should not be collapsed into one fixed lag. During illness, altered perfusion and device-specific drug interference can further affect interpretation ([Phelan et al., 2022](https://www.ispad.org/static/6551d05a-156c-4772-a32a6d663fcfc2d4/2022CGCh13PediatricDiabetes-2.pdf), section 4.2).
+
+Time in range, time below range and HbA1c describe different features of exposure. A population-level relationship between them is not an individual conversion formula, and a short game session cannot demonstrate a change in laboratory HbA1c. The international consensus treats CGM metrics as complementary to HbA1c and makes interpretation conditional on adequate data and population-specific targets ([Battelino et al., 2019](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6973648/fullTextXML)). For educational use, the relevant distinction is between the character's underlying simulated state, the sensor display and the summary calculated over an explicitly stated observation period.
 
 ## A useful uncertainty taxonomy
 
@@ -62,47 +74,47 @@ For a game intended solely as nonmedical education, simulated glucose and ketone
 | Source of variation | Example | Appropriate game treatment |
 |---|---|---|
 | Mechanistic state | Active insulin during exercise | Make the state observable and causally explanatory |
-| Contextual modifier | Illness or sleep loss | Use a bounded modifier with clear uncertainty |
+| Contextual modifier | Illness or sleep loss | Identify the affected process and the evidence supporting its magnitude |
 | Between-person variation | Insulin sensitivity or gastric emptying | Use diverse virtual profiles, not stereotypes |
-| Within-person variation | Different absorption from nominally similar injections | Add constrained stochastic variation |
+| Within-person variation | Different absorption from nominally similar injections | Use empirical repeatability where available; otherwise label the stochastic assumption |
 | Measurement process | Delayed interstitial sensor value | Separate measured display from latent state |
 | Model-form uncertainty | Omitted hormone or simplified meal process | Disclose the simplification and test edge cases |
 
 ### Evidence limitations
 
-- Many contextual studies are observational or involve small cohorts.
+- A clamp estimate, a sensor association and a clinical consensus recommendation provide different kinds of evidence.
 - Findings from people without T1D cannot automatically be transferred quantitatively to T1D.
 - Population averages for sleep, stress, menstrual phase, and season are especially poor individual predictors.
-- Acute safety thresholds and treatment protocols depend on clinical context and current guidance; this page deliberately does not reproduce them.
+- A change in glucose disposal measured at one insulin concentration does not determine an entire dose–response curve or a proportional change in daily insulin requirement.
+- Acute safety classifications and treatment protocols depend on clinical context and current guidance; this page deliberately does not reproduce treatment regimens.
 
 ## Combined-scenario checks
 
-**Design inference:** test illness with reduced intake, evening exercise followed by sleep, and heat during absorption from an active insulin depot. Explain which process changed and distinguish a conditional response from a prediction about the player.
+**Design inference:** test illness with reduced intake, evening exercise followed by sleep, and heat during absorption from an active insulin depot. Test the measured display as well as the underlying state, and distinguish a true low-to-high transition from a sensor artifact. Effects should not simply be multiplied together: two modifiers may act through the same pathway, and evidence for each in isolation does not validate their combined magnitude. Insulin-overdose case series and non-T1D glucotoxicity experiments are particularly unsuitable for deriving ordinary game dose rules. Explain what changed, what remains unmeasured and which response is conditional on the selected virtual profile.
 
 ## References
 
-- [Carroll, M.F. and Schade, D.S. (2005). The dawn phenomenon revisited: implications for diabetes therapy. *Endocrine Practice*, 11, 55–64.](https://pubmed.ncbi.nlm.nih.gov/16033737/)
-- [Choudhary, P. et al. (2013). Do high fasting glucose levels suggest nocturnal hypoglycaemia? The Somogyi effect—more fiction than fact? *Diabetic Medicine*, 30, 914–917.](https://pubmed.ncbi.nlm.nih.gov/23672623/)
-- [Codner, E. and Escobar-Morreale, H.F. (2007). Hyperandrogenism and polycystic ovary syndrome in women with type 1 diabetes mellitus. *Journal of Clinical Endocrinology & Metabolism*, 92, 1209–1216.](https://pubmed.ncbi.nlm.nih.gov/17284617/)
-- [Cryer, P.E. (2013). Mechanisms of hypoglycemia-associated autonomic failure in diabetes. *New England Journal of Medicine*, 369, 362–372.](https://pubmed.ncbi.nlm.nih.gov/23883381/)
-- [Donga, E. et al. (2010). Partial sleep restriction decreases insulin sensitivity in type 1 diabetes. *Diabetes Care*, 33, 1573–1577.](https://pubmed.ncbi.nlm.nih.gov/20357381/)
+The Gonder-Frederick, Wiesli and Fisher sources were appraised from indexed abstracts in this update; their PubMed links returned local access challenges and are not confirmed as functioning public destinations. No new quantitative claims are based on them.
+
+- [Battelino, T. et al. (2019). Clinical targets for continuous glucose monitoring data interpretation: recommendations from the international consensus on time in range. *Diabetes Care*, 42, 1593–1603.](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6973648/fullTextXML)
+- [Donga, E. et al. (2010). Partial sleep restriction decreases insulin sensitivity in type 1 diabetes. *Diabetes Care*, 33, 1573–1577.](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2890361/fullTextXML)
 - [Fisher, L., Gonzalez, J.S. and Polonsky, W.H. (2014). The confusing tale of depression and distress in patients with diabetes. *Diabetic Medicine*, 31, 764–772.](https://pubmed.ncbi.nlm.nih.gov/24606397/)
-- [Frid, A.H. et al. (2016). New insulin delivery recommendations. *Mayo Clinic Proceedings*, 91, 1231–1255.](https://pubmed.ncbi.nlm.nih.gov/27594187/)
-- [Gamarra, E. and Trimboli, P. (2023). Menstrual cycle, glucose control and insulin sensitivity in type 1 diabetes: a systematic review. *Journal of Personalized Medicine*, 13, 374.](https://pubmed.ncbi.nlm.nih.gov/36836608/)
-- [Glaser, N. et al. (2022). International Society for Pediatric and Adolescent Diabetes clinical practice consensus guidelines 2022: diabetic ketoacidosis and hyperglycemic hyperosmolar state. *Pediatric Diabetes*, 23, 835–856.](https://pubmed.ncbi.nlm.nih.gov/36250645/)
+- [Gamarra, E. and Trimboli, P. (2023). Menstrual cycle, glucose control and insulin sensitivity in type 1 diabetes: a systematic review. *Journal of Personalized Medicine*, 13, 374.](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9962060/fullTextXML)
+- [Glaser, N. et al. (2022). ISPAD Clinical Practice Consensus Guidelines 2022: diabetic ketoacidosis and hyperglycemic hyperosmolar state. *Pediatric Diabetes*, 23, 835–856.](https://www.ispad.org/static/6dd62eae-c8cb-4b4a-84e1efc768505746/Ch11PediatricDiabetes.pdf)
+- [González-Vidal, T. et al. (2025). Post-hypoglycemic nocturnal hyperglycemia in type 1 diabetes: the Somogyi hypothesis revisited. *Hormones*. DOI: 10.1007/s42000-025-00680-0.](https://d-nb.info/1373067012/34)
 - [Gonder-Frederick, L.A. et al. (1990). Environmental stress and blood glucose change in insulin-dependent diabetes mellitus. *Health Psychology*, 9, 503–515.](https://pubmed.ncbi.nlm.nih.gov/2226381/)
-- [Gradel, A.K.J. et al. (2018). Factors affecting the absorption of subcutaneously administered insulin: effect on variability. *Journal of Diabetes Research*, 2018, 1205121.](https://pubmed.ncbi.nlm.nih.gov/30116732/)
-- [Hirsch, I.B. et al. (1990). Failure of nocturnal hypoglycemia to cause daytime hyperglycemia in patients with insulin-dependent diabetes mellitus. *Diabetes Care*, 13, 133–142.](https://pubmed.ncbi.nlm.nih.gov/2190769/)
-- [Kitabchi, A.E. et al. (2009). Hyperglycemic crises in adult patients with diabetes. *Diabetes Care*, 32, 1335–1343.](https://pubmed.ncbi.nlm.nih.gov/19564476/)
-- [Steiner, J.L., Crowell, K.T. and Lang, C.H. (2015). Impact of alcohol on glycemic control and insulin action. *Biomolecules*, 5, 2223–2246.](https://pubmed.ncbi.nlm.nih.gov/26426068/)
+- [Gradel, A.K.J. et al. (2018). Factors affecting the absorption of subcutaneously administered insulin: effect on variability. *Journal of Diabetes Research*, 2018, 1205121.](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6079517/fullTextXML)
+- [McCrimmon, R.J. and Sherwin, R.S. (2010). Hypoglycemia in type 1 diabetes. *Diabetes*, 59, 2333–2339.](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3279554/fullTextXML)
+- [Phelan, H. et al. (2022). Sick day management in children and adolescents with diabetes. *Pediatric Diabetes*, 23, 912–925.](https://www.ispad.org/static/6551d05a-156c-4772-a32a6d663fcfc2d4/2022CGCh13PediatricDiabetes-2.pdf)
+- [Steiner, J.L., Crowell, K.T. and Lang, C.H. (2015). Impact of alcohol on glycemic control and insulin action. *Biomolecules*, 5, 2223–2246.](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4693236/fullTextXML)
 - [Porcellati, F. et al. (2013). Thirty years of research on the dawn phenomenon. *Diabetes Care*, 36, 3860–3862.](https://pmc.ncbi.nlm.nih.gov/articles/PMC3836156/)
-- [Reutrakul, S. and Van Cauter, E. (2014). Interactions between sleep, circadian function, and glucose metabolism. *Annals of the New York Academy of Sciences*, 1311, 151–173.](https://pubmed.ncbi.nlm.nih.gov/24628249/)
-- [Turner, B.C. et al. (2001). The effect of evening alcohol consumption on next-morning glucose control in type 1 diabetes. *Diabetes Care*, 24, 1888–1893.](https://pubmed.ncbi.nlm.nih.gov/11679452/)
+- [Umpierrez, G.E. et al. (2024). Hyperglycaemic crises in adults with diabetes: a consensus report. *Diabetologia*. DOI: 10.1007/s00125-024-06183-8.](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11343900/fullTextXML)
+- [Verhulst, C.E.M. et al. (2022). Glycaemic thresholds for counterregulatory hormone and symptom responses to hypoglycaemia in people with and without type 1 diabetes: a systematic review. *Diabetologia*, 65, 1601–1612.](https://discovery.dundee.ac.uk/ws/files/77405021/Verhulst2022_Article_GlycaemicThresholdsForCounterr.pdf)
 - [Wiesli, P. et al. (2005). Acute psychological stress affects glucose concentrations in patients with type 1 diabetes following food intake but not in the fasting state. *Diabetes Care*, 28, 1910–1915.](https://pubmed.ncbi.nlm.nih.gov/16043731/)
-- [Wolfsdorf, J.I. et al. (2018). International Society for Pediatric and Adolescent Diabetes clinical practice consensus guidelines 2018: diabetic ketoacidosis and the hyperglycemic hyperosmolar state. *Pediatric Diabetes*, 19(Suppl 27), 155–177.](https://pubmed.ncbi.nlm.nih.gov/29900641/)
 
 ## Abbreviation glossary
 
 - **DKA:** diabetic ketoacidosis.
+- **CGM:** continuous glucose monitoring.
 - **HAAF:** hypoglycaemia-associated autonomic failure.
 - **T1D:** type 1 diabetes.

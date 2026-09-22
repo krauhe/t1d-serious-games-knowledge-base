@@ -1,0 +1,81 @@
+[
+  {
+    "label": "MDR consolidated 2026",
+    "requested_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02017R0745-20260719",
+    "attempt_date": "2026-09-22T09:17:40.761879+00:00",
+    "status": 202,
+    "final_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02017R0745-20260719",
+    "bytes": 0,
+    "content_type": "text/html; charset=UTF-8",
+    "candidate_retained": false,
+    "semantic_verification": "no valid full-text candidate retained"
+  },
+  {
+    "label": "MDR consolidated HTML",
+    "requested_url": "https://eur-lex.europa.eu/eli/reg/2017/745/2026-07-19/eng",
+    "attempt_date": "2026-09-22T09:17:41.015049+00:00",
+    "status": 202,
+    "final_url": "https://eur-lex.europa.eu/eli/reg/2017/745/2026-07-19/eng",
+    "bytes": 0,
+    "content_type": "text/html; charset=UTF-8",
+    "candidate_retained": false,
+    "semantic_verification": "no valid full-text candidate retained"
+  },
+  {
+    "label": "GDPR",
+    "requested_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+    "attempt_date": "2026-09-22T09:17:41.101294+00:00",
+    "status": 202,
+    "final_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+    "bytes": 0,
+    "content_type": "text/html; charset=UTF-8",
+    "candidate_retained": false,
+    "semantic_verification": "no valid full-text candidate retained"
+  },
+  {
+    "label": "US statute 360j",
+    "requested_url": "https://uscode.house.gov/view.xhtml?req=%28title%3A21+section%3A360j+edition%3Aprelim%29",
+    "attempt_date": "2026-09-22T09:17:41.193620+00:00",
+    "error": "<urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond>",
+    "candidate_retained": false
+  },
+  {
+    "label": "EndeavorRx regulatory decision",
+    "requested_url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN200026.pdf",
+    "attempt_date": "2026-09-22T09:18:02.424965+00:00",
+    "status": 200,
+    "final_url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN200026.pdf",
+    "bytes": 1437377,
+    "content_type": "application/pdf",
+    "candidate_retained": true,
+    "semantic_verification": "pending reviewer inspection",
+    "local_path": "private-literature/articles/FDA 2020 - EndeavorRx De Novo Decision Summary.pdf",
+    "sha256": "82bdd45b5117268dc4a273dd3368dbda1261416bf2dd1ef18f90381e7404d47e"
+  },
+  {
+    "label": "Largent lifecycle review",
+    "requested_url": "https://link.springer.com/article/10.1186/s44247-024-00098-5",
+    "attempt_date": "2026-09-22T09:18:03.105049+00:00",
+    "status": 200,
+    "final_url": "https://link.springer.com/article/10.1186/s44247-024-00098-5?error=cookies_not_supported&code=c77ced76-59f2-4a12-a2f3-9232be3fa782",
+    "bytes": 483155,
+    "content_type": "text/html; charset=utf-8",
+    "candidate_retained": true,
+    "semantic_verification": "pending reviewer inspection",
+    "local_path": "private-literature/articles/Largent 2024 - RW - Ethical Regulatory Product Lifecycle.html",
+    "sha256": "b38baad4041512166dcf89147578c480dec9c76ec718061ec5e0b1c9f6da114b"
+  },
+  {
+    "label": "Largent lifecycle PDF",
+    "requested_url": "https://link.springer.com/content/pdf/10.1186/s44247-024-00098-5.pdf",
+    "attempt_date": "2026-09-22T09:18:05.265981+00:00",
+    "status": 200,
+    "final_url": "https://link.springer.com/content/pdf/10.1186/s44247-024-00098-5.pdf?error=cookies_not_supported&code=7aa33f22-0f01-4983-b5bc-f6b13fa92755",
+    "bytes": 1076475,
+    "content_type": "application/pdf",
+    "candidate_retained": true,
+    "semantic_verification": "pending reviewer inspection",
+    "local_path": "private-literature/articles/Largent 2024 - RW - Ethical Regulatory Product Lifecycle.pdf",
+    "sha256": "c8e836827d391d1744c5a6b7c591abba9714a4c9af38cb0041a5444aa43f2cb1"
+  }
+]

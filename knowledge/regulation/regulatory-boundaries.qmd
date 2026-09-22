@@ -1,7 +1,7 @@
 ---
 title: "Regulatory Boundaries and Development Pathways for T1D Serious Games"
 description: "Distinguishing education, disease self-management and medical-device functions in the European Union and United States"
-date: "2026-09-16"
+date: "2026-09-22"
 ---
 
 ## The boundary is a function and its intended use, not a visual genre
@@ -10,7 +10,7 @@ A game about type 1 diabetes (T1D) is not necessarily a medical device. Converse
 
 Four questions distinguish otherwise similar designs: who uses the output, whether it concerns a real individual, what decision or intervention it supports, and what benefit the manufacturer claims. A fictional insulin experiment for learning, a reminder to follow an existing prescription, an individual dose recommendation and a game intended to treat a psychological disorder require different analyses. Neither the phrase *serious game* nor *self-management support* resolves these questions.
 
-This chapter is a development-oriented interpretation of official guidance reviewed on **16 September 2026**, not a legal classification of any catalogued product. FDA and MDCG guidance documents are nonbinding interpretations; applicable legislation and product-specific regulatory decisions take precedence. The United States and European Union are considered separately, not as interchangeable approval systems.
+The central distinction is between **learning about a condition** and **performing an intended medical function**. The analysis below compares United States and European Union guidance, then examines a documented therapeutic-game decision and the consequences for evidence and maintenance. Official guidance was appraised on 16 September 2026; the decision example and lifecycle synthesis were added on 22 September. Guidance interprets legislation; it is not itself a product authorisation.
 
 ## United States: distinguish three regulatory positions
 
@@ -26,7 +26,7 @@ FDA lists general patient-education functions and professional training simulati
 
 FDA identifies certain low-risk coaching and prompting functions as candidates for enforcement discretion, including support for people with diabetes and reminders to follow predetermined medication schedules. The guidance distinguishes such support from providing specific treatment or treatment suggestions ([FDA, 2022](https://www.fda.gov/media/80958/download), section V.B).
 
-This matters for gamified utilities: rewarding completion of an existing task and generating a new dosing instruction are not the same function. However, removing the dose calculator does not by itself prove that the remaining product is non-device. Its other purposes and functions still require assessment. Enforcement discretion is also a policy position to monitor over time, not a permanent product certification.
+For gamified utilities, rewarding completion of an existing task and generating a new dosing instruction therefore require different analyses. Removing a calculator changes one function, not necessarily the intended purpose of the remaining product.
 
 ### Individual analysis, treatment and clinical decision support
 
@@ -52,18 +52,24 @@ For software already within scope, MDR Annex VIII **Rule 11** places information
 
 The residual provision does not turn every nonmedical game into a class I device. Nor can a T1D dose-advice product be assigned IIa solely because that is Rule 11's starting point: the consequences of incorrect decisions must be evaluated. MDCG's insulin recommendation example applies regardless of whether the dose is delivered with a pump, pen or syringe; absence of hardware control does not remove the medical purpose ([MDCG, 2025](https://health.ec.europa.eu/document/download/b45335c5-1679-4c71-a91c-fc7a4d37f12b_en?filename=md_mdcg_2019_11_guidance_qualification_classification_software_en.pdf), sections 3.2 and 4.2).
 
-## Worked scope comparison
+## How a change in purpose changes the analysis
 
 The following are hypothetical designs, not classifications of existing games. Interpretations follow the guidance above; unresolved cases need jurisdiction-specific assessment.
 
-| Function and intended use | Regulatory distinction to examine | What the design does not establish |
-|---|---|---|
-| A fictional character repeats a meal scenario with different insulin timing; feedback explains the simulated result | General education versus real-person treatment support | Physiological detail alone neither establishes nor excludes device status |
-| Players collect points for acknowledging a previously prescribed medication reminder | In the United States, possible self-management enforcement-discretion policy; in the European Union, assess the actual purpose and function | A reward mechanic does not make the reminder nonmedical |
-| A player's glucose history and insulin sensitivity generate their next corrective dose | Individual treatment recommendation; assess medical-device requirements | Calling the output a “challenge” or adding a disclaimer does not change its function |
-| A narrative game invites reflection on living with T1D without assessing or treating a disorder | Educational/experiential purpose and consistency of claims | Psychosocial subject matter alone is not a treatment claim |
-| A game adapts exercises to patient symptoms and is promoted to treat a defined psychological disorder | Therapeutic purpose; analogous EU therapeutic-game example | Absence of insulin advice is not absence of medical purpose |
-| A training module is embedded beside a real-patient decision-support module | Qualification by function and the safety of dependencies/interfaces | Separate tabs or repositories are not evidence of independent operation |
+| Change in a hypothetical design | Consequence for the regulatory analysis |
+|---|---|
+| Fictional meal/insulin experiments → a recommendation for the player's next dose | Moves from explaining a simulated relationship to supporting an individual's treatment; the input, output and consequences of error matter more than graphical realism. |
+| Points for acknowledging a prescribed reminder → an algorithm that changes the prescribed action | US self-management enforcement-discretion examples distinguish prompting from specific treatment suggestions. EU qualification remains an independent intended-purpose assessment. |
+| Reflection on living with T1D → adaptive exercises claimed to treat a defined psychological disorder | Introduces a therapeutic claim even without glucose measurements or insulin advice; the MDCG therapeutic-game example becomes relevant. |
+| Standalone lessons → lessons integrated with real-patient decision support | Requires assessment of functional dependencies and interfaces; a separate tab does not demonstrate independence. |
+
+## A therapeutic game with a documented regulatory decision
+
+EndeavorRx provides an adjacent example of the regulated route. In its **2020 De Novo decision**, FDA classified the attention-training game as a class II digital therapy device for ==attention deficit hyperactivity disorder (ADHD)==. The original indication concerned computer-measured attention in children aged 8–12, with prescription use as part of a therapeutic programme, not standalone treatment. These are the historical decision's terms, not a statement about its current commercial version ([FDA, 2020](https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN200026.pdf), pp. 1–3).
+
+The pivotal study randomised 348 children to four weeks of the game or an active digital control designed to match rewards and engagement. Change in the ==Test of Variables of Attention (TOVA)== Attention Performance Index was 0.93 versus 0.03 (*p* = .006). The decision also reports no statistically meaningful difference on seven secondary parental or clinical rating scales. Accordingly, the indication specifies the measured attention function and states that typical behavioural symptoms may not improve ([FDA, 2020](https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN200026.pdf), pp. 3–5).
+
+The lesson for T1D development is the alignment between **claimed function, comparator and endpoint**. Regulatory acceptance of a particular therapeutic game does not validate games as a class; the evidence supports a defined product and indication. Conversely, this example shows that a game interface is compatible with regulated development when a therapeutic claim is the intended objective.
 
 ## Designing a genuinely educational scope
 
@@ -71,7 +77,7 @@ For an educational project, a defensible design starts with the learning objecti
 
 Modular design can make responsibilities clearer, but merely separating screens does not remove obligations. MDCG requires assessment of relevant dependencies and interfaces, including nonmedical features whose usability affects the medical function. A game layer supplying prompts or rewards to a treatment module may therefore need assessment as part of that configuration ([MDCG, 2025](https://health.ec.europa.eu/document/download/b45335c5-1679-4c71-a91c-fc7a4d37f12b_en?filename=md_mdcg_2019_11_guidance_qualification_classification_software_en.pdf), section 7).
 
-No prevalence estimate or developer-interview evidence was collected here to establish what T1D-game teams do specifically to avoid medical-device regulation. Fictional scenarios, disclaimers, absent health-data integration or restricted distribution may have pedagogical, privacy, resource or regulatory explanations. The observable feature can be recorded; a motive requires a developer statement or other evidence. An unavailable product must not be described as discontinued because of regulation without that evidence.
+Fictional scenarios, absent health-data integration and restricted distribution are observable design choices, but they do not establish an intention to avoid regulation. The same choices can serve pedagogical, privacy or resource objectives. The appraised sources do not establish how often regulatory burden prevents T1D-game release or causes withdrawal; attributing either outcome requires a documented project history.
 
 ## Developing a regulated game
 
@@ -85,9 +91,17 @@ In the United States, applicable routes include premarket notification **510(k)*
 
 Plan maintenance alongside the initial evidence: version control, documented changes, safety-related complaints, incident handling and evaluation of whether updates affect the intended benefit. FDA's **Quality Management System Regulation (QMSR)** became effective on 2 February 2026, incorporating the International Organization for Standardization's **ISO 13485:2016** quality-management standard by reference into its framework. A development plan based solely on the former quality-system terminology is therefore outdated ([FDA, 2026b](https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance/overview-device-regulation)). The [maintenance chapter](../sustainability/maintenance-patterns.qmd) addresses organisational continuity; regulatory responsibility cannot be replaced by an available source-code repository.
 
-## Limits and further work
+## Regulatory scope is only one development constraint
 
-This targeted synthesis covers device-software boundaries, not every obligation affecting games. Privacy, child participation, accessibility, consumer claims, cybersecurity, research authorisation and reimbursement require their own analyses; being outside device scope does not establish exemption from other law. No individual game's regulatory submission or complete labelling dossier was evaluated. The current consolidated MDR was identified but could not be retrieved in full from EUR-Lex locally; EU interpretation here is based on the acquired MDCG guidance, not a claimed article-by-article verification of the latest legislation. Product release decisions require checking current law and obtaining competent advice where the boundary is uncertain.
+Medical-device qualification, ethical acceptability and practical access answer different questions. A non-device educational game can still collect sensitive information or expose participants to distress; an authorised therapeutic game can still be difficult to obtain or integrate into education. Largent and colleagues organise these issues across design, validation and commercialisation rather than treating regulatory approval as the final quality test. Their review separates technical, clinical, usability and cost evaluation and includes the cost of integration into clinical work ([Largent et al., 2024](https://link.springer.com/article/10.1186/s44247-024-00098-5), pp. 4–8).
+
+For T1D games, this suggests a practical distinction between data **needed for the learning task** and data collected for analytics, research or personalisation. Fictional glucose traces can support an experiment without collecting the learner's medical history. If a study subsequently records identifiable behaviour or health information, its consent, access and retention arrangements require a separate assessment. These are design implications of the lifecycle approach, not claims that fictional content removes every legal obligation. The [evaluation chapter](../design/evaluation.qmd) addresses the study; [human factors](../human-factors/onboarding-and-accessibility.qmd) addresses participation and accessibility; [maintenance](../sustainability/maintenance-patterns.qmd) addresses continued operation.
+
+The resulting choice is not simply whether to “avoid regulation”. It is which benefit the product intends to deliver, which functions that benefit requires, and whether the team can support the corresponding evidence and responsibilities throughout use. Educational and therapeutic routes serve different purposes; neither has an evidentiary shortcut supplied by gamification.
+
+## Scope limits
+
+This synthesis covers EU and US device-software boundaries and one historical US decision. It does not classify the catalogued T1D products or review privacy, child-protection, consumer, cybersecurity, research or reimbursement law comprehensively. The consolidated MDR of 19 July 2026 remained inaccessible from the local connection on 22 September; the EU account rests on acquired MDCG guidance rather than direct verification of every provision and amendment.
 
 ## References
 
@@ -97,11 +111,14 @@ This targeted synthesis covers device-software boundaries, not every obligation 
 4. [Food and Drug Administration (FDA) (2026b). *Overview of Device Regulation*. Includes the February 2026 QMSR update; accessed 16 September 2026.](https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance/overview-device-regulation)
 5. [Medical Device Coordination Group (MDCG) (2020). *Guidance on Clinical Evaluation (MDR) / Performance Evaluation (IVDR) of Medical Device Software*. MDCG 2020-1, March 2020.](https://health.ec.europa.eu/system/files/2020-09/md_mdcg_2020_1_guidance_clinic_eva_md_software_en_0.pdf)
 6. [Medical Device Coordination Group (MDCG) (2025). *Guidance on Qualification and Classification of Software in Regulation (EU) 2017/745 – MDR and Regulation (EU) 2017/746 – IVDR*. MDCG 2019-11 Rev.1, June 2025.](https://health.ec.europa.eu/document/download/b45335c5-1679-4c71-a91c-fc7a4d37f12b_en?filename=md_mdcg_2019_11_guidance_qualification_classification_software_en.pdf)
+7. [Food and Drug Administration (FDA) (2020). *De Novo Classification Request for EndeavorRx*. DEN200026, decision summary.](https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN200026.pdf)
+8. [Largent, E.A., Karlawish, J. and Wexler, A. (2024). ‘From an idea to the marketplace: identifying and addressing ethical and regulatory considerations across the digital health product-development lifecycle’, *BMC Digital Health*, 2, 41.](https://link.springer.com/article/10.1186/s44247-024-00098-5)
 
 ## Abbreviations
 
 | Abbreviation | Meaning |
 |---|---|
+| ADHD | Attention deficit hyperactivity disorder |
 | CDS | Clinical decision support |
 | CGM | Continuous glucose monitor or monitoring |
 | EU | European Union |
@@ -114,4 +131,5 @@ This targeted synthesis covers device-software boundaries, not every obligation 
 | PMA | Premarket approval |
 | QMSR | Quality Management System Regulation |
 | T1D | Type 1 diabetes |
+| TOVA | Test of Variables of Attention |
 | VR | Virtual reality |

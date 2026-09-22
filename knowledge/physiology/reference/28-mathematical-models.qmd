@@ -1,15 +1,13 @@
 ---
 title: "Mathematical models of glucose-insulin dynamics in research"
 description: "Detailed physiological reference: mechanisms, quantitative evidence and limitations."
-source-version: "2026-09-22-v1"
+source-version: "2026-09-22-v2"
 status: "Canonical physiology reference; source appraisal varies by claim"
 ---
 
 <!-- Generated from BG-SCIENCE.md; make scientific changes in the canonical source. -->
 
-[Physiology contents](../index.qmd)
-
-> **Reference status:** source version 2026-09-22-v1. Automatic transfer is not a new literature search or independent verification of every claim. Quantities describe the cited populations and protocols, not personal treatment parameters.
+[Physiology contents and evidence scope](../index.qmd) · Source version 2026-09-22-v2.
 
 <a id="mathematical-models"></a>
 
@@ -25,7 +23,7 @@ A compartment is a mathematically defined pool within which a substance is treat
 
 Here V is volume, C is concentration and each right-hand term has units of amount per time. Consequently, a plasma concentration cannot be substituted directly for an amount without its distribution volume. Organ-resolved models specify blood-flow connections and local metabolic rates; lumped models combine tissues whose separate behaviour cannot be estimated or is unnecessary for the intended question. Both approaches appear in the reconstructed model comparison of [Pompa et al. (2021)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0257789).
 
-An insulin-action state is not necessarily an anatomical insulin pool. In the Hovorka formulation, three delayed signals modulate glucose transport, disposal and endogenous production. They represent effective actions inferred from system dynamics, not direct measurements of three tissue insulin concentrations. Likewise, a mathematical glucose compartment need not coincide with the interstitial fluid sampled by a glucose sensor. The observation model must specify how the simulated states generate the measured variable ([Hovorka et al., 2004](https://www.stat.yale.edu/~jtc5/diabetes/NonlinearModelPredictiveControl_Hovorka_04.pdf); [Cobelli et al., 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2951686/)).
+An insulin-action state is not necessarily an anatomical insulin pool. In the Hovorka formulation, three delayed signals modulate glucose transport, disposal and endogenous production. They represent effective actions inferred from system dynamics, not direct measurements of three tissue insulin concentrations. Likewise, a mathematical glucose compartment need not coincide with the interstitial fluid sampled by a glucose sensor. The observation model must specify how the simulated states generate the measured variable ([Hovorka et al., 2004](https://doi.org/10.1088/0967-3334/25/4/010); [Cobelli et al., 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2951686/)).
 
 Mechanistic structure does not eliminate empirical assumptions. Blood-flow balances can coexist with fitted saturation functions, fixed distribution volumes and phenomenological delays. The informative question is therefore not whether a model is wholly “mechanistic”, but which relationships follow from conservation, which were estimated experimentally and which were selected for tractability. A named organ or hormone establishes representational scope, not accuracy.
 
@@ -37,7 +35,7 @@ Mechanistic structure does not eliminate empirical assumptions. Blood-flow balan
 
 This matters directly for glucose modelling. A postprandial rise can reflect faster intestinal appearance, weaker suppression of ==endogenous glucose production (EGP)== or reduced tissue uptake. Compensating errors can reproduce plasma glucose while assigning the wrong contributions to those processes. The forcing-function strategy used by Dalla Man and colleagues constrains a subsystem with measured or experimentally reconstructed inputs while estimating its remaining relationships. It reduces ambiguity compared with fitting the complete feedback system only to concentration data, although uncertainty in the reconstructed fluxes remains relevant ([Dalla Man et al., 2007](https://isbgroup.eu/files/Dalla%20Man%202007.pdf)).
 
-Informative priors provide another constraint. Hovorka and colleagues repeatedly estimated six parameters using prior distributions and recent glucose measurements, while fixing other quantities. This is a defensible adaptation strategy, but it does not demonstrate that every physiological parameter is independently recoverable from routine glucose data. Prior constraints and data-derived information should remain distinguishable when interpreting a fitted “individual” ([Hovorka et al., 2004](https://www.stat.yale.edu/~jtc5/diabetes/NonlinearModelPredictiveControl_Hovorka_04.pdf)).
+Informative priors provide another constraint. Hovorka and colleagues repeatedly estimated six parameters using prior distributions and recent glucose measurements, while fixing other quantities. This is a defensible adaptation strategy, but it does not demonstrate that every physiological parameter is independently recoverable from routine glucose data. Prior constraints and data-derived information should remain distinguishable when interpreting a fitted “individual” ([Hovorka et al., 2004](https://doi.org/10.1088/0967-3334/25/4/010)).
 
 ### 28.3 Experimental protocols constrain different mechanisms
 
@@ -53,7 +51,7 @@ Mixed-meal tracer protocols provide information about intestinal appearance, end
 
 A fitted curve tests whether the selected structure and parameters can describe the observations used for estimation. Prediction tests performance on data not used for that estimate. Independence has several levels: later time points in the same experiment, another occasion in the same person, different people, or a different protocol. An independent dataset need not have been collected prospectively, and withholding later samples from a fitted experiment does not establish transportability to another population.
 
-Hovorka's 2004 study illustrates a bounded prediction claim. The authors evaluated predictions after four hours following a meal, allowing time for parameter learning and reducing the influence of absorption. Short-horizon agreement under these conditions supports the adaptive predictor's fasting application; it does not establish accurate prediction of the early meal excursion, exercise or prolonged insulin deficiency. Its quantitative results are reported in [§29](29-model-comparison.qmd) rather than repeated here ([Hovorka et al., 2004](https://www.stat.yale.edu/~jtc5/diabetes/NonlinearModelPredictiveControl_Hovorka_04.pdf)).
+Hovorka's 2004 study illustrates a bounded prediction claim. The authors evaluated predictions after four hours following a meal, allowing time for parameter learning and reducing the influence of absorption. Short-horizon agreement under these conditions supports the adaptive predictor's fasting application; it does not establish accurate prediction of the early meal excursion, exercise or prolonged insulin deficiency. Its quantitative results are reported in [§29](29-model-comparison.qmd) rather than repeated here ([Hovorka et al., 2004](https://doi.org/10.1088/0967-3334/25/4/010)).
 
 Aggregate clinical endpoints provide a complementary test. A simulator may reproduce a population's overnight mean glucose without reproducing individual trajectories. Conversely, a small average pointwise error can conceal failures during hypoglycaemia. A useful appraisal therefore relates each metric to the claim: trajectory error, timing of peaks or nadirs, flux accuracy, time within a specified glucose range, or robustness of a controller. Nonsignificant differences do not establish equivalence without a prespecified acceptable margin and adequate precision. These distinctions are particularly relevant to the population comparison in [Wilinska et al. (2010)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2825634/).
 
@@ -67,7 +65,7 @@ As a methodological inference, cohort evaluation should examine joint parameter 
 
 ### 28.6 Controller performance is not model accuracy
 
-In ==model predictive control (MPC)==, a prediction model estimates future glucose under candidate insulin deliveries; an optimiser selects a constrained action and repeats the calculation after new observations. The virtual subject used to test this controller is a separate object. Their structures may be related, but testing only against the same equations and parameters risks an undemanding evaluation. Assessment should disclose the differences between the controller's internal assumptions and the simulated subject ([Hovorka et al., 2004](https://www.stat.yale.edu/~jtc5/diabetes/NonlinearModelPredictiveControl_Hovorka_04.pdf); [Cobelli et al., 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2951686/)).
+In ==model predictive control (MPC)==, a prediction model estimates future glucose under candidate insulin deliveries; an optimiser selects a constrained action and repeats the calculation after new observations. The virtual subject used to test this controller is a separate object. Their structures may be related, but testing only against the same equations and parameters risks an undemanding evaluation. Assessment should disclose the differences between the controller's internal assumptions and the simulated subject ([Hovorka et al., 2004](https://doi.org/10.1088/0967-3334/25/4/010); [Cobelli et al., 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2951686/)).
 
 A feedback controller can compensate for prediction error through repeated measurements, parameter adaptation and safety constraints. Successful control therefore supports the performance of the complete system in the tested setting, not the correctness of every physiological equation. Nor are all automated insulin-delivery algorithms MPC systems: proportional–integral–derivative and other control architectures should not be described as though they necessarily run a physiological forward model ([Cobelli et al., 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2951686/)).
 
@@ -82,7 +80,7 @@ Prediction outside the development protocol requires additional evidence, whethe
 1. [Bergman, R.N., Ider, Y.Z., Bowden, C.R. and Cobelli, C. (1979). Quantitative estimation of insulin sensitivity. *American Journal of Physiology*, 236, E667–E677.](https://pubmed.ncbi.nlm.nih.gov/443421/) Abstract inspected; full text unavailable in this appraisal.
 2. [Cobelli, C., Dalla Man, C., Sparacino, G., Magni, L., De Nicolao, G. and Kovatchev, B.P. (2009). Diabetes: Models, Signals, and Control. *IEEE Reviews in Biomedical Engineering*, 2, 54–96.](https://pmc.ncbi.nlm.nih.gov/articles/PMC2951686/)
 3. [Dalla Man, C., Rizza, R.A. and Cobelli, C. (2007). Meal simulation model of the glucose-insulin system. *IEEE Transactions on Biomedical Engineering*, 54, 1740–1749.](https://isbgroup.eu/files/Dalla%20Man%202007.pdf) DOI: 10.1109/TBME.2007.893506.
-4. [Hovorka, R. et al. (2004). Nonlinear model predictive control of glucose concentration in subjects with type 1 diabetes. *Physiological Measurement*, 25, 905–920.](https://www.stat.yale.edu/~jtc5/diabetes/NonlinearModelPredictiveControl_Hovorka_04.pdf) DOI: 10.1088/0967-3334/25/4/010.
+4. [Hovorka, R. et al. (2004). Nonlinear model predictive control of glucose concentration in subjects with type 1 diabetes. *Physiological Measurement*, 25, 905–920.](https://doi.org/10.1088/0967-3334/25/4/010) DOI: 10.1088/0967-3334/25/4/010. Retained original PDF appraised; DOI identity verified, but the publisher route returned a browser challenge locally on 22 September 2026.
 5. [Pompa, M., Panunzi, S., Borri, A. and De Gaetano, A. (2021). A comparison among three maximal mathematical models of the glucose-insulin system. *PLOS ONE*, 16, e0257789.](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0257789)
 6. [Wanika, L. et al. (2024). Structural and practical identifiability analysis in bioengineering: a beginner's guide. *Journal of Biological Engineering*, 18, 20.](https://doi.org/10.1186/s13036-024-00410-x)
 7. [Wilinska, M.E. et al. (2010). Simulation environment to evaluate closed-loop insulin delivery systems in type 1 diabetes. *Journal of Diabetes Science and Technology*, 4, 132–144.](https://pmc.ncbi.nlm.nih.gov/articles/PMC2825634/)

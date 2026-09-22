@@ -2,7 +2,7 @@
 title: "T1D Physiology and Modelling"
 description: "A detailed physiological and modelling reference, with short orientation chapters for game developers."
 status: "Canonical reference with orientation chapters"
-updated: 2026-09-16
+updated: 2026-09-22
 source-note: "Detailed chapters are generated from the canonical BG-SCIENCE reference; transfer does not constitute independent source reappraisal."
 ---
 
@@ -39,7 +39,7 @@ These 30 chapters retain the mechanisms, quantitative tables, study context and 
 1. [Aerobic exercise](reference/08-aerobic-exercise.qmd)
 2. [Resistance exercise and sprinting](reference/09-anaerobic-exercise.qmd)
 3. [Exercise-induced inflammation](reference/10-exercise-inflammation.qmd)
-4. [Relaxation, yoga and meditation](reference/10b-relaxation-yoga.qmd)
+4. [Relaxation, yoga and mindfulness](reference/10b-relaxation-yoga.qmd)
 
 ### Hormones and temporal variation
 

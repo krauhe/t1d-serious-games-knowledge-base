@@ -1,7 +1,7 @@
 ---
 title: "Evidence and Design Glossary"
 description: "Operational definitions used across the T1D serious-games knowledge base."
-date: "2026-09-05"
+date: "2026-09-22"
 ---
 
 # Evidence and Design Glossary
@@ -32,6 +32,12 @@ date: "2026-09-05"
 
 **Transfer.** Application of knowledge or skill to a task or context that was not directly rehearsed. Near transfer concerns similar situations; far transfer concerns materially different situations.
 
+**Retention.** Persistence of learning after a delay, distinct from performance during instruction.
+
+**Inquiry learning.** Learning through an investigation involving a question, an informative observation or manipulation, and interpretation of the resulting evidence. Guidance can support the investigation without supplying every conclusion.
+
+**Scaffolding.** Instructional support enabling a learner to perform and develop a capability not yet achieved independently.
+
 **Self-efficacy.** A person's belief that they can perform a specific behaviour or manage a class of situations. It is task- and context-dependent rather than a general personality score.
 
 **Surrogate endpoint.** A measurement used as a substitute for a patient-important outcome. A surrogate may be useful without fully predicting clinical benefit.
@@ -51,6 +57,8 @@ date: "2026-09-05"
 ## Common abbreviations
 
 **AI - Artificial intelligence.** In the maintenance chapter, software assistants that generate or explain code and text.
+
+**ADHD - Attention deficit hyperactivity disorder.** The condition addressed by the historical EndeavorRx regulatory example, not a T1D-game outcome.
 
 **AR - Augmented reality.** Digital elements are overlaid on a view of the physical environment.
 
@@ -101,6 +109,8 @@ date: "2026-09-05"
 **SUS - System Usability Scale.** A questionnaire producing a usability score on a 0–100 scale; a score is not a percentage of successful tasks or a clinical outcome.
 
 **TIR - Time in range.** The percentage of glucose observations within a stated interval. The interval, measurement source, observation period and denominator must be reported.
+
+**TOVA - Test of Variables of Attention.** The computerised attention test used for the primary endpoint in the cited EndeavorRx trial.
 
 **NIH - National Institutes of Health.** The United States biomedical research agency identified in relevant educational-product funding records.
 

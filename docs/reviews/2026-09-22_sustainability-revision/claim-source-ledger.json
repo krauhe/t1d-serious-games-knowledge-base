@@ -1,0 +1,154 @@
+{
+  "date": "2026-09-22",
+  "scope": "Three sustainability chapters only",
+  "reading_standard": "Relevant passages inspected in lawful full texts. Not a claim that all pages, supplementary materials or underlying studies were independently reappraised.",
+  "sources": [
+    {
+      "id": "SUS-S01",
+      "source": "reinders2024",
+      "chapter": "knowledge/sustainability/why-games-disappear.qmd:11",
+      "local_file": "Reinders 2024 - RW - Serious Digital Games Accessibility.pdf",
+      "evidence": "Mixed-diabetes scoping review; 21 of 23 research-origin games not publicly available at its audit.",
+      "passages_read": "PDF physical pages 8–10 (printed pages 7–9): availability Results 3.5, Discussion, limitations and Conclusion; front-page identity.",
+      "critical_appraisal": "Point-in-time mixed-diabetes accessibility, not a T1D survival cohort; availability failures need not be documented retirement. Explanatory interpretations are not developer-interview findings.",
+      "decision": "Retain number with denominator, mixed-diabetes and point-audit qualification; remove causal death-rate interpretation. Existing local PDF reused; currently verified institutional URL replaces inaccessible publisher routes."
+    },
+    {
+      "id": "SUS-S02",
+      "source": "novak2024",
+      "chapter": "knowledge/sustainability/why-games-disappear.qmd:25",
+      "local_file": "Novak 2024 - MyDiabetic Participatory Development.xml",
+      "evidence": "Author-reported iterative MyDiabetic development: three phases, eight semesters, prereleases, weekly core meetings and merge review; acknowledgments identify student contributions from 2016–2022.",
+      "passages_read": "Methods overview, participatory phases, Table 1, recruitment, development approach; Limitations, Future Directions, Conclusion and Acknowledgments.",
+      "critical_appraisal": "Development continuity and feasibility, not comparative maintenance costs, routine adoption or success after the original core team leaves. No efficacy inference made here.",
+      "decision": "Direct T1D history qualifies automatic research-abandonment narrative. Single author Daniel Novak verified in XML and existing misleadingly named Koutna 2024 PDF; existing filename preserved. XML is an additional format of an existing study, not a newly discovered unique study."
+    },
+    {
+      "id": "SUS-S03",
+      "source": "pappa2023",
+      "chapter": "knowledge/sustainability/why-games-disappear.qmd:27",
+      "local_file": "Pappa 2023 - DIA-KARLOTTA Clinical Workflow.xml",
+      "evidence": "DIA-KARLOTTA designed for pre-appointment use and discussion of quiz responses; eight patients included, youngest excluded after misunderstanding.",
+      "passages_read": "Complete letter body, author details, funding/acknowledgments and references. Figure numerical bars not used.",
+      "critical_appraisal": "Very small uncontrolled T1D usability pilot reported in a letter; clinic-workflow design, not demonstrated staff-time saving, educational effectiveness or sustained adoption.",
+      "decision": "Use as concrete H4 workflow and age-fit example. Do not imply deployment beyond pilot."
+    },
+    {
+      "id": "SUS-S04",
+      "source": "kabore2022",
+      "chapter": "knowledge/sustainability/why-games-disappear.qmd:35",
+      "local_file": "Kabore 2022 - Barriers and facilitators for the sustainability of digital health interventions in low an.xml",
+      "evidence": "Review includes 12 LMIC digital-health studies; two report extra time and one simultaneous paper/digital workflow difficulties.",
+      "passages_read": "Eligibility s2a, full Results s3 including tables and setting descriptions, Limitations s4c.",
+      "critical_appraisal": "Adjacent digital health across LMICs, not T1D-game costing; heterogeneous designs and infrastructure contexts. Study counts do not quantify comparative burden.",
+      "decision": "Retain as candidate workload mechanism with explicit LMIC boundary; H1 remains untested against static education."
+    },
+    {
+      "id": "SUS-S05",
+      "source": "braithwaite2020",
+      "chapter": "knowledge/sustainability/why-games-disappear.qmd:41",
+      "local_file": "Braithwaite 2020 - Built to last The sustainability of healthcare system improvements, programmes and interv.xml",
+      "evidence": "92 studies, 27 explicit sustainability definitions, 11 reporting assessment beyond initial funding.",
+      "passages_read": "Methods selection s2-3; Results definitions s3-3 and conceptualisation s3-4; entire Discussion s4; front metadata.",
+      "critical_appraisal": "General healthcare integrative review; excludes patient-only outcome studies. Heterogeneous objects/definitions and timing constrain synthesis; years observed need not mean post-funding follow-up.",
+      "decision": "Retain denominator and distinction programme/outcome/funding horizon. Also used as domain writing benchmark: define what must last before interpreting persistence."
+    },
+    {
+      "id": "SUS-S06",
+      "source": "zurynski2023",
+      "chapter": "knowledge/sustainability/why-games-disappear.qmd:43",
+      "local_file": "Zurynski 2023 - RW - Healthcare Program Sustainability.html",
+      "evidence": "124 studies; leadership/support mentioned in 61, training/support/supervision in 54, staffing/turnover in 50; only eight explicitly discontinued programmes.",
+      "passages_read": "Results factor paragraphs and discontinuation section; Table 3 inspected partly, not claimed completely read. Entire Discussion, Strengths/limitations, Implications and Conclusion.",
+      "critical_appraisal": "General healthcare, mostly high-income; factor counts not effects, missing failures and selective reporting constrain causal interpretation. Related to 2020 review, not independent experimental replication.",
+      "decision": "Retain factor counts without mistaken effect-size framing or percentages with shifting denominators. Benchmark lesson: context and what is absent matter; continued ineffective programmes are not necessarily success."
+    },
+    {
+      "id": "SUS-S07",
+      "source": "stenov2021",
+      "chapter": "knowledge/sustainability/why-games-disappear.qmd:51",
+      "local_file": "Stenov 2021 - Analogue Diabetes Game Realist Evaluation.xml",
+      "evidence": "Questionnaires from 76 people with T2D and 17 professionals, nine municipalities; 16 positive professional ratings but ten insufficient-time reports; observed facilitation takeover.",
+      "passages_read": "Sections 2.4–2.5, 2.7, 3.5–3.6, Table 5, Discussion and Limitations.",
+      "critical_appraisal": "Adjacent T2D analogue game, not digital T1D; individual sessions, researcher involvement and possible facilitator/interviewer influence. 77 attended but 76 questionnaires; item denominators vary (time item percentage differs between table and prose), so counts retained.",
+      "decision": "Use contrast between positive experience and delivery fit, not claim that familiarity causally increases referral or sustained adoption."
+    },
+    {
+      "id": "SUS-S08",
+      "source": "taschuk2017",
+      "chapter": "knowledge/sustainability/maintenance-patterns.qmd:11",
+      "local_file": "Taschuk 2017 - Ten simple rules for making research software more robust.xml",
+      "evidence": "Guidance on version control, recorded dependencies, documentation, example data, reproducibility and testing.",
+      "passages_read": "Rules 1, 2, 4, 5, 6, 9 and 10 and source identity.",
+      "critical_appraisal": "Research-software practice guidance, not controlled evidence of T1D-game survival, adoption or learning.",
+      "decision": "Use as guidance; distinguish reconstruction hypothesis and actual handover test from automatic architecture benefit."
+    },
+    {
+      "id": "SUS-S09",
+      "source": "fair4rs2022",
+      "chapter": "knowledge/sustainability/maintenance-patterns.qmd:11",
+      "local_file": "Source nd - FAIR Principles for Research Software (FAIR4RS Principles)  Zenodo.pdf",
+      "evidence": "FAIR4RS v1.0: distinct version identifiers F1.2, persistent metadata A2, provenance and reuse conditions; accessibility may include authentication.",
+      "passages_read": "PDF physical pages 7–10 (printed pages 5–8): principles, table and implementation discussion. Front identity/Zenodo record verified.",
+      "critical_appraisal": "Community principles, explicitly aspirational implementation; accessibility is not unrestricted access, perpetual hosting or proven sustainability.",
+      "decision": "Retain precise principles and research-record versus supported-service distinction."
+    },
+    {
+      "id": "SUS-S10",
+      "source": "druskat2021",
+      "chapter": "knowledge/sustainability/maintenance-patterns.qmd:71",
+      "local_file": "Druskat 2021 - Research Software Sustainability and Citation.pdf",
+      "evidence": "Argument for software citation, recognition and sustainability incentives.",
+      "passages_read": "Complete two-page workshop paper/preprint; arXiv identity record.",
+      "critical_appraisal": "Conceptual workshop contribution, not empirical proof credit causes succession or long-term maintenance.",
+      "decision": "Attribute as an argument for recognition, not a demonstrated effect."
+    },
+    {
+      "id": "SUS-S11",
+      "source": "borg2026",
+      "chapter": "knowledge/sustainability/maintenance-patterns.qmd:77",
+      "local_file": "Borg 2026 - Echoes of AI Investigating the downstream effects of AI assistants on software maintainab.pdf",
+      "evidence": "Two-phase study; downstream randomised Phase 2 n=75, extending AI-assisted/unassisted existing solutions without AI; no clear time/code-quality difference, small/moderate effects uncertain.",
+      "passages_read": "PDF pages 1–2 and 58–62: abstract/introduction, validity limitations and conclusion; local publisher destination identity/full-article content.",
+      "critical_appraisal": "Small Java application, short-term individual maintenance, power limitations, no long-term healthcare/team-succession outcome. Distinguish 75 downstream participants from broader abstract sample.",
+      "decision": "Correct phase denominator and avoid equating null with demonstrated equivalence or universal benefit."
+    },
+    {
+      "id": "SUS-S12",
+      "source": "becker2025",
+      "chapter": "knowledge/sustainability/maintenance-patterns.qmd:79",
+      "local_file": "Becker 2025 - Early AI Experienced Developer Productivity.pdf",
+      "evidence": "16 experienced developers, 246 real repository tasks randomised AI-allowed/disallowed; 19% longer completion with early-2025 tools despite perceived speedup.",
+      "passages_read": "PDF pages 1–8: abstract, introduction, experimental design/tools/time measurement, opening Results.",
+      "critical_appraisal": "Preprint, experienced contributors in familiar mature repositories and specific early-2025 tools; original developer productivity not downstream maintainability or current universal AI effect.",
+      "decision": "Contrast endpoints with Borg rather than treating them as contradictory or pooling into a benefit estimate."
+    }
+  ],
+  "editorial_inferences": [
+    {
+      "id": "SUS-I01",
+      "location": "knowledge/sustainability/why-games-disappear.qmd:13",
+      "claim": "Five distinct observed implementation/access states require different evidence.",
+      "status": "Author synthesis operationalising H1–H4, not validated classification."
+    },
+    {
+      "id": "SUS-I02",
+      "location": "knowledge/sustainability/why-games-disappear.qmd:55",
+      "claim": "Comparative resource, familiarisation, funding-transition and fit studies could distinguish H1–H4.",
+      "status": "Research proposals; no implied completed trials or validated combined instrument."
+    },
+    {
+      "id": "SUS-I03",
+      "location": "knowledge/sustainability/maintenance-patterns.qmd:15",
+      "claim": "Handover roles, component-rights records, reconstructibility tests and explicit retirement.",
+      "status": "Proposed governance framework informed by software guidance; not proven survival intervention."
+    },
+    {
+      "id": "SUS-I04",
+      "location": "knowledge/sustainability/maintenance-patterns.qmd:57",
+      "claim": "Meal-scenario handover example preserves source/model/task/evidence relations.",
+      "status": "Illustrative hypothetical scenario; no new physiological parameter or treatment recommendation."
+    }
+  ],
+  "acquisition_note": "local-access.json has exact URL, redirect, status, resource-identity candidate, hash and acquisition records; editorial reading/claim judgments are here. Four additional local files retained, including alternate XML of already held Novak article. No unresolved full text among 12 retained sources."
+}

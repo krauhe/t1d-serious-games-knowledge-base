@@ -1,0 +1,672 @@
+{
+  "review_date": "2026-09-22",
+  "checkpoint": "261bdf5",
+  "scope": "Games corpus and comparative chapter only; complete content inspection is not complete original-source verification.",
+  "counts": {
+    "game_records_inspected": 46,
+    "study_records_inspected": 23,
+    "owned_qmd_inspected": 6,
+    "study_records_with_primary_full_text_rechecked": 9,
+    "study_records_with_primary_abstract_rechecked": 4,
+    "study_records_without_independent_original_source_recheck": 10,
+    "retained_full_text_sources_reused": 12,
+    "new_full_texts_acquired": 0
+  },
+  "games": [
+    {
+      "id": "level-one",
+      "content_inspected": true,
+      "modified": false,
+      "original_evidence_status": "catalogue prose and available provenance inspected; original claims not independently reverified in this pass",
+      "source_id": null,
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "ava-type-1",
+      "content_inspected": true,
+      "modified": false,
+      "original_evidence_status": "catalogue prose and available provenance inspected; original claims not independently reverified in this pass",
+      "source_id": null,
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "flightglucose",
+      "content_inspected": true,
+      "modified": false,
+      "original_evidence_status": "catalogue prose and available provenance inspected; original claims not independently reverified in this pass",
+      "source_id": null,
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "mydiabetic",
+      "content_inspected": true,
+      "modified": true,
+      "original_evidence_status": "targeted retained primary full-text methods/results verified",
+      "source_id": "Novak2024",
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "rufus",
+      "content_inspected": true,
+      "modified": false,
+      "original_evidence_status": "catalogue prose and available provenance inspected; original claims not independently reverified in this pass",
+      "source_id": null,
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "glucozor",
+      "content_inspected": true,
+      "modified": false,
+      "original_evidence_status": "catalogue prose and available provenance inspected; original claims not independently reverified in this pass",
+      "source_id": null,
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "novi-chek",
+      "content_inspected": true,
+      "modified": false,
+      "original_evidence_status": "catalogue prose and available provenance inspected; original claims not independently reverified in this pass",
+      "source_id": null,
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "sweet-strategy",
+      "content_inspected": true,
+      "modified": false,
+      "original_evidence_status": "catalogue prose and available provenance inspected; original claims not independently reverified in this pass",
+      "source_id": null,
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "eddii",
+      "content_inspected": true,
+      "modified": false,
+      "original_evidence_status": "targeted retained primary full-text methods/results verified",
+      "source_id": "Ahmadi2025",
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "captain-novolin",
+      "content_inspected": true,
+      "modified": false,
+      "original_evidence_status": "catalogue prose and available provenance inspected; original claims not independently reverified in this pass",
+      "source_id": null,
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "packy-and-marlon",
+      "content_inspected": true,
+      "modified": true,
+      "original_evidence_status": "primary abstract only; full text unresolved",
+      "source_id": "Brown1997",
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "monster-manor",
+      "content_inspected": true,
+      "modified": false,
+      "original_evidence_status": "catalogue prose and available provenance inspected; original claims not independently reverified in this pass",
+      "source_id": null,
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "koodak-e-tavana",
+      "content_inspected": true,
+      "modified": true,
+      "original_evidence_status": "targeted retained primary full-text methods/results verified",
+      "source_id": "Ebrahimpour2015",
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "ar-food-game",
+      "content_inspected": true,
+      "modified": true,
+      "original_evidence_status": "targeted retained primary full-text methods/results verified",
+      "source_id": "CalleBustos2017",
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "food-quiz",
+      "content_inspected": true,
+      "modified": false,
+      "original_evidence_status": "catalogue prose and available provenance inspected; original claims not independently reverified in this pass",
+      "source_id": null,
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "social-diabetes-platform",
+      "content_inspected": true,
+      "modified": false,
+      "original_evidence_status": "catalogue prose and available provenance inspected; original claims not independently reverified in this pass",
+      "source_id": null,
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "pal",
+      "content_inspected": true,
+      "modified": false,
+      "original_evidence_status": "catalogue prose and available provenance inspected; original claims not independently reverified in this pass",
+      "source_id": null,
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "diaquarium",
+      "content_inspected": true,
+      "modified": false,
+      "original_evidence_status": "catalogue prose and available provenance inspected; original claims not independently reverified in this pass",
+      "source_id": null,
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "diabetic-mario",
+      "content_inspected": true,
+      "modified": false,
+      "original_evidence_status": "targeted retained primary full-text methods/results verified",
+      "source_id": "Baghaei2016",
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "virtual-coach",
+      "content_inspected": true,
+      "modified": false,
+      "original_evidence_status": "catalogue prose and available provenance inspected; original claims not independently reverified in this pass",
+      "source_id": null,
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "tako-dojo",
+      "content_inspected": true,
+      "modified": true,
+      "original_evidence_status": "primary abstract only; full text unresolved",
+      "source_id": "DAprile2019",
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "qare-and-qure",
+      "content_inspected": true,
+      "modified": false,
+      "original_evidence_status": "catalogue prose and available provenance inspected; original claims not independently reverified in this pass",
+      "source_id": null,
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "sparapani-prototype",
+      "content_inspected": true,
+      "modified": false,
+      "original_evidence_status": "catalogue prose and available provenance inspected; original claims not independently reverified in this pass",
+      "source_id": null,
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "tangbao-superman",
+      "content_inspected": true,
+      "modified": true,
+      "original_evidence_status": "targeted retained primary full-text methods/results verified",
+      "source_id": "Gu2026",
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "diaped",
+      "content_inspected": true,
+      "modified": true,
+      "original_evidence_status": "targeted retained primary full-text methods/results verified",
+      "source_id": "Atitallah2025",
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "wecan",
+      "content_inspected": true,
+      "modified": true,
+      "original_evidence_status": "primary abstract only; full text unresolved",
+      "source_id": "Wu2024",
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "emoticare",
+      "content_inspected": true,
+      "modified": true,
+      "original_evidence_status": "targeted retained primary full-text methods/results verified",
+      "source_id": "MartinAvila2025",
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "norlev-smartphone-prototype",
+      "content_inspected": true,
+      "modified": true,
+      "original_evidence_status": "targeted retained primary full-text methods/results verified",
+      "source_id": "Norlev2022design",
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "turkish-game-video-rct",
+      "content_inspected": true,
+      "modified": true,
+      "original_evidence_status": "primary abstract only; full text unresolved",
+      "source_id": "Tinmaz2025",
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "glucoboy-didget",
+      "content_inspected": true,
+      "modified": false,
+      "original_evidence_status": "catalogue prose and available provenance inspected; original claims not independently reverified in this pass",
+      "source_id": null,
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "mundo-carakuato",
+      "content_inspected": true,
+      "modified": true,
+      "original_evidence_status": "secondary review Table 2 description inspected; no original product/study verification",
+      "source_id": "Reinders2024",
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "xugarhero",
+      "content_inspected": true,
+      "modified": true,
+      "original_evidence_status": "secondary review Table 2 description inspected; no original product/study verification",
+      "source_id": "Reinders2024",
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "jerry-the-bear",
+      "content_inspected": true,
+      "modified": false,
+      "original_evidence_status": "catalogue prose and available provenance inspected; original claims not independently reverified in this pass",
+      "source_id": null,
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "diabetes-spel",
+      "content_inspected": true,
+      "modified": true,
+      "original_evidence_status": "secondary review Table 2 description inspected; no original product/study verification",
+      "source_id": "Reinders2024",
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "diabetes-academy",
+      "content_inspected": true,
+      "modified": true,
+      "original_evidence_status": "secondary review Table 2 description inspected; no original product/study verification",
+      "source_id": "Reinders2024",
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "diabetics-diner",
+      "content_inspected": true,
+      "modified": true,
+      "original_evidence_status": "secondary review Table 2 description inspected; no original product/study verification",
+      "source_id": "Reinders2024",
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "i-got-this",
+      "content_inspected": true,
+      "modified": false,
+      "original_evidence_status": "catalogue prose and available provenance inspected; original claims not independently reverified in this pass",
+      "source_id": null,
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "hell-hath-no-insulin",
+      "content_inspected": true,
+      "modified": false,
+      "original_evidence_status": "catalogue prose and available provenance inspected; original claims not independently reverified in this pass",
+      "source_id": null,
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "permanence",
+      "content_inspected": true,
+      "modified": false,
+      "original_evidence_status": "catalogue prose and available provenance inspected; original claims not independently reverified in this pass",
+      "source_id": null,
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "holesome",
+      "content_inspected": true,
+      "modified": false,
+      "original_evidence_status": "catalogue prose and available provenance inspected; original claims not independently reverified in this pass",
+      "source_id": null,
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "stable-t1d",
+      "content_inspected": true,
+      "modified": false,
+      "original_evidence_status": "catalogue prose and available provenance inspected; original claims not independently reverified in this pass",
+      "source_id": null,
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "wst",
+      "content_inspected": true,
+      "modified": false,
+      "original_evidence_status": "catalogue prose and available provenance inspected; original claims not independently reverified in this pass",
+      "source_id": null,
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "exert1d",
+      "content_inspected": true,
+      "modified": false,
+      "original_evidence_status": "catalogue prose and available provenance inspected; original claims not independently reverified in this pass",
+      "source_id": null,
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "insuonline",
+      "content_inspected": true,
+      "modified": false,
+      "original_evidence_status": "catalogue prose and available provenance inspected; original claims not independently reverified in this pass",
+      "source_id": null,
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "t1d-simulator",
+      "content_inspected": true,
+      "modified": false,
+      "original_evidence_status": "catalogue prose and available provenance inspected; original claims not independently reverified in this pass",
+      "source_id": null,
+      "playtested": false,
+      "current_availability_rechecked": false
+    },
+    {
+      "id": "dextro-dash-2000",
+      "content_inspected": true,
+      "modified": false,
+      "original_evidence_status": "catalogue prose and available provenance inspected; original claims not independently reverified in this pass",
+      "source_id": null,
+      "playtested": false,
+      "current_availability_rechecked": false
+    }
+  ],
+  "studies": [
+    {
+      "id": "mydiabetic-1",
+      "game_id": "mydiabetic",
+      "content_inspected": true,
+      "modified": true,
+      "source_depth_this_pass": "targeted primary full-text sections",
+      "source_id": "Novak2024",
+      "formal_protocol_or_risk_of_bias_audit_completed": false
+    },
+    {
+      "id": "eddii-1",
+      "game_id": "eddii",
+      "content_inspected": true,
+      "modified": true,
+      "source_depth_this_pass": "targeted primary full-text sections",
+      "source_id": "Ahmadi2025",
+      "formal_protocol_or_risk_of_bias_audit_completed": false
+    },
+    {
+      "id": "packy-and-marlon-1",
+      "game_id": "packy-and-marlon",
+      "content_inspected": true,
+      "modified": true,
+      "source_depth_this_pass": "primary abstract only",
+      "source_id": "Brown1997",
+      "formal_protocol_or_risk_of_bias_audit_completed": false
+    },
+    {
+      "id": "monster-manor-1",
+      "game_id": "monster-manor",
+      "content_inspected": true,
+      "modified": false,
+      "source_depth_this_pass": "inherited study summary inspected; original source not independently rechecked",
+      "source_id": null,
+      "formal_protocol_or_risk_of_bias_audit_completed": false
+    },
+    {
+      "id": "koodak-e-tavana-1",
+      "game_id": "koodak-e-tavana",
+      "content_inspected": true,
+      "modified": true,
+      "source_depth_this_pass": "targeted primary full-text sections",
+      "source_id": "Ebrahimpour2015",
+      "formal_protocol_or_risk_of_bias_audit_completed": false
+    },
+    {
+      "id": "ar-food-game-1",
+      "game_id": "ar-food-game",
+      "content_inspected": true,
+      "modified": true,
+      "source_depth_this_pass": "targeted primary full-text sections",
+      "source_id": "CalleBustos2017",
+      "formal_protocol_or_risk_of_bias_audit_completed": false
+    },
+    {
+      "id": "food-quiz-1",
+      "game_id": "food-quiz",
+      "content_inspected": true,
+      "modified": false,
+      "source_depth_this_pass": "inherited study summary inspected; original source not independently rechecked",
+      "source_id": null,
+      "formal_protocol_or_risk_of_bias_audit_completed": false
+    },
+    {
+      "id": "social-diabetes-platform-1",
+      "game_id": "social-diabetes-platform",
+      "content_inspected": true,
+      "modified": false,
+      "source_depth_this_pass": "inherited study summary inspected; original source not independently rechecked",
+      "source_id": null,
+      "formal_protocol_or_risk_of_bias_audit_completed": false
+    },
+    {
+      "id": "pal-1",
+      "game_id": "pal",
+      "content_inspected": true,
+      "modified": false,
+      "source_depth_this_pass": "inherited study summary inspected; original source not independently rechecked",
+      "source_id": null,
+      "formal_protocol_or_risk_of_bias_audit_completed": false
+    },
+    {
+      "id": "diaquarium-1",
+      "game_id": "diaquarium",
+      "content_inspected": true,
+      "modified": false,
+      "source_depth_this_pass": "inherited study summary inspected; original source not independently rechecked",
+      "source_id": null,
+      "formal_protocol_or_risk_of_bias_audit_completed": false
+    },
+    {
+      "id": "diabetic-mario-1",
+      "game_id": "diabetic-mario",
+      "content_inspected": true,
+      "modified": false,
+      "source_depth_this_pass": "targeted primary full-text sections",
+      "source_id": "Baghaei2016",
+      "formal_protocol_or_risk_of_bias_audit_completed": false
+    },
+    {
+      "id": "virtual-coach-1",
+      "game_id": "virtual-coach",
+      "content_inspected": true,
+      "modified": false,
+      "source_depth_this_pass": "inherited study summary inspected; original source not independently rechecked",
+      "source_id": null,
+      "formal_protocol_or_risk_of_bias_audit_completed": false
+    },
+    {
+      "id": "tako-dojo-1",
+      "game_id": "tako-dojo",
+      "content_inspected": true,
+      "modified": true,
+      "source_depth_this_pass": "primary abstract only",
+      "source_id": "DAprile2019",
+      "formal_protocol_or_risk_of_bias_audit_completed": false
+    },
+    {
+      "id": "qare-and-qure-1",
+      "game_id": "qare-and-qure",
+      "content_inspected": true,
+      "modified": false,
+      "source_depth_this_pass": "inherited study summary inspected; original source not independently rechecked",
+      "source_id": null,
+      "formal_protocol_or_risk_of_bias_audit_completed": false
+    },
+    {
+      "id": "sparapani-prototype-1",
+      "game_id": "sparapani-prototype",
+      "content_inspected": true,
+      "modified": false,
+      "source_depth_this_pass": "inherited study summary inspected; original source not independently rechecked",
+      "source_id": null,
+      "formal_protocol_or_risk_of_bias_audit_completed": false
+    },
+    {
+      "id": "tangbao-superman-1",
+      "game_id": "tangbao-superman",
+      "content_inspected": true,
+      "modified": true,
+      "source_depth_this_pass": "targeted primary full-text sections",
+      "source_id": "Gu2026",
+      "formal_protocol_or_risk_of_bias_audit_completed": false
+    },
+    {
+      "id": "diaped-1",
+      "game_id": "diaped",
+      "content_inspected": true,
+      "modified": true,
+      "source_depth_this_pass": "targeted primary full-text sections",
+      "source_id": "Atitallah2025",
+      "formal_protocol_or_risk_of_bias_audit_completed": false
+    },
+    {
+      "id": "wecan-1",
+      "game_id": "wecan",
+      "content_inspected": true,
+      "modified": true,
+      "source_depth_this_pass": "primary abstract only",
+      "source_id": "Wu2024",
+      "formal_protocol_or_risk_of_bias_audit_completed": false
+    },
+    {
+      "id": "emoticare-1",
+      "game_id": "emoticare",
+      "content_inspected": true,
+      "modified": true,
+      "source_depth_this_pass": "targeted primary full-text sections",
+      "source_id": "MartinAvila2025",
+      "formal_protocol_or_risk_of_bias_audit_completed": false
+    },
+    {
+      "id": "norlev-smartphone-prototype-1",
+      "game_id": "norlev-smartphone-prototype",
+      "content_inspected": true,
+      "modified": true,
+      "source_depth_this_pass": "targeted primary full-text sections",
+      "source_id": "Norlev2022design",
+      "formal_protocol_or_risk_of_bias_audit_completed": false
+    },
+    {
+      "id": "turkish-game-video-rct-1",
+      "game_id": "turkish-game-video-rct",
+      "content_inspected": true,
+      "modified": true,
+      "source_depth_this_pass": "primary abstract only",
+      "source_id": "Tinmaz2025",
+      "formal_protocol_or_risk_of_bias_audit_completed": false
+    },
+    {
+      "id": "wst-1",
+      "game_id": "wst",
+      "content_inspected": true,
+      "modified": false,
+      "source_depth_this_pass": "inherited study summary inspected; original source not independently rechecked",
+      "source_id": null,
+      "formal_protocol_or_risk_of_bias_audit_completed": false
+    },
+    {
+      "id": "insuonline-1",
+      "game_id": "insuonline",
+      "content_inspected": true,
+      "modified": false,
+      "source_depth_this_pass": "inherited study summary inspected; original source not independently rechecked",
+      "source_id": null,
+      "formal_protocol_or_risk_of_bias_audit_completed": false
+    }
+  ],
+  "chapters": [
+    {
+      "path": "knowledge/games/index.qmd",
+      "status": "fully inspected and revised",
+      "reason": "historical formats coexist; review inventory includes protocols and development"
+    },
+    {
+      "path": "knowledge/games/evidence-map.qmd",
+      "status": "fully inspected and revised",
+      "reason": "comparison-led outcome synthesis; material numerical/design/denominator corrections"
+    },
+    {
+      "path": "knowledge/games/availability.qmd",
+      "status": "fully inspected; retained",
+      "reason": "already correctly separates point-in-time non-availability, disappearance and mixed-diabetes scope; no new product-access checks"
+    },
+    {
+      "path": "knowledge/games/catalogue.qmd",
+      "status": "fully inspected; retained",
+      "reason": "concise compatibility redirect to unified explorer; no parallel profile corpus introduced"
+    },
+    {
+      "path": "knowledge/games/profiles.qmd",
+      "status": "fully inspected; retained",
+      "reason": "concise compatibility redirect to unified explorer"
+    },
+    {
+      "path": "knowledge/comparisons/comparative-analysis.qmd",
+      "status": "fully inspected and revised",
+      "reason": "organised by repeated player task and testable comparison; reduces repeated favoured-product examples"
+    }
+  ]
+}

@@ -11,9 +11,9 @@ Type 1 diabetes (T1D) games span procedural rehearsal, glucose simulation, chara
 
 ![Selected milestones in T1D serious games. Columns represent overlapping periods of development or reporting, not exact release dates or evidence quality.](../../figures/original/t1d-games-selected-timeline.svg)
 
-Early console games embedded diabetes tasks in platform adventures. Later products used mobile quizzes, virtual pets and rewards linked to real monitoring. Research programmes also explored augmented reality, social robots and immersive virtual reality. Recent browser and mobile products include both explicit glucose simulations and narratives concerned with living with diabetes. Product-specific histories and sources are in the [catalogue](../../explorer.html).
+Early console games embedded diabetes tasks in platform adventures. Later products used mobile quizzes, virtual pets and rewards linked to real monitoring; research programmes also explored augmented reality, social robots and immersive virtual reality. These formats coexist rather than form a progression towards a single superior approach. Recent browser and mobile products include both explicit glucose simulations and narratives concerned with living with diabetes. Product-specific histories and sources are in the [catalogue](../../explorer.html).
 
-A paediatric T1D review identified 23 studies: 52% concerned mobile applications, 35% included social features and 70% lacked an explicit theoretical framework. Those frequencies describe the reviewed interventions, not which mechanisms caused benefit ([Guan et al., 2026](https://doi.org/10.1186/s12887-026-07142-5)).
+A paediatric T1D review identified 23 reports, including developmental work and protocols rather than only completed outcome trials. It reported that 52% concerned mobile applications, 35% included social features and about 70% lacked an explicit theoretical framework. These author-reported frequencies describe a heterogeneous inventory, not which mechanisms caused benefit or the distribution of all T1D games ([Guan et al., 2026](https://doi.org/10.1186/s12887-026-07142-5)).
 
 ## Different purposes require different evidence
 

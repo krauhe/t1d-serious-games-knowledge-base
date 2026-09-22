@@ -1,0 +1,240 @@
+[
+  {
+    "id": "pappa2023",
+    "attempt_date": "2026-09-22",
+    "requested_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10658692/fullTextXML",
+    "status": 200,
+    "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10658692/fullTextXML",
+    "content_type": "application/xml",
+    "bytes": 17254,
+    "sha256": "8b060d7ab9c13eb6b69006886c8553b018083be07547e2a5807301e69e0fc104",
+    "format": "xml",
+    "identity_matches": {
+      "DIA-KARLOTTA": true,
+      "Pappa": true
+    },
+    "opening_excerpt": "[Raw excerpt retained locally; see the authored source appraisal for interpretation.]",
+    "text_length": 7047,
+    "challenge": false,
+    "technical_identity_candidate": true,
+    "retained_path": "private-literature/articles/Pappa 2023 - DIA-KARLOTTA Clinical Workflow.xml",
+    "fulltext_retained_requires_reading": true
+  },
+  {
+    "id": "novak2024",
+    "attempt_date": "2026-09-22",
+    "requested_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11109855/fullTextXML",
+    "status": 200,
+    "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11109855/fullTextXML",
+    "content_type": "application/xml",
+    "bytes": 161405,
+    "sha256": "d4b252c1a3935a3d71bc05133bacaaa6bf076a08e07ce4931c4f96db9a5f1b89",
+    "format": "xml",
+    "identity_matches": {
+      "MyDiabetic": true,
+      "Novak": true
+    },
+    "opening_excerpt": "[Raw excerpt retained locally; see the authored source appraisal for interpretation.]",
+    "text_length": 77534,
+    "challenge": false,
+    "technical_identity_candidate": true,
+    "retained_path": "private-literature/articles/Novak 2024 - MyDiabetic Participatory Development.xml",
+    "fulltext_retained_requires_reading": true
+  },
+  {
+    "id": "stenov2021",
+    "attempt_date": "2026-09-22",
+    "requested_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8363400/fullTextXML",
+    "status": 200,
+    "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8363400/fullTextXML",
+    "content_type": "application/xml",
+    "bytes": 141461,
+    "sha256": "9cb3a4066af55bcb6e8ced03ecdaa128d76df2c605f59a57a1d05d9888d5aee2",
+    "format": "xml",
+    "identity_matches": {
+      "Testing an analogue game": true,
+      "person": true
+    },
+    "opening_excerpt": "[Raw excerpt retained locally; see the authored source appraisal for interpretation.]",
+    "text_length": 69262,
+    "challenge": false,
+    "technical_identity_candidate": true,
+    "retained_path": "private-literature/articles/Stenov 2021 - Analogue Diabetes Game Realist Evaluation.xml",
+    "fulltext_retained_requires_reading": true
+  },
+  {
+    "id": "braithwaite2020",
+    "attempt_date": "2026-09-22",
+    "requested_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7265014/fullTextXML",
+    "status": 200,
+    "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7265014/fullTextXML",
+    "content_type": "application/xml",
+    "bytes": 134665,
+    "sha256": "ca7de7257f606963355611b32f9a700f5c4649f920b6ee2e655075712b085665",
+    "format": "xml",
+    "identity_matches": {
+      "Built to last": true,
+      "Braithwaite": true
+    },
+    "opening_excerpt": "[Raw excerpt retained locally; see the authored source appraisal for interpretation.]",
+    "text_length": 59516,
+    "challenge": false,
+    "technical_identity_candidate": true
+  },
+  {
+    "id": "zurynski2023",
+    "attempt_date": "2026-09-22",
+    "requested_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10641997/fullTextXML",
+    "status": 200,
+    "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10641997/fullTextXML",
+    "content_type": "application/xml",
+    "bytes": 202803,
+    "sha256": "571fd62694d45d54f7238c19e8b3307fb2ec1701ab0c56a83e725e73345e9602",
+    "format": "xml",
+    "identity_matches": {
+      "Built to last": true,
+      "Zurynski": true
+    },
+    "opening_excerpt": "[Raw excerpt retained locally; see the authored source appraisal for interpretation.]",
+    "text_length": 89802,
+    "challenge": false,
+    "technical_identity_candidate": true
+  },
+  {
+    "id": "kabore2022",
+    "attempt_date": "2026-09-22",
+    "requested_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9742266/fullTextXML",
+    "status": 200,
+    "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9742266/fullTextXML",
+    "content_type": "application/xml",
+    "bytes": 156406,
+    "sha256": "7cfacd42a246ed994dfdba55727a84035227056b2a1435a5d197b0ccc454c702",
+    "format": "xml",
+    "identity_matches": {
+      "1014375": true,
+      "Barriers and facilitators": true
+    },
+    "opening_excerpt": "[Raw excerpt retained locally; see the authored source appraisal for interpretation.]",
+    "text_length": 80723,
+    "challenge": false,
+    "technical_identity_candidate": true
+  },
+  {
+    "id": "taschuk2017",
+    "attempt_date": "2026-09-22",
+    "requested_url": "https://doi.org/10.1371/journal.pcbi.1005412",
+    "status": 200,
+    "final_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005412",
+    "content_type": "text/html;charset=UTF-8",
+    "bytes": 149533,
+    "sha256": "639e7f839ae811652b7774a5e13a6802b1b58a7d438f5c4f720d56b4d43f7a18",
+    "format": "html",
+    "identity_matches": {
+      "Ten simple rules": true,
+      "Taschuk": true
+    },
+    "opening_excerpt": "[Raw excerpt retained locally; see the authored source appraisal for interpretation.]",
+    "text_length": 36779,
+    "challenge": false,
+    "technical_identity_candidate": true
+  },
+  {
+    "id": "fair4rs2022",
+    "attempt_date": "2026-09-22",
+    "requested_url": "https://doi.org/10.15497/RDA00068",
+    "status": 200,
+    "final_url": "https://zenodo.org/records/6623556",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 217807,
+    "sha256": "ac8f1a6e1e3f53e921c6926511a27f26c2e5ce1f803680a1d8efdd65331737c9",
+    "format": "html",
+    "identity_matches": {
+      "FAIR": true,
+      "Research Software": true
+    },
+    "opening_excerpt": "[Raw excerpt retained locally; see the authored source appraisal for interpretation.]",
+    "text_length": 5200,
+    "challenge": false,
+    "technical_identity_candidate": true
+  },
+  {
+    "id": "druskat2021",
+    "attempt_date": "2026-09-22",
+    "requested_url": "https://arxiv.org/abs/2103.06681",
+    "status": 200,
+    "final_url": "https://arxiv.org/abs/2103.06681",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 40968,
+    "sha256": "0d8db3dd122327944dfd8bcf6eebf35cf33837151e52ea176d085c81e61cb97f",
+    "format": "html",
+    "identity_matches": {
+      "Research Software Sustainability": true,
+      "Druskat": true
+    },
+    "opening_excerpt": "[Raw excerpt retained locally; see the authored source appraisal for interpretation.]",
+    "text_length": 3966,
+    "challenge": false,
+    "technical_identity_candidate": true
+  },
+  {
+    "id": "borg2026",
+    "attempt_date": "2026-09-22",
+    "requested_url": "https://doi.org/10.1007/s10664-026-10889-1",
+    "status": 200,
+    "final_url": "https://link.springer.com/article/10.1007/s10664-026-10889-1?error=cookies_not_supported&code=3ff4c108-1f22-44e9-b18b-5066a9c6e0f0",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 701742,
+    "sha256": "d5bf4ba02aae913a96c027f3e2b1ae7e1f828bce6710a211d6b1ab0880eb015f",
+    "format": "html",
+    "identity_matches": {
+      "Echoes of AI": true,
+      "Borg": true
+    },
+    "opening_excerpt": "[Raw excerpt retained locally; see the authored source appraisal for interpretation.]",
+    "text_length": 194743,
+    "challenge": false,
+    "technical_identity_candidate": true
+  },
+  {
+    "id": "becker2025",
+    "attempt_date": "2026-09-22",
+    "requested_url": "https://arxiv.org/pdf/2507.09089",
+    "status": 200,
+    "final_url": "https://arxiv.org/pdf/2507.09089",
+    "content_type": "application/pdf",
+    "bytes": 5668559,
+    "sha256": "3e18d9e097a3163dbae662e8b7c68ace0510be433891994b136ae7730beab25c",
+    "pages": 51,
+    "format": "pdf",
+    "identity_matches": {
+      "Measuring": true,
+      "Becker": true
+    },
+    "opening_excerpt": "[Raw excerpt retained locally; see the authored source appraisal for interpretation.]",
+    "text_length": 145043,
+    "challenge": false,
+    "technical_identity_candidate": true,
+    "retained_path": "private-literature/articles/Becker 2025 - Early AI Experienced Developer Productivity.pdf",
+    "fulltext_retained_requires_reading": true
+  },
+  {
+    "id": "reinders2024",
+    "attempt_date": "2026-09-22",
+    "requested_url": "https://pure.tue.nl/ws/portalfiles/portal/338845590/1-s2.0-S0168822724007435-main.pdf",
+    "status": 200,
+    "final_url": "https://pure.tue.nl/ws/portalfiles/portal/338845590/1-s2.0-S0168822724007435-main.pdf",
+    "content_type": "application/pdf",
+    "bytes": 1850484,
+    "sha256": "836bed80063414c6b0743d4d3a0e28f965951bdab662bfc0262b29afd5a8c1c5",
+    "pages": 12,
+    "format": "pdf",
+    "identity_matches": {
+      "111833": true,
+      "Reinders": true
+    },
+    "opening_excerpt": "[Raw excerpt retained locally; see the authored source appraisal for interpretation.]",
+    "text_length": 72340,
+    "challenge": false,
+    "technical_identity_candidate": true
+  }
+]

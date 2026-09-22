@@ -1,14 +1,22 @@
 ---
 title: "Maintenance, Governance and Succession Patterns"
-description: "Practical patterns for keeping evidence, code and responsibility transferable"
-date: "2026-09-16"
+description: "What can be preserved through software change and handover, and how proposed maintenance practices should be tested."
+date: "2026-09-22"
 ---
 
-## Assign ownership before release
+## Preserve the intervention, not only its executable
 
-Open source permits reuse; it does not supply a maintainer. A survey of 104 deprecated projects associated failure with several technical and social conditions; a study of 352 SourceForge projects associated governance practices with maintenance. Neither establishes a causal survival intervention for type 1 diabetes (T1D) games ([Coelho and Valente, 2017](https://doi.org/10.1145/3106237.3106246); [Midha and Bhattacherjee, 2012](https://doi.org/10.1016/j.dss.2012.03.002)).
+A maintained game can differ substantially from the version that was evaluated. Replacing explanatory feedback with points changes the learning activity; removing a discontinued social service can remove peer support; translating dialogue can change its interpretation. Conversely, preserving an obsolete executable unchanged may leave it unusable. Maintenance of a **type 1 diabetes (T1D)** learning intervention therefore concerns its scientific content, instructional function, access and accountable ownership as well as working code.
 
-The following is a **proposed operational checklist**, informed by research-software guidance—not a validated T1D-game sustainability score.
+Research-software guidance supplies practical means of retaining versions, dependencies and tests, but it is not experimental evidence that these practices sustain T1D-game adoption ([Taschuk and Wilson, 2017](https://doi.org/10.1371/journal.pcbi.1005412)). Likewise, the **Findable, Accessible, Interoperable and Reusable principles for research software (FAIR4RS)** distinguish identifiable versions and accessible metadata from the continued availability of the software itself ([Chue Hong et al., 2022](https://doi.org/10.15497/RDA00068), principles F1.2 and A2). A repository may preserve a research record without delivering a supported educational service.
+
+The framework below is a proposed response to the resource and continuity hypotheses examined in [why games disappear](why-games-disappear.qmd). Its purpose is to make handover failures observable and the relationship between a release and its evidence inspectable. It is not a validated sustainability score or a guarantee that an ineffective or poorly fitting game will become worth adopting.
+
+## Separate permission, capability and responsibility
+
+Open source grants permissions under a licence; it does not provide a maintainer, release authority or continuing clinical review. A successor can possess the repository but lack a hosting account, an asset licence or someone authorised to approve revised content. These are different problems: permission to modify material, capability to produce a working release, and responsibility for deciding whether it should be distributed.
+
+The proposed handover record separates these functions instead of assuming that public code supplies all three:
 
 | Responsibility | Required handover material |
 |---|---|
@@ -21,19 +29,15 @@ The following is a **proposed operational checklist**, informed by research-soft
 
 An owner may cover several roles, but a role should not exist only as tacit knowledge.
 
-### Separate permission, capability and responsibility
-
-A reusable project needs three different things: permission to change and redistribute the material; sufficient information and tools to make a working change; and someone authorised to decide whether the change should ship. A code licence addresses the first, not the other two. A successor can possess a repository but lack the hosting account, a necessary asset licence or authority to approve clinical content. Treating these as separate handover questions makes the open-source proposal operational rather than assuming that visibility guarantees continuation.
-
 For a T1D game, keep a component-level rights record for code, scientific prose, artwork, sound, fonts, translations and third-party services. Do not assume a code licence covers a research paper or commercial image used during development. Record which assets can be replaced without changing the learning task. These are proposed governance safeguards; licence compatibility and any medical-device responsibilities require their own assessment, as discussed in [regulatory boundaries](../regulation/regulatory-boundaries.qmd).
 
 ## Make the project reconstructible
 
-Keep the scientific knowledge, physiological model where relevant, game rules and presentation separable. Store scenarios, text and translations in inspectable formats. This reduces the amount a new contributor must understand to correct one kind of error; it is an architectural proposal, not demonstrated educational benefit.
+Keep the scientific knowledge, physiological model where relevant, game rules and presentation separable. Store scenarios, text and translations in inspectable formats. The proposed benefit is reducing how much a successor must reconstruct to correct one kind of error. That benefit should be tested through actual maintenance tasks, not inferred from a tidy directory structure.
 
-Research-software guidance recommends version control, documented installation, modularity and automated tests ([Taschuk and Wilson, 2017](https://doi.org/10.1371/journal.pcbi.1005412); [Fritz et al., 2025](https://doi.org/10.14279/eceasst.v83.2622)). A release package should identify its licence, dependencies, exact source version, build command, test command, deployment route and known limitations. Record why non-obvious design or model choices were made.
+Version control, installation instructions, versioned releases, explicit dependencies and runnable test data address distinct reconstruction problems in research-software guidance ([Taschuk and Wilson, 2017](https://doi.org/10.1371/journal.pcbi.1005412), rules 1–6 and 9–10). For a game, the corresponding release package should identify the source revision, dependencies, build and test commands, deployment route, intended users and known limitations. Record non-obvious design or model decisions and retain any scenario seeds needed to reproduce variable behaviour.
 
-The **Findable, Accessible, Interoperable and Reusable principles for research software (FAIR4RS)** support persistent identification, metadata and explicit reuse conditions; “accessible” does not require every resource to be unrestricted ([Chue Hong et al., 2022](https://doi.org/10.15497/RDA00068)). Software citation principles support attribution to a specific version rather than an undated homepage ([Smith et al., 2016](https://doi.org/10.7717/peerj-cs.86)).
+FAIR4RS supports persistent identification, provenance and explicit reuse conditions; its accessibility principles permit authentication where necessary, and are not a promise of unrestricted or permanent service access ([Chue Hong et al., 2022](https://doi.org/10.15497/RDA00068)). The operational test is stronger than the presence of documentation: can another person obtain the specified version and reconstruct the intended activity without undocumented assistance?
 
 ## Test what successors could accidentally break
 
@@ -68,9 +72,11 @@ Provide small, reproducible issues, contribution instructions, test expectations
 
 Test a handover: can someone other than the original author build the project, explain one design decision, correct a defect and prepare a release using only its records? Document the missing steps. Do not treat a public repository as proof that this exercise is possible.
 
-## Artificial intelligence: test the contribution
+## Artificial intelligence: drafting speed is not downstream maintainability
 
-**Artificial intelligence (AI)** assistants may help explain code, draft tests or find inconsistencies, but productivity and maintainability effects are context-dependent. A two-phase study with 151 participants found no clear downstream maintainability advantage or disadvantage when new developers modified AI-assisted code ([Borg et al., 2026](https://doi.org/10.1007/s10664-026-10889-1)). A randomised study of 16 experienced open-source developers completing 246 tasks in familiar repositories found that early-2025 tools increased completion time by 19%; this preprint does not establish the effect of later tools or other developer populations ([Becker et al., 2025](https://arxiv.org/abs/2507.09089)).
+**Artificial intelligence (AI)** assistance raises two different questions: whether it helps complete today's change and whether the resulting code remains understandable to the next maintainer. In Borg et al.'s two-phase experiment, 75 second-phase participants were randomised to extend previously AI-assisted or unassisted solutions without using AI themselves. There was no clear difference in completion time or code quality; small or moderate effects remained uncertain. The task concerned a small Java application, short-term change and individual developers, not long-term clinical software or team continuity ([Borg et al., 2026](https://doi.org/10.1007/s10664-026-10889-1), sections 6–7).
+
+A different randomised experiment assigned 246 real repository tasks to AI-allowed or AI-disallowed conditions for 16 experienced open-source developers. Early-2025 tools increased completion time by 19%, despite participants perceiving a speedup ([Becker et al., 2025](https://arxiv.org/pdf/2507.09089), Methods and Results). This preprint measures the original developer's work in familiar repositories, not the next developer's ability to maintain the result. The two studies therefore neither establish a universal benefit nor contradict one another on the same endpoint. They show why task definition, tool period, developer experience and full review effort must accompany an assistance claim.
 
 Proposed safeguards are to keep changes reviewable, require relevant before/after tests, verify scientific references independently and retain human responsibility for clinical claims and releases. Do not submit private health data or credentials to an assistant without appropriate authorisation and governance. Generated explanations are useful handover material only after someone checks them against the actual code.
 
@@ -80,23 +86,17 @@ For a concrete evaluation of AI-assisted maintenance, compare completed tasks on
 
 Publish the final supported version, end-of-support date, known failures and status of hosted services. Preserve licensed source, documentation and the version used in research; handle accounts and data according to the applicable commitments. Distinguish an archived research artifact from a currently supported intervention, and remove acquisition claims that no longer hold.
 
+Continued operation is not the only defensible outcome. A finite research prototype may achieve its purpose by preserving an interpretable record; an obsolete or no-longer-useful intervention may be better retired than left available without support. For a project promising ongoing use, however, an unexplained broken service is not equivalent to documented retirement. The proposed framework should be judged by successful independent handovers, time to a verified correction, preservation of the intended learning activity and explicit support decisions—not repository visibility, update counts or generated code volume.
+
 ## References
 
-- [Becker, J. et al. (2025) “Measuring the impact of early-2025 AI on experienced open-source developer productivity”, preprint.](https://arxiv.org/abs/2507.09089)
+- [Becker, J. et al. (2025) “Measuring the impact of early-2025 AI on experienced open-source developer productivity”, preprint.](https://arxiv.org/pdf/2507.09089)
 
 - [Borg, M. et al. (2026) “Echoes of AI: investigating the downstream effects of AI assistants on software maintainability”, *Empirical Software Engineering*.](https://doi.org/10.1007/s10664-026-10889-1)
 
 - [Chue Hong, N.P. et al. (2022) “FAIR principles for research software (FAIR4RS Principles), version 1.0”, Research Data Alliance.](https://doi.org/10.15497/RDA00068)
 
-- [Coelho, J. and Valente, M.T. (2017) “Why modern open source projects fail”, *Proceedings of ESEC/FSE 2017*, pp. 186–196.](https://doi.org/10.1145/3106237.3106246)
-
 - [Druskat, S., Katz, D.S. and Todorov, I.T. (2021) “Research software sustainability and citation”, preprint.](https://arxiv.org/abs/2103.06681)
-
-- [Fritz, J., Mesiti, M. and Thiele, J.P. (2025) “A concise guide to good practices for automated testing and documentation of research software”, *Electronic Communications of the EASST*, 83.](https://doi.org/10.14279/eceasst.v83.2622)
-
-- [Midha, V. and Bhattacherjee, A. (2012) “Governance practices and software maintenance: a study of open source projects”, *Decision Support Systems*, 54(1), pp. 23–32.](https://doi.org/10.1016/j.dss.2012.03.002)
-
-- [Smith, A.M. et al. (2016) “Software citation principles”, *PeerJ Computer Science*, 2, e86.](https://doi.org/10.7717/peerj-cs.86)
 
 - [Taschuk, M. and Wilson, G. (2017) “Ten simple rules for making research software more robust”, *PLOS Computational Biology*, 13(4), e1005412.](https://doi.org/10.1371/journal.pcbi.1005412)
 

@@ -74,11 +74,28 @@ for (const file of [
   '2026-09-22_learning-pilot/local-verification.json',
   '2026-09-22_integrated-synthesis.md',
   '2026-09-22_integrated-synthesis/source-records.json',
-  '2026-09-22_integrated-synthesis/local-verification.json'
+  '2026-09-22_integrated-synthesis/local-verification.json',
+  '2026-09-22_whole-base-revision.md',
+  '2026-09-22_games-revision.md',
+  '2026-09-22_learning-design-revision.md',
+  '2026-09-22_sustainability-revision.md',
+  '2026-09-22_regulatory-revision.md',
+  '2026-09-22_physiology-foundations.md',
+  '2026-09-22_games-revision/verify-revision.mjs',
+  '2026-09-22_learning-design-revision/check_structure.mjs',
+  '2026-09-22_sustainability-revision/check_revision.py'
 ]) copyFileIfPresent('docs/reviews/' + file, 'docs/reviews/' + file);
-for (const directory of ['2026-09-16_learning-depth', '2026-09-16_physiology-restoration']) {
+// Kun de udtrykkeligt valgte auditmapper følger publikationen. Artikler og
+// private billeder ligger andre steder og må ikke kopieres med som bilag.
+for (const directory of [
+  '2026-09-16_learning-depth', '2026-09-16_physiology-restoration',
+  '2026-09-22_games-revision', '2026-09-22_learning-design-revision',
+  '2026-09-22_sustainability-revision', '2026-09-22_regulatory-revision',
+  '2026-09-22_physiology-foundations', '2026-09-22_physiology-inputs',
+  '2026-09-22_physiology-organs', '2026-09-22_physiology-variability'
+]) {
   const source = path.join(projectRoot, 'docs/reviews', directory);
-  for (const file of fs.readdirSync(source).filter(file => file.endsWith('.json'))) {
+  for (const file of fs.readdirSync(source).filter(file => /\.(?:json|md)$/.test(file))) {
     const relative = `docs/reviews/${directory}/${file}`;
     copyFileIfPresent(relative, relative);
   }

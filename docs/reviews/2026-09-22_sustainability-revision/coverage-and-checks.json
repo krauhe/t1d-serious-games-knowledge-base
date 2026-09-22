@@ -1,0 +1,22 @@
+{
+  "date": "2026-09-22",
+  "base_checkpoint": "261bdf5",
+  "owned_chapters": [
+    {"path": "knowledge/sustainability/index.qmd", "read": "complete", "revised": true, "purpose": "Navigation and distinctions between study, release and supported educational service"},
+    {"path": "knowledge/sustainability/why-games-disappear.qmd", "read": "complete", "revised": true, "purpose": "Synthesis of histories, H1-H4, adjacent evidence and discriminating implementation research"},
+    {"path": "knowledge/sustainability/maintenance-patterns.qmd", "read": "complete", "revised": true, "purpose": "Versioned intervention continuity, accountable handover and limits of open-source/AI proposals"}
+  ],
+  "context_read": ["AGENTS.md", "EDITORIAL-POLICY.md", ".agents/skills/t1d-kb-scientific-review/SKILL.md", ".agents/skills/t1d-kb-scientific-review/references/academic-review-writing.md", ".agents/skills/t1d-kb-scientific-review/references/claim-verification.md", ".agents/skills/t1d-kb-scientific-review/references/domain-appraisal.md", ".agents/skills/t1d-kb-scientific-review/references/outputs.md", "index.qmd", "knowledge/discussion.qmd"],
+  "acceptance_checks": [
+    {"check": "Argument", "status": "pass", "reason": "Adoption chapter distinguishes the transition requiring explanation; conclusion identifies supported observations and unresolved causes. Maintenance asks what must survive an update or handover."},
+    {"check": "Synthesis", "status": "pass", "reason": "Direct development and clinic-workflow histories are contrasted with adjacent implementation evidence under H1-H4; no repeated product catalogue or paper-by-paper inventory."},
+    {"check": "Traceability", "status": "pass_bounded", "reason": "Twelve retained citations have inspected relevant source passages, local identity/access checks and reading locators. No claim of complete reappraisal of all underlying cited studies."},
+    {"check": "Critical balance", "status": "pass", "reason": "Continued development, positive ratings with delivery problems, uncertain null findings and legitimate retirement qualify the proposed failure explanations."},
+    {"check": "Applicability", "status": "pass", "reason": "Mixed-diabetes access audit, T2D analogue game, LMIC digital health, general healthcare and software experiments retain population and endpoint boundaries."},
+    {"check": "Editorial separation", "status": "pass", "reason": "Current product metadata stays in catalogue/availability; empirical histories, hypotheses and proposed handover research are distinguishable."},
+    {"check": "Density and depth", "status": "pass", "reason": "Retains quantitative context, comparator questions, worked scenario and operational checks; removes peripheral repeated software statistics and references no longer needed for the argument."},
+    {"check": "Usability", "status": "partial", "reason": "Chapter text and local paths checked; retained external destinations locally fetched with matching resource identity. Site build/rendering and final whole-site link check reserved for root integration."}
+  ],
+  "wishlist_fragment": "No new unresolved full-text source is substantively used in these chapters. All twelve retained citations have lawful local reading copies. Do not remove older wishlist entries for sources used elsewhere. Unused historical leads are recorded in search-log.json, not labelled full-text gaps.",
+  "source_register_fragment": "22 September 2026: targeted adoption and maintenance revision. Sixteen web queries investigated T1D development histories, clinic integration, professional familiarity and retirement records. Three directly relevant/adjacent articles (Novak 2024, Pappa 2023, Stenov 2021) were reappraised in full-text passages, alongside existing implementation and research-software sources. The revision distinguishes non-release, access failure, non-adoption and retirement; it does not update every catalogue access date or establish a T1D-game survival cohort. Local source/access and claim records are in docs/reviews/2026-09-22_sustainability-revision/."
+}

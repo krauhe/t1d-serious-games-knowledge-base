@@ -1,9 +1,9 @@
 ---
 title: "The glucose–insulin system"
-description: "Glucose fluxes, insulin action, hepatic regulation, counterregulation, and glucose measurement in type 1 diabetes."
+description: "Organ-specific glucose fluxes, insulin action, cerebral fuel supply, counterregulation, and glucose measurement in type 1 diabetes."
 status: "Foundational synthesis"
-updated: 2026-09-06
-evidence-cutoff: "Inherited curated synthesis; targeted citation corrections and appraisal on 6 September 2026, not a comprehensive search update"
+updated: 2026-09-22
+evidence-cutoff: "Inherited synthesis with targeted kidney and brain source appraisal on 22 September 2026; not a comprehensive search update"
 source-note: "General physiology only; quantitative anchors are retained only with linked sources."
 ---
 
@@ -21,7 +21,15 @@ The three major insulin-sensitive processes are distinct:
 2. **Hepatic output.** Insulin suppresses glycogen breakdown and new glucose production. Glucagon and catecholamines can increase both processes when glucose availability or energy demand requires it ([Petersen et al., 2017](https://pubmed.ncbi.nlm.nih.gov/28731034/)).
 3. **Adipose lipolysis.** Insulin suppresses the release of glycerol and free fatty acids. This reduces substrates and signals that otherwise support gluconeogenesis and ketogenesis ([Petersen and Shulman, 2018](https://pubmed.ncbi.nlm.nih.gov/30067154/)).
 
-These effects have different dose–response characteristics. In a tracer/insulin-infusion experiment in 15 healthy participants, glucose production was more insulin-sensitive than whole-body glucose utilization ([Rizza et al., 1981](https://pubmed.ncbi.nlm.nih.gov/7018254/), abstract inspected; full-text appraisal pending). That experiment does not establish the relative lipolysis threshold. **Modelling inference:** separating tissue-level effects is preferable when the educational objective concerns these differences.
+These effects have different dose–response characteristics. In a tracer/insulin-infusion experiment in 15 healthy participants, glucose production was more insulin-sensitive than whole-body glucose utilization ([Rizza et al., 1981](https://pubmed.ncbi.nlm.nih.gov/7018254/), abstract inspected; full-text appraisal pending). That experiment does not establish the relative lipolysis threshold.
+
+### Renal glucose production, conservation and excretion are different flows
+
+The kidney can produce and consume glucose at the same time: cortical gluconeogenesis releases glucose, whereas glucose uptake supports renal metabolism, particularly in the medulla. Consequently, net renal glucose release—the difference between production and uptake—underestimates gross renal production. The 20–25% contribution above refers to production in overnight-fasted physiology, not to a fixed share of net release in T1D ([Gerich, 2010](https://pubmed.ncbi.nlm.nih.gov/20546255/)).
+
+Filtration is a much larger *recycling* flow. At a glomerular filtration rate of 180 L/day and plasma glucose of 5.5 mmol/L, approximately 178 g/day is filtered (calculated using glucose molecular mass, 180.16 g/mol). Nearly all returns to the circulation under these conditions; filtration is therefore not equivalent to whole-body glucose disposal. Apical sodium–glucose cotransporters SGLT2 and SGLT1 recover glucose sequentially in the proximal tubule, with basolateral GLUT2 returning it to blood. SGLT2 normally handles most of the load, but downstream SGLT1 has substantial reserve capacity: blocking one transporter does not remove the entire reabsorptive pathway ([Ghezzi et al., 2018](https://pubmed.ncbi.nlm.nih.gov/30132032/)).
+
+Urinary glucose loss depends on both the filtered load and reabsorptive capacity. Glucose can appear in urine before the *whole-kidney* transport maximum is reached because nephrons do not all saturate together. This gradual transition, termed *splay*, and variation in filtration make the renal threshold a distributed property, not a universal switch. Glucosuria contributes to osmotic diuresis, but it does not impose a fixed water loss per gram: sodium handling, urine concentration and fluid replacement also determine the resulting water balance. Pharmacologically induced glucosuria further separates glucose concentration from insulin adequacy. In adult T1D trials, dapagliflozin improved HbA1c while increasing adjudicated ketoacidosis; a lower glucose concentration therefore cannot establish that insulin has adequately suppressed ketogenesis ([Gerich, 2010](https://pubmed.ncbi.nlm.nih.gov/20546255/); [Phillip et al., 2021](https://eprints.whiterose.ac.uk/id/eprint/169674/1/dom.14248.pdf)).
 
 ## What changes in type 1 diabetes
 
@@ -29,15 +37,19 @@ Healthy beta cells release insulin into the portal circulation, exposing the liv
 
 T1D also changes counterregulation. The glucagon response to falling glucose becomes impaired in many people, while repeated hypoglycaemia can shift autonomic warning and hormonal responses to lower glucose concentrations. This acquired state is called ==hypoglycaemia-associated autonomic failure== (HAAF). It can be partly reversible with avoidance of recurrent hypoglycaemia, but severity and recovery vary ([Cryer, 2013](https://pubmed.ncbi.nlm.nih.gov/23883381/); [Cryer, 2014](https://pubmed.ncbi.nlm.nih.gov/24962915/)).
 
-::: {.callout-important title="Established evidence"}
 Exogenous insulin cannot be withdrawn from the circulation as quickly as endogenous secretion can be suppressed. During a rapid change in demand—especially exercise—active insulin may continue to stimulate peripheral uptake and suppress hepatic output even when the physiological need for circulating glucose has risen ([Cryer, 2013](https://pubmed.ncbi.nlm.nih.gov/23883381/)).
-:::
 
 ## Counterregulation is layered, not fail-safe
 
-In people without diabetes, falling glucose first suppresses insulin secretion, then increases glucagon, followed by adrenaline and autonomic symptoms. Cortisol and growth hormone contribute more slowly. In established T1D, the first defence is unavailable because circulating insulin derives from an external depot, and the glucagon response to hypoglycaemia is often diminished. Adrenaline becomes particularly important, but its response can also be blunted after recent hypoglycaemia ([Cryer, 2013](https://pubmed.ncbi.nlm.nih.gov/23883381/); [Mitrakou et al., 1991](https://pubmed.ncbi.nlm.nih.gov/1987794/)).
+In people without diabetes, falling glucose first suppresses insulin secretion, then stimulates glucagon and adrenaline responses before prominent symptoms and cognitive impairment usually develop. Cortisol and growth hormone contribute more slowly. In established T1D, the first defence is unavailable because circulating insulin derives from an external depot, and the glucagon response to hypoglycaemia is often diminished. Adrenaline becomes particularly important, but its response can also be blunted after recent hypoglycaemia ([Cryer, 2013](https://pubmed.ncbi.nlm.nih.gov/23883381/); [Mitrakou et al., 1991](https://pubmed.ncbi.nlm.nih.gov/1987794/)).
 
-**Modelling inference:** counterregulation should not be represented as an unlimited glucose rescue. Hepatic glycogen availability, antecedent glucose, recent activity, sleep, alcohol exposure, diabetes duration, and prior hypoglycaemia can all alter the response. The same falling trajectory can therefore lead to different outcomes.
+Hepatic glycogen availability, antecedent glucose, recent activity, sleep, alcohol exposure, diabetes duration, and prior hypoglycaemia can alter the response. The same falling trajectory can therefore lead to different outcomes.
+
+## Cerebral glucose supply is not a fixed symptom threshold
+
+Most cerebral glucose uptake uses GLUT1 at the blood–brain barrier and in glia, and GLUT3 in neurons, rather than the insulin-triggered GLUT4 recruitment characteristic of muscle. This distinction explains why cerebral fuel supply remains dependent on circulating glucose when insulin concentrations are low; it does not imply that insulin has no signalling functions in the brain. Transport capacity, plasma concentration and tissue metabolism jointly determine cerebral glucose availability. Bulk tissue glucose measured by magnetic resonance spectroscopy is also not interchangeable with interstitial glucose or a CGM reading ([Mergenthaler et al., 2013](https://pubmed.ncbi.nlm.nih.gov/23968694/)).
+
+The brain has a small, metabolically regulated glycogen pool, located predominantly in astrocytes. In a paired study of five healthy adults, cerebral glycogen was mobilized during a two-hour hypoglycaemic clamp, but blood remained the principal glucose source. This supports a supplementary fuel role, not a fixed interval before loss of consciousness or tissue injury ([Öz et al., 2009](https://pubmed.ncbi.nlm.nih.gov/19502412/), occipital-lobe spectroscopy; not a T1D injury experiment). Similarly, clamp-derived hormone, symptom and cognitive thresholds describe particular protocols and glucose histories. HAAF changes warning and defence responses; the absence of symptoms does not establish preserved function or safety. Severe hypoglycaemia is classified by the need for assistance, not by a universal glucose concentration at which everyone develops seizures or coma ([Sprague and Arbeláez, 2011](https://pubmed.ncbi.nlm.nih.gov/22783644/)).
 
 ## What a glucose sensor measures
 
@@ -62,9 +74,11 @@ Insulin concentrations below use microunits per millilitre (μU/mL); the histori
 
 ## Representation in a game
 
-**Design inference:** distinguish active physiological processes from the delayed sensor display. Explanatory layers can show hepatic production, peripheral disposal and the measurement process separately; do not present counterregulation as a guaranteed correction.
+**Design inference:** show glucose production, tissue use, renal excretion and the delayed sensor display as distinct processes. The renal distinction prevents filtered glucose from being counted as disposal; the cerebral distinction prevents a population-level symptom threshold from becoming a deterministic injury rule. Separate insulin's tissue-level actions when those differences are the learning objective, and do not present counterregulation as a guaranteed correction. These physiological distinctions motivate a representation; they do not demonstrate that players will learn it without explanatory tasks and evaluation.
 
 ## References
+
+Access note: new kidney and brain citations were checked from the local PC on 22 September 2026. Article identities were confirmed against retained full texts and Europe PMC records, but PubMed returned an interstitial response rather than an article page; those landing pages were not fully verified. The institutional Phillip et al. PDF was retrieved and its title and full text verified.
 
 - [Basu, A. et al. (2013). Time lag of glucose from intravascular to interstitial compartment in humans. *Diabetes*, 62, 4083–4087.](https://pubmed.ncbi.nlm.nih.gov/24009261/)
 - [Cengiz, E. and Tamborlane, W.V. (2009). A tale of two compartments: interstitial versus blood glucose monitoring. *Diabetes Technology & Therapeutics*, 11(Suppl 1), S11–S16.](https://pubmed.ncbi.nlm.nih.gov/19469670/)
@@ -72,15 +86,21 @@ Insulin concentrations below use microunits per millilitre (μU/mL); the histori
 - [Cryer, P.E. (2013). Mechanisms of hypoglycemia-associated autonomic failure in diabetes. *New England Journal of Medicine*, 369, 362–372.](https://pubmed.ncbi.nlm.nih.gov/23883381/)
 - [Cryer, P.E. (2014). Glycemic goals in diabetes: trade-off between glycemic control and iatrogenic hypoglycemia. *Diabetes*, 63, 2188–2195.](https://pubmed.ncbi.nlm.nih.gov/24962915/)
 - [Gerich, J.E. (2010). Role of the kidney in normal glucose homeostasis and in the hyperglycaemia of diabetes mellitus. *Diabetic Medicine*, 27, 136–142.](https://pubmed.ncbi.nlm.nih.gov/20546255/)
+- [Ghezzi, C., Loo, D.D.F. and Wright, E.M. (2018). Physiology of renal glucose handling via SGLT1, SGLT2 and GLUT2. *Diabetologia*, 61, 2087–2097.](https://pubmed.ncbi.nlm.nih.gov/30132032/)
+- [Mergenthaler, P. et al. (2013). Sugar for the brain: the role of glucose in physiological and pathological brain function. *Trends in Neurosciences*, 36, 587–597.](https://pubmed.ncbi.nlm.nih.gov/23968694/)
 - [Mitrakou, A. et al. (1991). Hierarchy of glycemic thresholds for counterregulatory hormone secretion, symptoms, and cerebral dysfunction. *American Journal of Physiology*, 260, E67–E74.](https://pubmed.ncbi.nlm.nih.gov/1987794/)
 - [Najjar, S.M. and Perdomo, G. (2019). Hepatic insulin clearance: mechanism and physiology. *Physiology*, 34, 198–215.](https://pubmed.ncbi.nlm.nih.gov/30968756/)
+- [Öz, G. et al. (2009). Human brain glycogen metabolism during and after hypoglycemia. *Diabetes*, 58, 1978–1985.](https://pubmed.ncbi.nlm.nih.gov/19502412/)
 - [Petersen, M.C., Vatner, D.F. and Shulman, G.I. (2017). Regulation of hepatic glucose metabolism in health and disease. *Nature Reviews Endocrinology*, 13, 572–587.](https://pubmed.ncbi.nlm.nih.gov/28731034/)
 - [Petersen, M.C. and Shulman, G.I. (2018). Mechanisms of insulin action and insulin resistance. *Physiological Reviews*, 98, 2133–2223.](https://pubmed.ncbi.nlm.nih.gov/30067154/)
+- [Phillip, M. et al. (2021). Long-term efficacy and safety of dapagliflozin in patients with inadequately controlled type 1 diabetes: pooled 52-week outcomes from the DEPICT-1 and -2 studies. *Diabetes, Obesity and Metabolism*, 23, 549–560.](https://eprints.whiterose.ac.uk/id/eprint/169674/1/dom.14248.pdf)
 - [Rizza, R.A., Mandarino, L.J. and Gerich, J.E. (1981). Dose-response characteristics for effects of insulin on production and utilization of glucose in man. *American Journal of Physiology*, 240, E630–E639.](https://pubmed.ncbi.nlm.nih.gov/7018254/)
+- [Sprague, J.E. and Arbeláez, A.M. (2011). Glucose counterregulatory responses to hypoglycemia. *Pediatric Endocrinology Reviews*, 9, 463–473; quiz 474–475.](https://pubmed.ncbi.nlm.nih.gov/22783644/)
 
 ## Abbreviation glossary
 
 - **CGM:** continuous glucose monitor.
 - **GLUT4:** glucose transporter type 4.
 - **HAAF:** hypoglycaemia-associated autonomic failure.
+- **SGLT:** sodium–glucose cotransporter.
 - **T1D:** type 1 diabetes.

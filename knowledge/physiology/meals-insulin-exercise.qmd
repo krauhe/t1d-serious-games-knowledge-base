@@ -2,8 +2,8 @@
 title: "Meals, insulin, and exercise"
 description: "Interacting absorption and action profiles that shape short-term glucose trajectories in type 1 diabetes."
 status: "Foundational synthesis"
-updated: 2026-09-06
-evidence-cutoff: "Inherited curated synthesis; targeted citation corrections and appraisal on 6 September 2026, not a comprehensive search update"
+updated: 2026-09-22
+evidence-cutoff: "Inherited curated synthesis; historical coverage retained, with targeted source appraisal and editorial revision on 22 September 2026, not a comprehensive search update"
 source-note: "General physiology and pharmacology; examples are educational and not dosing instructions."
 ---
 
@@ -13,20 +13,32 @@ In ==type 1 diabetes== (T1D), meals, subcutaneous insulin, and physical activity
 
 ## Meals: appearance is a process, not an instant event
 
-Ingested carbohydrate must be dispersed, digested to monosaccharides, transported through intestinal cells, and pass through the portal circulation before it contributes to systemic glucose. Gastric emptying is an important determinant of glucose appearance; its contribution depends on meal composition, gastric function, and population ([Horowitz et al., 1993](https://pubmed.ncbi.nlm.nih.gov/8405758/); [Marathe et al., 2013](https://pubmed.ncbi.nlm.nih.gov/23613599/)).
+Starch and disaccharides require digestion to monosaccharides; ingested glucose does not. Absorbed carbohydrate passes through the portal circulation before contributing to systemic glucose. Gastric emptying is an important determinant of nutrient delivery, but the observed glucose concentration also depends on endogenous glucose production and tissue uptake. A glucose curve is therefore not a direct measurement of intestinal absorption ([Horowitz et al., 1993](https://pubmed.ncbi.nlm.nih.gov/8405758/); [Marathe et al., 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3631884/)).
 
 Meal form and composition alter that time course:
 
-- Liquids bypass much of the mechanical processing required for solids and usually empty faster.
+- Liquids bypass much of the grinding required for solids, but nutrient-rich liquids remain subject to intestinal feedback; liquid form alone does not guarantee rapid emptying.
 - Intact food structure and viscous fibre delay the availability and diffusion of digestible carbohydrate ([Würsch and Pi-Sunyer, 1997](https://pubmed.ncbi.nlm.nih.gov/9353622/)).
 - Fat activates intestinal feedback that slows gastric emptying and can shift part of the glucose response later ([Marathe et al., 2013](https://pubmed.ncbi.nlm.nih.gov/23613599/)).
-- Protein contributes amino acids, stimulates glucagon, and can support delayed gluconeogenesis; its net glycaemic effect depends on carbohydrate, fat, insulin, and context ([Paterson et al., 2016](https://pubmed.ncbi.nlm.nih.gov/26499756/); [Bell et al., 2015](https://pubmed.ncbi.nlm.nih.gov/25998293/)).
+- Protein provides gluconeogenic amino acids and can stimulate glucagon. These are plausible contributors to delayed glucose elevation, but glucose-only meal experiments cannot determine how much each mechanism contributes ([Paterson et al., 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC5064639/), Discussion).
 
 The ==glycaemic index== (GI) summarises the post-meal glucose response to a fixed amount of available carbohydrate, but it combines several mechanisms into one empirical ranking. Food preparation, matrix, fibre, fat, gastric emptying, and individual response all limit its precision ([Jenkins et al., 1981](https://pubmed.ncbi.nlm.nih.gov/6259925/); [Bell et al., 2015](https://pubmed.ncbi.nlm.nih.gov/25998293/)).
 
-::: {.callout-important title="Evidence and design inference"}
-Carbohydrate amount alone does not determine the post-meal trajectory ([Bell et al., 2015](https://pubmed.ncbi.nlm.nih.gov/25998293/)). **Design inference:** a game that gives every meal the same absorption curve will erase an important learning objective: rapid, delayed, and prolonged glucose appearance can occur with the same nominal carbohydrate content.
-:::
+### What controlled meal comparisons establish
+
+Equal carbohydrate content does not imply an equal post-meal glucose trajectory. In a randomised crossover study of 33 young people with T1D, aged 8–17 years, high-fat and high-protein breakfasts produced larger late glucose excursions than a low-fat, low-protein breakfast despite a standardised carbohydrate-based insulin dose. The full-sized meals contained 30 g carbohydrate, 4 or 35 g fat, and 5 or 40 g protein; 12 participants weighing no more than 45 kg received three-quarter portions. Thus, the comparison holds carbohydrate constant within participants, not at 30 g for every child ([Smart et al., 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3836096/), Methods).
+
+| Comparison and measurement | Observed result | Boundary of interpretation |
+|---|---|---|
+| High versus low protein, both low fat; change from pre-meal glucose at 180 min | 2.4 mmol/L (95% confidence interval 1.1–3.7) versus 0.5 mmol/L (−0.8 to 1.8); *P* = 0.02 | 2.4 mmol/L is the high-protein meal's excursion, not its difference from the comparator |
+| High versus low fat, both low protein; change from pre-meal glucose at 210 min | 1.8 mmol/L (0.3–3.2) versus −0.5 mmol/L (−1.9 to 0.8); *P* = 0.01 | A late glucose difference does not separately identify gastric emptying or insulin resistance |
+| High fat plus high protein versus the low-fat, low-protein meal at 300 min | Glucose excursion was 5.4 mmol/L greater with the combined meal | This is a between-meal contrast, not a universal rise per gram of fat or protein |
+
+The combined meal exceeded the single-macronutrient conditions from 180 to 300 min. The absence of a statistically significant fat–protein interaction was consistent with additivity within this experiment, but does not establish exact linear addition across foods or doses. Continuous glucose monitoring (CGM) data after treated hypoglycaemia were excluded, so later trajectories are conditional on that handling of low-glucose episodes ([Smart et al., 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3836096/), Results and Discussion).
+
+Protein consumed separately answers a different question. In a randomised crossover study completed by 27 people with T1D, mean age 21.7 years, whey-protein drinks were taken four hours after an insulin-covered evening meal, without an additional bolus for the drink. Compared with water, 75 and 100 g protein produced delayed elevation during 180–300 min, with glucose still rising at the end of observation. For 75 g, the mean difference from water during 240–300 min was 1.65 mmol/L (95% confidence interval 0.93–2.36). This does not mean that participants had no circulating insulin, that 75 g is a universal threshold, or that the response peaked at 180 min. Glucagon and glucose-production fluxes were not measured ([Paterson et al., 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC5064639/), Methods and Table 2).
+
+Together these comparisons support delayed effects of meal composition, not a fixed protein-to-glucose conversion or a universal additional-insulin rule. Bell and colleagues' systematic-review abstract likewise describes inconsistent optimal bolus patterns across methodologically different studies; its full text was not independently available for this revision ([Bell et al., 2015](https://pubmed.ncbi.nlm.nih.gov/25998293/)).
 
 ## Subcutaneous insulin: depot, circulation, action
 
@@ -34,15 +46,23 @@ Pharmaceutical insulin must first leave the subcutaneous depot. Formulation chem
 
 Rapid-acting analogues destabilise insulin self-association to accelerate absorption. Basal analogues use precipitation, albumin binding, or multi-hexamer formation to prolong release. These strategies alter average profiles but do not eliminate within-person or between-person variability ([Heinemann, 2002](https://pubmed.ncbi.nlm.nih.gov/12450450/); [Haahr and Heise, 2014](https://pubmed.ncbi.nlm.nih.gov/25179915/)).
 
-The effect profile is also not equivalent to the concentration profile. Receptor signalling, glucose transporter recruitment, suppression of hepatic glucose output, and tissue-specific sensitivity add delay and shape. “Insulin on board” is therefore an operational approximation of residual activity, not a directly observed physiological quantity.
+The effect profile is also not equivalent to the concentration profile. Receptor signalling, glucose transporter recruitment, suppression of hepatic glucose output, and tissue-specific sensitivity add delay and shape. Peak insulin concentration, time to half-absorption, and peak glucose-lowering effect are different endpoints. For example, the approximately halved time to 50% absorption after intramuscular rather than subcutaneous injection discussed by Gradel and colleagues must not be relabelled as a halved time to peak concentration. Their review also distinguishes reduced insulin exposure in lipohypertrophic tissue from increased injection-to-injection variability; neither is a universal percentage applicable to every insulin formulation ([Gradel et al., 2018](https://pubmed.ncbi.nlm.nih.gov/30116732/), sections 4.2.1 and 4.5).
+
+“Insulin on board” is an estimate derived from recorded delivery and an assumed activity profile. It is not a direct observation of residual physiological effect, particularly when exercise or absorption conditions change.
 
 ## Exercise: different modes, different balances
 
 Muscle contraction recruits ==glucose transporter type 4== (GLUT4) through signalling that is partly independent of insulin. Contraction and insulin can therefore have additive effects on muscle glucose uptake ([Sylow et al., 2017](https://pubmed.ncbi.nlm.nih.gov/27739515/)).
 
-During continuous moderate aerobic activity, muscle uptake commonly rises faster than hepatic glucose production when circulating insulin is active, favouring a glucose fall. The risk can persist after activity because glycogen restoration and increased insulin sensitivity continue. Experimental evidence, including studies in people without diabetes and the human/animal literature reviewed by Cartee, supports enhanced insulin-stimulated uptake during recovery. It does not establish a universal 48-hour response in T1D; magnitude and duration depend on activity, fitness, glycogen status, and population ([Mikines et al., 1988](https://pubmed.ncbi.nlm.nih.gov/3126668/); [Cartee, 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4816200/)).
+During continuous moderate aerobic activity, muscle uptake can exceed glucose appearance when circulating insulin remains active, favouring a glucose fall. The risk may persist after activity because glycogen restoration and increased insulin sensitivity continue. These processes need not follow the same time course as contraction-mediated uptake ([Cartee, 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4816200/)).
 
-High-intensity intervals and resistance exercise evoke stronger catecholamine responses and hepatic glucose release. Their immediate glucose direction is more context-dependent than steady aerobic activity. In a meta-analysis of high-intensity interval exercise in adults with T1D, fasted sessions tended to raise glucose while postprandial sessions tended to lower it, illustrating the importance of active insulin and meal state ([McClure et al., 2023](https://pubmed.ncbi.nlm.nih.gov/36549943/)). Resistance exercise is often less glucose-lowering during the bout than aerobic exercise, but can still be followed by later glucose lowering ([Yardley et al., 2013](https://pubmed.ncbi.nlm.nih.gov/23172972/)).
+High-intensity exercise can increase catecholamine-driven hepatic glucose release as well as muscle uptake; its net effect is not determined by an “anaerobic” label. In a meta-analysis of 19 interventions from 15 reports in adults with T1D, the overall during-exercise change was −1.3 mmol/L (95% confidence interval −2.3 to −0.2), with substantial heterogeneity (*I*² = 84%). Fasted interventions averaged +1.7 mmol/L (0.4–3.0), whereas postprandial interventions averaged −2.1 mmol/L (−2.8 to −1.4). These are comparisons across heterogeneous interventions, not proof that changing meal state reverses the response to an otherwise identical protocol. This appraisal is limited to the indexed abstract; trial-level insulin adjustment and risk of bias were not independently assessed ([McClure et al., 2023](https://pubmed.ncbi.nlm.nih.gov/36549943/)).
+
+### Immediate glucose lowering is not the same as later risk
+
+In 12 physically active people with T1D, 45 min of treadmill exercise at 60% of maximal oxygen uptake reduced mean plasma glucose from 9.2 to 5.8 mmol/L; resistance exercise reduced it from 8.4 to 6.8 mmol/L. The protocol included insulin reductions, a standard snack, and glucose supplementation when needed, so these are managed experimental responses rather than untreated predictions. Mean interstitial glucose was lower after resistance than aerobic exercise at 4.5–6 h. Nocturnal hypoglycaemic excursions were numerically more frequent after resistance exercise (9 versus 4 after aerobic exercise and 4 after rest), but the between-condition difference was not statistically significant. The study therefore supports a distinction between acute and delayed glucose patterns, not a firm ranking of overnight safety ([Yardley et al., 2013](https://pubmed.ncbi.nlm.nih.gov/23172972/), Methods and Results).
+
+Clamp experiments address insulin sensitivity more directly than glucose concentration alone. Mikines and colleagues studied seven untrained men without T1D after 60 min of cycling at 150 W. Their abstract reports enhanced insulin-mediated uptake immediately and at 48 h; the additional five-day experiment included only three men. These observations and Cartee's human/animal mechanistic synthesis support a persistent recovery effect, but do not establish a universal 48-hour response or a fixed decay half-life in T1D. Exercise protocol, glycogen availability, population, and outcome definition remain important boundaries ([Mikines et al., 1988](https://pubmed.ncbi.nlm.nih.gov/3126668/), abstract-only appraisal; [Cartee, 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4816200/)).
 
 ## Interaction matrix
 
@@ -50,7 +70,7 @@ High-intensity intervals and resistance exercise evoke stronger catecholamine re
 
 | Process | Primary near-term effect | Important delayed effect | Main source of uncertainty |
 |---|---|---|---|
-| Rapidly absorbed carbohydrate | Raises glucose appearance | Usually limited tail | Gastric emptying, food form, starting state |
+| Rapidly absorbed carbohydrate | Raises glucose appearance | Usually earlier delivery than a slowly emptied mixed meal | Gastric emptying, food form, starting state |
 | Mixed high-fat meal | May delay early appearance | Can prolong the post-meal rise | Composition, meal size, gastric motility |
 | Rapid-acting subcutaneous insulin | Increases peripheral disposal and suppresses hepatic output after an absorption delay | Residual action can outlast early meal appearance | Depot absorption, site, temperature, dose volume |
 | Moderate aerobic activity | Increases contraction-mediated uptake | Increased insulin sensitivity and glycogen restoration | Active insulin, intensity, duration, glycogen state |
@@ -58,34 +78,35 @@ High-intensity intervals and resistance exercise evoke stronger catecholamine re
 
 ### Evidence limitations
 
-- Controlled exercise studies are often small and use specific fitness levels, insulin conditions, meal states, and activity protocols.
-- Meal studies vary in food form, macronutrient composition, gastric-motility status, and outcome definition.
-- Average pharmacokinetic curves conceal substantial within-person variability.
-- Evidence on fat and protein supports delayed effects, but no single universal conversion rule is valid across meals and individuals.
+The strongest comparisons here are small, controlled studies under specified insulin and feeding conditions. Changes in plasma or interstitial glucose cannot by themselves separate absorption, endogenous production, and disposal. Average pharmacokinetic curves conceal within-person variability, while meal contrasts cannot establish a universal conversion rule for fat or protein. The available full texts and explicitly abstract-only records should therefore not be treated as equally detailed appraisals.
 
 ## Representation in a game
 
-**Design inference:** show meal appearance, insulin action and activity as overlapping time courses. A small set of interpretable meal profiles can expose differences without claiming food-specific precision. Continue recovery effects after the activity animation ends.
+**Design inference:** show meal appearance, insulin action and activity as overlapping time courses. Contrast meals with equal carbohydrate but different timing, and contrast the same activity under different insulin and meal states. A small set of interpretable profiles can teach these relationships without claiming food-specific precision. Continue recovery effects after the activity animation ends; do not represent an immediate exercise-related rise as evidence that later glucose lowering is absent.
 
 ## References
 
 - [Bell, K.J. et al. (2015). Impact of fat, protein, and glycemic index on postprandial glucose control in type 1 diabetes. *Diabetes Care*, 38, 1008–1015.](https://pubmed.ncbi.nlm.nih.gov/25998293/)
-- [Cartee, G.D. (2015). Mechanisms for greater insulin-stimulated glucose uptake after acute exercise. *American Journal of Physiology-Endocrinology and Metabolism*, 309, E949–E959.](https://pmc.ncbi.nlm.nih.gov/articles/PMC4816200/)
+- [Cartee, G.D. (2015). Mechanisms for greater insulin-stimulated glucose uptake in normal and insulin-resistant skeletal muscle after acute exercise. *American Journal of Physiology-Endocrinology and Metabolism*, 309, E949–E959.](https://pmc.ncbi.nlm.nih.gov/articles/PMC4816200/)
 - [Haahr, H. and Heise, T. (2014). A review of the pharmacological properties of insulin degludec and their clinical relevance. *Clinical Pharmacokinetics*, 53, 787–800.](https://pubmed.ncbi.nlm.nih.gov/25179915/)
 - [Heinemann, L. (2002). Variability of insulin absorption and insulin action. *Diabetes Technology & Therapeutics*, 4, 673–682.](https://pubmed.ncbi.nlm.nih.gov/12450450/)
 - [Gradel, A.K.J. et al. (2018). Factors affecting the absorption of subcutaneously administered insulin: effect on variability. *Journal of Diabetes Research*, 2018, 1205121.](https://pubmed.ncbi.nlm.nih.gov/30116732/)
 - [Horowitz, M. et al. (1993). Relationship between oral glucose tolerance and gastric emptying in normal healthy subjects. *Diabetologia*, 36, 857–862.](https://pubmed.ncbi.nlm.nih.gov/8405758/)
 - [Jenkins, D.J. et al. (1981). Glycemic index of foods: a physiological basis for carbohydrate exchange. *American Journal of Clinical Nutrition*, 34, 362–366.](https://pubmed.ncbi.nlm.nih.gov/6259925/)
-- [Marathe, C.S. et al. (2013). Relationships between gastric emptying, postprandial glycemia, and incretin hormones. *Diabetes Care*, 36, 1396–1405.](https://pubmed.ncbi.nlm.nih.gov/23613599/)
-- [McClure, R.D. et al. (2023). Blood glucose response to high-intensity interval exercise in adults with type 1 diabetes: systematic review and meta-analysis. *Canadian Journal of Diabetes*, 47, 171–179.](https://pubmed.ncbi.nlm.nih.gov/36549943/)
+- [Marathe, C.S. et al. (2013). Relationships between gastric emptying, postprandial glycemia, and incretin hormones. *Diabetes Care*, 36, 1396–1405.](https://pmc.ncbi.nlm.nih.gov/articles/PMC3631884/)
+- [McClure, R.D. et al. (2023). Systematic review and meta-analysis of blood glucose response to high-intensity interval exercise in adults with type 1 diabetes. *Canadian Journal of Diabetes*, 47, 171–179.](https://pubmed.ncbi.nlm.nih.gov/36549943/)
 - [Mikines, K.J. et al. (1988). Effect of physical exercise on sensitivity and responsiveness to insulin in humans. *American Journal of Physiology*, 254, E248–E259.](https://pubmed.ncbi.nlm.nih.gov/3126668/)
-- [Paterson, M.A. et al. (2016). Influence of dietary protein on postprandial blood glucose levels in individuals with type 1 diabetes mellitus. *Diabetic Medicine*, 33, 592–598.](https://pubmed.ncbi.nlm.nih.gov/26499756/)
+- [Paterson, M.A. et al. (2016). Influence of dietary protein on postprandial blood glucose levels in individuals with type 1 diabetes mellitus using intensive insulin therapy. *Diabetic Medicine*, 33, 592–598.](https://pmc.ncbi.nlm.nih.gov/articles/PMC5064639/)
+- [Smart, C.E. et al. (2013). Both dietary protein and fat increase postprandial glucose excursions in children with type 1 diabetes, and the effect is additive. *Diabetes Care*, 36, 3897–3902.](https://pmc.ncbi.nlm.nih.gov/articles/PMC3836096/)
 - [Sylow, L. et al. (2017). Exercise-stimulated glucose uptake: regulation and implications for glycaemic control. *Nature Reviews Endocrinology*, 13, 133–148.](https://pubmed.ncbi.nlm.nih.gov/27739515/)
 - [Würsch, P. and Pi-Sunyer, F.X. (1997). The role of viscous soluble fiber in the metabolic control of diabetes. *Diabetes Care*, 20, 1774–1780.](https://pubmed.ncbi.nlm.nih.gov/9353622/)
 - [Yardley, J.E. et al. (2013). Resistance versus aerobic exercise: acute effects on glycemia in type 1 diabetes. *Diabetes Care*, 36, 537–542.](https://pubmed.ncbi.nlm.nih.gov/23172972/)
 
+Source-access note (22 September 2026): article identities were checked locally through Europe PMC and retained full texts. The PubMed destinations returned an access challenge from the review computer and were not fully verified as publicly accessible pages; their presence here does not imply full-text access. Bell, McClure, and Mikines remain explicitly abstract-only for this targeted appraisal.
+
 ## Abbreviation glossary
 
 - **GI:** glycaemic index.
+- **CGM:** continuous glucose monitoring.
 - **GLUT4:** glucose transporter type 4.
 - **T1D:** type 1 diabetes.

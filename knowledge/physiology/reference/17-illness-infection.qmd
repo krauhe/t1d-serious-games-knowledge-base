@@ -1,19 +1,17 @@
 ---
 title: "Acute illness and infection — sick-day physiology"
 description: "Detailed physiological reference: mechanisms, quantitative evidence and limitations."
-source-version: "2026-09-22-v1"
+source-version: "2026-09-22-v2"
 status: "Canonical physiology reference; source appraisal varies by claim"
 ---
 
 <!-- Generated from BG-SCIENCE.md; make scientific changes in the canonical source. -->
 
-[Physiology contents](../index.qmd)
-
-> **Reference status:** source version 2026-09-22-v1. Automatic transfer is not a new literature search or independent verification of every claim. Quantities describe the cited populations and protocols, not personal treatment parameters.
+[Physiology contents and evidence scope](../index.qmd) · Source version 2026-09-22-v2.
 
 <a id="illness-infection"></a>
 
-Acute intercurrent illness is one of the most common precipitants of diabetic ketoacidosis (DKA) in established type 1 diabetes (T1D). In international pediatric registries combining data from England, Wales, the U.S., Austria, and Germany, intercurrent infection is consistently among the leading identifiable triggers of DKA episodes, alongside missed insulin and pump failure ([Maahs 2015](https://pubmed.ncbi.nlm.nih.gov/26055086/); [Wolfsdorf 2018](https://pubmed.ncbi.nlm.nih.gov/29900641/)). The mechanistic problem is that infection simultaneously raises insulin requirements and disrupts the patient's ability to deliver, eat, and absorb predictably — a tight-rope walk between hyperglycemia/ketonemia on one side and hypoglycemia/dehydration on the other. Holt and colleagues' 2024 review estimates that people with diabetes carry a 1.5- to 4-fold increased risk of infection, with hyperglycemia itself impairing neutrophil function, complement activation, and adaptive responses, creating a feed-forward loop where poorly controlled BG worsens the very infection driving the loss of control ([Holt 2024 — Diabetologia, OA](https://pmc.ncbi.nlm.nih.gov/articles/PMC11153295/)).
+Acute intercurrent illness is one of the most common precipitants of diabetic ketoacidosis (DKA) in established type 1 diabetes (T1D). In international pediatric registries combining data from England, Wales, the U.S., Austria, and Germany, intercurrent infection is consistently among the leading identifiable triggers of DKA episodes, alongside missed insulin and pump failure ([Maahs 2015](https://pubmed.ncbi.nlm.nih.gov/26055086/); [Wolfsdorf 2018](https://pubmed.ncbi.nlm.nih.gov/29900641/)). The mechanistic problem is that infection can alter insulin requirements while disrupting intake, absorption and insulin delivery. Holt and colleagues' 2024 review estimates that people with diabetes carry a 1.5- to 4-fold increased risk of infection, with hyperglycemia itself impairing neutrophil function, complement activation, and adaptive responses, creating a positive-feedback loop where poorly controlled BG worsens the very infection driving the loss of control ([Holt 2024 — Diabetologia, OA](https://pmc.ncbi.nlm.nih.gov/articles/PMC11153295/)).
 
 ### Cytokine biology of acute infection
 
@@ -33,11 +31,11 @@ Fever is energetically expensive. Classical indirect calorimetry studies (DuBois
 
 ### The gastrointestinal-illness paradox
 
-Gastroenteritis (rotavirus, norovirus, bacterial enteritis, foodborne toxins) creates a uniquely difficult sick-day scenario in T1D. Insulin requirements are elevated by the cytokine storm and counterregulatory drive, but oral carbohydrate intake collapses because of nausea, vomiting, anorexia, or diarrheal malabsorption. The naive response — "I'm not eating, so I'll skip insulin" — is precisely the failure mode that drives gastroenteritis-associated DKA, because basal insulin requirements *rise* during the illness and continued endogenous glucose production from cytokine-stimulated hepatic gluconeogenesis means that withholding basal allows ketogenesis to accelerate unopposed. ISPAD sick-day guidance emphasizes that basal insulin must *never* be omitted during illness, even during anorexia or vomiting — the dose may need adjustment, but full omission is one of the highest-risk decisions a family or patient can make ([ISPAD 2022 Sick-day chapter](https://www.ispad.org/resource/chapter-13-sick-day-management.html)). Caveat: pediatric DKA admission rates during gastroenteritis episodes are substantially higher than in adults with similar illness severity, reflecting smaller hepatic glycogen reserves, faster ketogenic flux, and greater dependence on caregiver decision-making.
+Gastrointestinal illness may lower glucose through reduced intake, delayed gastric emptying or impaired absorption, whereas febrile and inflammatory responses can increase insulin requirements. Requirements may therefore increase or decrease; continued need for insulin is not evidence that basal requirements invariably rise. The pediatric ISPAD guidance emphasizes ongoing insulin delivery together with glucose, ketone, hydration and clinical assessment ([Phelan et al. (2022)](https://www.ispad.org/static/6551d05a-156c-4772-a32a6d663fcfc2d4/2022CGCh13PediatricDiabetes-2.pdf), sections 3–4).
 
 ### Accelerated ketogenesis in T1D illness
 
-Under physiological insulinemia, ketogenesis is restrained by insulin's suppression of adipose tissue lipolysis and hepatic carnitine palmitoyltransferase-1 (CPT-1; rate-limiting enzyme for fatty acid entry into mitochondria, the committed step for ketogenesis) activity. During acute illness in T1D, three forces converge to break this restraint: (1) cytokine + counterregulatory hormone-driven insulin resistance reduces the *effective* insulin signal at adipocyte and hepatocyte level, even when the same exogenous dose is delivered; (2) glucagon/cortisol directly upregulate hepatic ketogenic enzymes; (3) elevated plasma FFA from accelerated lipolysis increases substrate flux into mitochondrial β-oxidation, where the malonyl-CoA brake is already lifted by glucagon's suppression of acetyl-CoA carboxylase. The result is that β-hydroxybutyrate (BOHB; primary circulating ketone body, the dominant acid in DKA) can rise into the 1–3 mmol/L range within hours even when blood glucose is only modestly elevated — so-called "euglycemic" or "near-euglycemic" DKA, especially in patients who maintain insulin delivery but at a dose that has become subtherapeutic relative to the new requirement ([Wolfsdorf 2018 — ISPAD DKA, OA](https://onlinelibrary.wiley.com/doi/10.1111/pedi.12701); [Glaser 2022 — ISPAD DKA, OA](https://pubmed.ncbi.nlm.nih.gov/36250645/)). The ISPAD-endorsed action threshold is BOHB ≥1.5 mmol/L → administer correction insulin and rapid-acting carbohydrate together, repeat ketone measurement every 1–2 h, escalate to medical contact if BOHB rises despite correction.
+Insufficient insulin action permits adipose lipolysis and increased hepatic ketone production. Counterregulatory drive and reduced nutrient intake can both contribute during illness, including when glucose is not markedly elevated. Ketonaemia with low or normal glucose may reflect reduced intake and insulin deficiency, but ketone concentration alone does not diagnose euglycaemic DKA: metabolic acidosis and the diabetes context must also be established ([Phelan et al. (2022)](https://www.ispad.org/static/6551d05a-156c-4772-a32a6d663fcfc2d4/2022CGCh13PediatricDiabetes-2.pdf); [Glaser et al., 2022](https://www.ispad.org/static/6dd62eae-c8cb-4b4a-84e1efc768505746/Ch11PediatricDiabetes.pdf)). The distinction between ketosis and ketoacidosis is developed in [§23](23-ketones-dka.qmd).
 
 ### Specific infection profiles
 
@@ -49,15 +47,11 @@ Under physiological insulinemia, ketogenesis is restrained by insulin's suppress
 
 ### Sick-day rules — ISPAD 2022 framing
 
-The ISPAD 2022 consensus sick-day chapter ([Chapter 13](https://www.ispad.org/resource/chapter-13-sick-day-management.html)) operationalizes the physiology above into actionable rules. The key principles, with the caveat that all dose adjustments are personalized and the ranges below are starting points, not prescriptions:
+Sick-day care is a clinical response to changing insulin need, intake, hydration and ketone production. The 2022 pediatric guideline recommends preparation, repeated assessment and access to diabetes-team support; its recommendations are not fixed physiological multipliers ([Phelan et al. (2022)](https://www.ispad.org/static/6551d05a-156c-4772-a32a6d663fcfc2d4/2022CGCh13PediatricDiabetes-2.pdf)).
 
-- **Never omit basal insulin** — even during vomiting or anorexia. Reduce only if BG is trending low *and* ketones are negative; otherwise hold the basal dose.
-- **Increase frequency of monitoring** — BG every 1–2 h, blood ketones (BOHB) every 2–4 h while BG > 14 mmol/L or symptoms persist. Urine ketones are a less timely fallback.
-- **Correction-dose insulin scaling.** When BOHB ≥0.6 mmol/L with hyperglycemia, give an additional 5–10% of total daily dose (TDD; sum of all basal and bolus insulin delivered in a 24-hour period) as rapid-acting; when BOHB ≥1.5 mmol/L, 10–20% of TDD with simultaneous rapid-acting carbohydrate to allow continued insulin action without inducing hypoglycemia.
-- **Maintain hydration.** Sugar-free fluids when BG > 14 mmol/L, sugar-containing when BG < 8 mmol/L. Dehydration accelerates the ketoacidotic spiral by reducing renal glucose and ketone clearance.
-- **Trigger medical contact** when BOHB rises despite correction, persistent vomiting prevents oral intake, BG remains > 14 mmol/L for 6+ hours, or any altered mental status / abdominal pain develops.
+The carbohydrate content of fluids and adjustments in insulin depend on glucose, intake, ketones and clinical condition. A ketone value alone does not justify a universal instruction to give carbohydrate with every correction dose. Likewise, the need to continue insulin does not imply keeping an unchanged basal dose during every gastrointestinal illness. Pediatric, adult and device-specific guidance must remain distinct.
 
-Aggregate insulin requirement during acute febrile illness in T1D typically increases 20–100% above pre-illness baseline, with the upper end seen in severe sepsis, post-surgical infection, or burn-pattern hypermetabolism. The lower end is more typical of common viral illness in well-controlled T1D ([Brink 2015](https://pubmed.ncbi.nlm.nih.gov/26343445/); [Laffel 2018](https://pubmed.ncbi.nlm.nih.gov/30079506/)).
+Blood β-hydroxybutyrate can diverge from urinary acetoacetate. Persistent urine ketones during recovery can mislead interpretation, and a glucose sensor does not measure ketosis. Detailed treatment schedules belong in the relevant clinical guideline rather than in a physiological parameter table.
 
 ### Controversies and uncertainties
 
@@ -67,6 +61,7 @@ Aggregate insulin requirement during acute febrile illness in T1D typically incr
 - **Sick-day BOHB thresholds.** The 1.5 mmol/L action threshold is operationally validated but mechanistically it is a continuum — ketogenesis is already accelerated at 0.6 mmol/L. Some frameworks (notably newer pump-loop algorithms) initiate intervention at lower thresholds.
 
 > **Sources:**
+> - Phelan H, Hanas R, Hofer SE, et al. (2022). "Sick day management in children and adolescents with diabetes." *Pediatric Diabetes*, 23:912–925. [Phelan et al. (2022)](https://www.ispad.org/static/6551d05a-156c-4772-a32a6d663fcfc2d4/2022CGCh13PediatricDiabetes-2.pdf)
 > - Holt RIG, Cockram CS, Ma RCW, Luk AOY. (2024). "Diabetes and infection: review of the epidemiology, mechanisms and principles of treatment." *Diabetologia* 67(7):1168–1180. [PubMed](https://pubmed.ncbi.nlm.nih.gov/38374451/) [PMC OA](https://pmc.ncbi.nlm.nih.gov/articles/PMC11153295/)
 > - Senn JJ, Klover PJ, Nowak IA, Mooney RA. (2002). "Interleukin-6 induces cellular insulin resistance in hepatocytes." *Diabetes* 51(12):3391–3399. [PubMed](https://pubmed.ncbi.nlm.nih.gov/12453891/) [DOI](https://diabetesjournals.org/diabetes/article/51/12/3391/34282/)
 > - Senn JJ, Klover PJ, Nowak IA, Zimmers TA, Koniaris LG, Furlanetto RW, Mooney RA. (2003). "Suppressor of cytokine signaling-3 (SOCS-3), a potential mediator of interleukin-6-dependent insulin resistance in hepatocytes." *J Biol Chem* 278(16):13740–13746. [PubMed](https://pubmed.ncbi.nlm.nih.gov/12560330/)

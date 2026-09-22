@@ -1,15 +1,13 @@
 ---
 title: "Comparison of major T1D glucose-insulin research models"
 description: "Detailed physiological reference: mechanisms, quantitative evidence and limitations."
-source-version: "2026-09-22-v1"
+source-version: "2026-09-22-v2"
 status: "Canonical physiology reference; source appraisal varies by claim"
 ---
 
 <!-- Generated from BG-SCIENCE.md; make scientific changes in the canonical source. -->
 
-[Physiology contents](../index.qmd)
-
-> **Reference status:** source version 2026-09-22-v1. Automatic transfer is not a new literature search or independent verification of every claim. Quantities describe the cited populations and protocols, not personal treatment parameters.
+[Physiology contents and evidence scope](../index.qmd) · Source version 2026-09-22-v2.
 
 <a id="model-comparison"></a>
 
@@ -55,7 +53,7 @@ G and I denote glucose and insulin concentrations; the subscript b denotes basal
 
 ### 29.4 Hovorka: compact dynamics with bounded clinical prediction evidence
 
-**Purpose and structure.** Hovorka and colleagues developed an adaptive ==model predictive control (MPC)== system for fasting glucose regulation. Its physiological model separates accessible glucose Q_1 from a second pool Q_2; two subcutaneous insulin depots feed plasma insulin. Three action states modulate transport/distribution, disposal and ==endogenous glucose production (EGP)==. The structure is compact without making the complete glucose–insulin system linear: insulin-action states multiply glucose amounts in the flux equations ([Hovorka et al., 2004](https://www.stat.yale.edu/~jtc5/diabetes/NonlinearModelPredictiveControl_Hovorka_04.pdf)).
+**Purpose and structure.** Hovorka and colleagues developed an adaptive ==model predictive control (MPC)== system for fasting glucose regulation. Its physiological model separates accessible glucose Q_1 from a second pool Q_2; two subcutaneous insulin depots feed plasma insulin. Three action states modulate transport/distribution, disposal and ==endogenous glucose production (EGP)==. The structure is compact without making the complete glucose–insulin system linear: insulin-action states multiply glucose amounts in the flux equations ([Hovorka et al., 2004](https://doi.org/10.1088/0967-3334/25/4/010)).
 
 The distinction between glucose exchange and meal absorption is explicit:
 
@@ -137,7 +135,7 @@ The examined literature does not provide a harmonised external benchmark across 
 3. [Cobelli, C. et al. (2009). Diabetes: Models, Signals, and Control. *IEEE Reviews in Biomedical Engineering*, 2, 54–96.](https://pmc.ncbi.nlm.nih.gov/articles/PMC2951686/)
 4. [Dalla Man, C., Rizza, R.A. and Cobelli, C. (2007). Meal simulation model of the glucose-insulin system. *IEEE Transactions on Biomedical Engineering*, 54, 1740–1749.](https://isbgroup.eu/files/Dalla%20Man%202007.pdf)
 5. [Dalla Man, C., Micheletto, F., Lv, D., Breton, M., Kovatchev, B. and Cobelli, C. (2014). The UVA/PADOVA Type 1 Diabetes Simulator: New Features. *Journal of Diabetes Science and Technology*, 8, 26–34.](https://pmc.ncbi.nlm.nih.gov/articles/PMC4454102/)
-6. [Hovorka, R. et al. (2004). Nonlinear model predictive control of glucose concentration in subjects with type 1 diabetes. *Physiological Measurement*, 25, 905–920.](https://www.stat.yale.edu/~jtc5/diabetes/NonlinearModelPredictiveControl_Hovorka_04.pdf)
+6. [Hovorka, R. et al. (2004). Nonlinear model predictive control of glucose concentration in subjects with type 1 diabetes. *Physiological Measurement*, 25, 905–920.](https://doi.org/10.1088/0967-3334/25/4/010) Retained original PDF appraised; DOI identity verified, but the publisher route returned a browser challenge locally on 22 September 2026.
 7. [Pompa, M., Panunzi, S., Borri, A. and De Gaetano, A. (2021). A comparison among three maximal mathematical models of the glucose-insulin system. *PLOS ONE*, 16, e0257789.](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0257789)
 8. [Sorensen, J.T. (1985). *A physiologic model of glucose metabolism in man and its use to design and assess improved insulin therapies for diabetes*. Doctoral thesis, Massachusetts Institute of Technology.](https://www.cs.cmu.edu/~dmilam/files/sorensen_thesis.pdf) Detailed comparative appraisal above uses the later reconstruction by Pompa et al.
 9. [Wilinska, M.E., Chassin, L.J., Acerini, C.L., Allen, J.M., Dunger, D.B. and Hovorka, R. (2010). Simulation environment to evaluate closed-loop insulin delivery systems in type 1 diabetes. *Journal of Diabetes Science and Technology*, 4, 132–144.](https://pmc.ncbi.nlm.nih.gov/articles/PMC2825634/)
