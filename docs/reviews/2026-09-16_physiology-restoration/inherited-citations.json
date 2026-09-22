@@ -49,9 +49,7 @@
       "knowledge/physiology/reference/01-glucose-distribution.qmd",
       "knowledge/physiology/reference/05-carbohydrates.qmd",
       "knowledge/physiology/reference/07-insulin-pharmacology.qmd",
-      "knowledge/physiology/reference/25-nonlinear-insulin.qmd",
-      "knowledge/physiology/reference/28-mathematical-models.qmd",
-      "knowledge/physiology/reference/29-model-comparison.qmd"
+      "knowledge/physiology/reference/25-nonlinear-insulin.qmd"
     ],
     "identity_status": "Inherited citation; identity and claim support not fully revalidated",
     "acquisition_status": "Unreconciled"
@@ -6383,9 +6381,64 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/13862365/",
+    "url": "https://isbgroup.eu/files/Dalla%20Man%202007.pdf",
     "labels": [
-      "PubMed"
+      "Dalla Man et al., 2007",
+      "Dalla Man, C., Rizza, R.A. and Cobelli, C. (2007). Meal simulation model of the glucose-insulin system. *IEEE Transactions on Biomedical Engineering*, 54, 1740–1749."
+    ],
+    "used_in": [
+      "knowledge/physiology/reference/28-mathematical-models.qmd",
+      "knowledge/physiology/reference/29-model-comparison.qmd"
+    ],
+    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
+    "acquisition_status": "Unreconciled"
+  },
+  {
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0257789",
+    "labels": [
+      "Pompa et al. (2021)",
+      "Pompa, M., Panunzi, S., Borri, A. and De Gaetano, A. (2021). A comparison among three maximal mathematical models of the glucose-insulin system. *PLOS ONE*, 16, e0257789.",
+      "Pompa et al., 2021"
+    ],
+    "used_in": [
+      "knowledge/physiology/reference/28-mathematical-models.qmd",
+      "knowledge/physiology/reference/29-model-comparison.qmd"
+    ],
+    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
+    "acquisition_status": "Unreconciled"
+  },
+  {
+    "url": "https://www.stat.yale.edu/~jtc5/diabetes/NonlinearModelPredictiveControl_Hovorka_04.pdf",
+    "labels": [
+      "Hovorka et al., 2004",
+      "Hovorka, R. et al. (2004). Nonlinear model predictive control of glucose concentration in subjects with type 1 diabetes. *Physiological Measurement*, 25, 905–920."
+    ],
+    "used_in": [
+      "knowledge/physiology/reference/28-mathematical-models.qmd",
+      "knowledge/physiology/reference/29-model-comparison.qmd"
+    ],
+    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
+    "acquisition_status": "Unreconciled"
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2951686/",
+    "labels": [
+      "Cobelli et al., 2009",
+      "Cobelli, C., Dalla Man, C., Sparacino, G., Magni, L., De Nicolao, G. and Kovatchev, B.P. (2009). Diabetes: Models, Signals, and Control. *IEEE Reviews in Biomedical Engineering*, 2, 54–96.",
+      "Cobelli, C. et al. (2009). Diabetes: Models, Signals, and Control. *IEEE Reviews in Biomedical Engineering*, 2, 54–96."
+    ],
+    "used_in": [
+      "knowledge/physiology/reference/28-mathematical-models.qmd",
+      "knowledge/physiology/reference/29-model-comparison.qmd"
+    ],
+    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
+    "acquisition_status": "Unreconciled"
+  },
+  {
+    "url": "https://doi.org/10.1186/s13036-024-00410-x",
+    "labels": [
+      "Wanika et al., 2024",
+      "Wanika, L. et al. (2024). Structural and practical identifiability analysis in bioengineering: a beginner's guide. *Journal of Biological Engineering*, 18, 20."
     ],
     "used_in": [
       "knowledge/physiology/reference/28-mathematical-models.qmd"
@@ -6396,7 +6449,8 @@
   {
     "url": "https://pubmed.ncbi.nlm.nih.gov/443421/",
     "labels": [
-      "PubMed"
+      "Bergman et al., 1979",
+      "Bergman, R.N., Ider, Y.Z., Bowden, C.R. and Cobelli, C. (1979). Quantitative estimation of insulin sensitivity. *American Journal of Physiology*, 236, E667–E677."
     ],
     "used_in": [
       "knowledge/physiology/reference/28-mathematical-models.qmd",
@@ -6406,9 +6460,12 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://hdl.handle.net/1721.1/15234",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2825634/",
     "labels": [
-      "MIT DSpace"
+      "Wilinska et al. (2010)",
+      "Wilinska, M.E. et al. (2010). Simulation environment to evaluate closed-loop insulin delivery systems in type 1 diabetes. *Journal of Diabetes Science and Technology*, 4, 132–144.",
+      "Wilinska et al., 2010",
+      "Wilinska, M.E., Chassin, L.J., Acerini, C.L., Allen, J.M., Dunger, D.B. and Hovorka, R. (2010). Simulation environment to evaluate closed-loop insulin delivery systems in type 1 diabetes. *Journal of Diabetes Science and Technology*, 4, 132–144."
     ],
     "used_in": [
       "knowledge/physiology/reference/28-mathematical-models.qmd",
@@ -6418,89 +6475,10 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/11876244/",
+    "url": "https://www.cs.cmu.edu/~dmilam/files/sorensen_thesis.pdf",
     "labels": [
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/28-mathematical-models.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/17926672/",
-    "labels": [
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/28-mathematical-models.qmd",
-      "knowledge/physiology/reference/29-model-comparison.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/19444330/",
-    "labels": [
-      "PubMed",
-      "Kovatchev et al., 2009"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/28-mathematical-models.qmd",
-      "knowledge/physiology/reference/29-model-comparison.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/6999133/",
-    "labels": [
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/28-mathematical-models.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/17130487/",
-    "labels": [
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/28-mathematical-models.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/22025773/",
-    "labels": [
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/28-mathematical-models.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/20936044/",
-    "labels": [
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/28-mathematical-models.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/3884329/",
-    "labels": [
-      "PubMed"
+      "Sorensen, 1985",
+      "Sorensen, J.T. (1985). *A physiologic model of glucose metabolism in man and its use to design and assess improved insulin therapies for diabetes*. Doctoral thesis, Massachusetts Institute of Technology."
     ],
     "used_in": [
       "knowledge/physiology/reference/29-model-comparison.qmd"
@@ -6509,9 +6487,10 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/20167177/",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4454102/",
     "labels": [
-      "PubMed"
+      "Dalla Man et al., 2014",
+      "Dalla Man, C., Micheletto, F., Lv, D., Breton, M., Kovatchev, B. and Cobelli, C. (2014). The UVA/PADOVA Type 1 Diabetes Simulator: New Features. *Journal of Diabetes Science and Technology*, 8, 26–34."
     ],
     "used_in": [
       "knowledge/physiology/reference/29-model-comparison.qmd"
@@ -6520,9 +6499,10 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/24876534/",
+    "url": "https://vbn.aau.dk/en/publications/glucose-insulin-mathematical-model-for-the-combined-effect-of-med/",
     "labels": [
-      "PubMed"
+      "Al Ahdab et al. (2021)",
+      "Al Ahdab, M., Leth, J., Knudsen, T., Vestergaard, P. and Clausen, H.G. (2021). Glucose-insulin mathematical model for the combined effect of medications and life style of Type 2 diabetic patients. *Biochemical Engineering Journal*, 176, 108170."
     ],
     "used_in": [
       "knowledge/physiology/reference/29-model-comparison.qmd"
@@ -6531,75 +6511,9 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/9932336/",
+    "url": "https://gitlab.com/aau-adapt-t2d/aau-t2d-simulator",
     "labels": [
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/29-model-comparison.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/1621872/",
-    "labels": [
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/29-model-comparison.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/7015809/",
-    "labels": [
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/29-model-comparison.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/28541193/",
-    "labels": [
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/29-model-comparison.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/20936056/",
-    "labels": [
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/29-model-comparison.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/24351189/",
-    "labels": [
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/29-model-comparison.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/31344037/",
-    "labels": [
-      "PubMed"
+      "AAU T2D Simulator code repository"
     ],
     "used_in": [
       "knowledge/physiology/reference/29-model-comparison.qmd"

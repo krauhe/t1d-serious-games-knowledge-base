@@ -1,11 +1,11 @@
 {
   "source": "T1D Simulator/docs/BG-SCIENCE.md",
-  "source_version": "2026-09-16-v1",
-  "source_sha256": "8b40791f736fb8d7ed07c5dd2a7bea5c5f5297691e1640f3ede27451b2cdc7b4",
+  "source_version": "2026-09-22-v1",
+  "source_sha256": "d2dc8b0615bb53fba21c6404a4b2af9bdc5e14cd81dccbb700f34e5828481a4a",
   "hash_normalization": "UTF-8 text with LF line endings",
   "generator_sha256": "e20f1480128b0cdc57e75fad8edab2a08a97b3084bb45e420c3405e38b1c3a31",
   "source_git_at_generation": {
-    "commit": "116246411614fbd80c0212a5b54be21c31ce5ff2",
+    "commit": "4e3b9b03dfd56524c7709d5c90b62f6b259b35f0",
     "source_dirty": true
   },
   "mode": "Structural transfer from canonical source; no KB-specific scientific corrections; not independent source appraisal",
@@ -17,7 +17,7 @@
       "output": "knowledge/physiology/reference/01-glucose-distribution.qmd",
       "source_words": 1697,
       "restored_words": 1599,
-      "output_sha256": "6de4bfe6498e04b0b42136a11482b33bfab6bba32d812d5d50fe0a688132a6d6",
+      "output_sha256": "9a24e0354889f48a4be2e432c9d0a9dcaa0e3432c827a594cf3e945e94b8c0ce",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -27,7 +27,7 @@
       "output": "knowledge/physiology/reference/02-hepatic-glucose-production.qmd",
       "source_words": 2043,
       "restored_words": 1973,
-      "output_sha256": "3f620af5a84cd1fe5c17e772b5586d13415a310b0fa6286eaece4f488f15e860",
+      "output_sha256": "d12a0309b742098b96879b4291abdbf3760290985f44ff0788039bf9d73000ed",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -37,7 +37,7 @@
       "output": "knowledge/physiology/reference/03-renal-glucose-handling.qmd",
       "source_words": 1454,
       "restored_words": 1399,
-      "output_sha256": "3e9f9cd000fa77039e905a67d11e62042e6452369d7e368836fabbb4e508e5cb",
+      "output_sha256": "0e500fc7e033d1318b3e67c129285cd3b7fcc08556c1d66c8bda8abe5c966ebb",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -47,7 +47,7 @@
       "output": "knowledge/physiology/reference/04-brain-glucose-consumption.qmd",
       "source_words": 2431,
       "restored_words": 2321,
-      "output_sha256": "563c9868c0df3e2509bbf0764c64860f69498164ce3d811cf569da5b82a3b3bf",
+      "output_sha256": "e3b063fb72fb669db4b0e8c8dbc1ee0e03d1ce35b71111269cc8f56ec18de3ea",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -57,7 +57,7 @@
       "output": "knowledge/physiology/reference/05-carbohydrates.qmd",
       "source_words": 10524,
       "restored_words": 10357,
-      "output_sha256": "101762a3eb03f224fbb3eb6e28d43c603e9b718e920f7a1b35bbeff732c6f1b8",
+      "output_sha256": "26eee1cd41302905b2f141e0ddf048fe881fd3a3f1f57d24a2b4b0a5cfd92859",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -67,7 +67,7 @@
       "output": "knowledge/physiology/reference/06-fat-and-protein.qmd",
       "source_words": 3239,
       "restored_words": 3080,
-      "output_sha256": "d0e2ce2e5bbba7d50d165252d0a93a821d3eaba56b88c790c4d0945219847b23",
+      "output_sha256": "c02dcb40f617d4ec6681dc4291e0500d022690cbc166ef0baf5f9da36e73d06f",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -77,7 +77,7 @@
       "output": "knowledge/physiology/reference/07-insulin-pharmacology.qmd",
       "source_words": 3420,
       "restored_words": 3223,
-      "output_sha256": "fd6d994ef9d947f5a80ff5191fcbcfb0f12609b05a6efc2c300114bb9b3cc519",
+      "output_sha256": "ea0b0727779d06c5e0029d860a1a6e634bdcd721adbbdc0cf65bca8483ad62ed",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -87,7 +87,7 @@
       "output": "knowledge/physiology/reference/08-aerobic-exercise.qmd",
       "source_words": 2745,
       "restored_words": 2662,
-      "output_sha256": "a40095a2a5ede831389db79f6dba7ab79fed355666f9b21eea36cffc15a4ec64",
+      "output_sha256": "a196d07649e95e7e755c364afe9083514016d43f2774392660c19285d32f3225",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -97,7 +97,7 @@
       "output": "knowledge/physiology/reference/09-anaerobic-exercise.qmd",
       "source_words": 3809,
       "restored_words": 3620,
-      "output_sha256": "1bd9e79732057e82359c1ded9c77935a46445bb1e6a00f042c45db3fc6f958ed",
+      "output_sha256": "af79e1d08df68c35436a42ccb96e02a944d16950b494406dd3175df4505b655b",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -107,7 +107,7 @@
       "output": "knowledge/physiology/reference/10-exercise-inflammation.qmd",
       "source_words": 3456,
       "restored_words": 3345,
-      "output_sha256": "273011c586dec44654beffb85f6682e55ce047aa3c34af7e446c47e5a998d0c5",
+      "output_sha256": "22bcd9af90e721762aacc37bb245068cb24f5ef2f788aa3f535d790802bd7dc8",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -117,7 +117,7 @@
       "output": "knowledge/physiology/reference/10b-relaxation-yoga.qmd",
       "source_words": 2081,
       "restored_words": 2015,
-      "output_sha256": "a19bc71f86ef9779b185e998b01a391fc675277c3bf1a578b4c6903e13455d1c",
+      "output_sha256": "f037cc1f01a02a52324c6d2fcb73e041f16503d6e73c16aeaa758f73b70fe67e",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -127,7 +127,7 @@
       "output": "knowledge/physiology/reference/11-counterregulatory-hormones.qmd",
       "source_words": 2993,
       "restored_words": 2974,
-      "output_sha256": "4ecd1aabee7bd45e59eee9191a9c05bae3d4995606f707353682412275c86cca",
+      "output_sha256": "fbe22cb85e95d0c096cf87e51e9d26834bcd6d13d697ff6bb99b414de51134b3",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -137,7 +137,7 @@
       "output": "knowledge/physiology/reference/12-dawn-phenomenon.qmd",
       "source_words": 2545,
       "restored_words": 2528,
-      "output_sha256": "6f8446fbdb73a77134d5cc52a3b02b79028afe63f0ef08da6c86c3af76746d8a",
+      "output_sha256": "0b4dcb9d3e2aa9d3cb3bda178c875308918fbf157b69679df59f1c92d7a31742",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -147,7 +147,7 @@
       "output": "knowledge/physiology/reference/13-somogyi-effect.qmd",
       "source_words": 2517,
       "restored_words": 2498,
-      "output_sha256": "1c5630e5f78b4d13a51ac9123178b47821264189383ba88983c6cc87f873060a",
+      "output_sha256": "00e2e38289914cd508e5a2c9626ef848dee01c801b62c275f913d2ca20c8b0ac",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -157,7 +157,7 @@
       "output": "knowledge/physiology/reference/14-diurnal-variation-isf.qmd",
       "source_words": 3649,
       "restored_words": 3555,
-      "output_sha256": "1de685789ddf3d99614e27f54f382fe03ff4e315338ae3fde3827eb906bbd826",
+      "output_sha256": "ec5a3d6fd2cf474ec55cc559a66d9066d75350988a97a1f343f57da77958bffe",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -167,7 +167,7 @@
       "output": "knowledge/physiology/reference/15-menstrual-cycle.qmd",
       "source_words": 1918,
       "restored_words": 1907,
-      "output_sha256": "c56b69d0d3cb53580a4655e98046d55bc617ed98afb93ab7b4262da597c48209",
+      "output_sha256": "22be5100b54cc46c5a65b94596976b38b2eda6d014405f4d6d1a43a3c5eaea8c",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -177,7 +177,7 @@
       "output": "knowledge/physiology/reference/16-seasonal-variation.qmd",
       "source_words": 1526,
       "restored_words": 1504,
-      "output_sha256": "11e173061ecf985b0ff69dd8fd808fce09fee5dcee44d5bf9d495b57fe5276a6",
+      "output_sha256": "46564ce6edd015f7353adffd845893c11fa71e47db848b90fc75445de30fbcd4",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -187,7 +187,7 @@
       "output": "knowledge/physiology/reference/17-illness-infection.qmd",
       "source_words": 2462,
       "restored_words": 2429,
-      "output_sha256": "b7391ce719650fbb11d1ba72a7531b326dd059f8fe7962bd435a78198104cb4e",
+      "output_sha256": "a6b67ce4033d6276df0041c7ef0cedafcfb3241b551d9ba1e6ff8b437b9eed89",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -197,7 +197,7 @@
       "output": "knowledge/physiology/reference/18-sleep-deprivation.qmd",
       "source_words": 2384,
       "restored_words": 2349,
-      "output_sha256": "e1b15722d43defe8af6265d8bd06857854df846e798b9294b3352488920b5c7b",
+      "output_sha256": "ed65fe837c26181efceb5b2423eec341b8c563c25da22b06b263bbdce002d1c2",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -207,7 +207,7 @@
       "output": "knowledge/physiology/reference/19-alcohol.qmd",
       "source_words": 2504,
       "restored_words": 2493,
-      "output_sha256": "40a753f7f07fb28dad2d9d75203cad3fa2dca9445730e202042097f1a705da75",
+      "output_sha256": "6dc1a319ebfe9d02aa2651d9392f7532be0d1b4c6c4e3e166bb97b7d28349651",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -217,7 +217,7 @@
       "output": "knowledge/physiology/reference/20-psychological-stress.qmd",
       "source_words": 2340,
       "restored_words": 2311,
-      "output_sha256": "f089f0fdf0ec2899950f16368a1b735664c569a545828d80c22ac8e747db93cf",
+      "output_sha256": "79e20deee00a03b3a33163e9f0a6767e6cb998d89b0dfadcfe54be32b3278658",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -227,7 +227,7 @@
       "output": "knowledge/physiology/reference/21-temperature-climate.qmd",
       "source_words": 2156,
       "restored_words": 2128,
-      "output_sha256": "85485129b233eaf1cc38620313bcafb5a436afa6ac78919b9724a2b8a74dc364",
+      "output_sha256": "8b4bb3343c762511c412d7a66b43b9a2043e8b38729ea3e35070e24ff1f5a487",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -237,7 +237,7 @@
       "output": "knowledge/physiology/reference/22-injection-site.qmd",
       "source_words": 2269,
       "restored_words": 2228,
-      "output_sha256": "c67ca7308c7a7873f3e2a334b9b5aaef9d10fa51b4b2f8d0a8fbf6ec64ada981",
+      "output_sha256": "9ea57f35f63f457a77f6a6b0c5551526af9ff70ec1ce4453b05f2ef760638705",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -247,7 +247,7 @@
       "output": "knowledge/physiology/reference/23-ketones-dka.qmd",
       "source_words": 5026,
       "restored_words": 4933,
-      "output_sha256": "c04be7dc4216758a8a18d2eda72ffa605154a74972fc5b3c7d76f1d3fbd64c93",
+      "output_sha256": "2bab25a0e15f35a2fcd85ef18d023e4970564493bd9aed38d7fb59c0178c0afa",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -257,7 +257,7 @@
       "output": "knowledge/physiology/reference/24-insulin-overdose.qmd",
       "source_words": 2260,
       "restored_words": 2234,
-      "output_sha256": "4121a9e1b72045d604e22d8b86318341ceb7cfe40b2fd05acbca60b0dbcd8cba",
+      "output_sha256": "69298c5f875d241a115dba4024afb0c8b6bb9534963d637c1591bd4da77663a3",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -267,7 +267,7 @@
       "output": "knowledge/physiology/reference/25-nonlinear-insulin.qmd",
       "source_words": 3357,
       "restored_words": 3278,
-      "output_sha256": "5f47b63667a7614064a4bf3c9abf8a38cdea899b59e1dc7bde2a6fddf2fb2872",
+      "output_sha256": "ded6e77158eb4e87902de7727af58208df7f1dd795dc50f18ca274ecbe9d7ead",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -277,7 +277,7 @@
       "output": "knowledge/physiology/reference/26-glucotoxicity.qmd",
       "source_words": 3713,
       "restored_words": 3691,
-      "output_sha256": "7bbfece503bb1dd13137925aabe4595b31f6c49aeb7abf3ab1ca24620b370208",
+      "output_sha256": "21660079c7be753739c3ec2caf8ea7d4635a584825ad231d857a42aa14f3d52f",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -287,7 +287,7 @@
       "output": "knowledge/physiology/reference/27-cgm-technology.qmd",
       "source_words": 2592,
       "restored_words": 2572,
-      "output_sha256": "1338ca15d3db707e404004a26a6a29094bb4c4b2746a47429b984377c05b1c36",
+      "output_sha256": "f2e5a247227b0447f3cb8d9a76f1e872bd5d7dfe68da9857335253ef7e7ad9f0",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -295,19 +295,19 @@
       "title": "Mathematical models of glucose-insulin dynamics in research",
       "source_line": 2788,
       "output": "knowledge/physiology/reference/28-mathematical-models.qmd",
-      "source_words": 3917,
-      "restored_words": 3897,
-      "output_sha256": "3d40784985338033af952887d962881220efbfe16d7fb6a7e9b387ff142a4c7b",
+      "source_words": 2211,
+      "restored_words": 2211,
+      "output_sha256": "16f5f0f29119de9a9b6e979850e3682df8086e53c750c6aab55d0cfa0b98b4aa",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "29",
       "title": "Comparison of major T1D glucose-insulin research models",
-      "source_line": 2913,
+      "source_line": 2873,
       "output": "knowledge/physiology/reference/29-model-comparison.qmd",
-      "source_words": 3709,
-      "restored_words": 3683,
-      "output_sha256": "3bc13184d3461f5324bc5cbf105bc44cfca288d85b2160d8c409ddf75192e15a",
+      "source_words": 3483,
+      "restored_words": 3461,
+      "output_sha256": "c665c31bbab2647d11a9b589e51bbda0743774e7e020633b760a8f7e7844c64c",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     }
   ],
@@ -493,14 +493,9 @@
       "original": "> 🔧 **Implementation:** See [CGM Sensor Modeling](MODEL-IMPLEMENTATION.md#cgm) in MODEL-IMPLEMENTATION for how the simulator's CGM is modeled (lag, noise, calibration drift)."
     },
     {
-      "section": "28",
-      "reason": "Affiliated simulator implementation footer",
-      "original": "> 🔧 **Implementation:** The T1D Simulator implements the [Hovorka 2004 nonlinear MPC model](MODEL-IMPLEMENTATION.md#hovorka-model). See §29 below for comparison with other research models."
-    },
-    {
       "section": "29",
       "reason": "Affiliated simulator implementation footer",
-      "original": "> 🔧 **Implementation:** The T1D Simulator uses the [Hovorka 2004 model](MODEL-IMPLEMENTATION.md#hovorka-model) — chosen for its T1D specificity, identifiability with clinical clamp data, and computational tractability for browser-based simulation."
+      "original": "> 🔧 **Implementation:** See [the Hovorka-based core model](MODEL-IMPLEMENTATION.md#core-model) for the T1D Simulator implementation. The research models compared above are not all implemented there."
     }
   ]
 }

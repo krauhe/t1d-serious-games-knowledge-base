@@ -1,12 +1,22 @@
 ---
 title: "T1D Serious Games Knowledge Base"
 description: "Games, evidence and design knowledge for type 1 diabetes education."
-date: "2026-09-15"
+date: "2026-09-22"
 ---
 
 # Learning Type 1 Diabetes Through Play
 
 Explore games for ==type 1 diabetes (T1D)== education, self-management and psychosocial learning—and the evidence needed to design better ones. This resource is written for researchers, clinicians, educators and developers.
+
+<span id="from-information-to-experience"></span>
+
+## From information to experience
+
+Written information and professional guidance are important parts of diabetes education, alongside structured training in self-management skills ([NICE, 2022](https://www.nice.org.uk/guidance/ng17/chapter/recommendations)). A written explanation, however, cannot respond to a learner’s decisions. Learning through everyday experience presents a different difficulty: situations cannot be reset, several influences change simultaneously, and actions have real consequences.
+
+This knowledge base examines whether serious games can help address that gap. **Our central hypothesis is that guided experimentation in simulated situations can develop understanding that learners can use beyond the situations they have practised.** Rather than only receiving an explanation, learners can predict an outcome, make a decision, inspect what happened, revise their explanation and try again. Guidance becomes part of this process, helping learners make sense of experience.
+
+If this approach can improve learning, why is it not more readily available and routinely offered? That question motivates this knowledge base: to examine what serious games contribute to type 1 diabetes education, and what enables—or prevents—their development, use and continued availability.
 
 ## Find what you need
 
@@ -25,6 +35,21 @@ Studies and obtainable products often concern different games. The [evidence map
 
 This knowledge base grew out of research for [T1D Simulator](https://github.com/krauhe/t1d-simulator). Its purpose extends beyond that game: help people discover, develop, evaluate and maintain useful T1D learning experiences, regardless of who creates them.
 
-Our [sustainability hypothesis](knowledge/sustainability/why-games-disappear.qmd) concerns the combined expertise needed to keep games usable after funding or key contributors change. Open evidence, reusable design knowledge and documented evaluation methods are intended to reduce duplicated work.
+<span id="working-hypotheses"></span>
+
+## Working hypotheses: why games may not be used or sustained
+
+Four working hypotheses guide the investigation of limited uptake and continuity:
+
+1. **H1 — Development and maintenance burden.** Compared with static educational materials, serious games may require more work and coordination across clinical, educational, design and software expertise.
+2. **H2 — Dependence on funding and key contributors.** Projects may become unavailable or unsupported when funding ends or essential contributors leave without a viable handover.
+3. **H3 — Professional familiarity.** Healthcare professionals may preferentially recommend familiar educational resources; limited first-hand experience with games may restrict their recommendation and use.
+4. **H4 — Fit with learners and care delivery.** Even an available, familiar game may see limited uptake if its learning purpose, language, accessibility or delivery requirements do not fit the intended learners and educational setting.
+
+Never being released, not being offered, not being used and becoming unsupported are different outcomes. The [adoption chapters](knowledge/sustainability/why-games-disappear.qmd) examine possible explanations; the final [Discussion and Conclusions](knowledge/discussion.qmd) evaluates each hypothesis alongside the principal findings across learning, games, physiology, regulation and sustainability. Proposed responses are considered there, separately from the hypotheses.
 
 Original content and data use Creative Commons Attribution 4.0; software uses the MIT License. T1D Simulator's source and physiological model use the [GNU General Public License version 3](https://github.com/krauhe/t1d-simulator/blob/main/LICENSE).
+
+## Reference
+
+[National Institute for Health and Care Excellence (NICE) (2022) *Type 1 diabetes in adults: diagnosis and management*. Guideline NG17, updated 17 August 2022, section 1.3: Education and information.](https://www.nice.org.uk/guidance/ng17/chapter/recommendations)

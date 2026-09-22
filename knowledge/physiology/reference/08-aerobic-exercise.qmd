@@ -1,7 +1,7 @@
 ---
 title: "Aerobic exercise — running, cycling, swimming"
 description: "Detailed physiological reference: mechanisms, quantitative evidence and limitations."
-source-version: "2026-09-16-v1"
+source-version: "2026-09-22-v1"
 status: "Canonical physiology reference; source appraisal varies by claim"
 ---
 
@@ -9,7 +9,7 @@ status: "Canonical physiology reference; source appraisal varies by claim"
 
 [Physiology contents](../index.qmd)
 
-> **Reference status:** source version 2026-09-16-v1. Automatic transfer is not a new literature search or independent verification of every claim. Quantities describe the cited populations and protocols, not personal treatment parameters.
+> **Reference status:** source version 2026-09-22-v1. Automatic transfer is not a new literature search or independent verification of every claim. Quantities describe the cited populations and protocols, not personal treatment parameters.
 
 <a id="aerobic-exercise"></a>
 

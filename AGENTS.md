@@ -16,6 +16,13 @@ This file is the primary working agreement for Codex and other coding agents ope
 - Write public-facing knowledge-base content in scientific English.
 - Use linked author-date citations for scientific claims and distinguish measured evidence from interpretation, design inference, and developer claims.
 
+## Reading editions and builds
+
+- Use the ordinary public-safe website and its complete reading/PDF edition for routine delivery. Run `node tools/build-site.mjs` without `--private-images`; the normal build includes `reading.html` and the existing PDF export controls.
+- Do not generate, refresh or offer the separate private tablet/image edition unless the user explicitly requests it again. This preference was set on 22 September 2026 and supersedes earlier routine site-plus-private-tablet workflows.
+- For third-party game images without documented republication permission, retain source links rather than embedding private review images. Original and cleared illustrations remain permitted under the editorial policy.
+- Preserve existing private exports and downloaded literature; stopping the private edition is not permission to delete files, publish private material or change literature-acquisition practice.
+
 ## Scientific review skill
 
 - For scientific audits, literature updates and evidence-based chapter revisions, use [.agents/skills/t1d-kb-scientific-review/SKILL.md](.agents/skills/t1d-kb-scientific-review/SKILL.md). Verify that sources support the actual claims; a citation or successful link check alone is insufficient.

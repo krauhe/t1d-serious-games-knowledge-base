@@ -1,6 +1,6 @@
 ---
 name: t1d-kb-scientific-review
-description: Review, update, or revise scientific content in the T1D Serious Games Knowledge Base, verifying claim-to-source support, study outcomes, product records, literature coverage, and acquisition of cited full texts. Use for whole-base audits and evidence-based chapter development; not for simulator implementation or ordinary visual changes.
+description: Review, update, or rewrite scientific content in the T1D Serious Games Knowledge Base through critical literature synthesis, claim-to-source verification, quantitative comparison, and acquisition of cited full texts. Use for whole-base audits, academic review writing, and evidence-based chapter development; not for simulator implementation or ordinary visual changes.
 ---
 
 # T1D Knowledge Base Scientific Review
@@ -22,6 +22,14 @@ A whole-base review covers all navigable source chapters, all game records, rele
 Read the relevant content completely before judging it. Start with `data/navigation.json`, `data/games.json`, `methods.qmd`, `references/SOURCE-INDEX.md`, `references/PAYWALLED-WISHLIST.md`, and the applicable policies. Inspect existing local literature and acquisition logs before downloading again. Resolve all paths from this repository, not the T1D Simulator working directory.
 
 Read [claim and source verification](references/claim-verification.md) for every scientific review or revision. Read [domain appraisal](references/domain-appraisal.md) for the relevant subject areas. Read [outputs and verification](references/outputs.md) for whole-base reviews and completed deliverables.
+
+Read [academic review writing](references/academic-review-writing.md) before planning or rewriting review prose. Use it to distinguish a critical synthesis from an annotated bibliography, product catalogue, or developer guide. A chapter revision normally uses the existing Quarto source and site/tablet build; do not create a separate review PDF unless requested.
+
+## Academic synthesis
+
+Organise the chapter around a substantive question and a supported argument, not around one paragraph per paper. Compare findings on shared dimensions, explain consequential disagreements, and state the conditions under which a conclusion holds. Trace pivotal numerical findings to inspected results, including comparator and follow-up. Keep research synthesis in the main text, product inventories in the canonical catalogue, and original applications in concise, explicitly labelled sections or boxes.
+
+Concision means removing repetition and empty framing, not deleting mechanisms, quantitative context, contrary findings, or necessary uncertainty. Do not impose a word target, paragraph formula, or uniform chapter structure across disciplines. Use domain-appropriate published reviews as inspectable structural benchmarks, not authorities for copying their language or assuming their conclusions are correct. Apply the writing reference's acceptance checks before reporting a pilot ready.
 
 ## Essential evidence rules
 

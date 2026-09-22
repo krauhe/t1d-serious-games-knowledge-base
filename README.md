@@ -17,6 +17,7 @@ The [game catalogue](https://krauhe.github.io/t1d-serious-games-knowledge-base/e
 | What physiology matters when modelling glucose? | [T1D Physiology and Modelling](knowledge/physiology/index.qmd) |
 | What could help projects survive? | [Adoption and sustainability](knowledge/sustainability/index.qmd) |
 | When can a game become medical-device software? | [Regulatory boundaries and development pathways](knowledge/regulation/regulatory-boundaries.qmd) |
+| What do the findings imply across the whole field? | [Discussion and Conclusions](knowledge/discussion.qmd) |
 
 The audience is researchers, clinicians, educators, designers and developers. Physiological modelling is relevant to some games, not a prerequisite for psychosocial or experiential learning.
 
@@ -24,7 +25,7 @@ The audience is researchers, clinicians, educators, designers and developers. Ph
 
 This resource grew out of research for [T1D Simulator](https://github.com/krauhe/t1d-simulator). Its aim is broader: make useful T1D learning games easier to discover, develop, evaluate and maintain, irrespective of who creates them.
 
-Our hypothesis is that a brochure requires fewer interdependent forms of maintenance than a game. Games can depend on combined clinical, pedagogical, design and software expertise; funding changes or contributor turnover may leave that knowledge without an owner. The [sustainability chapters](knowledge/sustainability/index.qmd) distinguish supporting evidence from untested explanations.
+The [introduction](index.qmd#working-hypotheses) sets out four working hypotheses about development burden, continuity of funding and expertise, professional familiarity, and fit with learners and care delivery. The knowledge base examines these explanations rather than assuming that they account for every unavailable or unused game. The final [Discussion and Conclusions](knowledge/discussion.qmd) returns to each hypothesis and integrates the principal findings.
 
 Reusable evidence, design patterns and evaluation methods are intended to reduce duplicated work. T1D Simulator's source and physiological model are available under the [GNU General Public License version 3](https://github.com/krauhe/t1d-simulator/blob/main/LICENSE).
 

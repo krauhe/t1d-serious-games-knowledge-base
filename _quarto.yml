@@ -94,6 +94,9 @@ website:
           - knowledge/sustainability/index.qmd
           - knowledge/sustainability/why-games-disappear.qmd
           - knowledge/sustainability/maintenance-patterns.qmd
+      - section: "Synthesis"
+        contents:
+          - knowledge/discussion.qmd
       - section: "Methods and sources"
         contents:
           - methods.qmd

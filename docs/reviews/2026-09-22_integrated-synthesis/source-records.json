@@ -1,0 +1,98 @@
+{
+  "date": "2026-09-22",
+  "scope": "Targeted integration of existing chapters and working hypotheses, followed by the user-approved introductory rationale; not a comprehensive literature update or a new systematic review.",
+  "sources": [
+    {
+      "id": "clark2016",
+      "doi": "10.3102/0034654315582065",
+      "file": "private-literature/articles/Clark 2016 - Digital Games, Design, and Learning A Systematic Review and Meta-Analysis.xml",
+      "urls": ["https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4748544/fullTextXML"],
+      "identity_terms": ["digital games", "killingsworth"],
+      "reading": "Reused learning-pilot appraisal; re-read abstract, media/value-added distinction, Tables 3-5 and relevant results/discussion through XML extraction.",
+      "supports": "Within-game enhanced-design estimate g=0.34, CI 0.17-0.51, 20 studies/40 effects; educational rather than T1D population. No equal-effect or universally optimal mechanic claim."
+    },
+    {
+      "id": "ebrahimpour2015",
+      "doi": "10.5812/ijp.25(3)2015.427",
+      "file": "private-literature/articles/Ebrahimpour 2015 - Insulin Injection Distress Trial.pdf",
+      "urls": ["https://pmc.ncbi.nlm.nih.gov/articles/PMC4505990/", "https://doi.org/10.5812/ijp.25(3)2015.427", "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4505990/fullTextXML"],
+      "identity_terms": ["insulin injection", "ebrahimpour"],
+      "reading": "Source-check agent read PDF p. 2 sections 3.1-3.4, p. 3 Results/Table 2 and p. 4 flow diagram; cross-checked existing evaluation chapter.",
+      "supports": "30 children, ages 3-12, 15 per arm; mother-rated distress; repeated-measures p=.033 versus nonsignificant pointwise tests; exposure one week but assessments also after stopping and two weeks later."
+    },
+    {
+      "id": "yao2024",
+      "doi": "10.2196/43574",
+      "file": "private-literature/articles/Yao 2024 - RW - Electronic Games Diabetes Meta-analysis.pdf",
+      "urls": ["https://games.jmir.org/2024/1/e43574", "https://pmc.ncbi.nlm.nih.gov/articles/PMC10897792/", "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10897792/fullTextXML"],
+      "identity_terms": ["electronic interactive games", "yao"],
+      "reading": "Source-check agent read PDF p. 1 abstract, p. 3 population, p. 4 HbA1c results and Figure 4; root read PMC results/eligibility. Underlying trials not reappraised.",
+      "supports": "HbA1c: 7 studies/607 participants, mean difference -0.09 percentage points, 95% confidence interval -0.29 to 0.10; entire review: 9 studies/913 participants, 747 with T2D; search through 1 April 2023; glycaemic endpoint required."
+    },
+    {
+      "id": "reinders2024",
+      "doi": "10.1016/j.diabres.2024.111833",
+      "file": "private-literature/articles/Reinders 2024 - RW - Serious Digital Games Accessibility.pdf",
+      "urls": ["https://pure.tue.nl/ws/portalfiles/portal/338845590/1-s2.0-S0168822724007435-main.pdf", "https://research.tue.nl/en/publications/serious-digital-games-for-diabetes-mellitus-a-scoping-review-of-i/", "https://research.tue.nl/files/338845590/1-s2.0-S0168822724007435-main.pdf", "https://pure.amsterdamumc.nl/en/publications/serious-digital-games-for-diabetes-mellitus-a-scoping-review-of-i/", "https://doi.org/10.1016/j.diabres.2024.111833"],
+      "identity_terms": ["reinders", "111833"],
+      "reading": "Source-check agent read printed pp. 7-9/PDF pp. 8-10, section 3.5 and Discussion; primary access investigation, secondary evidence for game effects.",
+      "supports": "21/23 research-origin games not publicly available in a mixed T1D/T2D sample; literature search June 2023, store searches June 2023/May 2024; neither longitudinal disappearance nor cause attribution."
+    },
+    {
+      "id": "zurynski2023",
+      "doi": "10.1186/s13012-023-01315-x",
+      "file": "private-literature/articles/Zurynski 2023 - RW - Healthcare Program Sustainability.html",
+      "urls": ["https://pmc.ncbi.nlm.nih.gov/articles/PMC10641997/", "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10641997/fullTextXML"],
+      "identity_terms": ["zurynski", "built to last"],
+      "reading": "Sustainability source-check agent read Par38-41, Par44, Par46, Par48/Table 3; findings checked against existing chapter.",
+      "supports": "124 studies; 8 explicit discontinued-programme studies; reported staff/funding/training/accountability factors, not causal effect estimates or T1D-game failure causes; does not establish clinician brochure preference."
+    },
+    {
+      "id": "kabore2022",
+      "doi": "10.3389/fdgth.2022.1014375",
+      "file": "private-literature/articles/Kabore 2022 - Barriers and facilitators for the sustainability of digital health interventions in low an.xml",
+      "urls": ["https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9742266/fullTextXML"],
+      "identity_terms": ["1014375", "sustainability of digital health"],
+      "reading": "Sustainability source-check agent read XML Results 3.3.1 (s3c1), including first paragraph; existing chapter reviewed.",
+      "supports": "Adjacent low-/middle-income-country digital-health evidence on training, infrastructure and added workload; not comparative game-brochure costs or T1D clinician familiarity."
+    },
+    {
+      "id": "fda2022",
+      "file": "private-literature/articles/FDA 2022 - RW - Policy for Device Software Functions.pdf",
+      "urls": ["https://www.fda.gov/media/80958/download"],
+      "identity_terms": ["policy for device software functions", "september 28, 2022"],
+      "reading": "Reused official-source appraisal; root re-read scope and Appendix A items 2-3 from PDF. Live official PDF opened through web as well as local GET check.",
+      "supports": "General education/training examples; not a product-specific determination or a blanket exemption for game interfaces."
+    },
+    {
+      "id": "mdcg2025",
+      "file": "private-literature/articles/MDCG 2025 - RW - Software Qualification and Classification Rev1.pdf",
+      "urls": ["https://health.ec.europa.eu/document/download/b45335c5-1679-4c71-a91c-fc7a4d37f12b_en?filename=md_mdcg_2019_11_guidance_qualification_classification_software_en.pdf"],
+      "identity_terms": ["2019-11", "june 2025"],
+      "reading": "Reused official-source appraisal; root re-read intended-purpose definition and section 3 therapeutic examples. Live official PDF opened through web as well as local GET check.",
+      "supports": "Intended medical purpose is central; therapeutic interactive interventions can be medical devices without insulin calculations. Guidance, not product authorisation."
+    }
+  ],
+  "introductory_rationale_source": {
+    "id": "nice2022ng17",
+    "citation": "National Institute for Health and Care Excellence (NICE) (2022). Type 1 diabetes in adults: diagnosis and management. NG17, updated 17 August 2022, section 1.3.",
+    "used_in": "index.qmd, From information to experience, opening sentence",
+    "url": "https://www.nice.org.uk/guidance/ng17/chapter/recommendations",
+    "verified_on": "2026-09-22",
+    "http_status_local": 200,
+    "reading": "Locally inspected HTML title, last-updated date and recommendations 1.3.1, 1.3.4 and 1.3.6: structured education, practical self-management knowledge and skills, and information from diagnosis onwards.",
+    "file": "private-literature/articles/NICE 2022 - RW - NG17 Recommendations.html",
+    "sha256": "546c0f4a9d656a78c7e91356cfb880d9b779b0f460888aacb7d54e6c0c6cbd7a",
+    "supports": "The introductory description of information, professional guidance and structured skills education. Recommendations do not establish actual provision in every service or the efficacy of games.",
+    "access_note": "Direct local-computer GET returned the full recommendations with HTTP 200; the web-tool open was blocked with HTTP 403.",
+    "editorial_status": "User-approved introductory text implemented on 22 September 2026. The proposed benefit of guided experimentation remains explicitly a hypothesis; no Bloom taxonomy disclaimer added."
+  },
+  "acquisition": "Eight existing full texts reused for the integrated synthesis; the subsequent introductory rationale adds a locally retained NICE recommendations page. Local GET logs record technical access separately from source identity and reading.",
+  "full_text_gaps_for_cited_sources": [],
+  "searches": [
+    {"interface":"web search","query":"\"Serious digital games for diabetes mellitus\" Reinders 2024 111833 full text","purpose":"Identify institutional public citation route; not evidence update"},
+    {"interface":"web search","query":"\"Effect of Playing Interactive Computer Game\" Ebrahimpour 2015 distress PMC","purpose":"Identify public fulltext citation route"},
+    {"interface":"web search","query":"\"Electronic Interactive Games for Glycemic Control\" \"PMC\" Yao 2024","purpose":"Identify alternate repository route after empty publisher response"}
+  ],
+  "limitations": "Targeted support for synthesis only. No new playtesting, clinician study, comparative costing, product-survival cohort, complete regulatory update or whole-base source revalidation. Concurrent agents checked disjoint source subsets; this is not independent human screening. Newly surfaced SugarVita trial candidate was not appraised or incorporated in this bounded integration."
+}

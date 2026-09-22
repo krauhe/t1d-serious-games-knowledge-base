@@ -22,6 +22,16 @@ Newly used Chadt and Al-Hasani (2020), Gradel et al. (2018), and Steiner et al. 
 
 The original audit backlog preserves erroneous citation identities as historical findings. The 12 rejected physiological identifiers in F01 are **not active requests to acquire those unrelated articles**; consult the correction log before acquisition. Unidentified DeFronzo/Søeborg/Bondia attributions were removed rather than replaced with plausible but unverified papers.
 
+## Model-source update — 22 September 2026
+
+Cobelli et al. (2009), previously listed above, has now been acquired and its relevant modelling sections inspected. The Kovatchev (2009) and Rizza (1981) acquisition gaps are not resolved by that update. The following new gaps concern the revised model chapters; detailed local attempts and reading boundaries are in the [model-source register](../docs/reviews/2026-09-22_model-source-register.json).
+
+| Source | Identifier | Actual access and priority | Lawful next route |
+|---|---|---|---|
+| Bergman et al. (1979), *Quantitative estimation of insulin sensitivity* | DOI `10.1152/ajpendo.1979.236.6.E667`; PMID 443421 | Abstract inspected. Author-upload PDF returned HTTP 403; publisher metadata indicates subscription access. Medium priority: verify original derivation and experimental details beyond the abstract. | Institutional journal access, interlibrary loan or author manuscript. |
+| Wilinska et al. (2010), *Simulation environment to evaluate closed-loop insulin delivery systems in type 1 diabetes* | DOI `10.1177/193229681000400117`; PMCID PMC2825634 | Relevant full text read online, but no local full text retained. PMC challenge, PDF HTTP 403 and XML HTTP 500. Open-access retrieval failure, not an established paywall. High priority for retaining the inspected protocol and Table 3. | Retry ordinary PMC/publisher access or obtain a lawful library/author copy. |
+| Dalla Man et al. (2014), *The UVA/PADOVA Type 1 Diabetes Simulator: New Features* | DOI `10.1177/1932296813514502`; PMCID PMC4454102 | Relevant full text read online; local routes returned the same challenge/HTTP failures. High priority for retaining version, population and component-validation details. | Retry ordinary PMC/publisher access or obtain a lawful library/author copy. |
+
 ## Targeted author follow-up — 15 September 2026
 
 1. **Hejlesen, Plougmann and Cavan (2000), “DiasNet: an Internet tool for communication and education in diabetes”, pp. 563–567, PMID 11187615.** [Institutional bibliographic record](https://vbn.aau.dk/en/publications/diasnet-an-internet-tool-for-communication-and-education-in-diabe/) verified locally (HTTP 200); no full-text download link on that record. PubMed returned a cookie challenge locally. Abstract consulted through indexed PubMed content, not full-text appraisal. Seek an author copy or interlibrary loan. This is an educational-simulation antecedent, not a new serious-game trial.

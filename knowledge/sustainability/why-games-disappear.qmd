@@ -1,14 +1,14 @@
 ---
 title: "Why Serious Games Disappear"
 description: "Evidence, system barriers and testable hypotheses about discontinuation"
-date: "2026-09-16"
+date: "2026-09-22"
 ---
 
 ## Non-availability is not necessarily abandonment
 
 A research game may never be released publicly. A previously available game may stop working, lose distribution or become unsupported. The [availability audit](../games/availability.qmd) documents the access gap; it cannot determine which pathway caused each case.
 
-Our **sustainability hypothesis** is that a brochure requires fewer interdependent forms of maintenance than a serious game. Games may need coordinated clinical, pedagogical, design and software expertise, plus distribution and user support. Losing a key contributor or grant may remove both operational ownership and undocumented knowledge. The contribution of these causes to type 1 diabetes (T1D) games has not been established.
+The [working hypotheses H1–H4](../../index.qmd#working-hypotheses) distinguish resource burden, continuity, professional familiarity and fit with care delivery. This chapter examines those explanations for type 1 diabetes (T1D) games; the [overall discussion](../discussion.qmd#hypothesis-assessment) assesses their support without treating non-availability as evidence of a particular cause.
 
 ## What adjacent research suggests
 
@@ -38,6 +38,8 @@ These are hypotheses and investigative questions, not measured frequencies in T1
 Availability alone does not create an education pathway. A product must also fit the person's age, language, learning needs and available devices, and the clinic must know when and how to introduce it. A supervised paediatric study cannot establish suitability for an unsupervised newly diagnosed adult.
 
 Uncertain ownership, unclear evaluation and staff effort are plausible adoption barriers supported indirectly by the implementation literature above. Their relevance to an individual clinic requires local investigation. This knowledge base cannot explain why any particular person received—or did not receive—a game during diagnosis education.
+
+**Professional familiarity (H3)** proposes a more specific pathway: an educator may know a game exists but never have played it, inspected its explanations or learned how to introduce it. Familiar materials may therefore be easier to recommend. The sources appraised here do not directly test this mechanism in T1D-game referral. A useful test would distinguish awareness, hands-on experience, perceived educational value and actual recommendation, while accounting for staff time and product suitability. A preference for a familiar resource must not automatically be interpreted as resistance to games: it may also reflect a reasoned assessment of evidence or learner needs.
 
 ### The brochure comparison: specify the task being replaced
 

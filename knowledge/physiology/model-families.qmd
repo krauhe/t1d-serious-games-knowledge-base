@@ -1,96 +1,30 @@
 ---
 title: "Glucose–insulin model families"
-description: "A purpose-led comparison of mechanistic, control-oriented, stochastic, and data-driven models relevant to type 1 diabetes serious games."
-status: "Foundational synthesis"
-updated: 2026-09-06
-evidence-cutoff: "Inherited curated synthesis; targeted citation corrections and appraisal on 6 September 2026, not a comprehensive search update"
-source-note: "General research-model comparison; inclusion does not imply endorsement for clinical use."
+description: "Choosing physiological representations for learning objectives, with links to the detailed research-model comparison."
+status: "Targeted scientific revision"
+updated: 2026-09-22
+evidence-cutoff: "Targeted model-source appraisal on 22 September 2026; not a comprehensive contemporary-model search"
+source-note: "Detailed model evidence is maintained in the canonical physiological reference."
 ---
 
-**Design position.** A model is a claim about which mechanisms matter for a particular purpose. For ==type 1 diabetes== (T1D) serious games, the best model is not automatically the most anatomically detailed or the model with the best short-horizon prediction. It is the simplest model that preserves the causal relationships required by the learning objectives, behaves safely at edge cases, and can be validated for its intended use.
+The detailed model comparison now has one primary home: [research-model profiles and comparison table](reference/29-model-comparison.qmd). It covers Bergman, Sorensen, Hovorka, Dalla Man, the Virginia–Padova platform, the Cambridge extension and Al Ahdab's ==type 2 diabetes (T2D)== comparator. [Model identification and validation](reference/28-mathematical-models.qmd) explains the experimental and statistical basis for interpreting those models.
 
-[Back to module index](index.qmd) · [Glucose–insulin system](glucose-insulin-system.qmd) · [Variability and safety](variability-and-safety.qmd)
+## Choosing a representation for a learning objective
 
-## Distinguish model purpose before model structure
+For ==type 1 diabetes (T1D)== games, physiological modelling is relevant when the player is intended to learn relationships among actions, bodily processes and glucose responses. A game about coping, communication or social support need not contain a glucose–insulin simulation.
 
-Research models serve different questions:
+The following are **design and appraisal recommendations**, not evidence that a particular model improves learning.
 
-- **Physiological explanation:** Which organs, pools, and signals account for observed fluxes?
-- **Parameter estimation:** Can insulin sensitivity or glucose effectiveness be identified from an experiment?
-- **Control design:** What compact dynamics are sufficient to predict and regulate glucose over a short horizon?
-- **In silico trials:** Does a controller remain safe across a virtual population and specified disturbances?
-- **Education:** Does the representation produce interpretable consequences that support a learning objective?
+1. **Define the relationship the learner should understand.** Exploring delayed insulin action requires different representations from identifying carbohydrate-containing foods. Do not select a model by its number of organs, states or equations.
+2. **Identify what the player can change and what the model actually represents.** A glucose-ingestion input does not establish a mixed-food model. If two foods differ only in an assigned absorption parameter, explain that abstraction rather than implying that their separate metabolic pathways are simulated.
+3. **Separate repetition from variability.** Repeating the same scenario with one changed input supports comparison. When variation is introduced, distinguish stable character traits, changing physiological conditions and measurement noise. Their educational benefit and tolerability need evaluation with learners.
+4. **Make explanations consistent with the mechanism.** An explanatory display should not attribute a rise to a hormone that the model does not represent. An effective parameter may be useful computationally without identifying a unique biological cause.
+5. **Evaluate physiological and educational validity separately.** Plausible trajectories do not demonstrate improved understanding, transfer to unfamiliar scenarios or appropriate interpretation of the game's limits. Those outcomes require [learning-outcome evaluation](../design/evaluation.qmd).
 
-A model validated for one purpose is not automatically valid for another. Good controller performance does not establish anatomical fidelity; reproducing an average meal curve does not establish exercise validity; and a plausible educational trajectory is not evidence of clinical predictive accuracy ([Cobelli et al., 2009](https://pubmed.ncbi.nlm.nih.gov/20936056/)).
+## Evidence needed before extending a model
 
-## Major model families
+A published model's validation belongs to its specified population, inputs and protocol. Hovorka's fasting-oriented prediction evaluation is not validation of every meal or exercise extension; Al Ahdab's combined T2D model is not a validated T1D model. The [detailed profiles](reference/29-model-comparison.qmd) locate the supporting studies and their boundaries.
 
-| Family and examples | Core abstraction | Strengths | Important limitations |
-|---|---|---|---|
-| Minimal identification models, including Bergman | A compact glucose compartment plus a remote insulin-action state | Few parameters; useful for estimating insulin sensitivity from intravenous tests | No oral meal or subcutaneous depot in the original form; incomplete representation of T1D daily life ([Bergman et al., 1979](https://pubmed.ncbi.nlm.nih.gov/443421/)) |
-| Organ-resolved physiological models, including Sorensen | Multiple organ and vascular compartments with explicit hormone and substrate flows | Mechanistic interpretation and organ-level questions | Many parameters, difficult individual identification, and input routes that may not match everyday T1D ([Sorensen, 1985](https://hdl.handle.net/1721.1/15234)) |
-| Control-oriented compartmental models, including Hovorka | Subcutaneous insulin depots, plasma insulin, glucose pools, meal appearance, and separate insulin-action channels | Published parameters, tractability, and extensive use in closed-loop research | Linear insulin action in the original formulation; no native exercise or glucagon subsystem ([Hovorka et al., 2004](https://pubmed.ncbi.nlm.nih.gov/15382830/)) |
-| Meal-centred whole-body models, including Dalla Man and the Virginia–Padova platform | Detailed meal appearance, nonlinear utilization, hepatic regulation, and virtual subjects | Strong postprandial structure and broad use for preclinical controller evaluation | Complex calibration; individual virtual-subject parameters are not fully open ([Dalla Man et al., 2007](https://pubmed.ncbi.nlm.nih.gov/17926672/); [Dalla Man et al., 2014](https://pubmed.ncbi.nlm.nih.gov/24876534/)) |
-| Stochastic virtual-population models, including Cambridge extensions | A mechanistic core plus between-person and within-person variability and sensor error | Supports robustness testing and distributions of outcomes | Statistical variability may not identify the biological cause of each deviation ([Wilinska et al., 2010](https://pubmed.ncbi.nlm.nih.gov/20167177/)) |
-| Online control and data-driven models | Empirical insulin-action curves, system identification, machine learning, or hybrids | Adaptation and short-horizon operational prediction | Design considerations: inspect interpretability, distribution shift, and whether learned associations support causal explanations; no single empirical performance claim is made |
+For an educational extension, retain the original model version, explain the added mechanism, identify the supporting measurements and test the combined behaviour. Then assess the intended interpretation with learners. This is a proposed development workflow, not a formally validated assessment instrument.
 
-The Virginia–Padova platform was accepted by the ==United States Food and Drug Administration== (FDA) for specified preclinical evaluation of artificial-pancreas control strategies, an important regulatory milestone. That status applies to an intended regulatory use and validation programme; it does not mean that every extension, game mechanic, or educational claim inherits regulatory validation ([Kovatchev et al., 2009](https://pubmed.ncbi.nlm.nih.gov/19444330/), abstract inspected; full-text appraisal pending).
-
-## Structural choices that matter in games
-
-The following are **modelling and educational-design inferences**, except where a specific empirical observation is cited. They are not evidence that a particular model improves learning.
-
-### One glucose pool or several
-
-A one-pool model is easy to explain but cannot naturally represent blood-to-interstitial lag or delayed tissue exchange. Two-pool models can distinguish an accessible circulation from a more slowly equilibrating peripheral pool, but those pools are mathematical aggregates rather than literal anatomical containers ([Cengiz and Tamborlane, 2009](https://pubmed.ncbi.nlm.nih.gov/19469670/)).
-
-### Linear or saturating insulin action
-
-Linear insulin-action states are identifiable and computationally convenient. Human clamp evidence shows, however, that insulin effects are nonlinear and tissue-specific: suppression of glucose production reaches its maximal effect at lower insulin concentrations than stimulation of whole-body glucose utilization in 15 healthy participants ([Rizza et al., 1981](https://pubmed.ncbi.nlm.nih.gov/7018254/)). The cited comparison is abstract-supported; full-text appraisal is pending. **Modelling inference:** extrapolating a linear model beyond its calibration range requires separate validation.
-
-### Deterministic or stochastic trajectories
-
-Deterministic models make causal demonstrations reproducible. Stochastic components can represent absorption, sensitivity, meals, and measurement variation, but unexplained noise can frustrate learners. A useful compromise is hierarchical variability: stable virtual-person traits, slower day-level modifiers, and small event-level variation, each bounded and disclosed.
-
-### Mechanistic or data-driven modifiers
-
-Mechanistic states support explanation and counterfactual exploration. Data-driven residual models can improve prediction within the training distribution, but may encode correlations without teachable causal meaning. Hybrid models should label which outputs arise from known structure and which arise from learned correction.
-
-## Evidence and validation ladder
-
-**Proposed validation framework**, not a published or formally validated appraisal instrument.
-
-1. **Dimensional and conservation checks:** units, non-negative stores, and mass-balance behaviour are coherent.
-2. **Mechanism-level checks:** isolated meals, insulin, activity, and counterregulation have the expected direction and time order.
-3. **Scenario checks:** combinations reproduce qualitative findings from relevant human studies.
-4. **Population checks:** variability spans plausible outcomes without relying on implausible parameter combinations.
-5. **Edge-case checks:** prolonged insulin deficiency, overlapping insulin and exercise, delayed meals, and sensor lag do not create silent numerical or conceptual failures.
-6. **Educational checks:** intended learners form more accurate mental models and do not interpret the game as personal treatment guidance.
-
-The final step is not reducible to physiological fit. Educational validity requires user research and learning-outcome evaluation.
-
-### Evidence limitations
-
-- Published model parameters often come from small, demographically narrow cohorts and controlled protocols.
-- Model comparison is complicated by different inputs, outputs, datasets, and intended uses.
-- Proprietary parameter sets restrict independent reproduction.
-- Exercise, stress, illness, menstrual-cycle effects, and long-term adaptation remain incompletely represented in general-purpose glucose–insulin models.
-- “Virtual patient” is a modelling term, not proof that the simulation predicts a real individual.
-
-## References
-
-- [Bergman, R.N. et al. (1979). Quantitative estimation of insulin sensitivity. *American Journal of Physiology*, 236, E667–E677.](https://pubmed.ncbi.nlm.nih.gov/443421/)
-- [Cengiz, E. and Tamborlane, W.V. (2009). A tale of two compartments: interstitial versus blood glucose monitoring. *Diabetes Technology & Therapeutics*, 11(Suppl 1), S11–S16.](https://pubmed.ncbi.nlm.nih.gov/19469670/)
-- [Cobelli, C. et al. (2009). Diabetes: models, signals, and control. *IEEE Reviews in Biomedical Engineering*, 2, 54–96.](https://pubmed.ncbi.nlm.nih.gov/20936056/)
-- [Dalla Man, C., Rizza, R.A. and Cobelli, C. (2007). Meal simulation model of the glucose–insulin system. *IEEE Transactions on Biomedical Engineering*, 54, 1740–1749.](https://pubmed.ncbi.nlm.nih.gov/17926672/)
-- [Dalla Man, C. et al. (2014). The Virginia–Padova type 1 diabetes simulator: new features. *Journal of Diabetes Science and Technology*, 8, 26–34.](https://pubmed.ncbi.nlm.nih.gov/24876534/)
-- [Hovorka, R. et al. (2004). Nonlinear model predictive control of glucose concentration in subjects with type 1 diabetes. *Physiological Measurement*, 25, 905–920.](https://pubmed.ncbi.nlm.nih.gov/15382830/)
-- [Kovatchev, B.P. et al. (2009). In silico preclinical trials: a proof of concept in closed-loop control of type 1 diabetes. *Journal of Diabetes Science and Technology*, 3, 44–55.](https://pubmed.ncbi.nlm.nih.gov/19444330/)
-- [Rizza, R.A., Mandarino, L.J. and Gerich, J.E. (1981). Dose-response characteristics for effects of insulin on production and utilization of glucose in man. *American Journal of Physiology*, 240, E630–E639.](https://pubmed.ncbi.nlm.nih.gov/7018254/)
-- [Sorensen, J.T. (1985). *A physiologic model of glucose metabolism in man and its use to design and assess improved insulin therapies for diabetes*. Massachusetts Institute of Technology.](https://hdl.handle.net/1721.1/15234) Access was intermittent during local checks on 6 September 2026: a human-verification challenge was followed by a successful, title-matched institutional response. Continuous public availability is not established.
-- [Wilinska, M.E. et al. (2010). Simulation environment to evaluate closed-loop insulin delivery systems in type 1 diabetes. *Journal of Diabetes Science and Technology*, 4, 132–144.](https://pubmed.ncbi.nlm.nih.gov/20167177/)
-
-## Abbreviation glossary
-
-- **FDA:** United States Food and Drug Administration.
-- **T1D:** type 1 diabetes.
+**Abbreviations:** T1D — type 1 diabetes; T2D — type 2 diabetes.

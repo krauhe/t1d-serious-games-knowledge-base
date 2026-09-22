@@ -67,7 +67,14 @@ copyFileIfPresent('docs/reviews/2026-09-06_corrections/source-access.json', 'doc
 for (const file of [
   '2026-09-16_learning-depth.md', '2026-09-16_physiology-restoration.md',
   '2026-09-16_regulatory-sources.md', '2026-09-16_content-depth-restoration.md',
-  '2026-09-16_physiology-restoration/full-text-backlog.md'
+  '2026-09-16_physiology-restoration/full-text-backlog.md',
+  '2026-09-22_model-chapters.md', '2026-09-22_model-source-register.json',
+  '2026-09-22_learning-pilot.md',
+  '2026-09-22_learning-pilot/source-records.json',
+  '2026-09-22_learning-pilot/local-verification.json',
+  '2026-09-22_integrated-synthesis.md',
+  '2026-09-22_integrated-synthesis/source-records.json',
+  '2026-09-22_integrated-synthesis/local-verification.json'
 ]) copyFileIfPresent('docs/reviews/' + file, 'docs/reviews/' + file);
 for (const directory of ['2026-09-16_learning-depth', '2026-09-16_physiology-restoration']) {
   const source = path.join(projectRoot, 'docs/reviews', directory);
@@ -229,7 +236,7 @@ function renderMarkdown(markdown) {
   const withHighlights = withCallouts.replace(/==([^=\n]+)==/g, '<mark>$1</mark>');
   return marked.parse(withHighlights)
     .replace(/href="([^"]+)\.(qmd|md)(#[^"]*)?"/g, (match, target, extension, anchor = '') =>
-      target.includes('docs/reviews/2026-09-16_') ? match : `href="${target}.html${anchor}"`)
+      /docs\/reviews\/2026-09-(?:16|22)_/.test(target) ? match : `href="${target}.html${anchor}"`)
     .replace(/<a href="(https?:\/\/[^\"]+)"/g, '<a target="_blank" rel="noopener noreferrer" href="$1"');
 }
 

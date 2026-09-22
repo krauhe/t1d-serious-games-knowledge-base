@@ -1,0 +1,90 @@
+{
+  "date": "2026-09-22",
+  "scope": "Targeted critical-synthesis pilot for knowledge/design/learning-science.qmd; not a comprehensive or systematic search update",
+  "sources": [
+    {
+      "id": "wouters2013",
+      "citation": "Wouters et al. (2013)",
+      "doi": "10.1037/a0031311",
+      "file": "private-literature/articles/Wouters 2013 - RW - Cognitive and Motivational Effects of Serious Games.pdf",
+      "reading": "Full-text results and discussion; PDF pp. 9, 11-12, Tables 3-4. Previously inspected abstract/introduction. Online-first pagination differs from journal pagination.",
+      "supports": "Pooled learning, retention and motivation; randomised/nonrandomised subgroups; additional instruction; between-study moderator boundary.",
+      "urls": ["https://ocw.metu.edu.tr/pluginfile.php/11786/mod_resource/content/1/A%20Meta-Analysis%20of%20the%20Cognitive%20and%20Motivational%20Effects%20of%20Serious%20Games.pdf"],
+      "identity_terms": ["wouters", "motivational effects"]
+    },
+    {
+      "id": "clark2016",
+      "citation": "Clark et al. (2016)",
+      "doi": "10.3102/0034654315582065",
+      "file": "private-literature/articles/Clark 2016 - Digital Games, Design, and Learning A Systematic Review and Meta-Analysis.xml",
+      "reading": "Results Tables 3-4; value-added comparisons; play-duration and scaffolding sections; discussion of media comparisons, contextualisation, comparator quality and Caveats and Limitations. Also used as a structural writing benchmark.",
+      "supports": "Distinct causal contrasts; pooled g and CI; scaffolding subgroup; multiple sessions versus duration; overlapping reviews; measurement and comparator limitations.",
+      "urls": ["https://europepmc.org/articles/PMC4748544", "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4748544/fullTextXML"],
+      "identity_terms": ["digital games", "killingsworth"]
+    },
+    {
+      "id": "dunlosky2013",
+      "citation": "Dunlosky et al. (2013)",
+      "doi": "10.1177/1529100612453266",
+      "file": "private-literature/articles/Dunlosky 2013 - RW - Effective Learning Techniques.pdf",
+      "reading": "Scope and comparison framework, PDF pp. 1-3; practice testing and distributed practice, PDF pp. 27-29, 32-34, 36; overall assessment Table 4 previously inspected. Not every technique reappraised.",
+      "supports": "Retrieval versus rereading, corrective feedback, learner/task boundaries, spacing versus massing, spacing interval depends on retention horizon. Structural benchmark for common comparison dimensions.",
+      "urls": ["https://acs.ist.psu.edu/ist521/dunloskyRMNW13.pdf"],
+      "identity_terms": ["dunlosky", "effective learning techniques"]
+    },
+    {
+      "id": "shute2008",
+      "citation": "Shute (2008)",
+      "doi": "10.3102/0034654307313795",
+      "file": "private-literature/articles/Shute_2008_RW_FormativeFeedback.pdf",
+      "reading": "Definition and feedback-complexity discussion; PDF pp. 10-11, 22-24 on scaffolding, prior knowledge and timing. General recommendations are review-level evidence, not independently replicated T1D findings.",
+      "supports": "Formative feedback definition; directive/facilitative support depends on learning stage; no universal immediate-versus-delayed rule.",
+      "urls": ["https://myweb.fsu.edu/vshute/pdf/shute%202008_b.pdf"],
+      "identity_terms": ["formative feedback", "shute"]
+    },
+    {
+      "id": "butler2013",
+      "citation": "Butler et al. (2013)",
+      "doi": "10.1037/a0031026",
+      "file": "private-literature/articles/Butler_2013_ExplanationFeedbackTransfer.pdf",
+      "reading": "Experiments 1-2 methods/results, PDF pp. 2-6 (printed pp. 291-295), Figures 1-2 and general discussion. Experiment 2 reanswer manipulation inspected for competing recall/application explanations.",
+      "supports": "Two-day repeated-question and inference outcomes; analysed n=60 and n=24; 0.45 vs 0.30 inference; 0.66 vs 0.62 repeated; reanswer 0.46 vs 0.37 and limits.",
+      "urls": ["https://sites.wustl.edu/mdl1/files/2026/06/Butler-et-al.-2013-Explanation-feedback-is-better-than-correct-answer-feedback-for-promoting-transfer-of-learning.pdf", "https://bpb-us-e2.wpmucdn.com/sites.wustl.edu/dist/8/805/files/2026/06/Butler-et-al.-2013-Explanation-feedback-is-better-than-correct-answer-feedback-for-promoting-transfer-of-learning.pdf"],
+      "identity_terms": ["explanation feedback", "godbole"]
+    },
+    {
+      "id": "roediger2006",
+      "citation": "Roediger and Karpicke (2006)",
+      "doi": "10.1111/j.1467-9280.2006.01693.x",
+      "file": "private-literature/articles/Roediger 2006 - Test-Enhanced Learning.pdf",
+      "reading": "PDF pp. 1-3: rationale, Experiment 1 methods/results and retention-interval interaction. Experiment 2 not used for a new numerical claim.",
+      "supports": "120 undergraduates; restudy versus free recall without feedback; 5-minute 81% vs 75%, one-week 42% vs 56%; outcomes are recalled passage idea units.",
+      "urls": ["https://learninglab.psych.purdue.edu/downloads/2006/2006_Roediger_Karpicke_PsychSci.pdf"],
+      "identity_terms": ["test-enhanced learning", "karpicke"]
+    },
+    {
+      "id": "butler2010",
+      "citation": "Butler (2010)",
+      "doi": "10.1037/a0019902",
+      "file": "private-literature/articles/Butler_2010_RetrievalTransfer.pdf",
+      "reading": "Abstract and experimental sequence; PDF pp. 8, 10-11 (printed pp. 1125, 1127-1128): same versus rephrased questions, Experiment 2 control/time-on-task account, Experiment 3 methods/results and explicit transfer cues.",
+      "supports": "Four experiments (1a, 1b, 2, 3); week-delayed transfer; final experiment n=20, 0.68 vs 0.44; different knowledge domain but explicit cue to relevant concept; rephrasing did not significantly improve transfer.",
+      "urls": ["https://sites.wustl.edu/mdl1/files/2026/06/Butler-2010-Repeated-testing-produces-superior-transfer-of-learning-relative-to-repeated-studying.pdf", "https://bpb-us-e2.wpmucdn.com/sites.wustl.edu/dist/8/805/files/2026/06/Butler-2010-Repeated-testing-produces-superior-transfer-of-learning-relative-to-repeated-studying.pdf"],
+      "identity_terms": ["repeated testing produces", "butler"]
+    }
+  ],
+  "discovery": [
+    {"query": "\"Simulation-Based Learning in Higher Education\" Chernikova meta-analysis full text", "interface": "web search", "decision": "Chernikova 2020 identified as a potentially useful extension; not used in pilot conclusions. Publisher local GET returned challenge, mediaTUM connection refused, TUM publication record returned 403. Not acquired."},
+    {"query": "\"Testing (quizzing) boosts classroom learning\" Yang 2021 full text", "interface": "web search", "decision": "Candidate for later currency update; abstract and discovery records only; not used to support pilot."},
+    {"query": "\"Testing (quizzing) boosts classroom learning\" site.ucl.ac.uk", "interface": "web search", "decision": "No matching institutional full text selected."},
+    {"query": "\"Simulation-Based Learning in Higher Education\" \"pdf\" Chernikova 2020 LMU", "interface": "web search", "decision": "No additional matching accessible institutional full text selected."},
+    {"query": "\"bul0000309\" \"discovery.ucl.ac.uk\"", "interface": "web search", "decision": "No matching institutional full text selected."},
+    {"query": "\"0034654320933544\" \"pdf\" -site:researchgate.net -site:scispace.com", "interface": "web search", "decision": "Publisher PDF discovered; local retrieval blocked. Unrelated citing documents excluded."},
+    {"query": "Yang Luo Vadillo Yu Shanks 2021 quizzing filetype:pdf site:ac.uk", "interface": "web search", "decision": "Unrelated citing manuscripts excluded."},
+    {"query": "\"Shute\" \"Focus on Formative Feedback\" pdf fsu", "interface": "web search and local author-publication-page GET", "decision": "2008 journal PDF identified through author page; 2007 ETS report is a different version and was not substituted."}
+  ],
+  "deduplication": "DOI/title matched to the existing collection before retrieval; local and remote SHA-256 recorded by verify-sources.py. Repeated papers across reviews not counted as independent studies.",
+  "new_full_text_gaps_for_cited_sources": [],
+  "removed_from_pilot_reference_list": "Cai 2022 and Ericsson 1993: abstract/unresolved support not needed for the narrowed synthesis. Hattie 2007 and Gris 2021: redundant framing references omitted, not rejected as invalid. Existing source and wishlist records retained.",
+  "limitations": "Seven purposively selected sources support this pilot. This is neither an exhaustive educational-psychology review nor evidence that later work does not alter the synthesis. No fresh T1D efficacy search or primary-study risk-of-bias assessment was conducted. Automated identity-term checks are discovery checks; human-readable source passages were separately inspected by the assistant."
+}

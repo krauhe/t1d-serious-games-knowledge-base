@@ -12,6 +12,16 @@
 
 This register separates bibliographic evidence, product verification and image provenance. A located product page is evidence of point-in-time availability, not evidence of educational or clinical effectiveness. A developer claim is recorded as a claim unless independently measured.
 
+## Integrated synthesis — 22 September 2026
+
+The subsequent [integrated Discussion and Conclusions](../knowledge/discussion.qmd) combines chapter findings and assesses the four working hypotheses. Its [revision record](../docs/reviews/2026-09-22_integrated-synthesis.md) and [source ledger](../docs/reviews/2026-09-22_integrated-synthesis/source-records.json) document eight reused full texts, source-reading boundaries and local link checks. It is not a new comprehensive search or a whole-base revalidation.
+
+The subsequently approved [introductory rationale](../index.qmd#from-information-to-experience) adds a central hypothesis about guided experimentation and transfer. Its account of existing diabetes education cites [NICE (2022), NG17 section 1.3](https://www.nice.org.uk/guidance/ng17/chapter/recommendations), checked on 22 September 2026 and added to the same source ledger. The guideline supports the description of educational provision, not the proposed game-learning effect.
+
+## Targeted model-chapter revision — 22 September 2026
+
+Sections 28–29 of the canonical physiological reference were revised and reimported, including corrected model parameters, validation populations and release history, plus the Al Ahdab (2021) T2D comparator. The [revision record](../docs/reviews/2026-09-22_model-chapters.md) and [source register](../docs/reviews/2026-09-22_model-source-register.json) separate inspected evidence, local retention and link access. This targeted appraisal does not change the historical serious-game search cut-off.
+
 ## Targeted chapter development — 16 September 2026
 
 The historical game-search cut-off is unchanged. The subsequent work comprises targeted learning/design appraisal, upstream physiology corrections and structural transfer, sustainability synthesis, and a new regulatory chapter. These are not a new comprehensive search of all games or an independent revalidation of every inherited source.
@@ -111,6 +121,8 @@ The reported counts are preserved as historical claims. Differences may reflect 
 The [game catalogue](../explorer.html) provides all product descriptions, access observations and report-level evidence in one place. The [study register](../data/studies.json) is the machine-readable source for participant numbers, instruments, follow-up, results and appraisal.
 
 ## 5. Correction-era registers
+
+The [22 September learning-science pilot](../docs/reviews/2026-09-22_learning-pilot.md) records critical-synthesis changes and their limits. Its [source records](../docs/reviews/2026-09-22_learning-pilot/source-records.json) identify the seven cited full texts and inspected passages; the [local link log](../docs/reviews/2026-09-22_learning-pilot/local-verification.json) distinguishes verified article routes from failed alternatives. This was a targeted chapter revision, not a new comprehensive search.
 
 The [physiology transfer report](../docs/reviews/2026-09-16_physiology-restoration.md) records canonical-source corrections, full chapter coverage and the distinction between transferred citations and newly appraised evidence. Its [acquisition backlog](../docs/reviews/2026-09-16_physiology-restoration/full-text-backlog.md) identifies unmatched full-text routes.
 

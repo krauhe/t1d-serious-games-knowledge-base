@@ -1,0 +1,91 @@
+---
+title: "Discussion and Conclusions"
+description: "Integrated findings on educational value, adoption, physiological representation, regulation and continuity, with appraisal of the working hypotheses."
+date: "2026-09-22"
+---
+
+## What can games contribute—and what remains unestablished?
+
+The educational case for a serious game is strongest when it identifies a capability that interaction is intended to develop. The corresponding research question is not whether a game contains more information than a brochure, but whether its practice, feedback or simulated experience produces a worthwhile difference for the intended learner. In this synthesis, **transfer** means applying learning to an unpractised task or context; it is not synonymous with completing more game levels.
+
+Evidence from general education supports investigating instructional design rather than assuming an advantage from the medium alone. Across school-to-undergraduate settings, enhanced game designs outperformed standard versions with a pooled standardised mean difference of 0.34 (95% confidence interval 0.17–0.51; 20 studies, 40 effect sizes). These comparisons address changes within games, whereas game-versus-nongame comparisons address whole intervention packages. Neither establishes that the same benefit occurs in diabetes education or identifies a universally effective mechanic ([Clark et al., 2016](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4748544/fullTextXML)). The [learning-science chapter](design/learning-science.qmd) develops the implications for explanations, retrieval, delayed assessment and transfer.
+
+Direct ==type 1 diabetes (T1D)== evidence also favours specific claims over a general verdict that games work. An injection-game trial randomised 30 children aged 3–12 and reported a difference in the repeated-measures analysis of mother-rated procedural distress (*p* = 0.033), but not in the separate between-group comparisons at individual assessments. The small sample, lack of reported blinded assessment and absence of an attention-matched control constrain interpretation. It is a preliminary signal for a defined experience, not evidence of independent injection competence or broad psychological treatment ([Ebrahimpour et al., 2015](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4505990/fullTextXML)).
+
+Clinical benefit remains a separate question. A mixed-diabetes meta-analysis found a pooled difference in ==glycated haemoglobin (HbA1c)== of −0.09 percentage points (95% confidence interval −0.29 to 0.10; seven studies, 607 participants). The interval includes no difference; it does not establish equivalence or exclude benefits for particular interventions. Its mixed populations and requirement for glycaemic outcomes also prevent it from resolving the educational or psychosocial value of T1D games ([Yao et al., 2024](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10897792/fullTextXML)). The [evidence map](games/evidence-map.qmd) retains product-specific positive findings and their limitations rather than replacing them with this pooled result.
+
+Together, these findings justify task-specific development and evaluation, not a universal recommendation to replace existing education with games. A finite game session might achieve its purpose without prolonged return use. Conversely, frequent play might demonstrate appeal without transfer. These are competing interpretations to test against the intended outcome, not assumptions about either successful or unsuccessful engagement.
+
+## Scientific representation, learner experience and responsibility
+
+The physiology and design chapters address different validity questions. A model can reproduce selected glucose measurements without demonstrating that learners understand the represented processes. A comprehensible interface can likewise conceal an inaccurate causal rule. The proposed appraisal therefore has two parts: whether the simulated relationship is defensible within its stated conditions, and whether learners acquire the intended understanding—including its limits. The [model comparison](physiology/model-families.qmd) and [evaluation chapter](design/evaluation.qmd) provide the corresponding scientific and educational checks.
+
+This does not make physiological complexity a general measure of game quality. A narrative about disclosure, social support or treatment burden need not simulate glucose. Its relevant question concerns the experience or capability it addresses, not whether it achieves a glucose target. Likewise, removing interface barriers must not remove the prediction or explanation that constitutes the learning task. The [human-factors chapter](human-factors/onboarding-and-accessibility.qmd) distinguishes unnecessary operational effort from useful instructional effort. These distinctions are appraisal recommendations, not evidence that one design suits all ages, abilities or stages after diagnosis.
+
+Regulatory scope adds a separate boundary. The United States Food and Drug Administration (FDA) describes general educational functions among its non-device examples, while the European Medical Device Coordination Group (MDCG) links software qualification to intended medical purpose and includes therapeutic game-like interventions. An educational appearance, or the absence of insulin calculations, therefore cannot settle a product's status ([FDA, 2022](https://www.fda.gov/media/80958/download), Appendix A; [MDCG, 2025](https://health.ec.europa.eu/document/download/b45335c5-1679-4c71-a91c-fc7a4d37f12b_en?filename=md_mdcg_2019_11_guidance_qualification_classification_software_en.pdf), sections 2–3). The [regulatory chapter](regulation/regulatory-boundaries.qmd) examines the jurisdictions separately. This synthesis does not classify individual products or establish that regulation caused any game's non-release or discontinuation.
+
+The cross-domain implication is to align the learning objective, represented system, assessment and public claim. More elaborate physiology or personalisation is not automatically progress: it needs a defined contribution and may change the evidence and responsibilities required.
+
+<span id="hypothesis-assessment"></span>
+
+## Assessment of the working hypotheses
+
+The [introduction](../index.qmd#working-hypotheses) proposes four explanations for limited uptake or continuity. The access problem is better documented than its causes: Reinders et al. found that 21 of 23 research-origin diabetes games were not publicly available. This was a point-in-time audit combining T1D and type 2 diabetes, not a longitudinal disappearance rate. It cannot distinguish a prototype never intended for public release from a previously distributed game that lost support ([Reinders et al., 2024](https://doi.org/10.1016/j.diabres.2024.111833)).
+
+Adjacent implementation research makes some explanations credible without establishing their contribution to this access gap. A review of healthcare programmes reports staffing, funding continuity, training and accountable roles as sustainability factors, but only eight of its 124 included studies explicitly described discontinued programmes ([Zurynski et al., 2023](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10641997/fullTextXML)). A digital-health review in low- and middle-income countries describes added workload, training and infrastructure constraints; those settings and technologies are not interchangeable with T1D education ([Kaboré et al., 2022](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9742266/fullTextXML)). These sources inform the assessment below; their reported factors are not causal effect estimates.
+
+| Working hypothesis | Assessment from the appraised evidence | Observation needed to distinguish explanations |
+|---|---|---|
+| **H1 — Development and maintenance burden** | Plausible, but the proposed excess over static materials has not been quantified in the sources appraised here. Reports of technical and training demands do not establish a game-versus-brochure cost difference. | Compare development, review, delivery and maintenance effort for the same educational objective, including unpaid work and staff support. |
+| **H2 — Funding and key contributors** | Adjacent healthcare evidence supports investigating continuity of resources, roles and expertise. The contribution of grant endings or contributor departure to particular T1D-game histories remains unresolved. | Follow projects through funding and staffing changes; establish release history, ownership and handover before attributing discontinuation. |
+| **H3 — Professional familiarity** | Not directly tested in the sources appraised for this synthesis. Awareness of a game, first-hand use and willingness to recommend it are different constructs. | Examine whether hands-on familiarisation changes recommendation or referral when evidence, access and workflow conditions are held comparable. |
+| **H4 — Learner and care-delivery fit** | Adjacent digital-health evidence supports workflow and resource concerns. Their relative importance for T1D-game uptake is unquantified; catalogue access restrictions alone do not explain non-use. | Record eligibility, offer, access, start and completion, and investigate reasons among educators, users and non-users. |
+
+The hypotheses can coexist but should not become an unfalsifiable explanation for every outcome. Continued use after a grant ends would challenge a simple funding-dependence account. Low recommendation despite familiarity would direct attention towards perceived value, suitability or workflow. Planned retirement after a completed experiment is not necessarily implementation failure. Weak educational benefit is also a competing explanation that this knowledge base must permit, rather than presuming that non-use always reflects a barrier to an otherwise valuable product.
+
+## Scale, costs and possible responses
+
+Potential reach is not unique to games: a digital brochure can also be distributed widely. The distinctive proposition is that interactive practice and contingent feedback might be delivered repeatedly without an educator supervising every attempt. Whether that possibility justifies the additional effort depends on actual uptake, learning benefit and the support required. This is an economic and educational question to evaluate, not a demonstrated advantage of the catalogue's products.
+
+A useful comparison would separate initial development from recurring content review, software maintenance, distribution and learner support. It would then report those costs alongside meaningful outcomes—not divide them by downloads and call the result cost-effectiveness. High development effort may be justified by a large educational benefit or broad effective use; inexpensive distribution may still deliver little value if the activity is inaccessible or ineffective. A clinically useful, narrowly targeted game should not have to reach millions to justify its existence.
+
+Shared evidence, open-source components, documented design decisions and artificial-intelligence assistance are **candidate responses**, not conclusions embedded in H1–H4. Their proposed contribution is to reduce reconstruction and review work when people develop or take over a project. Test that contribution through successful handovers, time to a verified correction, introduced defects and preserved learning function. These proposals do not supply an accountable owner or establish that educators will adopt the result. Operational details belong in [maintenance patterns](sustainability/maintenance-patterns.qmd).
+
+Maintenance must also preserve the link between a product and its evidence. Replacing explanatory feedback, changing a learning task or introducing personal treatment outputs changes what requires evaluation. Preserving an executable alone is therefore a different objective from preserving a trustworthy learning intervention. The appropriate extent of reassessment should follow the changed function and claim, rather than assume that every update is either harmless or a wholly new intervention.
+
+## Limits of this synthesis
+
+This is an integration of the knowledge base's current chapters and selected reappraised sources, not a new comprehensive search. Historical search records are incomplete; several underlying sources remain accessible only through abstracts, and source-appraisal depth varies across chapters. The hypotheses were formulated during development of this resource, not prospectively registered or tested in a dedicated causal study. Their status reflects the evidence appraised here, not proof that no relevant study exists elsewhere. [Methods](../methods.qmd) records these boundaries and subsequent updates.
+
+The clinical evidence considered here cannot establish effects for every product, contemporary version or intended population. Adjacent educational and implementation findings suggest mechanisms and comparisons, but do not remove that uncertainty. No new playtesting, clinician interviews, comparative costing or longitudinal product-survival study was conducted for this synthesis.
+
+## Conclusions
+
+Serious games warrant evaluation as specific learning and psychosocial interventions, not as an inherently superior medium. The strongest basis for development is a defined capability, an interaction intended to exercise it and an assessment able to distinguish successful play from retained understanding, transfer or the intended psychosocial benefit. Physiological validity matters when physiology is represented; it neither establishes educational effectiveness nor determines the value of games with other objectives.
+
+The reviewed literature documents a substantial gap between research and public access, but does not establish one dominant explanation. H2 and H4 have relevant adjacent implementation support; H1's comparative resource burden and H3's professional-familiarity mechanism remain untested in the appraised evidence. None can yet be treated as a quantified causal account of T1D-game adoption or discontinuation.
+
+The resulting priority is to connect evidence of benefit with evidence of practical use and continuity: can intended learners access the intervention, benefit from it under realistic conditions, and continue to receive a supported version? A shared knowledge base can make those questions, sources and design decisions easier to inspect. Whether it improves development, adoption or survival is itself a proposition for future evaluation.
+
+## References
+
+Repository links labelled `/fullTextXML` provide complete article text in XML rather than a journal-formatted reading page.
+
+- [Clark, D.B., Tanner-Smith, E.E. and Killingsworth, S.S. (2016) “Digital games, design, and learning: a systematic review and meta-analysis”, *Review of Educational Research*, 86(1), pp. 79–122.](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4748544/fullTextXML)
+- [Ebrahimpour, F. et al. (2015) “Effect of playing interactive computer game on distress of insulin injection among type 1 diabetic children”, *Iranian Journal of Pediatrics*, 25(3), e427.](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4505990/fullTextXML)
+- [Food and Drug Administration (FDA) (2022) *Policy for Device Software Functions and Mobile Medical Applications*. Guidance issued 28 September 2022; Appendix A.](https://www.fda.gov/media/80958/download)
+- [Kaboré, S.S. et al. (2022) “Barriers and facilitators for the sustainability of digital health interventions in low- and middle-income countries: a systematic review”, *Frontiers in Digital Health*, 4, 1014375.](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9742266/fullTextXML)
+- [Medical Device Coordination Group (MDCG) (2025) *Guidance on Qualification and Classification of Software*. MDCG 2019-11 Rev.1, June 2025.](https://health.ec.europa.eu/document/download/b45335c5-1679-4c71-a91c-fc7a4d37f12b_en?filename=md_mdcg_2019_11_guidance_qualification_classification_software_en.pdf)
+- [Reinders, E.F.H. et al. (2024) “Serious digital games for diabetes mellitus: a scoping review of its current state, accessibility, and functionality for patients and healthcare providers”, *Diabetes Research and Clinical Practice*, 216, 111833.](https://doi.org/10.1016/j.diabres.2024.111833) Publisher access not fully verified on 22 September 2026; full text appraised.
+- [Yao, W. et al. (2024) “Electronic interactive games for glycemic control in individuals with diabetes: systematic review and meta-analysis”, *JMIR Serious Games*, 12, e43574.](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10897792/fullTextXML)
+- [Zurynski, Y. et al. (2023) “Built to last? Barriers and facilitators of healthcare program sustainability: a systematic integrative review”, *Implementation Science*, 18, 62.](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10641997/fullTextXML)
+
+## Abbreviation glossary
+
+**T1D — Type 1 diabetes:** the principal disease context of the knowledge base.
+
+**HbA1c — Glycated haemoglobin:** a marker of average glycaemia, distinct from an educational outcome.
+
+**FDA — Food and Drug Administration:** the United States regulator cited for its device-software guidance.
+
+**MDCG — Medical Device Coordination Group:** the European group issuing the cited software-qualification guidance.

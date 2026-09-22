@@ -1,0 +1,181 @@
+{
+  "checked_at": "2026-09-22T07:29:45.157880+00:00",
+  "method": "Local ordinary HTTP GET with redirects and TLS verification; full-text signature/extraction and identity-term checks; source reading logged separately.",
+  "local_files": [
+    {
+      "id": "wouters2013",
+      "path": "private-literature/articles/Wouters 2013 - RW - Cognitive and Motivational Effects of Serious Games.pdf",
+      "bytes": 185378,
+      "sha256": "83eac56f6d783f0896b856635087868f80fdc9985dd76d90ddc08eebc521e75d"
+    },
+    {
+      "id": "clark2016",
+      "path": "private-literature/articles/Clark 2016 - Digital Games, Design, and Learning A Systematic Review and Meta-Analysis.xml",
+      "bytes": 246320,
+      "sha256": "467e5880720f6e429b47abf3df13255017575fe00a9fdc1a2f307b9075414380"
+    },
+    {
+      "id": "dunlosky2013",
+      "path": "private-literature/articles/Dunlosky 2013 - RW - Effective Learning Techniques.pdf",
+      "bytes": 545474,
+      "sha256": "bd6a87faefa16eb3991d03c6487fd0b71b3e8f6676e48eede95dd1009ebd8501"
+    },
+    {
+      "id": "shute2008",
+      "path": "private-literature/articles/Shute_2008_RW_FormativeFeedback.pdf",
+      "bytes": 2264375,
+      "sha256": "4d09067f11e38176db4ed3291917771dc5371473179f1e3b143730be7eb5b05a"
+    },
+    {
+      "id": "butler2013",
+      "path": "private-literature/articles/Butler_2013_ExplanationFeedbackTransfer.pdf",
+      "bytes": 296825,
+      "sha256": "9e0081b434d4ceb33414e0b7e806569cc2654fda15650520b7b48dbfe57acf73"
+    },
+    {
+      "id": "roediger2006",
+      "path": "private-literature/articles/Roediger 2006 - Test-Enhanced Learning.pdf",
+      "bytes": 124136,
+      "sha256": "c957ab90e2fa8ce4139af6bedeacdb2ffeee80dc46e08011d625a37f52c11aec"
+    },
+    {
+      "id": "butler2010",
+      "path": "private-literature/articles/Butler_2010_RetrievalTransfer.pdf",
+      "bytes": 619628,
+      "sha256": "324d4bc5ceb78ab140ea17922b15c034a002ab437dc52f7cb85b1babcc3e87c3"
+    }
+  ],
+  "url_checks": [
+    {
+      "id": "wouters2013",
+      "requested_url": "https://ocw.metu.edu.tr/pluginfile.php/11786/mod_resource/content/1/A%20Meta-Analysis%20of%20the%20Cognitive%20and%20Motivational%20Effects%20of%20Serious%20Games.pdf",
+      "status": 200,
+      "final_url": "https://ocw.metu.edu.tr/pluginfile.php/11786/mod_resource/content/1/A%20Meta-Analysis%20of%20the%20Cognitive%20and%20Motivational%20Effects%20of%20Serious%20Games.pdf",
+      "bytes": 185378,
+      "content_type": "application/pdf",
+      "sha256": "83eac56f6d783f0896b856635087868f80fdc9985dd76d90ddc08eebc521e75d",
+      "format": "pdf",
+      "identity_terms_found": {
+        "wouters": true,
+        "motivational effects": true
+      },
+      "challenge_detected": false,
+      "opening_excerpt": "Journal of Educational Psychology A Meta-Analysis of the Cognitive and Motivational Effects of Serious Games Pieter Wouters, Christof van Nimwegen, Herre van Oostendorp, and Erik D. van der Spek Online First Publication, February 4, 2013. doi: 10.1037/a0031311 CITATION Wouters, P., van Nimwegen, C., van Oostendorp, H., & van der Spek, E. D. (2013, February 4). A Meta-Analysis of the Cognitive and Motivational Effects of Serious Games. Journal of Educational Psychology. Advance online publication. doi: 10.1037/a0031311 Journal of Educational Psychology 2013, Vol. 105, No. 1, 000 © 2013 American Psychological Association 0022-0663/13/$12.00 DOI"
+    },
+    {
+      "id": "clark2016",
+      "requested_url": "https://europepmc.org/articles/PMC4748544",
+      "status": 403,
+      "final_url": "https://europepmc.org/articles/PMC4748544",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "clark2016",
+      "requested_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4748544/fullTextXML",
+      "status": 200,
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4748544/fullTextXML",
+      "bytes": 246320,
+      "content_type": "application/xml",
+      "sha256": "467e5880720f6e429b47abf3df13255017575fe00a9fdc1a2f307b9075414380",
+      "format": "article_xml",
+      "identity_terms_found": {
+        "digital games": true,
+        "killingsworth": true
+      },
+      "challenge_detected": false,
+      "opening_excerpt": "Rev Educ Res Rev Educ Res 464 sageopen RER Review of Educational Research 0034-6543 pmc-is-collection-domain yes pmc-collection-title Sage Choice PMC4748544 PMC4748544.1 4748544 4748544 26937054 10.3102/0034654315582065 10.3102_0034654315582065 1 Article Digital Games, Design, and Learning A Systematic Review and Meta-Analysis Clark Douglas B. Tanner-Smith Emily E. Killingsworth Stephen S. Vanderbilt University 3 2016 3 2016 86 1 265010 79 122 10 02 2016 29 02 2016 09 01 2019 © 2015 The Author(s) 2015 American Educational Research Association https://creativecommons.org/licenses/by-nc/3.0/ This article is distributed under the terms of the Cr"
+    },
+    {
+      "id": "dunlosky2013",
+      "requested_url": "https://acs.ist.psu.edu/ist521/dunloskyRMNW13.pdf",
+      "status": 200,
+      "final_url": "https://acs.ist.psu.edu/ist521/dunloskyRMNW13.pdf",
+      "bytes": 545474,
+      "content_type": "application/pdf",
+      "sha256": "bd6a87faefa16eb3991d03c6487fd0b71b3e8f6676e48eede95dd1009ebd8501",
+      "format": "pdf",
+      "identity_terms_found": {
+        "dunlosky": true,
+        "effective learning techniques": true
+      },
+      "challenge_detected": false,
+      "opening_excerpt": "Improving Students’ Learning With Effective Learning Techniques: Promising Directions From Cognitive and Educational Psychology Psychological Science in the Public Interest 14(1) 4–58 © The Author(s) 2013 Reprints and permission: sagepub.com/journalsPermissions.nav DOI: 10.1177/1529100612453266 http://pspi.sagepub.com John Dunlosky1, Katherine A. Rawson1, Elizabeth J. Marsh2 , Mitchell J. Nathan3, and Daniel T. Willingham4 1 Department of Psychology, Kent State University; 2Department of Psychology and Neuroscience, Duke University; Department of Educational Psychology, Department of Curriculum & Instruction, and Department of Psychology, Uni"
+    },
+    {
+      "id": "shute2008",
+      "requested_url": "https://myweb.fsu.edu/vshute/pdf/shute%202008_b.pdf",
+      "status": 200,
+      "final_url": "https://myweb.fsu.edu/vshute/pdf/shute%202008_b.pdf",
+      "bytes": 2471479,
+      "content_type": "application/pdf",
+      "sha256": "9f880292e9155feb073521033bf126b634aa6e8c46be80c92d71876baa1e5639",
+      "format": "pdf",
+      "identity_terms_found": {
+        "formative feedback": true,
+        "shute": true
+      },
+      "challenge_detected": false,
+      "opening_excerpt": "Review of Educational Research http://rer.aera.net Focus on Formative Feedback Valerie J. Shute REVIEW OF EDUCATIONAL RESEARCH 2008; 78; 153 DOI: 10.3102/0034654307313795 The online version of this article can be found at: http://rer.sagepub.com/cgi/content/abstract/78/1/153 Published on behalf of http://www.aera.net By http://www.sagepublications.com Additional services and information for Review of Educational Research can be found at: Email Alerts: http://rer.aera.net/cgi/alerts Subscriptions: http://rer.aera.net/subscriptions Reprints: http://www.aera.net/reprints Permissions: http://www.aera.net/permissions Downloaded from http://rer.aer"
+    },
+    {
+      "id": "butler2013",
+      "requested_url": "https://sites.wustl.edu/mdl1/files/2026/06/Butler-et-al.-2013-Explanation-feedback-is-better-than-correct-answer-feedback-for-promoting-transfer-of-learning.pdf",
+      "status": null,
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "id": "butler2013",
+      "requested_url": "https://bpb-us-e2.wpmucdn.com/sites.wustl.edu/dist/8/805/files/2026/06/Butler-et-al.-2013-Explanation-feedback-is-better-than-correct-answer-feedback-for-promoting-transfer-of-learning.pdf",
+      "status": 200,
+      "final_url": "https://bpb-us-e2.wpmucdn.com/sites.wustl.edu/dist/8/805/files/2026/06/Butler-et-al.-2013-Explanation-feedback-is-better-than-correct-answer-feedback-for-promoting-transfer-of-learning.pdf",
+      "bytes": 296825,
+      "content_type": "application/pdf",
+      "sha256": "9e0081b434d4ceb33414e0b7e806569cc2654fda15650520b7b48dbfe57acf73",
+      "format": "pdf",
+      "identity_terms_found": {
+        "explanation feedback": true,
+        "godbole": true
+      },
+      "challenge_detected": false,
+      "opening_excerpt": "Journal of Educational Psychology 2013, Vol. 105, No. 2, 290 –298 © 2012 American Psychological Association 0022-0663/13/$12.00 DOI: 10.1037/a0031026 Explanation Feedback Is Better Than Correct Answer Feedback for Promoting Transfer of Learning Andrew C. Butler Namrata Godbole Duke University University of North Carolina–Greensboro Elizabeth J. Marsh This document is copyrighted by the American Psychological Association or one of its allied publishers. This article is intended solely for the personal use of the individual user and is not to be disseminated broadly. All rights, including for text and data mining, AI training, and similar techn"
+    },
+    {
+      "id": "roediger2006",
+      "requested_url": "https://learninglab.psych.purdue.edu/downloads/2006/2006_Roediger_Karpicke_PsychSci.pdf",
+      "status": 200,
+      "final_url": "https://learninglab.psych.purdue.edu/downloads/2006/2006_Roediger_Karpicke_PsychSci.pdf",
+      "bytes": 124136,
+      "content_type": "application/pdf",
+      "sha256": "c957ab90e2fa8ce4139af6bedeacdb2ffeee80dc46e08011d625a37f52c11aec",
+      "format": "pdf",
+      "identity_terms_found": {
+        "test-enhanced learning": true,
+        "karpicke": true
+      },
+      "challenge_detected": false,
+      "opening_excerpt": "PS YC HOLOGICA L SC IENCE Research Article Test-Enhanced Learning Taking Memory Tests Improves Long-Term Retention Henry L. Roediger, III, and Jeffrey D. Karpicke Washington University in St. Louis ABSTRACT—Taking a memory test not only assesses what one knows, but also enhances later retention, a phenomenon known as the testing effect. We studied this effect with educationally relevant materials and investigated whether testing facilitates learning only because tests offer an opportunity to restudy material. In two experiments, students studied prose passages and took one or three immediate free-recall tests, without feedback, or restudied t"
+    },
+    {
+      "id": "butler2010",
+      "requested_url": "https://sites.wustl.edu/mdl1/files/2026/06/Butler-2010-Repeated-testing-produces-superior-transfer-of-learning-relative-to-repeated-studying.pdf",
+      "status": null,
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "id": "butler2010",
+      "requested_url": "https://bpb-us-e2.wpmucdn.com/sites.wustl.edu/dist/8/805/files/2026/06/Butler-2010-Repeated-testing-produces-superior-transfer-of-learning-relative-to-repeated-studying.pdf",
+      "status": 200,
+      "final_url": "https://bpb-us-e2.wpmucdn.com/sites.wustl.edu/dist/8/805/files/2026/06/Butler-2010-Repeated-testing-produces-superior-transfer-of-learning-relative-to-repeated-studying.pdf",
+      "bytes": 619628,
+      "content_type": "application/pdf",
+      "sha256": "324d4bc5ceb78ab140ea17922b15c034a002ab437dc52f7cb85b1babcc3e87c3",
+      "format": "pdf",
+      "identity_terms_found": {
+        "repeated testing produces": true,
+        "butler": true
+      },
+      "challenge_detected": false,
+      "opening_excerpt": "Journal of Experimental Psychology: Learning, Memory, and Cognition 2010, Vol. 36, No. 5, 1118 –1133 © 2010 American Psychological Association 0278-7393/10/$12.00 DOI: 10.1037/a0019902 Repeated Testing Produces Superior Transfer of Learning Relative to Repeated Studying Andrew C. Butler This document is copyrighted by the American Psychological Association or one of its allied publishers. This article is intended solely for the personal use of the individual user and is not to be disseminated broadly. All rights, including for text and data mining, AI training, and similar technologies, are reserved. Washington University in St. Louis The pre"
+    }
+  ]
+}

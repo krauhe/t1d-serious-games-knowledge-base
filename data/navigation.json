@@ -234,6 +234,15 @@
     ]
   },
   {
+    "group": "Synthesis",
+    "items": [
+      {
+        "title": "Discussion and Conclusions",
+        "source": "knowledge/discussion.qmd"
+      }
+    ]
+  },
+  {
     "group": "Methods and sources",
     "items": [
       {

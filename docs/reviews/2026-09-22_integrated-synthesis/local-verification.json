@@ -1,0 +1,318 @@
+{
+  "checked_at": "2026-09-22T08:07:08.468519+00:00",
+  "method": "Local ordinary HTTP GET with redirects and TLS verification; full-text signature/extraction and identity-term checks; source reading logged separately.",
+  "local_files": [
+    {
+      "id": "clark2016",
+      "path": "private-literature/articles/Clark 2016 - Digital Games, Design, and Learning A Systematic Review and Meta-Analysis.xml",
+      "bytes": 246320,
+      "sha256": "467e5880720f6e429b47abf3df13255017575fe00a9fdc1a2f307b9075414380"
+    },
+    {
+      "id": "ebrahimpour2015",
+      "path": "private-literature/articles/Ebrahimpour 2015 - Insulin Injection Distress Trial.pdf",
+      "bytes": 141136,
+      "sha256": "d8d372aff783a011bf007274e2f4845c6e1702b2fa15717870fb41380fd7d903"
+    },
+    {
+      "id": "yao2024",
+      "path": "private-literature/articles/Yao 2024 - RW - Electronic Games Diabetes Meta-analysis.pdf",
+      "bytes": 1185204,
+      "sha256": "02ee69ba1e6f82807177afdf2ddc39d4df8ee9072463bc2cf1ecd2eb5186a28c"
+    },
+    {
+      "id": "reinders2024",
+      "path": "private-literature/articles/Reinders 2024 - RW - Serious Digital Games Accessibility.pdf",
+      "bytes": 1850484,
+      "sha256": "f0e797a3c360830f972ae4dee9f9a56e709c6f96c4f1df07abae52ea9f539c56"
+    },
+    {
+      "id": "zurynski2023",
+      "path": "private-literature/articles/Zurynski 2023 - RW - Healthcare Program Sustainability.html",
+      "bytes": 315872,
+      "sha256": "367e61e61c36ec6660e5f1ad41a09410ff0ce1b3b510433f8c6f1bb9f088ac42"
+    },
+    {
+      "id": "kabore2022",
+      "path": "private-literature/articles/Kabore 2022 - Barriers and facilitators for the sustainability of digital health interventions in low an.xml",
+      "bytes": 156406,
+      "sha256": "7cfacd42a246ed994dfdba55727a84035227056b2a1435a5d197b0ccc454c702"
+    },
+    {
+      "id": "fda2022",
+      "path": "private-literature/articles/FDA 2022 - RW - Policy for Device Software Functions.pdf",
+      "bytes": 864652,
+      "sha256": "7fb21371f814ec843c208e2b98e3505a7f4f47aa845040a419af4929e95d053e"
+    },
+    {
+      "id": "mdcg2025",
+      "path": "private-literature/articles/MDCG 2025 - RW - Software Qualification and Classification Rev1.pdf",
+      "bytes": 489666,
+      "sha256": "ed60b2084a91648bf483eb6c33641e0635e51bfb9712f889124c279b1885f38d"
+    }
+  ],
+  "url_checks": [
+    {
+      "id": "clark2016",
+      "requested_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4748544/fullTextXML",
+      "status": 200,
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4748544/fullTextXML",
+      "bytes": 246320,
+      "content_type": "application/xml",
+      "sha256": "467e5880720f6e429b47abf3df13255017575fe00a9fdc1a2f307b9075414380",
+      "format": "article_xml",
+      "identity_terms_found": {
+        "digital games": true,
+        "killingsworth": true
+      },
+      "challenge_detected": false,
+      "opening_excerpt": "Rev Educ Res Rev Educ Res 464 sageopen RER Review of Educational Research 0034-6543 pmc-is-collection-domain yes pmc-collection-title Sage Choice PMC4748544 PMC4748544.1 4748544 4748544 26937054 10.3102/0034654315582065 10.3102_0034654315582065 1 Article Digital Games, Design, and Learning A Systematic Review and Meta-Analysis Clark Douglas B. Tanner-Smith Emily E. Killingsworth Stephen S. Vanderbilt University 3 2016 3 2016 86 1 265010 79 122 10 02 2016 29 02 2016 09 01 2019 © 2015 The Author(s) 2015 American Educational Research Association https://creativecommons.org/licenses/by-nc/3.0/ This article is distributed under the terms of the Cr"
+    },
+    {
+      "id": "ebrahimpour2015",
+      "requested_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4505990/",
+      "status": 200,
+      "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4505990/",
+      "bytes": 21313,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "868f12227bdb181018a4a7df7981c7cec04b4ca0cf138c9ba788a35b71e82abe",
+      "format": "html_or_other",
+      "identity_terms_found": {
+        "insulin injection": false,
+        "ebrahimpour": false
+      },
+      "challenge_detected": true,
+      "opening_excerpt": null
+    },
+    {
+      "id": "ebrahimpour2015",
+      "requested_url": "https://doi.org/10.5812/ijp.25(3)2015.427",
+      "status": 403,
+      "final_url": "https://brieflands.com/journals/ijp/articles/427",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "yao2024",
+      "requested_url": "https://games.jmir.org/2024/1/e43574",
+      "status": 202,
+      "final_url": "https://games.jmir.org/2024/1/e43574",
+      "bytes": 0,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "format": "html_or_other",
+      "identity_terms_found": {
+        "electronic interactive games": false,
+        "yao": false
+      },
+      "challenge_detected": false,
+      "opening_excerpt": null
+    },
+    {
+      "id": "yao2024",
+      "requested_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10897792/",
+      "status": 200,
+      "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10897792/",
+      "bytes": 21313,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "1f9eaf89c5c40ee530e2e5e1d50f4357bf063d17a93cfac6a19dd5f4f01e521d",
+      "format": "html_or_other",
+      "identity_terms_found": {
+        "electronic interactive games": false,
+        "yao": false
+      },
+      "challenge_detected": true,
+      "opening_excerpt": null
+    },
+    {
+      "id": "reinders2024",
+      "requested_url": "https://pure.tue.nl/ws/portalfiles/portal/338845590/1-s2.0-S0168822724007435-main.pdf",
+      "status": 403,
+      "final_url": "https://pure.tue.nl/ws/portalfiles/portal/338845590/1-s2.0-S0168822724007435-main.pdf",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "reinders2024",
+      "requested_url": "https://research.tue.nl/en/publications/serious-digital-games-for-diabetes-mellitus-a-scoping-review-of-i/",
+      "status": 403,
+      "final_url": "https://research.tue.nl/en/publications/serious-digital-games-for-diabetes-mellitus-a-scoping-review-of-i/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "reinders2024",
+      "requested_url": "https://research.tue.nl/files/338845590/1-s2.0-S0168822724007435-main.pdf",
+      "status": 403,
+      "final_url": "https://research.tue.nl/files/338845590/1-s2.0-S0168822724007435-main.pdf",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "reinders2024",
+      "requested_url": "https://pure.amsterdamumc.nl/en/publications/serious-digital-games-for-diabetes-mellitus-a-scoping-review-of-i/",
+      "status": 403,
+      "final_url": "https://pure.amsterdamumc.nl/en/publications/serious-digital-games-for-diabetes-mellitus-a-scoping-review-of-i/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "zurynski2023",
+      "requested_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10641997/",
+      "status": 200,
+      "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10641997/",
+      "bytes": 21317,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "45a6dc260fbfb0db880fca9c797f840f8a4e6561014b36b319934f1ba9754405",
+      "format": "html_or_other",
+      "identity_terms_found": {
+        "zurynski": false,
+        "built to last": false
+      },
+      "challenge_detected": true,
+      "opening_excerpt": null
+    },
+    {
+      "id": "kabore2022",
+      "requested_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9742266/fullTextXML",
+      "status": 200,
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9742266/fullTextXML",
+      "bytes": 156406,
+      "content_type": "application/xml",
+      "sha256": "7cfacd42a246ed994dfdba55727a84035227056b2a1435a5d197b0ccc454c702",
+      "format": "article_xml",
+      "identity_terms_found": {
+        "1014375": true,
+        "sustainability of digital health": true
+      },
+      "challenge_detected": false,
+      "opening_excerpt": "4104 fdh Frontiers in Digital Health Front Digit Health Frontiers Media SA PMC9742266 9742266 9742266 36518563 10.3389/fdgth.2022.1014375 Barriers and facilitators for the sustainability of digital health interventions in low and middle-income countries: A systematic review Kaboré Soutongnoma Safiata 1 2 3 * Ngangue Patrice 3 4 Soubeiga Dieudonné 3 Barro Abibata 3 Pilabré Arzouma Hermann 3 5 Bationo Nestor 3 5 Pafadnam Yacouba 3 Drabo Koiné Maxime 6 Hien Hervé 2 6 Savadogo Gueswendé Blaise Léon 1 1 Centre D'excellence Africain, Université Nazi BONI, Bobo Dioulasso, Burkina Faso 2 Direction Générale, Institut National de Santé Publique, Ouagad"
+    },
+    {
+      "id": "fda2022",
+      "requested_url": "https://www.fda.gov/media/80958/download",
+      "status": 200,
+      "final_url": "https://www.fda.gov/media/80958/download",
+      "bytes": 864652,
+      "content_type": "application/pdf",
+      "sha256": "7fb21371f814ec843c208e2b98e3505a7f4f47aa845040a419af4929e95d053e",
+      "format": "pdf",
+      "identity_terms_found": {
+        "policy for device software functions": true,
+        "september 28, 2022": true
+      },
+      "challenge_detected": false,
+      "opening_excerpt": "On February 2, 2024, FDA published the final rule to amend the Quality System (QS) regulation in 21 CFR part 820 (89 FR 7496, effective February 2, 2026). The revised 21 CFR part 820 is now titled the Quality Management System Regulation (QMSR). The QMSR harmonizes quality management system requirements by incorporating by reference the international standard specific for medical device quality management systems set by the International Organization for Standardization (ISO), ISO 13485:2016. The FDA has determined that the requirements in ISO 13485 are, when taken in totality, substantially similar to the requirements of the QS regulation, p"
+    },
+    {
+      "id": "mdcg2025",
+      "requested_url": "https://health.ec.europa.eu/document/download/b45335c5-1679-4c71-a91c-fc7a4d37f12b_en?filename=md_mdcg_2019_11_guidance_qualification_classification_software_en.pdf",
+      "status": 200,
+      "final_url": "https://health.ec.europa.eu/document/download/b45335c5-1679-4c71-a91c-fc7a4d37f12b_en?filename=md_mdcg_2019_11_guidance_qualification_classification_software_en.pdf",
+      "bytes": 489666,
+      "content_type": "application/pdf",
+      "sha256": "ed60b2084a91648bf483eb6c33641e0635e51bfb9712f889124c279b1885f38d",
+      "format": "pdf",
+      "identity_terms_found": {
+        "2019-11": true,
+        "june 2025": true
+      },
+      "challenge_detected": false,
+      "opening_excerpt": "Medical Device Medical Device Coordination Group Document MDCG 2019-11 rev. 1 MDCG 2019-11 Rev.1 Guidance on Qualification and Classification of Software in Regulation (EU) 2017/745 – MDR and Regulation (EU) 2017/746 – IVDR October 2019 June 2025 rev.1 This document has been endorsed by the Medical Device Coordination Group (MDCG) established by Article 103 of Regulation (EU) 2017/745. The MDCG is composed of representatives of all Member States and it is chaired by a representative of the European Commission. The document is not a European Commission document and it cannot be regarded as reflecting the official position of the European Commi"
+    },
+    {
+      "id": "reinders2024",
+      "requested_url": "https://doi.org/10.1016/j.diabres.2024.111833",
+      "status": 200,
+      "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168822724007435",
+      "bytes": 2780,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "dcd2baceff19439f153e4336fdfc340661c5fb8bd529e5249051e3c1eb5ee323",
+      "format": "html_or_other",
+      "identity_terms_found": {
+        "reinders": false,
+        "111833": false
+      },
+      "challenge_detected": false,
+      "opening_excerpt": null
+    },
+    {
+      "id": "zurynski2023",
+      "requested_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10641997/fullTextXML",
+      "status": 200,
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10641997/fullTextXML",
+      "bytes": 202803,
+      "content_type": "application/xml",
+      "sha256": "571fd62694d45d54f7238c19e8b3307fb2ec1701ab0c56a83e725e73345e9602",
+      "format": "article_xml",
+      "identity_terms_found": {
+        "zurynski": true,
+        "built to last": true
+      },
+      "challenge_detected": false,
+      "opening_excerpt": "400 implemsci Implementation Science : IS Implement Sci BMC PMC10641997 10641997 10641997 37957669 10.1186/s13012-023-01315-x Built to last? Barriers and facilitators of healthcare program sustainability: a systematic integrative review Zurynski Yvonne 1 2 ✉ Ludlow Kristiana 1 3 Testa Luke 1 Augustsson Hanna 1 4 Herkes-Deane Jessica 1 Hutchinson Karen 1 Lamprell Gina 1 McPherson Elise 1 Carrigan Ann 1 Ellis Louise A 1 2 Dharmayani Putu Novi Arfirsta 1 2 Smith Carolynn L 1 2 Richardson Lieke 1 Dammery Genevieve 1 2 Singh Nehal 1 Braithwaite Jeffrey 1 2 1 Centre for Healthcare Resilience and Implementation Science, Australian Institute of Healt"
+    },
+    {
+      "id": "yao2024",
+      "requested_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10897792/fullTextXML",
+      "status": 200,
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10897792/fullTextXML",
+      "bytes": 98784,
+      "content_type": "application/xml",
+      "sha256": "c38d7384c2ff72b1cb73668c84ad735e8f68720cdbc1f5d4d82fd1052887b693",
+      "format": "article_xml",
+      "identity_terms_found": {
+        "electronic interactive games": true,
+        "yao": true
+      },
+      "challenge_detected": false,
+      "opening_excerpt": "pmc JMIR Serious Games JMIR Serious Games 2668 seriousgames 101645255 JSG JMIR Serious Games 2291-9279 JMIR Publications Inc. PMC10897792 PMC10897792.1 10897792 10897792 38345856 10.2196/43574 v12i1e43574 1 Review Review Electronic Interactive Games for Glycemic Control in Individuals With Diabetes: Systematic Review and Meta-Analysis Leung Tiffany Teles Ariel Chen Junhan Egger Jan Baranowski Tom Yao WenQi BM 1 https://orcid.org/0000-0003-3924-1103 Han YiBing MM 1 https://orcid.org/0009-0001-6164-2790 Yang Li MD 1 2 https://orcid.org/0000-0002-3090-2916 Chen Ying MM 1 https://orcid.org/0009-0008-3588-982X Yan ShengZhe BM 1 https://orcid.org/0"
+    },
+    {
+      "id": "ebrahimpour2015",
+      "requested_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4505990/fullTextXML",
+      "status": 200,
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4505990/fullTextXML",
+      "bytes": 70446,
+      "content_type": "application/xml",
+      "sha256": "81e995c40263e481f2485e7e7bcba8c31631c7cb6e44b7d42b1d4992e065df3d",
+      "format": "article_xml",
+      "identity_terms_found": {
+        "insulin injection": true,
+        "ebrahimpour": true
+      },
+      "challenge_detected": false,
+      "opening_excerpt": "1855 iranjped Iranian Journal of Pediatrics Iran J Pediatr Brieflands PMC4505990 4505990 4505990 26199708 10.5812/ijp.25(3)2015.427 Effect of Playing Interactive Computer Game on Distress of Insulin Injection Among Type 1 Diabetic Children Ebrahimpour Fatemeh 1 Sadeghi Narges 1 * Najafi Mostafa 2 Iraj Bijan 3 Shahrokhi Akram 4 1 Department of Nursing, Isfahan (Khorasgan) Branch, Islamic Azad University, Isfahan, IR Iran 2 Department of Psychiatry, School of Medicine, Isfahan University of Medical Sciences, Isfahan, IR Iran 3 Isfahan Endocrine and Metabolism Research Center, Isfahan University of Medical Sciences, Isfahan, IR Iran 4 Department"
+    }
+  ],
+  "selected_links_checked_at": "2026-09-22T08:11:10.333305+00:00",
+  "selected_links": [
+    {
+      "url": "https://doi.org/10.1016/j.diabres.2024.111833",
+      "verified_identity_and_http": false
+    },
+    {
+      "url": "https://health.ec.europa.eu/document/download/b45335c5-1679-4c71-a91c-fc7a4d37f12b_en?filename=md_mdcg_2019_11_guidance_qualification_classification_software_en.pdf",
+      "verified_identity_and_http": true
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10641997/fullTextXML",
+      "verified_identity_and_http": true
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10897792/fullTextXML",
+      "verified_identity_and_http": true
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4505990/fullTextXML",
+      "verified_identity_and_http": true
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4748544/fullTextXML",
+      "verified_identity_and_http": true
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9742266/fullTextXML",
+      "verified_identity_and_http": true
+    },
+    {
+      "url": "https://www.fda.gov/media/80958/download",
+      "verified_identity_and_http": true
+    }
+  ]
+}
