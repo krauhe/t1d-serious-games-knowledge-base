@@ -1,11 +1,11 @@
 {
   "source": "T1D Simulator/docs/BG-SCIENCE.md",
-  "source_version": "2026-10-03-v1",
-  "source_sha256": "63bad440813902bb3396214e3c9dc37dadeb5b17f0598194b1adc61c388eddae",
+  "source_version": "2026-10-03-v2",
+  "source_sha256": "04dcda5f3df3034241927107fe56f09d4d4ac1ba75b6173ef26d228d320b1e0d",
   "hash_normalization": "UTF-8 text with LF line endings",
   "generator_sha256": "00848190bcd72f1cd0bed5072e98f0efbe2ab38b7af345706792f5ff62561cdc",
   "source_git_at_generation": {
-    "commit": "95c3b5a3fcb36b69dfae0db3d504014de40f01c9",
+    "commit": "f8943e01c9db397303db30845218b186b5354013",
     "source_dirty": true
   },
   "mode": "Structural transfer from canonical source; no KB-specific scientific corrections; not independent source appraisal",
@@ -17,7 +17,7 @@
       "output": "knowledge/physiology/reference/01-glucose-distribution.qmd",
       "source_words": 1457,
       "restored_words": 1442,
-      "output_sha256": "38beba5a991a0db5b464f4e1e30c3d0a14a2837a9965906a21875e0a011308a2",
+      "output_sha256": "756868b128bce237b664a6aad6ecb0bd72acaf4781d979307f38ee27d8ab1909",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -27,7 +27,7 @@
       "output": "knowledge/physiology/reference/02-hepatic-glucose-production.qmd",
       "source_words": 1729,
       "restored_words": 1659,
-      "output_sha256": "c99722a349119e62ba5266539c57273947f9e6db56cda2b1ac9eeaea8ca64617",
+      "output_sha256": "bcd243c75bd33051aaae02e97883dabb1a814822910952277527803d36551887",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -37,7 +37,7 @@
       "output": "knowledge/physiology/reference/03-renal-glucose-handling.qmd",
       "source_words": 2146,
       "restored_words": 2112,
-      "output_sha256": "f5244816c863d8f90001cfc6720426c06b479ad5778ab52f2602d14bad02d009",
+      "output_sha256": "8387f8db724e70b28cce4e5befcdd5429dcf219a8e258e8df0ab33b178b6f3d6",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -47,7 +47,7 @@
       "output": "knowledge/physiology/reference/04-brain-glucose-consumption.qmd",
       "source_words": 2830,
       "restored_words": 2759,
-      "output_sha256": "b2bb85c6dafb43e42c68249ab9d56b45c58a18a2e485d4c587351b14abcd9528",
+      "output_sha256": "95997a42ba3db00758193688d4f77c50b4b3e41bd0e7621e1962a434be3029de",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -57,257 +57,257 @@
       "output": "knowledge/physiology/reference/05-carbohydrates.qmd",
       "source_words": 6915,
       "restored_words": 6879,
-      "output_sha256": "d89ace91a03a0b9ac803b2fe00dd5f1fbe9d33a5a569ce17ad6061c5c842db00",
+      "output_sha256": "e7ab3175af33a900ce95f04c54348f452fbb9890d565803888087a8f232f7387",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "6",
-      "title": "Fat and protein -- the forgotten macronutrients",
+      "title": "Fat and protein in postprandial glucose regulation",
       "source_line": 608,
       "output": "knowledge/physiology/reference/06-fat-and-protein.qmd",
-      "source_words": 3054,
-      "restored_words": 2930,
-      "output_sha256": "7965c85d2cd060bcab10048f3d659714afcb481e24d805c905ff722d5412c222",
+      "source_words": 2384,
+      "restored_words": 2364,
+      "output_sha256": "c0d9a2f0be7c9e7f5aa76eb60b53aac53a1115ba9091836b3873ccd54e78ccd3",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "7",
       "title": "Insulin -- from injection to effect",
-      "source_line": 707,
+      "source_line": 690,
       "output": "knowledge/physiology/reference/07-insulin-pharmacology.qmd",
       "source_words": 3448,
       "restored_words": 3251,
-      "output_sha256": "8737ded823eb8c994d247cd9d53bcd5fec9562a3a993757855bd28526814740e",
+      "output_sha256": "19657f695de87c1f0672042470f240d5c4033c304a104833ccb2613566f8a3b4",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "8",
       "title": "Aerobic exercise -- running, cycling, swimming",
-      "source_line": 820,
+      "source_line": 803,
       "output": "knowledge/physiology/reference/08-aerobic-exercise.qmd",
       "source_words": 2861,
       "restored_words": 2778,
-      "output_sha256": "ae1be8da7a3bcf90b43c18c4993fe0219e6541c8bd46c4fe4d6938f57b0e3100",
+      "output_sha256": "fc34469ef2b41458ccc0521f5aa81c0aa48ce35e6dd63e6ce5eefee0ca338358",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "9",
       "title": "Anaerobic training -- resistance training and sprinting",
-      "source_line": 911,
+      "source_line": 894,
       "output": "knowledge/physiology/reference/09-anaerobic-exercise.qmd",
       "source_words": 3866,
       "restored_words": 3677,
-      "output_sha256": "59aa344d400964629eb77cc39e53b1f767352457dce3ffe56cb1950477379777",
+      "output_sha256": "681b492cf66d7e2d22d7985f04d868eb8dcdbbcc2c185ef59b6f26e08f6a8450",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "10",
       "title": "Exercise-induced inflammation and impaired insulin action",
-      "source_line": 1019,
+      "source_line": 1002,
       "output": "knowledge/physiology/reference/10-exercise-inflammation.qmd",
       "source_words": 1483,
       "restored_words": 1483,
-      "output_sha256": "a23a86cd80b6c422274417cc312ab32c3c24ef415e6fd0ed9aaf370acf6ab994",
+      "output_sha256": "5641093876e044976e62f1e7711f3fcbdced0a5e49db7648abcef9a3a6171dc0",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "10b",
       "title": "Relaxation, yoga and mindfulness: autonomic and glycaemic outcomes",
-      "source_line": 1068,
+      "source_line": 1051,
       "output": "knowledge/physiology/reference/10b-relaxation-yoga.qmd",
       "source_words": 1352,
       "restored_words": 1319,
-      "output_sha256": "e699a91b7c656ee7cb3e69647478aec085039e1043b63462b0815f61a87f2c1d",
+      "output_sha256": "9e21fb4b04747bf84551ce347f23ce0516099e149c093850d9328b35ae4ce892",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "11",
       "title": "Counterregulatory hormones — the body's defense against hypoglycemia",
-      "source_line": 1127,
+      "source_line": 1110,
       "output": "knowledge/physiology/reference/11-counterregulatory-hormones.qmd",
       "source_words": 2352,
       "restored_words": 2333,
-      "output_sha256": "296df8d07e94015fe23d18a77f14daf1a1411ba08735f1c9c21838a1ec399d97",
+      "output_sha256": "2456120b614d951d1efff642645ef57d09a719322d95fc2b57b8a7b9b0f112da",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "12",
       "title": "The dawn phenomenon — pre-awakening glucose rise",
-      "source_line": 1222,
+      "source_line": 1205,
       "output": "knowledge/physiology/reference/12-dawn-phenomenon.qmd",
       "source_words": 2219,
       "restored_words": 2202,
-      "output_sha256": "b31009f962ba1cba18eacb36b3f4d86279d7f73aec5b5bd0270c940acfe778bc",
+      "output_sha256": "a0afaf17b13a820d4e7c72cb86fc8683592c918bca02f230100c71196e234d97",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "13",
       "title": "The Somogyi effect — rebound hyperglycemia after nocturnal hypoglycemia",
-      "source_line": 1275,
+      "source_line": 1258,
       "output": "knowledge/physiology/reference/13-somogyi-effect.qmd",
       "source_words": 1654,
       "restored_words": 1635,
-      "output_sha256": "00c1579214adbbede02b39da3870abaafe1d6a94af136fc6c5a8940ec636dc9d",
+      "output_sha256": "137bf8810b538be72927da58e45af29c5d1e0c4ba3a5ea49947b5013cabd45b6",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "14",
       "title": "Diurnal variation in insulin sensitivity",
-      "source_line": 1344,
+      "source_line": 1327,
       "output": "knowledge/physiology/reference/14-diurnal-variation-isf.qmd",
       "source_words": 3520,
       "restored_words": 3426,
-      "output_sha256": "34ef54c25cca15b59da6574bf1dd06d084ca567a98414351a19bc94ea5150ae8",
+      "output_sha256": "c6f8d447ae6525830bec1b8159cffc77737911fdd6c37d7ff11b6fec087ad090",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "15",
       "title": "Menstrual cycle and insulin requirements",
-      "source_line": 1461,
+      "source_line": 1444,
       "output": "knowledge/physiology/reference/15-menstrual-cycle.qmd",
       "source_words": 1742,
       "restored_words": 1731,
-      "output_sha256": "59340ee6d2682f64811281324afb650301106179bb7f9921e89aa825e749034f",
+      "output_sha256": "16d6ea5cdaa8c3de8099d57093b8ad3114f710f983443ddc403a68df7de75f9f",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "16",
       "title": "Seasonal variation in glycemia and insulin requirements",
-      "source_line": 1520,
+      "source_line": 1503,
       "output": "knowledge/physiology/reference/16-seasonal-variation.qmd",
       "source_words": 1501,
       "restored_words": 1479,
-      "output_sha256": "3670dcfd880f0f97ac0e34edfff655220578e955f530ed02d651b710b63d1e76",
+      "output_sha256": "7bb92414f14021198b69107eee2b853247651d1fd685045a28e96b9daf67524a",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "17",
       "title": "Acute illness and infection — sick-day physiology",
-      "source_line": 1573,
+      "source_line": 1556,
       "output": "knowledge/physiology/reference/17-illness-infection.qmd",
       "source_words": 2106,
       "restored_words": 2073,
-      "output_sha256": "aba720ac4074102661342ca5a1a6a0cf3d5325919c249e9640cc4208eefda49b",
+      "output_sha256": "df45b5e9b317c01ceff591335f61dbf58f3747d429c87cb33a7e19ad7794ab6e",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "18",
       "title": "Sleep and sleep deprivation",
-      "source_line": 1648,
+      "source_line": 1631,
       "output": "knowledge/physiology/reference/18-sleep-deprivation.qmd",
       "source_words": 2354,
       "restored_words": 2319,
-      "output_sha256": "5c730b14ccb8ab4ff9aa04ac3d028d09122abf0f07047ff589ad0b058c314721",
+      "output_sha256": "65e8dbf49a40f9ca830e0ac8815063488a8ef0674bb444a248f73bbb8b9e9a5b",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "19",
       "title": "Alcohol -- ethanol metabolism, gluconeogenesis, and delayed hypoglycemia",
-      "source_line": 1712,
+      "source_line": 1695,
       "output": "knowledge/physiology/reference/19-alcohol.qmd",
       "source_words": 1057,
       "restored_words": 1046,
-      "output_sha256": "1601a57a15c01eaaa41e3454c8f3f9f7c755e1d417fb16cc6271c8fcfb7f11cb",
+      "output_sha256": "af2a29eb9045446677bb00d7b63a73ae755a329b30a47dcb08e7d7c09669cd42",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "20",
       "title": "Psychological stress",
-      "source_line": 1771,
+      "source_line": 1754,
       "output": "knowledge/physiology/reference/20-psychological-stress.qmd",
       "source_words": 2360,
       "restored_words": 2331,
-      "output_sha256": "93e50ee63ec60dfe8d298cb22b45931fd45596dd0f103e72c5d05e9cc5499ef0",
+      "output_sha256": "4df5e02f89ef02de2ab424d758e039d6623e661805a28518195f42d5496146ac",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "21",
       "title": "Temperature and climate",
-      "source_line": 1853,
+      "source_line": 1836,
       "output": "knowledge/physiology/reference/21-temperature-climate.qmd",
       "source_words": 980,
       "restored_words": 952,
-      "output_sha256": "d3a2d33eddea861eb16ff409fb9ffb87bc6c54e05928b35b389c1536e7b925b6",
+      "output_sha256": "d656f8bd3243eeb470fc62efc32a929ed635e3b739297fb1c7c7bf49a151712a",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "22",
       "title": "Injection site, technique, and lipohypertrophy",
-      "source_line": 1913,
+      "source_line": 1896,
       "output": "knowledge/physiology/reference/22-injection-site.qmd",
       "source_words": 2099,
       "restored_words": 2058,
-      "output_sha256": "4bcc6247f18ba77df5229c7d2092580fc3469743a3386ebc2b6337575cce84c4",
+      "output_sha256": "f900116e5b24b082ca451c774c1c0818300bfb314f26ad25b84bad48c9137ae7",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "23",
       "title": "Ketone bodies and diabetic ketoacidosis",
-      "source_line": 1984,
+      "source_line": 1967,
       "output": "knowledge/physiology/reference/23-ketones-dka.qmd",
       "source_words": 3214,
       "restored_words": 3121,
-      "output_sha256": "29a8220b3b14e5babbe7b1a3693575a4e4240ec5e921adb91b761b685e458df8",
+      "output_sha256": "1c9cceecce52d251e856e4ecc99a64befc13dcf13f203a6f10831331482dabc2",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "24",
       "title": "Insulin overdose and the limitations of counterregulation",
-      "source_line": 2100,
+      "source_line": 2083,
       "output": "knowledge/physiology/reference/24-insulin-overdose.qmd",
       "source_words": 1443,
       "restored_words": 1417,
-      "output_sha256": "92ca20ce19b7eedd8444f703298211c3c62ea129fe4abb5825c2b1a34d315e7b",
+      "output_sha256": "1abebc6787b3f5e1a94bd2ebd9cc00b782f063c8e3edec7256ab4f8f6676e8a7",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "25",
       "title": "Non-linearity in insulin action — threshold effects and dose-response saturation",
-      "source_line": 2162,
+      "source_line": 2145,
       "output": "knowledge/physiology/reference/25-nonlinear-insulin.qmd",
       "source_words": 2628,
       "restored_words": 2549,
-      "output_sha256": "39d253596f608b0639d50e7ac7839f74289c26eeac8f5779796e0f98589222bf",
+      "output_sha256": "b69c8cd4415bac49d0d90a1927cddedfcc81004e0abb4a487139dbfcdcf85a51",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "26",
       "title": "Glucotoxicity — hyperglycemia-induced insulin resistance and tissue damage",
-      "source_line": 2269,
+      "source_line": 2252,
       "output": "knowledge/physiology/reference/26-glucotoxicity.qmd",
       "source_words": 3276,
       "restored_words": 3254,
-      "output_sha256": "f03800b5c4ee0e874c7cfa1e463224357da29b839940a3bde8f1f619e7d87c49",
+      "output_sha256": "dfb52c2d91683c68debf6ff79ff4322e64d18e9cc166a3765db5cb3c4061838c",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "27",
       "title": "CGM technology — continuous glucose monitoring sensors and algorithms",
-      "source_line": 2378,
+      "source_line": 2361,
       "output": "knowledge/physiology/reference/27-cgm-technology.qmd",
       "source_words": 1619,
       "restored_words": 1599,
-      "output_sha256": "949a4ae53469d08e76e376aa0e4a4af4951323513e1a89f708f408d4efe51ff9",
+      "output_sha256": "89a9096fcbc838bafc5c62f16c6863ff55ba99d5bb4d7d3a5125dd421997d5fe",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "28",
       "title": "Mathematical models of glucose-insulin dynamics in research",
-      "source_line": 2460,
+      "source_line": 2443,
       "output": "knowledge/physiology/reference/28-mathematical-models.qmd",
       "source_words": 2241,
       "restored_words": 2241,
-      "output_sha256": "9f82be845ae9681809a4c54cada4c2416c4547912557b8e1664797e6d9ad4bc5",
+      "output_sha256": "d12d1302f54c7db058ec42630bf57bce20f9b31f86369daca16448bf35404fff",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "29",
       "title": "Comparison of major T1D glucose-insulin research models",
-      "source_line": 2545,
+      "source_line": 2528,
       "output": "knowledge/physiology/reference/29-model-comparison.qmd",
       "source_words": 3560,
       "restored_words": 3538,
-      "output_sha256": "4ffd6d538cc00c6946e0322eec16d53c57756546e3370c4d5f1ace08f64f8162",
+      "output_sha256": "c82e7ff351c987cbbb2764387e2657e159e312bc602c86cb08dfb3dd447fe852",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     }
   ],
@@ -345,7 +345,7 @@
     {
       "section": "6",
       "reason": "Affiliated simulator implementation footer",
-      "original": "*Implementation: see [§Food — From Plate to Bloodstream in MODEL-IMPLEMENTATION.md](MODEL-IMPLEMENTATION.md#food) and [FFA-Induced Insulin Resistance in MODEL-IMPLEMENTATION.md](MODEL-IMPLEMENTATION.md#ffa-resistance) for the simulator implementation. NB: the simulator (a) approximates fat-induced gastric-emptying delay through a single fat-dose-dependent additive term in τG without resolving CCK/GLP-1/PYY kinetics; (b) represents the protein-driven late hyperglycemia as a delayed glucose-appearance flux rather than as an explicit α-cell glucagon response acting on hepatic glucose output (i.e., glucagon kinetics are not represented as a state variable); (c) implements FFA-induced peripheral insulin resistance as a static postprandial adjustment rather than the time-developing DAG–PKCθ-driven phenomenon documented above; (d) does not differentiate protein-source absorption kinetics.*"
+      "original": "*Implementation: see [Food — From Plate to Bloodstream](MODEL-IMPLEMENTATION.md#food) and [FFA-Induced Insulin Resistance](MODEL-IMPLEMENTATION.md#ffa-resistance) in MODEL-IMPLEMENTATION.md.*"
     },
     {
       "section": "6",

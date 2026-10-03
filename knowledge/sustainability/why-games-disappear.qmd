@@ -1,7 +1,7 @@
 ---
 title: "Why Serious Games Disappear"
 description: "Distinguishing non-release, limited adoption and discontinued support, and testing the explanations for each."
-date: "2026-09-22"
+date: "2026-10-03"
 ---
 
 ## Which failure needs explaining?
@@ -18,7 +18,7 @@ The mixed-diabetes review by [Reinders et al. (2024)](https://pure.tue.nl/ws/por
 | Available but not adopted | Eligible services or learners compared with observed offers and starts | Awareness, perceived value, fit and access friction require investigation |
 | Still available after modification | Identifiable current release and its relationship to the studied version | Whether the original evidence applies to the changed intervention |
 
-These distinctions operationalise the [working hypotheses H1–H4](../../index.qmd#working-hypotheses). The sources below illuminate development and delivery, but do not provide a longitudinal T1D-game cohort from which the frequency or causes of retirement can be estimated.
+These distinctions frame the [working hypotheses H1–H4](../../index.qmd#working-hypotheses) about development and delivery. A separate possibility is that a game offers too little benefit over suitable alternative education to justify its use; the [discussion](../discussion.qmd) considers that comparison before assessing adoption barriers. The sources below illuminate development and delivery, but do not provide a longitudinal T1D-game cohort from which the frequency or causes of retirement can be estimated.
 
 ## Project histories challenge a simple publication-to-abandonment account
 

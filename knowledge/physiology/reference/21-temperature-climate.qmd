@@ -1,13 +1,13 @@
 ---
 title: "Temperature and climate"
 description: "Detailed physiological reference: mechanisms, quantitative evidence and limitations."
-source-version: "2026-10-03-v1"
+source-version: "2026-10-03-v2"
 status: "Canonical physiology reference; source appraisal varies by claim"
 ---
 
 <!-- Generated from BG-SCIENCE.md; make scientific changes in the canonical source. -->
 
-[Physiology contents and evidence scope](../index.qmd) · Source version 2026-10-03-v1.
+[Physiology contents and evidence scope](../index.qmd) · Source version 2026-10-03-v2.
 
 <a id="temperature-climate"></a>
 

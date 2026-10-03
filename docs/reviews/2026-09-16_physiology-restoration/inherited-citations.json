@@ -1515,6 +1515,30 @@
     "acquisition_status": "Unreconciled"
   },
   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3836096/",
+    "labels": [
+      "Smart et al., 2013",
+      "PMC"
+    ],
+    "used_in": [
+      "knowledge/physiology/reference/06-fat-and-protein.qmd"
+    ],
+    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
+    "acquisition_status": "Unreconciled"
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39951019/",
+    "labels": [
+      "Dao et al., 2025",
+      "PubMed"
+    ],
+    "used_in": [
+      "knowledge/physiology/reference/06-fat-and-protein.qmd"
+    ],
+    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
+    "acquisition_status": "Unreconciled"
+  },
+  {
     "url": "https://pubmed.ncbi.nlm.nih.gov/17942490/",
     "labels": [
       "Pilichiewicz et al., 2007",
@@ -1576,42 +1600,6 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/23274906/",
-    "labels": [
-      "Fromentin et al., 2013",
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/06-fat-and-protein.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/23613553/",
-    "labels": [
-      "Gannon & Nuttall, 2013",
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/06-fat-and-protein.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/39951019/",
-    "labels": [
-      "Dao et al., 2025",
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/06-fat-and-protein.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5064639/",
     "labels": [
       "Paterson et al., 2016",
@@ -1624,10 +1612,10 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3836096/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23274906/",
     "labels": [
-      "Smart et al., 2013",
-      "PMC"
+      "Fromentin et al., 2013",
+      "PubMed"
     ],
     "used_in": [
       "knowledge/physiology/reference/06-fat-and-protein.qmd"
@@ -1648,65 +1636,6 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/26499756/",
-    "labels": [
-      "Paterson et al., 2016",
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/06-fat-and-protein.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/24170749/",
-    "labels": [
-      "Smart et al., 2013",
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/06-fat-and-protein.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/36468223/",
-    "labels": [
-      "ISPAD 2022 nutritional management",
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/06-fat-and-protein.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/32425452/",
-    "labels": [
-      "Evert, 2020",
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/06-fat-and-protein.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/25998293/",
-    "labels": [
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/06-fat-and-protein.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8421678/",
     "labels": [
       "PMC"
@@ -1718,18 +1647,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7228813/",
-    "labels": [
-      "PMC"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/06-fat-and-protein.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/31454430/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26499756/",
     "labels": [
       "PubMed"
     ],
@@ -1755,6 +1673,17 @@
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC507380/",
     "labels": [
       "PMC"
+    ],
+    "used_in": [
+      "knowledge/physiology/reference/06-fat-and-protein.qmd"
+    ],
+    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
+    "acquisition_status": "Unreconciled"
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24170749/",
+    "labels": [
+      "PubMed"
     ],
     "used_in": [
       "knowledge/physiology/reference/06-fat-and-protein.qmd"

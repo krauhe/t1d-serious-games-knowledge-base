@@ -20,7 +20,7 @@ The table reports standardised mean differences—Cohen's *d* and Hedges' *g*—
 | Serious games versus conventional instruction | Wouters et al.: 77 learning comparisons, summed comparison sample sizes of 5,547; *d* = 0.29, 95% CI 0.17–0.42 | Heterogeneous content, learners and alternative instruction; not a T1D-specific effect |
 | Delayed retention in the same review | 16 comparisons, summed sample sizes of 499; *d* = 0.36, 95% CI 0.07–0.68 | Much smaller evidence base than immediate learning; not independent confirmation of all game effects |
 | Digital games versus nongame instruction | Clark et al.: 57 studies, 209 effect sizes; *g* = 0.33, 95% CI 0.19–0.48 | School-to-undergraduate settings; multiple outcomes within studies are not independent replications |
-| Enhanced versus standard versions of games | Clark et al.: 20 studies, 40 effect sizes; *g* = 0.34, 95% CI 0.17–0.51 | Enhancements differed; the pooled estimate does not identify one optimal feature |
+| Versions of the same game with versus without changes intended to support learning, such as tailored assistance | Clark et al.: 20 studies, 40 effect sizes; *g* = 0.34, 95% CI 0.17–0.51 | Changes differed; the pooled estimate does not identify one optimal feature |
 
 *Sources: [Wouters et al. (2013), Table 3](https://ocw.metu.edu.tr/pluginfile.php/11786/mod_resource/content/1/A%20Meta-Analysis%20of%20the%20Cognitive%20and%20Motivational%20Effects%20of%20Serious%20Games.pdf); [Clark et al. (2016), Tables 3–4](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4748544/fullTextXML).*
 

@@ -1,7 +1,7 @@
 ---
 title: "T1D Serious Games Knowledge Base"
 description: "Games, evidence and design knowledge for type 1 diabetes education."
-date: "2026-09-22"
+date: "2026-10-03"
 ---
 
 # Learning Type 1 Diabetes Through Play
@@ -16,7 +16,7 @@ Written information and professional guidance are important parts of diabetes ed
 
 This knowledge base examines whether serious games can help address that gap. **Our central hypothesis is that guided experimentation in simulated situations can develop understanding that learners can use beyond the situations they have practised.** Rather than only receiving an explanation, learners can predict an outcome, make a decision, inspect what happened, revise their explanation and try again. Guidance becomes part of this process, helping learners make sense of experience.
 
-If this approach can improve learning, why is it not more readily available and routinely offered? That question motivates this knowledge base: to examine what serious games contribute to type 1 diabetes education, and what enables—or prevents—their development, use and continued availability.
+**The competing hypothesis is that games provide no additional educational benefit over suitable teaching without a game.** For some tasks or learners they may work less well. The question is therefore not only why games are not more readily available, but whether their contribution justifies their use. Where benefit is demonstrated, the next question is what enables—or prevents—their development, recommendation and continued availability.
 
 ## Find what you need
 
@@ -39,7 +39,7 @@ This knowledge base grew out of research for [T1D Simulator](https://github.com/
 
 ## Working hypotheses: why games may not be used or sustained
 
-Four working hypotheses guide the investigation of limited uptake and continuity:
+Alongside the competing hypothesis of no added educational benefit, four working hypotheses concern practical reasons for limited uptake and continuity:
 
 1. **H1 — Development and maintenance burden.** Compared with static educational materials, serious games may require more work and coordination across clinical, educational, design and software expertise.
 2. **H2 — Dependence on funding and key contributors.** Projects may become unavailable or unsupported when funding ends or essential contributors leave without a viable handover.
