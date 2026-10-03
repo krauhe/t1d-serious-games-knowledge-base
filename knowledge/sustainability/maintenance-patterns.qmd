@@ -1,7 +1,7 @@
 ---
 title: "Maintenance, Governance and Succession Patterns"
 description: "What can be preserved through software change and handover, and how proposed maintenance practices should be tested."
-date: "2026-09-22"
+date: "2026-10-03"
 ---
 
 ## Preserve the intervention, not only its executable
@@ -74,7 +74,7 @@ Test a handover: can someone other than the original author build the project, e
 
 ## Artificial intelligence: drafting speed is not downstream maintainability
 
-**Artificial intelligence (AI)** assistance raises two different questions: whether it helps complete today's change and whether the resulting code remains understandable to the next maintainer. In Borg et al.'s two-phase experiment, 75 second-phase participants were randomised to extend previously AI-assisted or unassisted solutions without using AI themselves. There was no clear difference in completion time or code quality; small or moderate effects remained uncertain. The task concerned a small Java application, short-term change and individual developers, not long-term clinical software or team continuity ([Borg et al., 2026](https://doi.org/10.1007/s10664-026-10889-1), sections 6–7).
+**Artificial intelligence (AI)** assistance raises two different questions: whether it helps complete today's change and whether the resulting code remains understandable to the next maintainer. In Borg et al.'s two-phase experiment, 225 people were assigned the second task of extending previously AI-assisted or unassisted solutions without using AI themselves. Only 75 (33.3%; 40 treatment, 35 control) submitted valid solutions, and the completion-time analysis included 72 recorded observations. Among those analysed, there was no clear difference in completion time or code quality; small or moderate effects remained uncertain. The assignment-to-analysis loss limits precision and generalisation, but its direction of influence cannot be determined from the reported counts. The task concerned a small Java application, short-term change and individual developers, not long-term clinical software or team continuity ([Borg et al., 2026](https://doi.org/10.1007/s10664-026-10889-1), sections 4.1.2 and 4.2.1).
 
 A different randomised experiment assigned 246 real repository tasks to AI-allowed or AI-disallowed conditions for 16 experienced open-source developers. Early-2025 tools increased completion time by 19%, despite participants perceiving a speedup ([Becker et al., 2025](https://arxiv.org/pdf/2507.09089), Methods and Results). This preprint measures the original developer's work in familiar repositories, not the next developer's ability to maintain the result. The two studies therefore neither establish a universal benefit nor contradict one another on the same endpoint. They show why task definition, tool period, developer experience and full review effort must accompany an assistance claim.
 

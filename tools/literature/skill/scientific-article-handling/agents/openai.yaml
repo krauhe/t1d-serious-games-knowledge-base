@@ -1,0 +1,6 @@
+interface:
+  display_name: "Scientific Article Handling"
+  short_description: "Read and extend the shared scientific article archive"
+  default_prompt: "Use $scientific-article-handling to find, verify or add articles in our shared local archive."
+policy:
+  allow_implicit_invocation: true

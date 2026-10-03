@@ -1,0 +1,853 @@
+{
+  "canonical_raw_sha256": "c6eebaaa40056d599719e78ee9f8b02d233b987e89f131442afcfeb0956cebda",
+  "canonical_normalised_sha256": "92f31ce3fb75fbc70ccc7b854b36baad535d6712076cdb21e18708711f4203eb",
+  "canonical_version": "2026-09-22-v2",
+  "upstream_audit": "T1D Simulator/docs/reviews/2026-10-03_codex_bg-science-evidence-audit.md",
+  "findings": [
+    {
+      "id": "EM01",
+      "kb_sources": [
+        "knowledge/physiology/reference/20-psychological-stress.qmd"
+      ],
+      "upstream_ledger": "external-models-claims.json",
+      "upstream_claim": {
+        "id": "EM01",
+        "severity": "high",
+        "bg_lines": "1799-1801",
+        "status": "partially_supported_population_switch_not_explicit",
+        "source_sha256": "cbef2e425dfb3ed547b0481c9871ec1bc120f0d5d8cc1b11931ed48ad896f7b4",
+        "source_path": "C:/Dropbox/Kristian/Diabetes/t1d-serious-games-knowledge-base/private-literature/articles/Fisher_2014_RW_DepressionDistressDiabetes.pdf",
+        "pdf_page": 6,
+        "region": "left column, 3D study paragraph",
+        "verified_observation": "3D study followed 502 adults with T2D; 84.1% and 66.7% refer to that cohort. BG places the figures in a T1D paragraph without explicitly calling the 3D cohort T1D or signalling a population switch",
+        "limitations": "Review reports the 3D study; underlying cohort article was not independently checked"
+      },
+      "verification": "reused same-day BG audit; exact transferred snapshot confirmed; not a new independent claim check"
+    },
+    {
+      "id": "EM02",
+      "kb_sources": [
+        "knowledge/physiology/reference/22-injection-site.qmd"
+      ],
+      "upstream_ledger": "external-models-claims.json",
+      "upstream_claim": {
+        "id": "EM02",
+        "severity": "medium",
+        "bg_lines": "1919,1933,1945,1948",
+        "status": "new_fulltext_resolves_access_limitation_and_bibliography_error",
+        "source_sha256": "9d4074397ef2a2c618c0ec51037f89d67bce55a5a29929ad75ee9a431deb907f",
+        "source_path": "C:/Dropbox/Kristian/Diabetes/t1d-serious-games-knowledge-base/private-literature/articles/Frid_2016_InsulinDeliveryRecommendations.pdf",
+        "pdf_pages": [
+          1,
+          4,
+          9
+        ],
+        "region": "title/author list; needle recommendations; lipohypertrophy and rotation recommendations",
+        "verified_observation": "4-mm pen needles perpendicular at 90 degrees; lifted fold for very young children and very thin adults; 45 degrees alternative belongs to 6-mm needle; spacing at least 1 cm; current BG author list incorrect",
+        "limitations": "Consensus recommendations are not prospective risk estimates"
+      },
+      "verification": "reused same-day BG audit; exact transferred snapshot confirmed; not a new independent claim check"
+    },
+    {
+      "id": "EM03",
+      "kb_sources": [
+        "knowledge/physiology/reference/26-glucotoxicity.qmd"
+      ],
+      "upstream_ledger": "external-models-claims.json",
+      "upstream_claim": {
+        "id": "EM03",
+        "severity": "high",
+        "bg_lines": "2263-2283",
+        "status": "partially_supported_mechanism_overgeneralised",
+        "sources": [
+          {
+            "source_sha256": "f804ee4b1f59939bc7ad1dd35f7b776443c02cd8d12b2fe8a0103edafd522a97",
+            "source_path": "C:/Dropbox/Kristian/Diabetes/t1d-serious-games-knowledge-base/private-literature/articles/Du_2003_HyperglycemicEndothelialDamage.pdf",
+            "pdf_pages": [
+              1,
+              2,
+              3
+            ],
+            "region": "abstract and methods",
+            "observation": "Bovine aortic endothelial cells and mouse aortae; PKC, hexosamine, AGE measured; polyol not investigated because aldose reductase activity was low"
+          },
+          {
+            "source_sha256": "2b5a7d1b01c0923440142105544ecb9362447969d845d0737ea3de97fc71fcd5",
+            "source_path": "C:/Dropbox/Kristian/Diabetes/t1d-serious-games-knowledge-base/private-literature/articles/Szendroedi_2014_DAGPKCthetaMuscleInsulinResistance.pdf",
+            "pdf_page": 4,
+            "region": "right column, lipid infusion signalling discussion",
+            "observation": "Human lipid-infusion muscle effect involved PKCtheta and IRS1 Ser1101; PKCepsilon did not change in this protocol"
+          }
+        ],
+        "limitations": "Neither experiment directly identifies a human T1D glucotoxicity dose-response"
+      },
+      "verification": "reused same-day BG audit; exact transferred snapshot confirmed; not a new independent claim check"
+    },
+    {
+      "id": "EM04",
+      "kb_sources": [
+        "knowledge/physiology/reference/26-glucotoxicity.qmd"
+      ],
+      "upstream_ledger": "external-models-claims.json",
+      "upstream_claim": {
+        "id": "EM04",
+        "severity": "high",
+        "bg_lines": "2297-2299,2350",
+        "status": "citation_identity_mismatch_and_quantitative_claim_unresolved",
+        "source_identifier": "Original indexed Detection of nitrotyrosine in the diabetic plasma: PMID 11508267; Diabetologia 2001;44:834-838",
+        "verified_observation": "Source is a T2D plasma-nitrotyrosine study, not a T1D FMD recovery study; current BG year/volume/pages/PMID conflict with that identity",
+        "evidence_basis": "agent indexed-abstract check; subsequent coordinating-reviewer original-PDF page-1 visual check and local Europe PMC metadata identity verification",
+        "source_sha256": "e2eb183704540d3591a88747cb39713bc52ea43687aa4f94af86bad79b1712a8",
+        "source_path": "C:/Dropbox/Kristian/Diabetes/Diabetes Simulator - Virtuel udforskning af din virkelighed/docs/references/Ceriello_2001_NitrotyrosineDiabeticPlasma.pdf",
+        "pdf_page": 1,
+        "coordinating_check": "Original abstract confirms 40 T2D participants and 35 controls; current BG PMID 11935147 instead identifies de Vos et al. on encapsulated pancreatic islets.",
+        "limitations": "The proposed correct T1D FMD source and its numerical endpoints remain to be checked from original full text"
+      },
+      "verification": "reused same-day BG audit; exact transferred snapshot confirmed; not a new independent claim check"
+    },
+    {
+      "id": "EM05",
+      "kb_sources": [
+        "knowledge/physiology/reference/29-model-comparison.qmd"
+      ],
+      "upstream_ledger": "external-models-claims.json",
+      "upstream_claim": {
+        "id": "EM05",
+        "severity": "medium",
+        "bg_lines": "2604-2610,2648",
+        "status": "important_version_specific_boundary_missing",
+        "source_sha256": "4c225ec137dcfbbab27c6db05494c4e261d9033393caa28db9014626d44891ee",
+        "source_path": "C:/Dropbox/Kristian/Diabetes/t1d-serious-games-knowledge-base/private-literature/articles/DallaMan_2014_UVAPadovaT1DSimulator.pdf",
+        "pdf_page": 7,
+        "region": "left column, conclusion before Appendix",
+        "verified_observation": "Authors state S2008 and S2013 validated and FDA-accepted for single-meal scenario only; multiple meals can be simulated but lack time-varying parameters",
+        "limitations": "Publication-version statement; does not audit later releases or current regulatory status"
+      },
+      "verification": "reused same-day BG audit; exact transferred snapshot confirmed; not a new independent claim check"
+    },
+    {
+      "id": "EM06",
+      "kb_sources": [
+        "knowledge/physiology/reference/21-temperature-climate.qmd"
+      ],
+      "upstream_ledger": "external-models-claims.json",
+      "upstream_claim": {
+        "id": "EM06",
+        "severity": "medium",
+        "bg_lines": "1845-1883",
+        "status": "unresolved_unsupported_precision",
+        "verified_observation": "Multiple precise generalised temperature and device effects are not tied to original protocol/device-specific evidence in the section",
+        "evidence_basis": "section source-to-claim audit; no contrary original experiment established for each number",
+        "limitations": "Do not treat as a finding that every number is false; primary protocol checks remain pending"
+      },
+      "verification": "reused same-day BG audit; exact transferred snapshot confirmed; not a new independent claim check"
+    },
+    {
+      "id": "FS01",
+      "kb_sources": [
+        "knowledge/physiology/reference/25-nonlinear-insulin.qmd"
+      ],
+      "upstream_ledger": "foundations-sensors-claims.json",
+      "upstream_claim": {
+        "id": "FS01",
+        "source_sha256": null,
+        "source_identifier": "PMID 9886961; DOI 10.1152/ajpendo.1999.276.1.E151",
+        "claim": "The intended Sjostrand article was published in 1999 and sampled medial quadriceps; PMID 9886964 identifies an unrelated osteocyte paper.",
+        "evidence_basis": "locally_fetched_Europe_PMC_metadata_and_primary_abstract",
+        "support_status": "contradicted",
+        "limitations": [
+          "Full-text publisher access returned HTTP 403; full text remains on the existing wishlist.",
+          "Abstract supports concentration differences, not a complete saturable-transport model."
+        ],
+        "checked_by": "root coordinating reviewer",
+        "checked_at": "2026-10-03"
+      },
+      "verification": "reused same-day BG audit; exact transferred snapshot confirmed; not a new independent claim check"
+    },
+    {
+      "id": "FS02",
+      "kb_sources": [
+        "knowledge/physiology/reference/25-nonlinear-insulin.qmd"
+      ],
+      "upstream_ledger": "foundations-sensors-claims.json",
+      "upstream_claim": {
+        "id": "FS02",
+        "source_sha256": null,
+        "claim": "An effect compartment may use plasma-equivalent units; use of a plasma-referenced EC50 is not inherently an error without knowing state definition and calibration.",
+        "evidence_basis": "internal_dimensional_and_logical_consistency_check",
+        "support_status": "partial",
+        "limitations": [
+          "Modelling inference, not experimental evidence or a code audit."
+        ],
+        "checked_by": "root coordinating reviewer",
+        "checked_at": "2026-10-03"
+      },
+      "verification": "reused same-day BG audit; exact transferred snapshot confirmed; not a new independent claim check"
+    },
+    {
+      "id": "FS03",
+      "kb_sources": [
+        "knowledge/physiology/reference/27-cgm-technology.qmd"
+      ],
+      "upstream_ledger": "foundations-sensors-claims.json",
+      "upstream_claim": {
+        "id": "FS03",
+        "source_sha256": "87c9dbe6fcc60c3a97c83d14b234c1cfba740b3b35373118c7a8a142b3ccb9b6",
+        "source_path": "C:/Dropbox/Kristian/Diabetes/Diabetes Simulator - Virtuel udforskning af din virkelighed/docs/references/Basu_2015_IntravascularInterstitialGlucoseLag.pdf",
+        "pdf_pages": [
+          1,
+          3
+        ],
+        "printed_page": "63, 65",
+        "region": "Abstract; Results tracer lag estimates and catheter-dead-space correction",
+        "claim": "Results report tracer-specific mean (SE) delays 7.1 (0.8) and 8.1 (1.0) minutes after correcting for 6.2 minutes of dead-space transit; abstract reports a different summary statistic and Results contain conflicting maximum-delay statements.",
+        "value_and_unit": {
+          "mean_minutes": [
+            7.1,
+            8.1
+          ],
+          "se_minutes": [
+            0.8,
+            1.0
+          ],
+          "dead_space_correction_minutes": 6.2
+        },
+        "population_comparison_timepoint": "Six fasting adults with T1D maintained on intravenous insulin; first detectable infused-tracer enrichment in abdominal microdialysate under near-steady glycaemia.",
+        "evidence_basis": "original_pdf_visual",
+        "support_status": "supported",
+        "checked_by": "root coordinating reviewer",
+        "checked_at": "2026-10-03",
+        "limitations": [
+          "Do not conflate tracer first appearance, abstract median, sensor lag and a first-order model time constant.",
+          "Original Results mention 10.8 minutes but then call 9.8 the overall maximum; not reconciled."
+        ],
+        "used_in": [
+          "docs/reviews/2026-10-03_bg-science-evidence-audit/foundations-sensors.md#fs03"
+        ]
+      },
+      "verification": "reused same-day BG audit; exact transferred snapshot confirmed; not a new independent claim check"
+    },
+    {
+      "id": "FS04",
+      "kb_sources": [
+        "knowledge/physiology/reference/27-cgm-technology.qmd"
+      ],
+      "upstream_ledger": "foundations-sensors-claims.json",
+      "upstream_claim": {
+        "id": "FS04",
+        "source_sha256": "c0197b04cd74e3c8d2dca7bcb72b972d1cffb173b3106b872161dba18fd9b87e",
+        "source_path": "C:/Dropbox/Kristian/Diabetes/Diabetes Simulator - Virtuel udforskning af din virkelighed/docs/references/Beck_2019_TimeInRangeAndHbA1c.pdf",
+        "pdf_pages": [
+          2,
+          7,
+          9
+        ],
+        "printed_page": "615, 620, 622",
+        "region": "Methods; Table 4A and 4B; Table 5A headers, regression equations and individual prediction limits",
+        "claim": "Pooled CGM intervention-arm associations include 545 month-six observations and 455 change observations. At +10 TIR percentage points the predicted HbA1c change is -0.57 percentage points, individual limits -1.74 to +0.60; the fitted slope is -0.033 with intercept -0.24, not -0.06.",
+        "value_and_unit": {
+          "n_six_months": 545,
+          "n_change": 455,
+          "tir_change_percentage_points": 10,
+          "predicted_hba1c_change_percentage_points": -0.57,
+          "individual_prediction_interval": [
+            -1.74,
+            0.6
+          ]
+        },
+        "population_comparison_timepoint": "Adults with T1D from CGM treatment arms of four trials; baseline to six months; 14 days CGM required at month six, 10 at baseline for change analysis.",
+        "evidence_basis": "original_pdf_visual",
+        "support_status": "supported",
+        "checked_by": "root coordinating reviewer",
+        "checked_at": "2026-10-03",
+        "limitations": [
+          "Observational regression within selected trial arms, not a randomized effect of a TIR increment.",
+          "Individual prediction interval is not the narrower confidence interval for the mean.",
+          "Separate reverse regressions are not algebraic inverses."
+        ],
+        "used_in": [
+          "docs/reviews/2026-10-03_bg-science-evidence-audit/foundations-sensors.md#fs04"
+        ]
+      },
+      "verification": "reused same-day BG audit; exact transferred snapshot confirmed; not a new independent claim check"
+    },
+    {
+      "id": "FS05",
+      "kb_sources": [
+        "knowledge/physiology/reference/04-brain-glucose-consumption.qmd"
+      ],
+      "upstream_ledger": "foundations-sensors-claims.json",
+      "upstream_claim": {
+        "id": "FS05",
+        "source_sha256": "94be49e23df67dc5ea8999d5c488ee4c647c5ead1118f9af12d0c6b8db2ed759",
+        "source_path": "C:/Dropbox/Kristian/Diabetes/Diabetes Simulator - Virtuel udforskning af din virkelighed/docs/references/Boyle_1995_BrainGlucoseUptakeHypoglycemia.pdf",
+        "pdf_pages": [
+          2,
+          3,
+          4
+        ],
+        "printed_page": "1727-1729",
+        "region": "Methods, Table 1, Table 2, Figure 2 and Results",
+        "claim": "Twenty-four T1D participants in three HbA1c groups were studied at approximately 105 and 54 mg/dL; the fifteen controls were previously reported and compared at 85 and 55 mg/dL. Low-HbA1c T1D group had no significant decrease in brain glucose uptake, not directly measured transporter upregulation.",
+        "value_and_unit": {
+          "n_t1d": 24,
+          "n_each_group": 8,
+          "n_historical_controls": 15,
+          "t1d_plateaus_mg_dl": [
+            105,
+            54
+          ],
+          "control_comparisons_mg_dl": [
+            85,
+            55
+          ]
+        },
+        "population_comparison_timepoint": "Controlled hypoglycaemic plateaus; healthy historical controls, not a randomised comparison of preceding glycaemic exposure.",
+        "evidence_basis": "original_pdf_visual",
+        "support_status": "supported",
+        "checked_by": "root coordinating reviewer",
+        "checked_at": "2026-10-03",
+        "limitations": [
+          "Nonsignificance does not establish equivalence.",
+          "Groups differ in preceding hypoglycaemia; controls differ in protocol baseline.",
+          "Arterial-jugular balance times cerebral blood flow is a tissue uptake measurement, not molecular transporter expression."
+        ],
+        "used_in": [
+          "docs/reviews/2026-10-03_bg-science-evidence-audit/foundations-sensors.md#fs05"
+        ]
+      },
+      "verification": "reused same-day BG audit; exact transferred snapshot confirmed; not a new independent claim check"
+    },
+    {
+      "id": "FS06",
+      "kb_sources": [
+        "knowledge/physiology/reference/03-renal-glucose-handling.qmd"
+      ],
+      "upstream_ledger": "foundations-sensors-claims.json",
+      "upstream_claim": {
+        "id": "FS06",
+        "source_sha256": "a37b443f11e906dafe61a1fd5cf77f6f505b1557eb326eb37d741556dcf060e1",
+        "source_path": "C:/Dropbox/Kristian/Diabetes/Diabetes Simulator - Virtuel udforskning af din virkelighed/docs/references/Gerich_2001_RW_RenalGluconeogenesis.pdf",
+        "pdf_pages": [
+          5
+        ],
+        "printed_page": "386",
+        "region": "Table 2 and adjacent postabsorptive glucose-release and gluconeogenesis sections",
+        "claim": "Ten study estimates span 5-28% renal contribution to total glucose release, with an unweighted mean of 20%; approximately 40% of gluconeogenesis uses a different denominator.",
+        "value_and_unit": {
+          "n_studies": 10,
+          "renal_fraction_percent_range": [
+            5,
+            28
+          ],
+          "unweighted_mean_percent": 20
+        },
+        "population_comparison_timepoint": "Review synthesis of studies in normal postabsorptive humans; not a T1D pooled cohort.",
+        "evidence_basis": "original_review_pdf_visual",
+        "support_status": "supported",
+        "checked_by": "root coordinating reviewer",
+        "checked_at": "2026-10-03",
+        "limitations": [
+          "Underlying primary trials not independently re-appraised.",
+          "Range is between studies, not an individual clinical reference interval.",
+          "Current BG conditional 20-25% summary is not contradicted."
+        ],
+        "used_in": [
+          "docs/reviews/2026-10-03_bg-science-evidence-audit/foundations-sensors.md#fs06"
+        ]
+      },
+      "verification": "reused same-day BG audit; exact transferred snapshot confirmed; not a new independent claim check"
+    },
+    {
+      "id": "MA01",
+      "kb_sources": [
+        "knowledge/physiology/reference/05-carbohydrates.qmd"
+      ],
+      "upstream_ledger": "meals-activity-claims.json",
+      "upstream_claim": {
+        "id": "MA01",
+        "bg_lines": [
+          449,
+          565
+        ],
+        "bg_short_quote": "Bioavailability of digestible CHO (sugar + starch) | ~95–100% to portal blood",
+        "severity": "high",
+        "status": "contradicted_as_attribution_and_wrong_source_identity",
+        "source": "Englyst and Cummings 1986, original PDF",
+        "source_sha256": "4f6efaa966a567409cf692cf3024ea44bacf42bf437acba8003dc3b355eb319d",
+        "pdf_page": 5,
+        "printed_page": "46",
+        "region": "Table 2 plus Carbohydrate recovery in effluent paragraph",
+        "quantitative_context": "Three ileostomists; six banana batches; average 69 ± 9% ingested banana starch recovered as starch/derivative oligosaccharides; 76%, 80%, 91% for three starch-rich batches; not portal appearance.",
+        "proposal": "Correct linked PMID 3789750 (Ito et al. on carcinogenic risk) to Englyst PMID 3014853, DOI 10.1093/ajcn/44.1.42; remove the generic 95–100% row or replace with a source-specific conditional endpoint; use Englyst only for ripeness-dependent resistant starch.",
+        "limitations": [
+          "Small ileostomy sample",
+          "Table extraction warning; visual original checked",
+          "No direct portal tracer measurement",
+          "Both PMID identities checked in live Europe PMC records from local PC"
+        ]
+      },
+      "verification": "reused same-day BG audit; exact transferred snapshot confirmed; not a new independent claim check"
+    },
+    {
+      "id": "MA02",
+      "kb_sources": [
+        "knowledge/physiology/reference/06-fat-and-protein.qmd"
+      ],
+      "upstream_ledger": "meals-activity-claims.json",
+      "upstream_claim": {
+        "id": "MA02",
+        "bg_lines": [
+          644,
+          646,
+          681
+        ],
+        "bg_short_quote": "actual underlying comparison ... pending identification",
+        "severity": "medium",
+        "status": "new_evidence_and_stale_access_status",
+        "source": "Dao et al. 2025 original review; Li/Wainwright et al. 2025 original HTML identified",
+        "source_sha256": "508d59a3ccc5b825a734fd843b097087bea4234be28d6d963c5d8e5d2c81e6f6",
+        "pdf_page": 1,
+        "printed_page": "509",
+        "region": "Dao title/identity and protein-type discussion on PDF pp. 5–6; coordinating reviewer separately checked Li/Wainwright XML Results, DOI 10.3390/nu17111868",
+        "primary_source_archived_sha256": "05e8d5fd8b5c70e19cab43556f21072a798d6fe944794eb461a1f7a067c67c9b",
+        "primary_source_archived_path": "C:/Dropbox/Kristian/Diabetes/Diabetes Simulator - Virtuel udforskning af din virkelighed/docs/references/Li_2025_CarbohydrateProteinPostprandialGlycemiaT1D.xml",
+        "quantitative_context": "Li/Wainwright Study 1: 16 adults with T1D; five 30 g protein-source meals with 45 g carbohydrate; coordinating reviewer checked a non-significant five-meal iAUC comparison (p = 0.347) in original XML Results. Exact cells await PDF visual check.",
+        "proposal": "Replace obsolete unidentified/full-text-unavailable notes. Describe the small, variable mixed-meal comparison without a ranked protein coefficient.",
+        "limitations": [
+          "This agent did not independently appraise the archived Li/Wainwright XML table",
+          "Li/Wainwright PDF table not visually checked",
+          "Publisher MDPI URL returned local HTTP 403; PMC HTML route was reCAPTCHA-limited on repeat"
+        ]
+      },
+      "verification": "reused same-day BG audit; exact transferred snapshot confirmed; not a new independent claim check"
+    },
+    {
+      "id": "MA03",
+      "kb_sources": [
+        "knowledge/physiology/reference/06-fat-and-protein.qmd"
+      ],
+      "upstream_ledger": "meals-activity-claims.json",
+      "upstream_claim": {
+        "id": "MA03",
+        "bg_lines": [
+          624,
+          669
+        ],
+        "bg_short_quote": "The result is unopposed hepatic glucose output ... over 2–5 h",
+        "severity": "medium",
+        "status": "partial_support_mechanism_overstated",
+        "source": "Dao et al. 2025 review original PDF",
+        "source_sha256": "508d59a3ccc5b825a734fd843b097087bea4234be28d6d963c5d8e5d2c81e6f6",
+        "pdf_page": 5,
+        "printed_page": "512",
+        "region": "Protein Ingestion and EGP; Kinetics of the Glucose Response to Protein",
+        "quantitative_context": "Review's approximately 20–25% whey-associated EGP increments concern people without diabetes; direct T1D protein-induced EGP measurements are sparse.",
+        "proposal": "Frame T1D glucagon/EGP increase as plausible but not directly quantified; distinguish delayed glucose concentration from hepatic flux.",
+        "limitations": [
+          "Review-level evidence",
+          "Healthy-participant quantitative examples cannot be promoted to T1D"
+        ]
+      },
+      "verification": "reused same-day BG audit; exact transferred snapshot confirmed; not a new independent claim check"
+    },
+    {
+      "id": "MA04",
+      "kb_sources": [
+        "knowledge/physiology/reference/07-insulin-pharmacology.qmd"
+      ],
+      "upstream_ledger": "meals-activity-claims.json",
+      "upstream_claim": {
+        "id": "MA04",
+        "bg_lines": [
+          720,
+          806
+        ],
+        "bg_short_quote": "full paper was not acquired",
+        "severity": "medium",
+        "status": "stale_access_status",
+        "source": "Søeborg et al. 2009 original PDF",
+        "source_sha256": "0405a316b185855567e6a1630477910fee8bd503f2c60365f0cfca867b233285",
+        "pdf_page": 2,
+        "printed_page": "79",
+        "region": "Section 2.1 and Table 1 with insulin species, temperatures, methods and equilibrium constants",
+        "quantitative_context": "The paper cites zinc-free soluble human-insulin hexamer fractions 50%, 75%, 100% at 33, 167, 250 U/mL; below about 5 U/mL smaller association states predominate. These are formulation- and experiment-dependent, not general analogue/T1D depot constants.",
+        "proposal": "Correct the acquisition-status sentence; include concentration examples only with zinc-free/model and method caveats.",
+        "limitations": [
+          "Model synthesis of literature constants",
+          "Only one listed equilibrium study at 37 °C",
+          "Equation extraction not independently transcribed"
+        ]
+      },
+      "verification": "reused same-day BG audit; exact transferred snapshot confirmed; not a new independent claim check"
+    },
+    {
+      "id": "MA05",
+      "kb_sources": [
+        "knowledge/physiology/reference/10-exercise-inflammation.qmd"
+      ],
+      "upstream_ledger": "meals-activity-claims.json",
+      "upstream_claim": {
+        "id": "MA05",
+        "bg_lines": [
+          1034,
+          1038
+        ],
+        "bg_short_quote": "Dispersion is reproduced from the accessible abstract without assuming it is a standard deviation",
+        "severity": "medium",
+        "status": "supported_values_but_stale_uncertainty_and_access_note",
+        "source": "Asp et al. 1996 original PDF",
+        "source_sha256": "290b7bcfbae8a60e2ff00509a62b429f05fee168c30c1bb455c92bd63df1a195",
+        "pdf_page": 6,
+        "printed_page": "896",
+        "region": "Figure 3 legend and Discussion; numbered summary on PDF p. 1",
+        "quantitative_context": "Seven healthy participants; maximal clamp GIR 81.3 ± 3.2 versus 96.4 ± 8.8 µmol/kg/min, reported 15.7% decrease; figure legend explicitly says mean ± SEM. Local leg comparison P = .08.",
+        "proposal": "Label dispersion SEM and remove original-PDF acquisition priority; retain maximal/submaximal and local/systemic caveats.",
+        "limitations": [
+          "Healthy small sample",
+          "Maximal clamp effect should not be generalized to submaximal insulin or T1D"
+        ]
+      },
+      "verification": "reused same-day BG audit; exact transferred snapshot confirmed; not a new independent claim check"
+    },
+    {
+      "id": "MA06",
+      "kb_sources": [
+        "knowledge/physiology/reference/10-exercise-inflammation.qmd"
+      ],
+      "upstream_ledger": "meals-activity-claims.json",
+      "upstream_claim": {
+        "id": "MA06",
+        "bg_lines": [
+          1018,
+          1046
+        ],
+        "bg_short_quote": "human evidence comes mainly from small experiments in people without diabetes",
+        "severity": "medium",
+        "status": "new_evidence",
+        "source": "Kirwan et al. 1992 original PDF",
+        "source_sha256": "cfda89e4332a1c779bfa5d8892cf91faf5b4be2038363560f0a8c8bce2684fcb",
+        "pdf_page": 1,
+        "printed_page": "2197",
+        "region": "Abstract and beginning of Methods; eccentric/concentric/rest clamp protocol",
+        "quantitative_context": "Six healthy untrained adults; 48 h post-exercise insulin-mediated disposal 3.47 ± 0.51 eccentric versus 5.55 ± 0.94 concentric and 5.48 ± 1.0 mg/kg/min rest; mean ± SE; hepatic output not significantly different.",
+        "proposal": "Add comparator-specific healthy-adult 48 h evidence to section 10; do not imply cytokine mediation or a T1D dose factor.",
+        "limitations": [
+          "Only first original page visually checked for the values",
+          "Small non-T1D sample",
+          "No direct cytokine mediator test"
+        ]
+      },
+      "verification": "reused same-day BG audit; exact transferred snapshot confirmed; not a new independent claim check"
+    },
+    {
+      "id": "MA07",
+      "kb_sources": [
+        "knowledge/physiology/reference/10-exercise-inflammation.qmd"
+      ],
+      "upstream_ledger": "meals-activity-claims.json",
+      "upstream_claim": {
+        "id": "MA07",
+        "bg_lines": [
+          840,
+          1026,
+          1048
+        ],
+        "bg_short_quote": "glycogen depletion in the working fibers is a permissive condition",
+        "severity": "medium",
+        "status": "new_contrasting_evidence",
+        "source": "Tuominen et al. 1996 original PDF",
+        "source_sha256": "28ae08d1a364e162b6355700d2c2971d7b87efe6907b3793908526d81727b65d",
+        "pdf_page": 1,
+        "printed_page": "E336",
+        "region": "Abstract and study context for next-morning marathon clamp",
+        "quantitative_context": "Nineteen male runners; muscle glycogen 37% lower, glycogen-synthase fractional activity 56% higher, yet clamp whole-body disposal 12% lower and glucose oxidation 36% lower the morning after a 42 km marathon.",
+        "proposal": "Use as a contrasting recovery protocol in section 10 and cross-reference section 8; avoid a fixed post-exercise resistance phase or cytokine explanation.",
+        "limitations": [
+          "Only first original page visually checked for the values",
+          "Non-T1D male endurance athletes",
+          "Extreme 42 km exposure"
+        ]
+      },
+      "verification": "reused same-day BG audit; exact transferred snapshot confirmed; not a new independent claim check"
+    },
+    {
+      "id": "RH01",
+      "kb_sources": [
+        "knowledge/physiology/reference/13-somogyi-effect.qmd"
+      ],
+      "upstream_ledger": "rhythms-hormones-claims.json",
+      "upstream_claim": {
+        "id": "RH01",
+        "severity": "high",
+        "bg_lines": [
+          1320
+        ],
+        "bg_proposition": "Somogyi 1959, Diabetogenic Effect of Hyperinsulinism, 26:192-198 is the source for the specific 1959 clinical excess-insulin rebound case account.",
+        "support_status": "contradicted_source_identity",
+        "source_checks": [
+          {
+            "author_year": "Somogyi 1959, Exacerbation of Diabetes by Excess Insulin Action",
+            "sha256": "1d6ea0364e4c43824ca826cedc8037168a9d324d5ee7612a26d7dcc0490b6247",
+            "pdf_pages": [
+              1,
+              4
+            ],
+            "printed_pages": [
+              "169",
+              "172"
+            ],
+            "region": "title, case-study framing, and night-to-next-day glycosuria interpretation",
+            "basis": "original_pdf_visual"
+          },
+          {
+            "author_year": "Somogyi 1959, Diabetogenic Effect of Hyperinsulinism",
+            "sha256": "0b6123926f8584384d0fe087407f924a72d866d861afd22b35725283202482d4",
+            "pdf_page": 1,
+            "printed_page": "192",
+            "region": "distinct title and opening interpretation",
+            "basis": "original_pdf_visual"
+          }
+        ],
+        "correction_proposal": "Cite 26:169-191, PMID 13617275 for this specific 1959 case account; distinguish 26:192-198, PMID 13617276, and do not call either the first publication of the hypothesis."
+      },
+      "verification": "reused same-day BG audit; exact transferred snapshot confirmed; not a new independent claim check"
+    },
+    {
+      "id": "RH02",
+      "kb_sources": [
+        "knowledge/physiology/reference/12-dawn-phenomenon.qmd",
+        "knowledge/physiology/reference/13-somogyi-effect.qmd"
+      ],
+      "upstream_ledger": "rhythms-hormones-claims.json",
+      "upstream_claim": {
+        "id": "RH02",
+        "severity": "high",
+        "bg_lines": [
+          1245,
+          1294,
+          1296,
+          1316
+        ],
+        "bg_proposition": "A CGM low below 3.5 mmol/L followed by morning hyperglycaemia identifies a Somogyi pattern.",
+        "support_status": "contradicted_by_adjacent_text_and_partial_external_evidence",
+        "source_checks": [
+          {
+            "author_year": "Hoi-Hansen et al. 2005",
+            "sha256": "3d6a7ed3cecb252947d97524c50484724bc889826083bd23449067a2da0416e9",
+            "pdf_page": 2,
+            "printed_page": "2438",
+            "region": "Table 1 including group denominators and morning glucose means, methods continued from p.1",
+            "basis": "original_pdf_visual",
+            "context": "594 valid nights in 89 selected T1D participants; confirmed nocturnal low <=2.2 mmol/L for >=10 min; morning glucose 6.1 +/- 0.3 vs 11.5 +/- 0.2 mmol/L; means +/- SEM"
+          },
+          {
+            "author_year": "Guillod et al. 2007",
+            "sha256": "bcff12b2475f85c630fd668d2808016abca61a9a096590a1ca49633b575fbd89",
+            "pdf_page": 7,
+            "printed_page": "363",
+            "region": "section 4.6 and Table 3",
+            "basis": "original_pdf_visual",
+            "context": "Selected CGM cohort n=88; 23% of morning hyperglycaemia cases had nocturnal hypoglycaemia; no hormone or treatment attribution"
+          }
+        ],
+        "correction_proposal": "Call the trace a post-hypoglycaemic rise; reserve Somogyi for a proposed hormonal mechanism and state CGM alone cannot identify the cause."
+      },
+      "verification": "reused same-day BG audit; exact transferred snapshot confirmed; not a new independent claim check"
+    },
+    {
+      "id": "RH03",
+      "kb_sources": [
+        "knowledge/physiology/reference/14-diurnal-variation-isf.qmd"
+      ],
+      "upstream_ledger": "rhythms-hormones-claims.json",
+      "upstream_claim": {
+        "id": "RH03",
+        "severity": "high",
+        "bg_lines": [
+          1339,
+          1351,
+          1354,
+          1383,
+          1384
+        ],
+        "bg_proposition": "There is a definite intrinsic 24-hour tissue-coordinated insulin-sensitivity curve with a T1D morning trough.",
+        "support_status": "partially_contradicted_overgeneralization",
+        "source_checks": [
+          {
+            "author_year": "Qian et al. 2018",
+            "sha256": "0f923421d09569a74af199058acd12b3c12385b63d2ddff9bd137b00ef6ded00",
+            "pdf_pages": [
+              2,
+              3,
+              4
+            ],
+            "region": "Methods, circadian-phase, misalignment and behavioural-cycle SI results",
+            "basis": "original_pdf_visual",
+            "context": "14 healthy adults; no significant intrinsic circadian-phase SI effect (p=0.06); behavioural dinner SI -25.4%; misalignment SI -16.5% (95% CI 7.9-24.3)"
+          }
+        ],
+        "correction_proposal": "Separate endogenous phase, behavioural meal timing and misalignment; label T1D tissue-resolved phase/amplitude unestablished."
+      },
+      "verification": "reused same-day BG audit; exact transferred snapshot confirmed; not a new independent claim check"
+    },
+    {
+      "id": "RH04",
+      "kb_sources": [
+        "knowledge/physiology/reference/14-diurnal-variation-isf.qmd"
+      ],
+      "upstream_ledger": "rhythms-hormones-claims.json",
+      "upstream_claim": {
+        "id": "RH04",
+        "severity": "medium",
+        "bg_lines": [
+          1353,
+          1377
+        ],
+        "bg_proposition": "Harfmann 2016 shows abolished diurnal muscle glucose uptake and glucose intolerance with normal insulin secretion.",
+        "support_status": "partial_and_unmeasured_components",
+        "source_checks": [
+          {
+            "author_year": "Harfmann et al. 2016",
+            "sha256": "bdc0a93909596ff719e7d82f9602341a289e601e7e5651870410bd5c4a210534",
+            "pdf_pages": [
+              3,
+              6
+            ],
+            "region": "glucose-tolerance methods and Figure 2 with caption",
+            "basis": "original_pdf_visual",
+            "context": "Mouse glucose tolerance tested at ZT14; approximately 2-fold higher fasting insulin concentration in muscle-Bmal1 knockout; insulin secretion rate not measured"
+          }
+        ],
+        "correction_proposal": "Limit Harfmann attribution to measured mouse endpoints; check Dyar 2014 independently before attributing a rhythm-abolition or normal secretion claim."
+      },
+      "verification": "reused same-day BG audit; exact transferred snapshot confirmed; not a new independent claim check"
+    },
+    {
+      "id": "RH05",
+      "kb_sources": [
+        "knowledge/physiology/reference/15-menstrual-cycle.qmd"
+      ],
+      "upstream_ledger": "rhythms-hormones-claims.json",
+      "upstream_claim": {
+        "id": "RH05",
+        "severity": "medium",
+        "bg_lines": [
+          1469
+        ],
+        "bg_proposition": "Seven Widom deteriorators showed a 19% luteal decline in glucose disposal.",
+        "support_status": "partial_missing_statistical_and_selection_caveat",
+        "source_checks": [
+          {
+            "author_year": "Widom et al. 1992",
+            "sha256": "45e9a8d230beb704a443be8bb1faf47c90668dcfe802bb2400bebc6722e7aef1",
+            "pdf_page": 3,
+            "printed_page": "215",
+            "region": "Table 1, Figure 1 and adjacent Results",
+            "basis": "original_pdf_visual",
+            "context": "Seven participants selected by prior premenstrual hyperglycaemia history; 30.2 +/- 3.8 vs 24.5 +/- 2.0 umol/kg/min, p=0.09; Figure 1 mean +/- SE; hyperglycaemic clamp 11.7 mmol/L"
+          }
+        ],
+        "correction_proposal": "State p=0.09 and preselection next to the effect size; do not infer phenotype prevalence from seven of sixteen."
+      },
+      "verification": "reused same-day BG audit; exact transferred snapshot confirmed; not a new independent claim check"
+    },
+    {
+      "id": "RH06",
+      "kb_sources": [
+        "knowledge/physiology/reference/18-sleep-deprivation.qmd"
+      ],
+      "upstream_ledger": "rhythms-hormones-claims.json",
+      "upstream_claim": {
+        "id": "RH06",
+        "severity": "high",
+        "bg_lines": [
+          1364,
+          1676
+        ],
+        "bg_proposition": "Scheer 2009 isolates circadian misalignment with adequate or constant sleep and produces a 6% postprandial glucose rise.",
+        "support_status": "contradicted_sleep_control_and_endpoint_description",
+        "source_checks": [
+          {
+            "author_year": "Scheer et al. 2009",
+            "sha256": "ae9f2b3b8ded35603a87b1a74e7f74d7580ddab7b14be71f938705657c77d793",
+            "pdf_page": 2,
+            "printed_page": "4454",
+            "region": "Effects of Circadian Misalignment results and sleep-efficiency comparison",
+            "basis": "original_pdf_visual",
+            "context": "Ten healthy adults; glucose +6% and insulin +22% averaged across behavioural cycle; sleep efficiency 67% vs 84%, n=9 sleep records"
+          }
+        ],
+        "correction_proposal": "Retain observational estimates with their whole-cycle endpoint; remove adequate-sleep and independent-of-sleep claims from Scheer attribution."
+      },
+      "verification": "reused same-day BG audit; exact transferred snapshot confirmed; not a new independent claim check"
+    },
+    {
+      "id": "RH07",
+      "kb_sources": [
+        "knowledge/physiology/reference/18-sleep-deprivation.qmd"
+      ],
+      "upstream_ledger": "rhythms-hormones-claims.json",
+      "upstream_claim": {
+        "id": "RH07",
+        "severity": "medium",
+        "bg_lines": [
+          1371
+        ],
+        "bg_proposition": "Van Cauter 1991 shows glucose +17% and calculated insulin secretion +49% under nocturnal wakefulness.",
+        "support_status": "supported_with_new_context",
+        "source_checks": [
+          {
+            "author_year": "Van Cauter et al. 1991",
+            "sha256": "b55e45ca31809f2bc2a51994e5f302f92d3810f7b60e174f8e3e38cfaec444ca",
+            "pdf_page": 5,
+            "printed_page": "937",
+            "region": "Table I and clearance Results text",
+            "basis": "original_pdf_visual",
+            "context": "Eight healthy men on continuous IV glucose; mean +/- SEM nocturnal-wakefulness rises 16.6 +/- 4.7% glucose and 49.3 +/- 7.6% secretion; clearance 1.57 +/- 0.20 L/min 23:00-03:00 vs 1.16 +/- 0.13 L/min 08:00-11:00, p<0.01"
+          }
+        ],
+        "correction_proposal": "Add the measured secretion-versus-circulating-insulin distinction and clearance timing; do not treat it as T1D subcutaneous-insulin calibration."
+      },
+      "verification": "reused same-day BG audit; exact transferred snapshot confirmed; not a new independent claim check"
+    },
+    {
+      "id": "RH08",
+      "kb_sources": [
+        "knowledge/physiology/reference/16-seasonal-variation.qmd"
+      ],
+      "upstream_ledger": "rhythms-hormones-claims.json",
+      "upstream_claim": {
+        "id": "RH08",
+        "severity": "medium",
+        "bg_lines": [
+          1528,
+          1532
+        ],
+        "bg_proposition": "BG attributes the SWEET seasonality paper to Kamrath et al. 2022 and uses it, with a T1D-incidence Mendelian-randomization null finding, to infer infection and vitamin D contributions to seasonal HbA1c in established T1D.",
+        "support_status": "endpoint_mismatch_abstract_level",
+        "source_checks": [
+          {
+            "author_year": "Manousaki et al. 2021",
+            "sha256": null,
+            "locator": "primary full-text PMC HTML, title/methods/outcome",
+            "basis": "primary_html_local_http_200_title_match",
+            "context": "Genetic vitamin D exposure versus T1D incidence risk, not HbA1c in established T1D"
+          },
+          {
+            "author_year": "Reschke et al. 2022",
+            "pmid": "36166593",
+            "doi": "10.2337/dc22-0278",
+            "bg_attribution": "Kamrath et al. 2022 (incorrect)",
+            "sha256": null,
+            "locator": "primary indexed abstract and bibliographic title",
+            "basis": "primary_abstract_only_local_journal_http_403",
+            "context": "Seasonality of new-onset paediatric T1D cases and first-year HbA1c, not seasonal HbA1c nadir in established T1D"
+          }
+        ],
+        "correction_proposal": "Correct author attribution to Reschke et al. 2022; remove cross-endpoint inference or replace with endpoint-matched longitudinal/intervention data. Full Reschke paper not independently appraised."
+      },
+      "verification": "reused same-day BG audit; exact transferred snapshot confirmed; not a new independent claim check"
+    }
+  ]
+}

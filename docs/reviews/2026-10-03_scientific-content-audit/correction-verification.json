@@ -1,0 +1,42 @@
+{
+  "date": "2026-10-03",
+  "phase": "authorised local corrections following the completed evidence audits",
+  "publication": "not committed, pushed or deployed",
+  "canonical_physiology": {
+    "source": "T1D Simulator/docs/BG-SCIENCE.md",
+    "version": "2026-10-03-v1",
+    "raw_file_sha256": "c0f06b2bc879700a23312d0f58692982a71ace7fc6b7e5a44f9a4d3f2237f600",
+    "lf_normalised_sha256": "63bad440813902bb3396214e3c9dc37dadeb5b17f0598194b1adc61c388eddae",
+    "import_check": "passed; all 30 generated reference chapters match the canonical source under documented transformations",
+    "upstream_principal_findings_fixed": 25,
+    "upstream_principal_findings_partial": ["EM04", "EM06"],
+    "supporting_check_updated": "SC02"
+  },
+  "build": {
+    "command": "node tools/build-site.mjs",
+    "result": "passed",
+    "private_images": false,
+    "reading_file": "_site/reading.html",
+    "reading_bytes": 8423470,
+    "reading_chapters_including_explorer": 57,
+    "initial_failure_resolved": "A newly added source-register link to an internal audit was not part of the self-contained edition. Removed that audit link from the public-facing addendum; retained the study-register link. No validation bypass was used."
+  },
+  "checks": {
+    "node_tools_validate_mjs": "passed: 46 game records, 23 study records, 56 navigable source pages, 60 rendered HTML pages",
+    "node_tools_check_reading_interface_mjs": "passed: filters, sorting, expansion, deep links, menu/storage and keyboard logic",
+    "scientific_regressions": "passed; added guards for October Brown/Tako/Tinmaz distinctions and rejected misattributed PubMed identifiers",
+    "print_checks": "passed: static print lifecycle, fallback, contents, profiles, anchors and public-image separation",
+    "source_to_rendered_body": "56 of 56 match; see correction-render-consistency.json",
+    "audit_html": "six local reports regenerated from corrected audit Markdown",
+    "git_diff_check": "passed in KB and for canonical BG-SCIENCE; line-ending warnings are not whitespace failures"
+  },
+  "quality_control": "Three bounded agents supplied corrections/status records; the coordinating reviewer read the changes, reconciled cross-chapter and source-label inconsistencies, applied canonical physiology changes, and ran the integrated checks. Archived originals and existing same-hash claim checks were reused; archive Markdown was not promoted to source truth.",
+  "remaining_limits": [
+    "No new browser visual inspection, PDF pagination test or deployed-site verification in this correction pass.",
+    "No simulator code or physiological implementation changes; no model calibration or clinical validation.",
+    "Sjostrand and Reschke full texts and other explicitly identified source gaps remain unresolved.",
+    "R02 consolidated EU legislation retrieval and E01 reproducible search update remain open.",
+    "Selected new or corrected source links were checked locally; this is not all-link verification or a product-availability refresh.",
+    "The original BG-SCIENCE audit PDF remains a pre-correction snapshot; refreshed Markdown and HTML carry the correction status."
+  ]
+}

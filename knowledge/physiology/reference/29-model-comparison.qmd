@@ -1,13 +1,13 @@
 ---
 title: "Comparison of major T1D glucose-insulin research models"
 description: "Detailed physiological reference: mechanisms, quantitative evidence and limitations."
-source-version: "2026-09-22-v2"
+source-version: "2026-10-03-v1"
 status: "Canonical physiology reference; source appraisal varies by claim"
 ---
 
 <!-- Generated from BG-SCIENCE.md; make scientific changes in the canonical source. -->
 
-[Physiology contents and evidence scope](../index.qmd) · Source version 2026-09-22-v2.
+[Physiology contents and evidence scope](../index.qmd) · Source version 2026-10-03-v1.
 
 <a id="model-comparison"></a>
 
@@ -19,7 +19,7 @@ The comparison distinguishes publication versions, measured participants and sim
 
 | Model and publication | Intended task | Distinctive representation | Evidence basis examined | Principal boundary |
 |---|---|---|---|---|
-| Bergman et al., 1979 | Estimate insulin sensitivity from intravenous testing | Measured insulin drives delayed action on glucose disappearance | Original abstract: experimental comparison in conscious dogs; later formulation reviewed by Cobelli et al. | Not an autonomous meal-and-insulin simulator |
+| Bergman et al., 1979 | Estimate insulin sensitivity from intravenous testing | Measured insulin drives delayed action on glucose disappearance | Original experiment: 13 intravenous tests in five conscious dogs; later formulation reviewed by Cobelli et al. | Not an autonomous meal-and-insulin simulator |
 | Sorensen, 1985; reconstruction by Pompa et al., 2021 | Represent organ-level metabolism and investigate insulin therapy | Blood-flow-linked glucose, insulin and glucagon subsystems | Literature-derived structure; later reconstruction and comparative simulations | Physiological detail is not independent validation |
 | Hovorka et al., 2004 | Adaptive prediction for fasting T1D control | Two glucose pools, subcutaneous insulin and three insulin-action signals | 15 clinical experiments in 10 people with T1D | Prediction assessment excluded early postprandial data |
 | Dalla Man et al., 2007 | Reproduce postprandial concentration and flux responses | Gastric processing, intestinal appearance, production, uptake and secretion | Average data from 204 people without diabetes and 14 with T2D | Original paper is not a T1D virtual-cohort validation |
@@ -39,7 +39,7 @@ S_I = p_3 / p_2</pre>
 
 G and I denote glucose and insulin concentrations; the subscript b denotes basal values. X is delayed insulin action, S_G is glucose effectiveness and S_I is insulin sensitivity. S_I is a derived ratio, not an additional independent parameter alongside both p_2 and p_3. An estimated initial glucose value can contribute to the number of fitted quantities without adding a dynamic state ([Cobelli et al., 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2951686/)).
 
-**Evidence and interpretation.** The original study compared seven models after intravenous glucose injections of 100, 200 or 300 mg/kg in conscious dogs. The accessible abstract reports reproducible insulin-sensitivity estimation in the 300 mg/kg experiments, not clinical validation of meal prediction in T1D ([Bergman et al., 1979](https://pubmed.ncbi.nlm.nih.gov/443421/), abstract only). The model's subsequent importance should not erase that original population or transform identification evidence into autonomous prediction evidence.
+**Evidence and interpretation.** The original study compared seven models after intravenous glucose injections of 100, 200 or 300 mg/kg in conscious dogs. It comprised 13 tests in five dogs: nine tests in two dogs for model comparison and four further tests in three dogs. At 300 mg/kg, the reported coefficient of variation of the insulin-sensitivity index was approximately 24%. This characterises repeatability under that experimental protocol, not clinical meal-prediction accuracy in T1D ([Bergman et al., 1979](https://pubmed.ncbi.nlm.nih.gov/443421/), original methods and results).
 
 **Scope and access.** The equations and their physiological interpretation are documented in the later open review. Oral absorption and subcutaneous insulin kinetics require additional inputs or submodels. The estimated net insulin effect does not separately identify hepatic suppression and peripheral disposal from unlabelled glucose alone. This makes the model useful for a defined physiological measurement, but insufficient by itself for investigating the distinct responses to food composition, insulin formulation or exercise ([Cobelli et al., 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2951686/)).
 
@@ -88,7 +88,7 @@ G_t is glucose amount in the tissue compartment, not plasma glucose concentratio
 
 **Evidence and interpretation.** The 2014 publication describes **S2013**, adding hypoglycaemia-related utilization, glucagon secretion/action and subcutaneous glucagon kinetics. Its component evidence includes clamp data from 32 adults with T1D and glucagon-kinetic data from 11 adults, contributing 13 datasets. The clamp protocol lacked tracers, limiting separation of production from disposal. These are component-level evidence sets, not a single independent validation of the complete platform. The update did not introduce the claimed glucagon-like peptide-1/glucose-dependent insulinotropic polypeptide incretin pair.
 
-**Scope and access.** The reported 2008 acceptance by the ==United States Food and Drug Administration (FDA)== concerned specified preclinical testing, not replacement of human efficacy studies or blanket approval of derivative software. Access to a paper, its equations and a licensed distribution are separate questions; present licensing was not audited. Pompa's reconstruction required additional parameter choices and fixed some time-varying relationships, illustrating why a reimplementation should not automatically be treated as the original platform ([Pompa et al., 2021](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0257789)).
+**Scope and access.** Dalla Man et al. (2014) state that S2008 and S2013 were validated and accepted by the ==United States Food and Drug Administration (FDA)== **for a single-meal scenario only**. Their paper says multiple meals can be simulated, but not realistically without time-varying parameters. This is a version-specific report of specified preclinical testing, not replacement of human efficacy studies, blanket approval of derivative software, or validation of day-to-day physiology. Access to a paper, its equations and a licensed distribution are separate questions; present licensing was not audited. Pompa's reconstruction required additional parameter choices and fixed some time-varying relationships, illustrating why a reimplementation should not automatically be treated as the original platform ([Pompa et al., 2021](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0257789)).
 
 ### 29.7 Cambridge extension: variability and device behaviour
 
@@ -131,7 +131,7 @@ The examined literature does not provide a harmonised external benchmark across 
 ### References
 
 1. [Al Ahdab, M., Leth, J., Knudsen, T., Vestergaard, P. and Clausen, H.G. (2021). Glucose-insulin mathematical model for the combined effect of medications and life style of Type 2 diabetic patients. *Biochemical Engineering Journal*, 176, 108170.](https://vbn.aau.dk/en/publications/glucose-insulin-mathematical-model-for-the-combined-effect-of-med/) DOI: 10.1016/j.bej.2021.108170.
-2. [Bergman, R.N., Ider, Y.Z., Bowden, C.R. and Cobelli, C. (1979). Quantitative estimation of insulin sensitivity. *American Journal of Physiology*, 236, E667–E677.](https://pubmed.ncbi.nlm.nih.gov/443421/) Abstract inspected; full text unavailable in this appraisal.
+2. [Bergman, R.N., Ider, Y.Z., Bowden, C.R. and Cobelli, C. (1979). Quantitative estimation of insulin sensitivity. *American Journal of Physiology*, 236, E667–E677.](https://pubmed.ncbi.nlm.nih.gov/443421/) Original methods and selected results appraised.
 3. [Cobelli, C. et al. (2009). Diabetes: Models, Signals, and Control. *IEEE Reviews in Biomedical Engineering*, 2, 54–96.](https://pmc.ncbi.nlm.nih.gov/articles/PMC2951686/)
 4. [Dalla Man, C., Rizza, R.A. and Cobelli, C. (2007). Meal simulation model of the glucose-insulin system. *IEEE Transactions on Biomedical Engineering*, 54, 1740–1749.](https://isbgroup.eu/files/Dalla%20Man%202007.pdf)
 5. [Dalla Man, C., Micheletto, F., Lv, D., Breton, M., Kovatchev, B. and Cobelli, C. (2014). The UVA/PADOVA Type 1 Diabetes Simulator: New Features. *Journal of Diabetes Science and Technology*, 8, 26–34.](https://pmc.ncbi.nlm.nih.gov/articles/PMC4454102/)

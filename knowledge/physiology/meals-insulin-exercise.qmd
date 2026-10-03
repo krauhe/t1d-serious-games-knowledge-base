@@ -2,8 +2,8 @@
 title: "Meals, insulin, and exercise"
 description: "Interacting absorption and action profiles that shape short-term glucose trajectories in type 1 diabetes."
 status: "Foundational synthesis"
-updated: 2026-09-22
-evidence-cutoff: "Inherited curated synthesis; historical coverage retained, with targeted source appraisal and editorial revision on 22 September 2026, not a comprehensive search update"
+updated: 2026-10-03
+evidence-cutoff: "Inherited curated synthesis and targeted 22 September 2026 appraisal; Bell's original abstract checked in a newly retained PDF on 3 October, not a comprehensive search update or full-review appraisal"
 source-note: "General physiology and pharmacology; examples are educational and not dosing instructions."
 ---
 
@@ -38,7 +38,7 @@ The combined meal exceeded the single-macronutrient conditions from 180 to 300 m
 
 Protein consumed separately answers a different question. In a randomised crossover study completed by 27 people with T1D, mean age 21.7 years, whey-protein drinks were taken four hours after an insulin-covered evening meal, without an additional bolus for the drink. Compared with water, 75 and 100 g protein produced delayed elevation during 180–300 min, with glucose still rising at the end of observation. For 75 g, the mean difference from water during 240–300 min was 1.65 mmol/L (95% confidence interval 0.93–2.36). This does not mean that participants had no circulating insulin, that 75 g is a universal threshold, or that the response peaked at 180 min. Glucagon and glucose-production fluxes were not measured ([Paterson et al., 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC5064639/), Methods and Table 2).
 
-Together these comparisons support delayed effects of meal composition, not a fixed protein-to-glucose conversion or a universal additional-insulin rule. Bell and colleagues' systematic-review abstract likewise describes inconsistent optimal bolus patterns across methodologically different studies; its full text was not independently available for this revision ([Bell et al., 2015](https://pubmed.ncbi.nlm.nih.gov/25998293/)).
+Together these comparisons support delayed effects of meal composition, not a fixed protein-to-glucose conversion or a universal additional-insulin rule. Bell and colleagues' systematic-review abstract likewise describes inconsistent optimal bolus patterns across methodologically different studies; the original abstract was checked in the retained PDF on 3 October 2026, but the review body and underlying trials were not newly appraised ([Bell et al., 2015](https://pubmed.ncbi.nlm.nih.gov/25998293/)).
 
 ## Subcutaneous insulin: depot, circulation, action
 
@@ -102,7 +102,7 @@ The strongest comparisons here are small, controlled studies under specified ins
 - [Würsch, P. and Pi-Sunyer, F.X. (1997). The role of viscous soluble fiber in the metabolic control of diabetes. *Diabetes Care*, 20, 1774–1780.](https://pubmed.ncbi.nlm.nih.gov/9353622/)
 - [Yardley, J.E. et al. (2013). Resistance versus aerobic exercise: acute effects on glycemia in type 1 diabetes. *Diabetes Care*, 36, 537–542.](https://pubmed.ncbi.nlm.nih.gov/23172972/)
 
-Source-access note (22 September 2026): article identities were checked locally through Europe PMC and retained full texts. The PubMed destinations returned an access challenge from the review computer and were not fully verified as publicly accessible pages; their presence here does not imply full-text access. Bell, McClure, and Mikines remain explicitly abstract-only for this targeted appraisal.
+Source-access note: the PubMed destinations returned an access challenge during the 22 September 2026 review and were not fully verified as public pages; their presence here does not imply full-text access. Bell's full PDF was subsequently retained, but only its original abstract was checked for the statement above on 3 October; McClure and Mikines remain at abstract-only appraisal depth. Acquisition and scientific appraisal are separate.
 
 ## Abbreviation glossary
 

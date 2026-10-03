@@ -1,0 +1,82 @@
+{
+  "review_date": "2026-10-03",
+  "scope": "Selected original passages, not a product-specific legal determination or full review of legislation",
+  "claims": [
+    {
+      "id": "R01",
+      "correction_status": "fixed_local_uncommitted_2026-10-03",
+      "severity": "minor",
+      "status": "omitted qualification",
+      "location": "knowledge/regulation/regulatory-boundaries.qmd:33-37",
+      "source_sha256": "156bdc583aa71b6997ba327d8d97ade09fd1f76c5999a1214cdbe7c3e03d1eef",
+      "source_path": "private-literature/articles/FDA 2026 - Clinical Decision Support Software.pdf",
+      "pdf_pages": [7, 8, 10, 11],
+      "region": "Section IV criteria; professional-user single-recommendation discretion case on pp.10-11",
+      "evidence_basis": "original PDF text; p.11 also checked visually",
+      "claim": "FDA's 2026 guidance retains four cumulative statutory criteria but describes enforcement discretion where only one recommendation is clinically appropriate and the other criteria are met. This is not a statutory non-device classification or a general patient-dosing exemption.",
+      "proposed_correction": "Add one professional-CDS qualification; preserve patient-facing and CGM pattern boundaries.",
+      "checked_by": "root coordinating reviewer",
+      "limitations": ["Not an individual product assessment", "No claim that the omission reverses the chapter's educational-scope conclusion"]
+    },
+    {
+      "id": "R-SUP01",
+      "status": "supported",
+      "source_sha256": "82bdd45b5117268dc4a273dd3368dbda1261416bf2dd1ef18f90381e7404d47e",
+      "source_path": "private-literature/articles/FDA 2020 - EndeavorRx De Novo Decision Summary.pdf",
+      "pdf_pages": [1, 3, 4, 5],
+      "region": "Original indication; STARS-ADHD trial; Figure 2 and adjacent secondary-outcome paragraph",
+      "evidence_basis": "original PDF text; p.5 also checked visually",
+      "claim": "The original decision gives a class II prescription adjunct for ages8-12. In the348-child four-week controlled trial, TOVA API change was0.93 versus0.03, p=.006; seven secondary parental/clinical scale comparisons were not statistically meaningful. The chapter preserves the historical indication and endpoint distinction.",
+      "checked_by": "root coordinating reviewer",
+      "limitations": ["Historical2020 decision, not current commercial indication", "Redacted parts not reconstructed"]
+    },
+    {
+      "id": "R-SUP02",
+      "status": "supported at guidance level",
+      "source_sha256": "ed60b2084a91648bf483eb6c33641e0635e51bfb9712f889124c279b1885f38d",
+      "source_path": "private-literature/articles/MDCG 2025 - RW - Software Qualification and Classification Rev1.pdf",
+      "pdf_pages": [11, 18],
+      "printed_pages": [10, 17],
+      "region": "Medical purpose and hardware examples; Rule11 text and strictest-rule requirement",
+      "evidence_basis": "original_pdf_visual",
+      "claim": "The chapter's separation of qualification from risk classification, conditional Rule11 classes and need to consider other applicable rules matches the inspected guidance.",
+      "checked_by": "root coordinating reviewer",
+      "limitations": ["Guidance is nonbinding", "Consolidated MDR still not acquired locally"]
+    },
+    {
+      "id": "R-SUP03",
+      "status": "supported",
+      "source_sha256": "9d46e8caaee4ca9537525d1f32a98c7cdeaa39d8a0aa4a4f9d074f8688b2a0bf",
+      "source_path": "private-literature/articles/MDCG 2020 - Clinical Evaluation Medical Device Software.pdf",
+      "pdf_pages": [12, 13, 14, 16],
+      "region": "Sections4.1-4.4 and4.6",
+      "evidence_basis": "original_pdf_text",
+      "claim": "Clinical association, technical performance and clinical performance require distinct supporting evidence; evidence amount/quality and intended use matter, and evaluation continues across changes and the product lifecycle.",
+      "checked_by": "root coordinating reviewer",
+      "limitations": ["Selected prose only; no independent legal interpretation of all cited provisions"]
+    },
+    {
+      "id": "R-SUP04",
+      "status": "supported",
+      "source_sha256": "9f7fc5fde32a702259cc419a2a968bf8bc5d98e932325b1ce57706df248bd495",
+      "source_path": "private-literature/2026-10-03-kb-audit/FDA-QMSR.html",
+      "region": "Overview of Device Regulation; February2,2026 update",
+      "evidence_basis": "locally_retrieved_original_html",
+      "claim": "The QMSR effective date is2February2026 and the framework incorporates ISO13485:2016 by reference.",
+      "checked_by": "root coordinating reviewer",
+      "limitations": ["Not a review of the purchased ISO standard"]
+    },
+    {
+      "id": "R-SUP05",
+      "status": "supported",
+      "source_sha256": "6c52f7e74430971234fad381c282895312eeefa07adff3bab0575cf9418e558d",
+      "source_path": "private-literature/2026-10-03-kb-audit/FDA-DeNovo.html",
+      "region": "What is a De Novo Classification Request; When and How to Prepare",
+      "evidence_basis": "locally_retrieved_original_html",
+      "claim": "De Novo is a risk-based route for suitable novel device types without a legally marketed predicate; FDA recommends considering a pre-submission.",
+      "checked_by": "root coordinating reviewer",
+      "limitations": ["No product assigned this route"]
+    }
+  ],
+  "unresolved": [{"id":"R02","status":"known_open_access_retrieval_failure","identifier":"CELEX02017R0745-20260719","attempts":2,"result":"HTTP202, empty bodies","wishlist":"references/PAYWALLED-WISHLIST.md; existing regulatory gap"}]
+}

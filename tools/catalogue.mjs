@@ -113,6 +113,7 @@ function renderLinks(game, studies) {
     let label = report ? report.report_citation : 'Research article';
     if (url.includes('10.1016/j.diabres.2024.111833')) label = 'Mentioned in Reinders et al. (2024) — review';
     if (url.includes('10.2196/games.3930')) label = 'Described in Kamel Boulos et al. (2015)';
+    if (url.includes('pubmed.ncbi.nlm.nih.gov/11189794')) label = 'Discussed in Lieberman (2001) — overview';
     add(url,label);
   }
   for (const url of game.links.archives || []) add(url, 'Historical product information');

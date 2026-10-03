@@ -1,13 +1,13 @@
 ---
 title: "Non-linearity in insulin action — threshold effects and dose-response saturation"
 description: "Detailed physiological reference: mechanisms, quantitative evidence and limitations."
-source-version: "2026-09-22-v2"
+source-version: "2026-10-03-v1"
 status: "Canonical physiology reference; source appraisal varies by claim"
 ---
 
 <!-- Generated from BG-SCIENCE.md; make scientific changes in the canonical source. -->
 
-[Physiology contents and evidence scope](../index.qmd) · Source version 2026-09-22-v2.
+[Physiology contents and evidence scope](../index.qmd) · Source version 2026-10-03-v1.
 
 <a id="nonlinear-insulin"></a>
 
@@ -19,7 +19,7 @@ Insulin binds the insulin receptor (IR), a heterotetrameric receptor tyrosine ki
 
 Receptor binding triggers autophosphorylation of multiple tyrosine residues on the intracellular beta subunits, creating docking sites for IRS-1 (insulin receptor substrate 1, primary docking platform downstream of insulin receptor). IRS-1 recruits phosphatidylinositol 3-kinase (PI3K), generating phosphatidylinositol 3,4,5-trisphosphate (PIP3), which in turn activates 3-phosphoinositide-dependent kinase-1 (PDK1) and Akt/PKB. Akt phosphorylation then bifurcates into metabolic branches: (i) GLUT4 vesicle translocation to the plasma membrane (glucose uptake in muscle and adipose), (ii) phosphorylation and nuclear exclusion of FOXO1 (suppressing gluconeogenic gene transcription), and (iii) activation of glycogen synthase kinase-3 (GSK3) inhibition (glycogen synthesis) (Saltiel & Kahn 2001; Manning & Cantley 2007). Critically, these downstream branches have different amplification factors and activation thresholds within the signaling cascade, so identical receptor occupancy does not yield proportionally identical biological outputs across pathways.
 
-At the whole-organ level, an additional layer of non-linearity arises from plasma-to-interstitial insulin transport. Insulin must traverse the capillary endothelium to reach receptor-bearing cells; this transport step is itself concentration-dependent and saturable, adding a further delay and non-linearity to the tissue dose-response relationship (Sjöstrand et al. 2002). Computational analyses by Bradley et al. (1993) suggest that hepatic and peripheral insulin effects, despite markedly different EC50 values at the level of glucose fluxes, may share a common rate-limiting transcapillary transport step — though the kinetic parameters remain model-dependent and subject to ongoing debate.
+Plasma-to-interstitial transport separates circulating insulin from tissue exposure. Sjöstrand et al. (1999) measured lower interstitial than plasma insulin in human medial quadriceps muscle; the available abstract establishes a concentration difference, not saturable transport kinetics. Computational analyses by Bradley et al. (1993) suggest that hepatic and peripheral insulin effects may share a rate-limiting delivery step despite different concentration–response relationships. That interpretation remains model-dependent and does not identify a universal transport law.
 
 ### Hill kinetics framework for insulin dose-response
 
@@ -83,7 +83,7 @@ Several important caveats surround the quantitative use of published EC50 estima
 
 **Healthy-to-T1D generalizability.** The canonical Rizza dataset was obtained in metabolically healthy subjects under euglycemic clamp conditions. Generalization to T1D introduces two complications: (1) absent portal-to-peripheral gradient alters effective hepatic exposure; (2) variable insulin resistance from disease duration, exercise habits, and glycemic control shifts EC50 in unpredictable directions. Basu et al. (2004) showed that the hepatic dose-response curve is similarly shaped in T2D versus controls but shifted rightward, particularly at low insulin concentrations. Equivalent T1D-specific stepped-clamp data with sufficient steady-state plateaus are sparse.
 
-**Interstitial vs. plasma kinetics.** Whole-body dose-response curves are typically plotted against plasma insulin concentration, but biological effects depend on interstitial (tissue) concentrations, which lag and attenuate plasma concentrations at a rate that is itself insulin-dependent. Sjöstrand et al. (2002) estimated interstitial-to-plasma ratios in forearm muscle of ~0.35–0.55 at steady state, meaning tissue EC50 values in absolute concentration terms differ from plasma-referenced values reported in most clamp studies. Models that apply plasma-referenced EC50 values directly to effect compartments introduce a systematic error.
+**Interstitial vs. plasma concentration scales.** Sjöstrand et al. (1999) studied medial quadriceps muscle in 11 participants. The abstract reports plasma/interstitial insulin of 155 ± 17/67 ± 19 mU/L at the lower step (nine observations), and 379 ± 58/180 ± 40 mU/L at the higher step. Ratios calculated from these group means are approximately 0.43 and 0.47, not distributions of individual ratios; full-text methods remain unavailable. A measured interstitial concentration and a plasma-referenced half-maximal effective concentration (EC50) cannot be combined without compatible scaling. An abstract effect compartment may, however, be defined and calibrated in plasma-equivalent units; using a plasma-referenced EC50 is not inherently an error in that case.
 
 **Hill coefficient uncertainty.** Steeper and shallower fitted curves produce different local sensitivities even at the same EC50. Identification requires concentration–response observations across an adequate range; choosing n for simulation is a modelling assumption unless a suitable experimental fit is documented.
 
@@ -106,7 +106,7 @@ Several important caveats surround the quantitative use of published EC50 estima
 > - Zierath JR, Krook A, Wallberg-Henriksson H. (2000). "Insulin action and insulin resistance in human skeletal muscle." *Diabetologia*, 43(7):821–835. [PubMed](https://pubmed.ncbi.nlm.nih.gov/10952455/)
 > - Brownlee M. (2001). "Biochemistry and molecular cell biology of diabetic complications." *Nature*, 414(6865):813–820. [PubMed](https://pubmed.ncbi.nlm.nih.gov/11742414/)
 > - Kraegen EW, Cooney GJ, Ye JM, Thompson AL, Furler SM. (1991). "The role of lipids in the pathogenesis of muscle insulin resistance and beta cell failure in type II diabetes and obesity." *Exp Clin Endocrinol*, 97(Suppl):77–93. (No PMC; print proceedings.) [PubMed](https://pubmed.ncbi.nlm.nih.gov/2074956/)
-> - Sjöstrand M, Holmäng A, Lönnroth P. (2002). "Measurement of interstitial insulin in human muscle." *Am J Physiol Endocrinol Metab*, 276(1):E151–E154. [PubMed](https://pubmed.ncbi.nlm.nih.gov/9886964/)
+> - Sjöstrand M, Holmäng A, Lönnroth P. (1999). "Measurement of interstitial insulin in human muscle." *American Journal of Physiology*, 276(1):E151–E154. DOI: 10.1152/ajpendo.1999.276.1.E151. [Verified bibliographic record and abstract](https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A9886961%20AND%20SRC%3AMED&format=json&resultType=core). Full text remains unavailable.
 > - Polonsky KS, Given BD, Hirsch LJ, Tillil H, Shapiro ET, Beebe C, Frank BH, Galloway JA, Van Cauter E. (1988). "Abnormal patterns of insulin secretion in non-insulin-dependent diabetes mellitus." *N Engl J Med*, 318(19):1231–1239. [PubMed](https://pubmed.ncbi.nlm.nih.gov/3283554/)
 > - Brown MS, Goldstein JL. (2008). "Selective versus total insulin resistance: a pathogenic paradox." *Cell Metab*, 7(2):95–96. [PubMed](https://pubmed.ncbi.nlm.nih.gov/18249166/)
 > - Kolterman OG, Gray RS, Griffin J, Burstein P, Insel J, Scarlett JA, Olefsky JM. (1981). "Receptor and postreceptor defects contribute to the insulin resistance in noninsulin-dependent diabetes mellitus." *J Clin Invest*, 68(4):957–969. [PubMed](https://pubmed.ncbi.nlm.nih.gov/6117574/) [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC370854/)

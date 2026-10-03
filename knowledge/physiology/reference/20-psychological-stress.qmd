@@ -1,13 +1,13 @@
 ---
 title: "Psychological stress"
 description: "Detailed physiological reference: mechanisms, quantitative evidence and limitations."
-source-version: "2026-09-22-v2"
+source-version: "2026-10-03-v1"
 status: "Canonical physiology reference; source appraisal varies by claim"
 ---
 
 <!-- Generated from BG-SCIENCE.md; make scientific changes in the canonical source. -->
 
-[Physiology contents and evidence scope](../index.qmd) · Source version 2026-09-22-v2.
+[Physiology contents and evidence scope](../index.qmd) · Source version 2026-10-03-v1.
 
 <a id="psychological-stress"></a>
 
@@ -47,9 +47,9 @@ The behavioural arm is empirically larger than the direct hormonal arm. Chronic 
 
 ### Diabetes distress and burnout
 
-**Diabetes distress** describes the affective burden specifically arising from living with diabetes -- the unrelenting demands of carbohydrate counting, dosing decisions, fear of hypoglycaemia, fear of long-term complications, perceived clinician unsupportiveness, and family or interpersonal frictions. The 17-item Diabetes Distress Scale (DDS-17) operationalises four subscales: emotional burden, physician-related distress, regimen-related distress, and interpersonal distress ([Polonsky et al., 2005](https://pubmed.ncbi.nlm.nih.gov/15735199/)). In adult T1D cohorts, ~40% report moderate diabetes distress (DDS-17 mean ≥2) and ~20% report high distress (≥3) at any given time, with substantial within-person variation across the disease course ([Fisher et al., 2016 -- T1D longitudinal study](https://pubmed.ncbi.nlm.nih.gov/27118163/)). Distress is statistically and conceptually distinct from clinical depression: in the 3D study, 84% of patients with moderate-to-high diabetes distress did not meet criteria for major depressive disorder, and 67% of those with major depressive disorder also had diabetes distress ([Fisher, Gonzalez & Polonsky, 2014 -- review](https://pubmed.ncbi.nlm.nih.gov/24606397/)).
+**Diabetes distress** describes the affective burden specifically arising from living with diabetes -- the unrelenting demands of carbohydrate counting, dosing decisions, fear of hypoglycaemia, fear of long-term complications, perceived clinician unsupportiveness, and family or interpersonal frictions. The 17-item Diabetes Distress Scale (DDS-17) operationalises four subscales: emotional burden, physician-related distress, regimen-related distress, and interpersonal distress ([Polonsky et al., 2005](https://pubmed.ncbi.nlm.nih.gov/15735199/)). In adult T1D cohorts, ~40% report moderate diabetes distress (DDS-17 mean ≥2) and ~20% report high distress (≥3) at any given time, with substantial within-person variation across the disease course ([Fisher et al., 2016 -- T1D longitudinal study](https://pubmed.ncbi.nlm.nih.gov/27118163/)). Distress is statistically and conceptually distinct from clinical depression. In the separate 3D study of 502 adults with **T2D**, 84.1% of participants with moderate-to-high distress did not meet criteria for major depressive disorder, and 66.7% of those with major depressive disorder also had distress; these overlap proportions must not be presented as T1D estimates ([Fisher, Gonzalez & Polonsky, 2014 -- review](https://pubmed.ncbi.nlm.nih.gov/24606397/)).
 
-Diabetes distress correlates with HbA1c at small-to-moderate effect sizes (r ≈ 0.2-0.3 cross-sectionally) and longitudinally predicts HbA1c trajectory more reliably than depression scores do, even at sub-clinical distress levels ([Fisher et al., 2010](https://pubmed.ncbi.nlm.nih.gov/19837786/)). "Diabetes burnout" -- a clinical descriptor partially overlapping high distress, characterised by detachment, exhaustion, and disengagement from self-care -- is increasingly recognised but lacks a fully validated separate instrument; current measurement leans on the high end of the DDS-17 and qualitative criteria ([Hilliard et al., 2016 -- T1D burnout review](https://pubmed.ncbi.nlm.nih.gov/27086134/)).
+Diabetes distress is associated with HbA1c. The magnitude of this association and whether distress predicts longitudinal HbA1c more strongly than depression may vary by population and measurement instrument; the cited comparison does not establish a general T1D effect size ([Fisher et al., 2010](https://pubmed.ncbi.nlm.nih.gov/19837786/)). "Diabetes burnout" -- a clinical descriptor partially overlapping high distress, characterised by detachment, exhaustion, and disengagement from self-care -- is increasingly recognised but lacks a fully validated separate instrument; current measurement leans on the high end of the DDS-17 and qualitative criteria ([Hilliard et al., 2016 -- T1D burnout review](https://pubmed.ncbi.nlm.nih.gov/27086134/)).
 
 ### Depression and the bidirectional T1D-depression link
 

@@ -1,13 +1,13 @@
 ---
 title: "The Somogyi effect — rebound hyperglycemia after nocturnal hypoglycemia"
 description: "Detailed physiological reference: mechanisms, quantitative evidence and limitations."
-source-version: "2026-09-22-v2"
+source-version: "2026-10-03-v1"
 status: "Canonical physiology reference; source appraisal varies by claim"
 ---
 
 <!-- Generated from BG-SCIENCE.md; make scientific changes in the canonical source. -->
 
-[Physiology contents and evidence scope](../index.qmd) · Source version 2026-09-22-v2.
+[Physiology contents and evidence scope](../index.qmd) · Source version 2026-10-03-v1.
 
 <a id="somogyi-effect"></a>
 
@@ -61,7 +61,7 @@ Accordingly, the physiological synthesis is conditional: nocturnal hypoglycaemia
 
 > **Sources:**
 > - González-Vidal T, Rivas-Otero D, Agüeria-Cabal P, et al. (2025). "Post-hypoglycemic nocturnal hyperglycemia in type 1 diabetes: the Somogyi hypothesis revisited." *Hormones*. DOI: 10.1007/s42000-025-00680-0. [González-Vidal et al. (2025)](https://d-nb.info/1373067012/34)
-> - Somogyi M. (1959). "Diabetogenic effect of hyperinsulinism." *Am J Med*, 26(2):192-198. [PubMed](https://pubmed.ncbi.nlm.nih.gov/13617276/) — original hypothesis.
+> - Somogyi M. (1959). "Exacerbation of diabetes by excess insulin action." *American Journal of Medicine*, 26(2):169–191. [Bibliographic record](https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A13617275%20AND%20SRC%3AMED&format=json&resultType=core). Clinical case account of excess insulin and subsequent glycosuria; not the first publication of the hypothesis. Distinct from his accompanying "Diabetogenic effect of hyperinsulinism", 26:192–198, PMID: 13617276.
 > - Gale EAM, Kurtz AB, Tattersall RB. (1980). "In search of the Somogyi effect." *Lancet*, 2(8189):279-282. [PubMed](https://pubmed.ncbi.nlm.nih.gov/6105438/) — first quantitative challenge.
 > - Hirsch IB, Smith LJ, Havlin CE, Shah SD, Clutter WE, Cryer PE. (1990). "Failure of nocturnal hypoglycemia to cause daytime hyperglycemia in patients with IDDM." *Diabetes Care*, 13(2):133-142. doi:10.2337/diacare.13.2.133. [PubMed](https://pubmed.ncbi.nlm.nih.gov/2190769/) — controlled investigation.
 > - Perriello G, De Feo P, Torlone E, Fanelli C, Santeusanio F, Brunetti P, Bolli GB. (1990). "Nocturnal spikes of growth hormone secretion cause the dawn phenomenon in type 1 (insulin-dependent) diabetes mellitus by decreasing hepatic (and extrahepatic) sensitivity to insulin in the absence of insulin waning." *Diabetologia*, 33(1):52-59. [PubMed](https://pubmed.ncbi.nlm.nih.gov/2178966/) — distinguishes dawn from rebound.

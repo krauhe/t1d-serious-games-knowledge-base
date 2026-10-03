@@ -12,6 +12,10 @@
 
 This register separates bibliographic evidence, product verification and image provenance. A located product page is evidence of point-in-time availability, not evidence of educational or clinical effectiveness. A developer claim is recorded as a claim unless independently measured.
 
+## Targeted appraisal addendum — 3 October 2026
+
+Targeted original-report appraisal updated Brown et al. (1997; Packy & Marlon), D'Aprile et al. (2019; Tako Dojo) and Tınmaz and Altundağ (2025; game plus video) in the [study records](../data/studies.json), which identify the checked outcomes and remaining methodological uncertainties. This was not a new comprehensive search or product-access check. The 18-reference table below remains the **24 August 2026** full-text-status snapshot, not a statement of current appraisal depth.
+
 ## Whole-base revision — 22 September 2026
 
 The [coverage and integration record](../docs/reviews/2026-09-22_whole-base-revision.md) tracks the current revision. Text inspection and primary-source appraisal have different denominators; neither a retained file nor a complete transfer establishes claim validity.

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-09-22",
+  "updated": "2026-10-03",
   "scope": "Study/report-level register; incomplete extraction is explicit. Descriptive reports are not outcome trials. Repeated reports must be linked before pooling.",
   "studies": [
     {
@@ -98,7 +98,7 @@
       "intervention_version": "version tested in cited report; exact build identifier not extracted",
       "purpose": "compare diabetes self-care game with an entertainment-game control",
       "design": "six-month randomised trial; assessments at baseline, three and six months",
-      "population": "59 children and adolescents with diabetes aged 8–16 attending two US clinics",
+      "population": "59 children and adolescents aged 8–16 with insulin-dependent diabetes attending two US clinics",
       "sample": {
         "reported": 59,
         "randomised": 59,
@@ -110,31 +110,31 @@
       },
       "outcomes": [
         {
-          "construct": "reported self-care and parent communication",
-          "instrument": "instruments not specified in the abstract",
+          "construct": "parent-rated self-care and parent-recalled family communication",
+          "instrument": "five parent-rated 1–7 self-care motivation/behaviour items; parent-recalled count of child-initiated discussions in the past month about diabetes care and feelings, summed across two questions",
           "follow_up": "six months; baseline and three-month assessments also reported",
-          "denominator": "59 randomised; outcome-specific analysed denominators not reported in abstract",
-          "reported_result": "self-care P=.003 and parent communication P=.025; no effect magnitudes in abstract"
+          "denominator": "31 game and 28 entertainment-control Table 1 headings; outcome-specific complete-case denominators not established",
+          "reported_result": "Six-month self-care rating change +0.28 versus −0.38 points (P=.003); change in parent-recalled monthly child-initiated discussion count +9.50 versus −3.89 (P=.025). These are reported ratings/recall, not observed self-care performance."
         },
         {
           "construct": "knowledge, glycaemic control, self-efficacy and urgent-care use",
-          "instrument": "HbA1c plus questionnaire/utilisation measures; full instrument details unavailable",
+          "instrument": "HbA1c, knowledge and child self-efficacy measures, plus parent-recalled urgent visits; full instrument validity was not newly assessed",
           "follow_up": "six months",
-          "denominator": "outcome-specific denominators unavailable",
-          "reported_result": "no statistically significant knowledge or HbA1c difference; self-efficacy P=.07 and urgent visits P=.08 are non-significant trends"
+          "denominator": "Table 1 headings 31/28; outcome-specific complete-case denominators not established",
+          "reported_result": "No statistically significant between-group difference in knowledge (P=.64) or HbA1c (P=.67); child self-efficacy (P=.07) and parent-recalled urgent visits (P=.08) were non-significant."
         }
       ],
       "appraisal": {
-        "allocation": "randomisation stated; entertainment-game comparator; concealment not assessable from abstract",
-        "measurement": "constructs identifiable, instrument validity and blinding not appraised without full text",
-        "missing_data": "outcome-specific sample and attrition unavailable",
-        "selective_reporting": "full text and protocol comparison outstanding",
-        "conflicts": "not established from abstract",
-        "limitations": "small historical trial; effect sizes, confidence intervals and complete risk-of-bias appraisal unavailable"
+        "allocation": "randomisation stratified by sex and clinic against an active entertainment-game comparator; concealment not established in the checked original pages",
+        "measurement": "self-care and communication relied on parent report/recall; these are not direct behavioural observation",
+        "missing_data": "Table 1 group headings 31/28 do not prove complete-case denominators; outcome-specific attrition was not established",
+        "selective_reporting": "original outcome table inspected; protocol comparison remains outstanding",
+        "conflicts": "not fully assessed in this targeted original-page check",
+        "limitations": "small historical trial; confidence intervals, concealment and outcome-specific missingness remain unclear"
       },
-      "extraction_status": "targeted abstract extraction; full-text appraisal outstanding",
-      "support_depth": "primary publisher or PubMed abstract only; online text inspected, but full text not acquired",
-      "appraised_on": "2026-09-22"
+      "extraction_status": "targeted original-report extraction; protocol and complete risk-of-bias audit outstanding",
+      "support_depth": "original PDF pages 3 and 8–10 checked against methods and Table 1 on 2026-10-03",
+      "appraised_on": "2026-10-03"
     },
     {
       "id": "monster-manor-1",
@@ -494,32 +494,33 @@
       "intervention_version": "version tested in cited report; exact build identifier not extracted",
       "purpose": "examine associations between game experience, empowerment and reported adherence",
       "design": "post-session observational questionnaire study with regression analyses; not a pre/post intervention-effect study",
-      "population": "124 Italian young people with diabetes; mean age 14.12 (SD 2.14), 59.67% female; diabetes type not specified in accessible abstract",
+      "population": "124 Italian adolescents aged 11–17 with diabetes; mean age 14.12 (SD 2.14), 59.67% female; diabetes-type composition not specified in the inspected full article",
       "sample": {
         "reported": 124,
         "randomised": null,
-        "analysed": 124
+        "analysed": 124,
+        "analysed_scope": "124 in overall regression only; variable-specific denominators are smaller and incompletely reported"
       },
       "outcomes": [
         {
           "construct": "game experience, empowerment and reported adherence",
-          "instrument": "post-session questionnaires; exact scales require full-text extraction",
-          "follow_up": "after a training/game-use session; no longitudinal follow-up described in abstract",
-          "denominator": 124,
-          "reported_result": "regression associations reported, including gender-related differences; no pre/post knowledge gain or causal treatment effect established by the abstract"
+          "instrument": "ad hoc eight-item game-experience scale, translated 28-item Diabetes Empowerment Scale and 19-item self-reported Adherence in Diabetes Questionnaire",
+          "follow_up": "single post-play questionnaire after 20 minutes of play within one approximately two-hour facilitated session; six sessions were organised across the cohort, not per participant",
+          "denominator": "124 in overall regression (F[2,121]); sex-comparison df 117 for game experience and df 99 for reported adherence imply n=119 and n=101 under unpaired t-test assumptions; missingness not reconciled",
+          "reported_result": "Game experience–empowerment r=.28 and empowerment–self-reported adherence r=.52; game experience–adherence r=.15 was not significant. No pre/post learning or adherence change measured."
         }
       ],
       "appraisal": {
         "allocation": "observational post-session sample; no randomised or concurrent intervention contrast described",
-        "measurement": "questionnaire associations are not objectively observed adherence or measured educational change",
-        "missing_data": "not assessable from abstract",
-        "selective_reporting": "full text and protocol comparison outstanding",
-        "conflicts": "not assessed without full text",
-        "limitations": "full text unavailable; cross-sectional associations cannot establish benefit, direction of causation or durable change"
+        "measurement": "game experience was measured by an ad hoc scale; empowerment and adherence were self-reported, not objectively observed behaviour or measured educational change",
+        "missing_data": "overall regression N=124, but variable-specific t-test degrees of freedom imply smaller samples; report does not reconcile missingness",
+        "selective_reporting": "original measures and results inspected; protocol comparison remains outstanding",
+        "conflicts": "two article authors were affiliated with developer Grifo Multimedia; independence of evaluation is limited",
+        "limitations": "brief one-session exposure; diabetes-type composition not specified; cross-sectional associations cannot establish benefit, direction of causation or durable change"
       },
-      "extraction_status": "targeted abstract extraction; full-text appraisal outstanding",
-      "support_depth": "primary publisher or PubMed abstract only; online text inspected, but full text not acquired",
-      "appraised_on": "2026-09-22"
+      "extraction_status": "targeted original-report extraction; protocol audit and missingness reconciliation outstanding",
+      "support_depth": "original PDF pages 7–11 checked against methods, questionnaires, tests and Table 2 on 2026-10-03",
+      "appraised_on": "2026-10-03"
     },
     {
       "id": "qare-and-qure-1",
@@ -827,7 +828,7 @@
       "intervention_version": "version tested in cited report; exact build identifier not extracted",
       "purpose": "assess game-plus-video diabetes education for quality of life and metabolic control",
       "design": "single-blind two-arm randomised trial of a combined digital-game and animated-video intervention",
-      "population": "55 children with T1D; age range and other eligibility details not available in abstract",
+      "population": "55 children aged 8–12 with T1D in the randomised trial",
       "sample": {
         "reported": 55,
         "randomised": 55,
@@ -841,29 +842,29 @@
         {
           "construct": "diabetes-related quality of life",
           "instrument": "Pediatric Quality of Life Inventory 3.0 Diabetes Module",
-          "follow_up": "not specified in accessible abstract",
-          "denominator": "55 randomised; analysed denominator not independently extracted",
-          "reported_result": "between-group quality-of-life difference P<.05; effect magnitude and confidence interval unavailable"
+          "follow_up": "baseline, three months and six months",
+          "denominator": "27 intervention and 28 control allocated; Figure 1 reports no follow-up loss, but outcome-specific completeness was not independently established",
+          "reported_result": "At six months, total PedsQL 3.0 diabetes-module means were 83.10 versus 52.36 points (between-group P<.001). A treatment-barriers subscale differed at baseline (P=.014); no game-only effect is identified."
         },
         {
           "construct": "HbA1c",
           "instrument": "HbA1c recorded with metabolic-control assessment form",
-          "follow_up": "not specified in accessible abstract",
-          "denominator": "outcome-specific analysed denominator not reported in abstract",
-          "reported_result": "within-group decrease in intervention and increase in control, each P<.05; abstract does not report a between-group HbA1c contrast"
+          "follow_up": "baseline, three months and six months",
+          "denominator": "Table 5 group headings 27/28; outcome-specific complete-case denominator not independently established",
+          "reported_result": "No statistically significant between-group HbA1c difference at baseline (P=.484), three months (P=.453) or six months (8.17% versus 8.57%, P=.090); within-group time changes were significant. No joint group-by-time model was reported."
         }
       ],
       "appraisal": {
-        "allocation": "randomised single-blind design stated; concealment and identity of blinded party require full text",
+        "allocation": "randomised single-blind design reported; concealment and identity of blinded party were not established in this targeted page check",
         "measurement": "quality-of-life instrument named; game effect cannot be separated from animated video",
-        "missing_data": "not assessable from abstract",
-        "selective_reporting": "full text and protocol comparison outstanding; within-group HbA1c tests do not establish the between-group effect",
-        "conflicts": "not assessed without full text",
-        "limitations": "abstract omits age, follow-up, effect magnitudes, uncertainty and attrition; bundled intervention prevents game-component attribution"
+        "missing_data": "Figure 1 reports no follow-up loss for 27/28 allocated participants; outcome-specific completeness remains unverified. Figure 1's exclusion total is internally inconsistent with the listed reasons.",
+        "selective_reporting": "Original Tables 4–5 inspected for quality-of-life and HbA1c; protocol comparison remains outstanding",
+        "conflicts": "not fully assessed in this targeted original-page check",
+        "limitations": "baseline treatment-barriers subscale imbalance, no reported group-by-time interaction and unresolved outcome-specific completeness; bundled intervention prevents game-component attribution"
       },
-      "extraction_status": "targeted abstract extraction; full-text appraisal outstanding",
-      "support_depth": "primary publisher or PubMed abstract only; online text inspected, but full text not acquired",
-      "appraised_on": "2026-09-22"
+      "extraction_status": "targeted original-report Figure 1 and Tables 4–5 extraction; protocol audit outstanding",
+      "support_depth": "original PDF pages 3, 8–10 checked by 2026-10-03 games and synthesis audits; outcome-specific completeness not independently established",
+      "appraised_on": "2026-10-03"
     },
     {
       "id": "wst-1",

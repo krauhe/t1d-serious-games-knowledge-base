@@ -22,12 +22,25 @@ Historical files are not renamed, deleted or overwritten by conversion. Document
 
 ## Run locally (Windows)
 
-From the knowledge-base root, use the isolated interpreter:
+For routine archive use, run this from the knowledge-base root before searching and after archiving new articles:
+
+```powershell
+& ./tools/literature/archive.ps1
+```
+
+The shared `scientific-article-handling` skill and both projects' agent rules require this preflight. Nothing runs in the background or merely because a human opens a PDF. `-Check` is read-only; `-Limit 10` bounds new conversions (default 10). Repeat deliberately if pending work remains. Exit codes are 0 for no pending/inventory problem, 1 for pending work and 2 for blocked work. The private `refresh-status.json` records details; a zero exit code does not establish extraction accuracy or scientific validity.
+
+The updater scans canonical PDFs and all dated `private-literature/intake-*.json` registers. It handles uppercase `.PDF`, deduplicates by SHA-256 and creates only missing reading copies. Raw inboxes are excluded: verify identity and completeness, assign the shared filename, archive and register the source first. HTML/XML full texts remain in their original format outside this PDF converter. Sources without a verified intake record can be extracted, but are labelled identity-unverified. Conflicting identity records are reported rather than silently accepted.
+
+Cached derivatives are checked without loading GPU models. Changed text, incomplete outputs and broken original-PDF links are reported and excluded from the refreshed index, not overwritten. Current intake metadata updates the index; historical conversion manifests remain unchanged. The routine check verifies source and reading-text hashes plus artifact existence; use `verify.py` for full image/artifact integrity. An exclusive lock prevents concurrent updaters. Investigate a leftover lock before removing it.
+
+Refresh uses the existing local runtime and cached model weights. Remote inference is disabled; the updater also blocks ordinary Python socket fallback and sets Hugging Face offline mode. Missing dependencies or weights require separate setup, not automatic installation or cloud substitution. This process-level safeguard is not an operating-system network sandbox.
+
+For integrity tests or deliberately selected conversion experiments, use the isolated interpreter:
 
 ```powershell
 $conversionPython = "$env:USERPROFILE/.cache/t1d-literature/venv/Scripts/python.exe"
 & $conversionPython tools/literature/convert.py --scope pilot
-& $conversionPython tools/literature/convert.py --scope all-pdfs --quality-notes private-literature/derived/pilot-quality-notes.json
 & $conversionPython tools/literature/verify.py private-literature/derived/docling-torch-v4
 & $conversionPython -m unittest discover -s tools/literature -p 'test_*.py'
 ```
@@ -49,6 +62,10 @@ The 3 October 2026 pilot covered seven articles and 88 PDF pages. Selected-page 
 A separate Granite-Docling 258M experiment on a mathematical appendix changed equation symbols and a denominator. Its output remains an unmerged experimental candidate. `probe_vlm.py` is for explicit single-page experiments, not the default conversion workflow.
 
 Agents should use Markdown to locate passages, then check the original PDF page for quantitative claims, units, equations, table associations and graph interpretation. Search both text representations if a passage is absent. Neither a successful conversion nor a clean integrity report certifies transcription accuracy. Graph digitisation and validated equation transcription require separate, targeted work.
+
+The shared skill also requires original-passage checks for substantive non-numerical claims, including the source's qualifications. Record reusable checks by source hash and exact claim/context. For difficult tables or equations, prepare a legible upright region retaining headers and footnotes before model escalation. Keep any generative transcription as a separate, unverified candidate; never silently replace the local extraction. The tested regional improvements do not establish library-wide accuracy.
+
+The skill's maintained source is `tools/literature/skill/scientific-article-handling/`; the installed user-level copy lives in `.codex/skills/scientific-article-handling/`. Keep them identical when changing the skill. Its references contain intake and claim-record examples; scientific appraisal and chapter writing remain the responsibility of the existing project review skills.
 
 `index.json` is a compact lookup register, not the full extraction dataset. Locate an article there, inspect its `conversion.json` warnings, then read only the relevant Markdown pages. Detailed page checks and artifact hashes remain in individual manifests rather than being repeated in the index.
 

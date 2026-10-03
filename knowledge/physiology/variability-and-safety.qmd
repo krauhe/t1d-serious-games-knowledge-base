@@ -2,8 +2,8 @@
 title: "Variability and safety"
 description: "Contextual modifiers, acute risks, uncertainty, and educational boundaries for type 1 diabetes serious games."
 status: "Foundational synthesis"
-updated: 2026-09-22
-evidence-cutoff: "Targeted full-text appraisal of contextual variability, counterregulation and acute safety on 22 September 2026; not an exhaustive update of every cited literature"
+updated: 2026-10-03
+evidence-cutoff: "Targeted 22 September 2026 appraisal of contextual variability and safety, with one Fisher original-page population check on 3 October; not an exhaustive update of cited literature"
 source-note: "This page supports safe educational design and does not replace clinical or emergency guidance."
 ---
 
@@ -94,7 +94,7 @@ Time in range, time below range and HbA1c describe different features of exposur
 
 ## References
 
-The Gonder-Frederick, Wiesli and Fisher sources were appraised from indexed abstracts in this update; their PubMed links returned local access challenges and are not confirmed as functioning public destinations. No new quantitative claims are based on them.
+Gonder-Frederick and Wiesli remain appraised only from indexed abstracts. Fisher's full PDF is now retained, and its original p. 6 was checked on 3 October 2026 to identify a cited 502-person diabetes-distress cohort as **type 2**, not T1D; the broader review was not newly appraised for this orientation page. Their PubMed destinations returned local access challenges during the September review and have not been reconfirmed as functioning public links. No new quantitative claim about T1D distress is made here.
 
 - [Battelino, T. et al. (2019). Clinical targets for continuous glucose monitoring data interpretation: recommendations from the international consensus on time in range. *Diabetes Care*, 42, 1593–1603.](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6973648/fullTextXML)
 - [Donga, E. et al. (2010). Partial sleep restriction decreases insulin sensitivity in type 1 diabetes. *Diabetes Care*, 33, 1573–1577.](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2890361/fullTextXML)

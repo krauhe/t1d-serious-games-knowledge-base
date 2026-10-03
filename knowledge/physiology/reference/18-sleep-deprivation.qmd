@@ -1,13 +1,13 @@
 ---
 title: "Sleep and sleep deprivation"
 description: "Detailed physiological reference: mechanisms, quantitative evidence and limitations."
-source-version: "2026-09-22-v2"
+source-version: "2026-10-03-v1"
 status: "Canonical physiology reference; source appraisal varies by claim"
 ---
 
 <!-- Generated from BG-SCIENCE.md; make scientific changes in the canonical source. -->
 
-[Physiology contents and evidence scope](../index.qmd) · Source version 2026-09-22-v2.
+[Physiology contents and evidence scope](../index.qmd) · Source version 2026-10-03-v1.
 
 <a id="sleep-deprivation"></a>
 
@@ -27,7 +27,7 @@ Subsequent independent groups have largely replicated the direction of effect wi
 
 ### Molecular and circadian mechanisms
 
-Several non-mutually-exclusive pathways connect sleep loss to insulin resistance. (i) **Sympathetic overdrive:** restriction shifts heart-rate variability towards low-frequency (sympathetic) dominance and raises plasma noradrenaline, suppressing β-cell insulin secretion and stimulating hepatic glucose output. (ii) **HPA-axis flattening:** the loss of the early-night cortisol nadir produces a sustained mild hypercortisolaemia that, over days, induces hepatic and adipose insulin resistance through classical glucocorticoid-receptor signalling. (iii) **Adipokine perturbation:** the leptin fall and ghrelin rise increase energy intake and shift substrate selection towards carbohydrate, exacerbating postprandial glycaemia. (iv) **Peripheral clock disruption:** the molecular clock genes BMAL1, CLOCK, PER1–3, and CRY1–2 oscillate in liver, muscle, adipose, and pancreatic β-cells; misalignment between the central suprachiasmatic clock and peripheral oscillators (as in shift work, jet lag, or social jet lag) reduces β-cell insulin response and skeletal-muscle GLUT4 translocation independently of sleep duration. (v) **Mitochondrial and inflammatory signalling:** sleep restriction raises IL-6, TNF-α, and CRP and impairs muscle mitochondrial respiration, contributing to insulin resistance through the JNK/IKK-β pathway. Cross-link [§12 (dawn phenomenon)](12-dawn-phenomenon.qmd#dawn-phenomenon): the cortisol-rise that produces dawn hyperglycaemia in T1D is the *normal* end of the sleep-locked cortisol curve, and sleep loss broadens and amplifies it — but the two phenomena are mechanistically distinct (dawn = circadian cortisol/GH timing; sleep loss = sustained HPA/SNS activation).
+Several non-mutually-exclusive pathways connect sleep loss to insulin resistance. (i) **Sympathetic overdrive:** restriction shifts heart-rate variability towards low-frequency (sympathetic) dominance and raises plasma noradrenaline, suppressing β-cell insulin secretion and stimulating hepatic glucose output. (ii) **HPA-axis flattening:** the loss of the early-night cortisol nadir produces a sustained mild hypercortisolaemia that, over days, induces hepatic and adipose insulin resistance through classical glucocorticoid-receptor signalling. (iii) **Adipokine perturbation:** the leptin fall and ghrelin rise increase energy intake and shift substrate selection towards carbohydrate, exacerbating postprandial glycaemia. (iv) **Peripheral clock disruption:** the molecular clock genes BMAL1, CLOCK, PER1–3, and CRY1–2 oscillate in liver, muscle, adipose, and pancreatic β-cells; misalignment between central and peripheral timing can alter glucose regulation, but human experiments must separate clock phase from concurrent sleep loss; measured insulin sensitivity and secretion are not direct measurements of muscle GLUT4 translocation (see [§14](14-diurnal-variation-isf.qmd)). (v) **Mitochondrial and inflammatory signalling:** sleep restriction raises IL-6, TNF-α, and CRP and impairs muscle mitochondrial respiration, contributing to insulin resistance through the JNK/IKK-β pathway. Cross-link [§12 (dawn phenomenon)](12-dawn-phenomenon.qmd#dawn-phenomenon): the cortisol-rise that produces dawn hyperglycaemia in T1D is the *normal* end of the sleep-locked cortisol curve, and sleep loss broadens and amplifies it — but the two phenomena are mechanistically distinct (dawn = circadian cortisol/GH timing; sleep loss = sustained HPA/SNS activation).
 
 ### Sleep restriction in T1D specifically
 
@@ -47,7 +47,7 @@ OSA — recurrent upper-airway collapse producing intermittent hypoxia and arous
 
 ### Shift work, social jet lag, and chronic circadian misalignment
 
-Forced desynchrony protocols — in which subjects live on a 28-h "day" so their behavioural schedule rotates against the central clock — show that circadian misalignment alone, with adequate total sleep, raises postprandial glucose ~6 % and reduces insulin response to a meal ~32 % (Scheer 2009, *PNAS*; Buxton 2012, *Sci Transl Med*). Real-world shift workers have a ~40 % relative-risk increase for type 2 diabetes; in T1D, observational data link rotating shifts and large weekday–weekend bedtime shifts ("social jet lag" (chronic misalignment between social schedule and internal circadian clock) > 2 h) to higher HbA1c and more glycaemic variability (Larcher 2016, *Eur J Endocrinol*). Mechanistically, peripheral-clock misalignment with the central clock is the leading hypothesis, with direct β-cell clock disruption demonstrated in murine models.
+Forced desynchrony protocols rotate behavioural schedules against the endogenous clock. In ten healthy adults living on a 28-hour schedule, glucose and insulin averaged across the behavioural cycle increased by 6% and 22%, respectively, during misalignment. Sleep efficiency fell from 84% to 67% in the nine participants with complete sleep records: this was not misalignment with unchanged sleep ([Scheer et al., 2009](https://pubmed.ncbi.nlm.nih.gov/19255424/); see [§14](14-diurnal-variation-isf.qmd)). Buxton et al. (2012) explicitly combined prolonged sleep restriction with circadian disruption, a different exposure. Neither experiment supplies an isolated circadian percentage change in T1D insulin requirements. In T1D, observational associations between social jet lag (discordance between social and internal sleep timing) and glycaemic outcomes likewise do not separate timing from concurrent sleep, activity and treatment differences (Larcher et al., 2016).
 
 ### Sleep extension as an intervention
 

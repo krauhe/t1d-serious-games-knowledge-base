@@ -1,13 +1,13 @@
 ---
 title: "Injection site, technique, and lipohypertrophy"
 description: "Detailed physiological reference: mechanisms, quantitative evidence and limitations."
-source-version: "2026-09-22-v2"
+source-version: "2026-10-03-v1"
 status: "Canonical physiology reference; source appraisal varies by claim"
 ---
 
 <!-- Generated from BG-SCIENCE.md; make scientific changes in the canonical source. -->
 
-[Physiology contents and evidence scope](../index.qmd) · Source version 2026-09-22-v2.
+[Physiology contents and evidence scope](../index.qmd) · Source version 2026-10-03-v1.
 
 <a id="injection-site"></a>
 
@@ -25,7 +25,7 @@ With rapid-acting analogs (lispro, aspart, glulisine), regional differences are 
 
 ### Inadvertent intramuscular injection
 
-Because subcutaneous fat thickness is highly variable but skin thickness is not, needles longer than the local subcutis depth deliver insulin into skeletal muscle. Intramuscular insulin is absorbed substantially faster than subcutaneous insulin (NPH T_50% 5.3 h IM vs. 10.3 h SC, with day-to-day coefficient of variation rising from 18% to 30%) and is associated with hypoglycemia, particularly when followed by exercise of the injected limb ([Vora et al., 1990](https://pubmed.ncbi.nlm.nih.gov/2404719/); [Frid et al., 1990](https://pubmed.ncbi.nlm.nih.gov/2190773/)). Ultrasound studies confirm that with an 8 mm needle inserted at 90° without a skin fold, IM injection rates are ~15--20% in lean adult men and rise to ~30--40% in lean children, especially in the thigh and male deltoid; with a 12.7 mm needle the IM rate in lean children reaches 86% ([Tubiana-Rufi et al., 1999](https://pubmed.ncbi.nlm.nih.gov/10526725/)). The 4--5 mm pen needle, inserted at 90° without a skin fold in adults, reduces IM injection rates to ≤2% across BMI strata while maintaining backflow rates equivalent to longer needles ([Hofman et al., 2010](https://diabetesjournals.org/care/article/33/9/1940/27008/); [Birkebaek et al., 2008](https://diabetesjournals.org/care/article/31/9/e65/28003/)). The cited 2016 Forum for Injection Technique and Therapy Expert Recommendations (FITTER) endorse 4 mm pen needles as first-line for nearly all patients regardless of age or BMI ([Frid et al., 2016](https://pubmed.ncbi.nlm.nih.gov/27594187/)). *Clinical-technique boundary:* needle length, skinfold and angle jointly determine intramuscular or intradermal risk. A specific 45° recommendation for a 4-mm needle is not retained because the original guidance was not independently available for this appraisal. Technique should be checked against the original clinical guidance and device specification, not inferred from subcutis thickness alone.
+Because subcutaneous fat thickness is highly variable but skin thickness is not, needles longer than the local subcutis depth deliver insulin into skeletal muscle. Intramuscular insulin is absorbed substantially faster than subcutaneous insulin (NPH T_50% 5.3 h IM vs. 10.3 h SC, with day-to-day coefficient of variation rising from 18% to 30%) and is associated with hypoglycemia, particularly when followed by exercise of the injected limb ([Vora et al., 1990](https://pubmed.ncbi.nlm.nih.gov/2404719/); [Frid et al., 1990](https://pubmed.ncbi.nlm.nih.gov/2190773/)). Ultrasound studies confirm that with an 8 mm needle inserted at 90° without a skin fold, IM injection rates are ~15--20% in lean adult men and rise to ~30--40% in lean children, especially in the thigh and male deltoid; with a 12.7 mm needle the IM rate in lean children reaches 86% ([Tubiana-Rufi et al., 1999](https://pubmed.ncbi.nlm.nih.gov/10526725/)). The 4--5 mm pen needle, inserted at 90° without a skin fold in adults, reduces IM injection rates to ≤2% across BMI strata while maintaining backflow rates equivalent to longer needles ([Hofman et al., 2010](https://diabetesjournals.org/care/article/33/9/1940/27008/); [Birkebaek et al., 2008](https://diabetesjournals.org/care/article/31/9/e65/28003/)). The cited 2016 Forum for Injection Technique and Therapy Expert Recommendations (FITTER) endorse 4 mm pen needles as first-line for nearly all patients regardless of age or BMI ([Frid et al., 2016](https://pubmed.ncbi.nlm.nih.gov/27594187/)). *Clinical-technique boundary:* the original FITTER consensus specifies a 4-mm pen needle at 90°, with a lifted skinfold for very young children (≤6 years) and very thin adults; its 45° alternative refers to a 6-mm needle, not a 4-mm needle. Needle length, skinfold, angle, patient anatomy and device specification must be considered together. This is consensus guidance, not a prospective hypoglycaemia effect estimate.
 
 ### Lipohypertrophy: biology
 
@@ -39,7 +39,7 @@ In Famulla and colleagues' crossover study, 13 people with T1D received 0.15 U/k
 
 ### Rotation strategy
 
-Systematic within-region rotation is intended to reduce repeated injury and local overuse while limiting arbitrary changes between anatomical regions with different absorption characteristics. Blanco and colleagues' cross-sectional findings associate incorrect rotation with lipohypertrophy; they do not demonstrate prospective incidence. The reported 5% of correct rotators with lipohypertrophy and 98% of people with lipohypertrophy rotating incorrectly have different denominators and are not a risk ratio ([Blanco et al., 2013](https://pubmed.ncbi.nlm.nih.gov/23886784/)). Precise spacing and region schedules belong to clinical-technique guidance and should be checked in the original consensus rather than inferred from that association ([Frid et al., 2016](https://pubmed.ncbi.nlm.nih.gov/27594187/), full-text appraisal pending).
+Systematic within-region rotation is intended to reduce repeated injury and local overuse while limiting arbitrary changes between anatomical regions with different absorption characteristics. Blanco and colleagues' cross-sectional findings associate incorrect rotation with lipohypertrophy; they do not demonstrate prospective incidence. The reported 5% of correct rotators with lipohypertrophy and 98% of people with lipohypertrophy rotating incorrectly have different denominators and are not a risk ratio ([Blanco et al., 2013](https://pubmed.ncbi.nlm.nih.gov/23886784/)). The original FITTER consensus recommends successive injections at least 1 cm apart and avoiding lipohypertrophic areas ([Frid et al., 2016](https://pubmed.ncbi.nlm.nih.gov/27594187/)); this guidance must not be interpreted as a prospective incidence effect from Blanco's cross-sectional data.
 
 ### Pump cannula sites
 
@@ -54,7 +54,7 @@ Massage of the injection site, exercise of the underlying muscle group (e.g., ru
 The 2010 FIT and 2016 FITTER statements are important historical sources for injection technique ([Frid et al., 2010](https://pubmed.ncbi.nlm.nih.gov/20933208/); [Frid et al., 2016](https://pubmed.ncbi.nlm.nih.gov/27594187/)). This targeted appraisal is not a comprehensive update of clinical guidance. Comparative evidence is still needed for particular rotation patterns, the time course of lesion regression, routine ultrasound screening and device-specific wear intervals. The inherited universal 6–12-month regression and 48-hour variability claims are not retained without directly applicable original evidence.
 
 > **Sources:**
-> - Frid AH, Hirsch LJ, Menchior AR, Morel DR, Strauss KW. (2016). "New Insulin Delivery Recommendations." *Mayo Clin Proc*, 91(9):1231-1255. [PubMed](https://pubmed.ncbi.nlm.nih.gov/27594187/) DOI:10.1016/j.mayocp.2016.06.010
+> - Frid AH, Kreugel G, Grassi G, Halimi S, Hicks D, Hirsch LJ, Smith MJ, Wellhoener R, Bode BW, Hirsch IB, Kalra S, Ji L, Strauss KW. (2016). "New Insulin Delivery Recommendations." *Mayo Clin Proc*, 91(9):1231-1255. [PubMed](https://pubmed.ncbi.nlm.nih.gov/27594187/) DOI:10.1016/j.mayocp.2016.06.010
 > - Frid A, Hirsch L, Gaspar R, et al. (2010). "New injection recommendations for patients with diabetes." *Diabetes Metab*, 36(Suppl 2):S3-S18. [PubMed](https://pubmed.ncbi.nlm.nih.gov/20933208/)
 > - Koivisto VA, Felig P. (1980). "Alterations in insulin absorption and in blood glucose control associated with varying insulin injection sites in diabetic patients." *Ann Intern Med*, 92(1):59-61. [PubMed](https://pubmed.ncbi.nlm.nih.gov/6444267/)
 > - Bantle JP, Neal L, Frankamp LM. (1993). "Effects of the anatomical region used for insulin injections on glycemia in type I diabetes subjects." *Diabetes Care*, 16(12):1592-1597. [Diabetes Care](https://diabetesjournals.org/care/article/16/12/1592/17362/)

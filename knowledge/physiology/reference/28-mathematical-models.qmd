@@ -1,13 +1,13 @@
 ---
 title: "Mathematical models of glucose-insulin dynamics in research"
 description: "Detailed physiological reference: mechanisms, quantitative evidence and limitations."
-source-version: "2026-09-22-v2"
+source-version: "2026-10-03-v1"
 status: "Canonical physiology reference; source appraisal varies by claim"
 ---
 
 <!-- Generated from BG-SCIENCE.md; make scientific changes in the canonical source. -->
 
-[Physiology contents and evidence scope](../index.qmd) · Source version 2026-09-22-v2.
+[Physiology contents and evidence scope](../index.qmd) · Source version 2026-10-03-v1.
 
 <a id="mathematical-models"></a>
 
@@ -39,7 +39,7 @@ Informative priors provide another constraint. Hovorka and colleagues repeatedly
 
 ### 28.3 Experimental protocols constrain different mechanisms
 
-An ==intravenous glucose tolerance test (IVGTT)== perturbs circulating glucose without intestinal absorption. Measured insulin can be supplied as an input to estimate delayed insulin action and glucose effectiveness. The latter describes glucose's contribution to its own disappearance, including effects on net production, at basal insulin. Such a test does not by itself establish the kinetics of an oral meal or a subcutaneous insulin depot. The original minimal-model study compared seven candidate descriptions using glucose injections in conscious dogs; it was not a study of autonomous daily-life prediction in people with T1D ([Bergman et al., 1979](https://pubmed.ncbi.nlm.nih.gov/443421/), abstract; [Cobelli et al., 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2951686/)).
+An ==intravenous glucose tolerance test (IVGTT)== perturbs circulating glucose without intestinal absorption. Measured insulin can be supplied as an input to estimate delayed insulin action and glucose effectiveness. The latter describes glucose's contribution to its own disappearance, including effects on net production, at basal insulin. Such a test does not by itself establish the kinetics of an oral meal or a subcutaneous insulin depot. The original minimal-model study compared seven candidate descriptions using glucose injections in conscious dogs; it was not a study of autonomous daily-life prediction in people with T1D ([Bergman et al., 1979](https://pubmed.ncbi.nlm.nih.gov/443421/), original methods and results; [Cobelli et al., 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2951686/)).
 
 A hyperinsulinaemic euglycaemic clamp maintains glucose near a target while insulin is raised experimentally. At steady state, glucose infusion balances the difference between disposal and endogenous production; infusion rate alone is not a direct measurement of disposal if endogenous production remains appreciable. Tracer measurements can separate these quantities. Hypoglycaemic clamps answer a different question: the response to falling glucose under imposed insulin exposure. Results must be interpreted with the imposed glucose trajectory and the available hormone or tracer measurements, rather than treated as validation of unrestricted daily-life dynamics ([Cobelli et al., 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2951686/)).
 
@@ -77,7 +77,7 @@ Prediction outside the development protocol requires additional evidence, whethe
 
 ### References
 
-1. [Bergman, R.N., Ider, Y.Z., Bowden, C.R. and Cobelli, C. (1979). Quantitative estimation of insulin sensitivity. *American Journal of Physiology*, 236, E667–E677.](https://pubmed.ncbi.nlm.nih.gov/443421/) Abstract inspected; full text unavailable in this appraisal.
+1. [Bergman, R.N., Ider, Y.Z., Bowden, C.R. and Cobelli, C. (1979). Quantitative estimation of insulin sensitivity. *American Journal of Physiology*, 236, E667–E677.](https://pubmed.ncbi.nlm.nih.gov/443421/) Original methods and selected results appraised: 13 intravenous glucose tolerance tests in five conscious dogs.
 2. [Cobelli, C., Dalla Man, C., Sparacino, G., Magni, L., De Nicolao, G. and Kovatchev, B.P. (2009). Diabetes: Models, Signals, and Control. *IEEE Reviews in Biomedical Engineering*, 2, 54–96.](https://pmc.ncbi.nlm.nih.gov/articles/PMC2951686/)
 3. [Dalla Man, C., Rizza, R.A. and Cobelli, C. (2007). Meal simulation model of the glucose-insulin system. *IEEE Transactions on Biomedical Engineering*, 54, 1740–1749.](https://isbgroup.eu/files/Dalla%20Man%202007.pdf) DOI: 10.1109/TBME.2007.893506.
 4. [Hovorka, R. et al. (2004). Nonlinear model predictive control of glucose concentration in subjects with type 1 diabetes. *Physiological Measurement*, 25, 905–920.](https://doi.org/10.1088/0967-3334/25/4/010) DOI: 10.1088/0967-3334/25/4/010. Retained original PDF appraised; DOI identity verified, but the publisher route returned a browser challenge locally on 22 September 2026.

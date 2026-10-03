@@ -1,5 +1,5 @@
 /**
- * Fanger kendte videnskabelige regressionsfejl fra audit 6. september 2026.
+ * Fanger kendte videnskabelige regressionsfejl fra audits i september/oktober 2026.
  * Testen erstatter ikke faglig appraisal: den kontrollerer identitet, kendte
  * klassifikationsfejl og relationer mellem spil og studier, ikke sandhed generelt.
  */
@@ -51,7 +51,22 @@ assert.match(byGame('i-got-this').target_population.diabetes_specificity, /T2D/)
 assert.match(byGame('i-got-this').developer.names.join(' '), /Lawrence Hall/);
 assert.match(byGame('qare-and-qure').core_gameplay_loop, /unverified|verification/i);
 assert.ok(!byGame('ava-type-1').platforms.includes('Android'));
-const invalidPmids = ['7026740','32591907','7011057','12107742','18175767','19150402','30058925','24729196','15303622','20948577','29994703','21129332'];
+// Oktober-originalerne ændrede både informant, population og effektfortolkning.
+// Kontrollér de centrale afgrænsninger, så en senere kataloggenerering bevarer dem.
+const brown = studies.find(study => study.id === 'packy-and-marlon-1');
+assert.deepEqual(brown.sample.allocation_groups, { game: 31, entertainment_control: 28 });
+assert.match(brown.outcomes[0].instrument, /parent-rated/);
+assert.match(brown.outcomes[1].reported_result, /No statistically significant/);
+const tako = studies.find(study => study.id === 'tako-dojo-1');
+assert.match(tako.population, /diabetes-type composition not specified/);
+assert.match(tako.outcomes[0].follow_up, /20 minutes/);
+assert.match(tako.design, /not a pre\/post/);
+const tinmaz = studies.find(study => study.id === 'turkish-game-video-rct-1');
+assert.equal(tinmaz.sample.randomised, 55);
+assert.match(tinmaz.design, /combined/);
+assert.match(tinmaz.outcomes[0].reported_result, /83\.10 versus 52\.36/);
+assert.match(tinmaz.outcomes[1].reported_result, /No statistically significant/);
+const invalidPmids = ['7026740','32591907','7011057','12107742','18175767','19150402','30058925','24729196','15303622','20948577','29994703','21129332','9886964','3789750','11935147'];
 for (const file of fs.readdirSync(path.join(root, 'knowledge/physiology'), { recursive: true }).filter(file => file.endsWith('.qmd'))) {
   const text = read('knowledge/physiology/' + file);
   for (const pmid of invalidPmids) assert.ok(!text.includes('/' + pmid + '/'), file + ': rejected citation ' + pmid);

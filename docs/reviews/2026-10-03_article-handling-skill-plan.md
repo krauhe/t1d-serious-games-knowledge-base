@@ -1,12 +1,28 @@
 # Shared article-handling skill: implementation plan
 
-Date: 3 October 2026. Status: proposed, not installed. Scope: the T1D Simulator and T1D Serious Games Knowledge Base literature collections.
+Date: 3 October 2026. Status: core workflow implemented locally; validation results below. Scope: the T1D Simulator and T1D Serious Games Knowledge Base literature collections.
+
+## Implementation status — 3 October 2026
+
+1. The shared skill is maintained in `tools/literature/skill/scientific-article-handling/`, with two focused references covering archive operations and source verification. Both projects' agent rules and scientific-review skills point to it. The user-level copy is installed separately from the repository source.
+2. `tools/literature/archive.ps1` invokes incremental local extraction before agent archive use and after article intake. The user explicitly declined background monitoring. Canonical PDFs and dated intake registers are discovered; raw inboxes require identity checks before archiving.
+3. New reading copies are hash-deduplicated. Originals and existing derivatives are preserved; incomplete or changed derivatives and invalid PDF downloads are reported. The first real archive run reused 160 copies and rejected one HTML download page bearing a PDF extension. That file was already documented as requiring reacquisition in the simulator's wishlist.
+4. Forty-four automated tests passed, covering extraction/index reuse, source and derivative preservation, batch limits, locking, invalid PDF signatures, intake discovery, identity conflicts and blocked Python network fallback. An isolated five-page DiasNet conversion exercised the actual cached GPU models, then a second run reused it without conversion. Full integrity verification found no errors in the 160-copy archive (9,815 artifact hashes and 10,041 local links) or the test copy. Existing conversion manifests remained unchanged. Both skill copies and the knowledge-base validation passed. These checks establish technical behaviour, not scientific fidelity.
+5. Claim and candidate record formats are documented. A dedicated schema validator, an automated region-OCR command for long scans and a random-sample library-wide accuracy study remain future work, not completed features. Targeted original-page reading is available now; blanket retranscription is not part of this implementation.
+
+The sections below retain the broader design rationale. The implemented resource layout is intentionally smaller than the initial five-reference proposal.
 
 ## Decision
 
 Use local extraction for retrieval, targeted vision-model transcription for difficult material, and source-level verification for evidence used in writing or modelling. Do not replace the current library with unreviewed generative Markdown.
 
 The 30-page stress test recovered useful tables, equations and missing text with GPT-6 Luna. It also introduced unflagged errors: a reversed equation sign, copied values from another table row, a tenfold error in a reported uncertainty and a thousandfold unit error. Therefore, readable output and a model's confidence are not acceptance criteria. The detailed experiment and first-pass outputs are retained in the local benchmark collection dated 3 October 2026.
+
+### Follow-up test: model escalation and prepared regions
+
+A ten-page, failure-enriched follow-up compared GPT-5.6 Terra and GPT-6 Luna at medium effort using identical original images. Terra passed 36 of the 40 original checkpoints versus Luna's 35; it recovered omissions but introduced other errors. These counts do not estimate whole-page accuracy or establish a general model ranking. On three separately prepared regions, Terra passed 13 of 14 matched checks versus 8 with the whole-page input. Rotation, resolution and context changed together; incorrect footnote associations remained. Exact subscription usage per agent was unavailable. No API charges or reset credits were used.
+
+The workflow should therefore prepare readable source regions before relying on model escalation, explicitly check table-footnote associations and equation notation, and preserve original-page verification for claims actually used. The next useful investment is appraisal of newly acquired evidence, not a blanket cloud retranscription of the library. One earlier assessor note about a changed Luna footnote marker was disproved on reinspection and corrected in an explicit erratum; quality records must support corrections to the assessor as well as to extraction candidates.
 
 ## 1. One shared skill, narrow project-specific rules
 

@@ -63,23 +63,47 @@ def unlink_bare_web_hosts(markdown):
     return re.sub(r'\[([^\]\n]+)\]\((www\.[^)\s]+)\)', plain, markdown, flags=re.IGNORECASE)
 
 
-def sources(scope):
-    register_path = ROOT / 'private-literature/intake-2026-10-03.json'
-    records = read_json(register_path)['records'] if register_path.exists() else []
-    known = {r['sha256']: r for r in records if r['archive_status'] == 'canonical_reading_copy'}
-    paths = [Path(r['destinations'][0]) for r in known.values()]
+def sources(scope, problems=None):
+    # Nye modtagelsesregistre skal virke uden at hardkode endnu en dato i værktøjet.
+    # Ukendte filer må gerne udtrækkes, men får ikke bibliografisk godkendelse.
+    problems = problems if problems is not None else []
+    known, conflicts = {}, set()
+    for register_path in sorted((ROOT / 'private-literature').glob('intake-*.json')):
+        try:
+            records = read_json(register_path)['records']
+            for record in records:
+                if record.get('archive_status') != 'canonical_reading_copy':
+                    continue
+                fingerprint = record['sha256']
+                previous = known.get(fingerprint)
+                if previous and any(previous.get(key) != record.get(key) for key in ('title', 'doi')):
+                    conflicts.add(fingerprint)
+                    problems.append({'path': str(register_path), 'error': 'Conflicting bibliographic identity for ' + fingerprint})
+                elif previous:
+                    previous['destinations'] = list(dict.fromkeys(previous.get('destinations', []) + record.get('destinations', [])))
+                else:
+                    known[fingerprint] = dict(record)
+        except (OSError, ValueError, KeyError, TypeError) as exc:
+            problems.append({'path': str(register_path), 'error': 'Unreadable intake register: ' + str(exc)})
+    paths = [Path(path) for record in known.values() for path in record.get('destinations', [])]
     if scope == 'all-pdfs':
-        paths += list((ROOT / 'private-literature/articles').glob('*.pdf'))
+        paths += [p for p in (ROOT / 'private-literature/articles').glob('*') if p.suffix.lower() == '.pdf']
         sibling = ROOT.parent / 'Diabetes Simulator - Virtuel udforskning af din virkelighed/docs/references'
-        paths += list(sibling.glob('*.pdf'))
+        paths += [p for p in sibling.glob('*') if p.suffix.lower() == '.pdf']
     grouped = {}
-    for path in paths:
-        fingerprint = sha256(path)
+    for path in dict.fromkeys(paths):
+        if path.suffix.lower() != '.pdf':
+            continue
+        try:
+            fingerprint = sha256(path)
+        except OSError as exc:
+            problems.append({'path': str(path), 'error': str(exc)})
+            continue
         if fingerprint in grouped:
             if str(path) not in grouped[fingerprint]['aliases']:
                 grouped[fingerprint]['aliases'].append(str(path))
             continue
-        source = known.get(fingerprint, {})
+        source = known.get(fingerprint, {}) if fingerprint not in conflicts else {}
         grouped[fingerprint] = {
             'path': str(path), 'sha256': fingerprint,
             'title': source.get('title', 'Unverified file: ' + path.name), 'doi': source.get('doi'),
@@ -410,8 +434,8 @@ def convert_one(source, converter, out_root, settings, reuse_layout=None, qualit
     return info
 
 
-def write_index(out_root):
-    records = [read_json(p) for p in out_root.glob('*/conversion.json')]
+def write_index(out_root, records=None):
+    records = records if records is not None else [read_json(p) for p in out_root.glob('*/conversion.json')]
     alternatives_path = out_root.parent / 'reading-alternatives.json'
     alternatives = read_json(alternatives_path) if alternatives_path.exists() else {}
     by_hash = {record['source']['sha256']: record for record in records}

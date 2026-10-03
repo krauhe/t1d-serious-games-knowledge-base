@@ -1,13 +1,13 @@
 ---
 title: "The brain's glucose consumption"
 description: "Detailed physiological reference: mechanisms, quantitative evidence and limitations."
-source-version: "2026-09-22-v2"
+source-version: "2026-10-03-v1"
 status: "Canonical physiology reference; source appraisal varies by claim"
 ---
 
 <!-- Generated from BG-SCIENCE.md; make scientific changes in the canonical source. -->
 
-[Physiology contents and evidence scope](../index.qmd) · Source version 2026-09-22-v2.
+[Physiology contents and evidence scope](../index.qmd) · Source version 2026-10-03-v1.
 
 <a id="brain-glucose-consumption"></a>
 
@@ -49,7 +49,7 @@ T1D removes the ability to rapidly suppress the delivery of exogenous insulin an
 
 HAAF is not synonymous with structural autonomic neuropathy. Components of awareness and counterregulation can improve after avoiding recurrent hypoglycaemia; historical intervention studies summarized by Dagogo-Jack reported recovery within two to three weeks in some participants. This demonstrates reversibility of components, not assured or complete recovery in every person ([Dagogo-Jack, 2015](https://pubmed.ncbi.nlm.nih.gov/26604275/)).
 
-Evidence for altered cerebral substrate handling must also be separated from evidence for a particular molecular mechanism. Boyle et al. studied 24 insulin-dependent participants stratified by glycated haemoglobin (HbA1c) and 15 controls. At approximately 3.0 mmol/L, the lowest-HbA1c subgroup did not show a statistically significant fall in cerebral glucose uptake, whereas the other diabetic groups and controls did. This was not a test at 2.5 mmol/L, a randomized comparison of intensive therapy, or a direct measurement of GLUT1 upregulation ([Boyle et al., 1995](https://pubmed.ncbi.nlm.nih.gov/7491135/), original abstract inspected; full-text methods pending). Other experiments have not consistently found increased whole-brain transport after hypoglycaemia, suggesting that exposure, regional responses and alternative substrates may matter ([McCrimmon and Sherwin, 2010](https://pubmed.ncbi.nlm.nih.gov/20876723/), pp. 2337–2338). Preserved uptake in one protocol cannot be equated with protection from severe or prolonged hypoglycaemia.
+Evidence for altered cerebral substrate handling must also be separated from evidence for a particular molecular mechanism. Boyle et al. studied 24 participants with T1D in three glycated haemoglobin (HbA1c) groups of eight, comparing arterial–jugular glucose differences and cerebral blood flow with previously reported data from 15 controls. At approximately 3.0 mmol/L, the lowest-HbA1c subgroup did not show a statistically significant fall in cerebral glucose uptake, whereas the other groups did. The T1D comparison used approximately 105 and 54 mg/dL, while the historical controls used 85 and 55 mg/dL: baseline glucose exposure was not identical. The lowest-HbA1c group also reported more preceding hypoglycaemia. This design cannot isolate the causal contribution of recurrent hypoglycaemia, HbA1c or correlated exposures, and did not measure GLUT1 expression ([Boyle et al., 1995](https://pubmed.ncbi.nlm.nih.gov/7491135/), Methods and Results). Other experiments have not consistently found increased whole-brain transport after hypoglycaemia, suggesting that exposure, regional responses and alternative substrates may matter ([McCrimmon and Sherwin, 2010](https://pubmed.ncbi.nlm.nih.gov/20876723/), pp. 2337–2338). Neither a nonsignificant uptake change nor preserved uptake in this protocol establishes protection from severe or prolonged hypoglycaemia.
 
 Conversely, symptoms during a fall from chronically high glucose can occur at higher concentrations than in a person accustomed to normoglycaemia. This relative shift in perceived hypoglycaemia does not by itself demonstrate cerebral glucose deprivation at 5–6 mmol/L or prove downregulation of blood–brain barrier GLUT1. Symptom perception, autonomic activation and measured neuroglycopenia are different endpoints.
 
@@ -79,7 +79,7 @@ Access/appraisal note (22 September 2026): source-specific abstract limitations 
 6. McCrimmon RJ, Sherwin RS. (2010). Hypoglycemia in type 1 diabetes. *Diabetes*, 59:2333–2339. [PubMed](https://pubmed.ncbi.nlm.nih.gov/20876723/).
 7. Sprague JE, Arbeláez AM. (2011). Glucose counterregulatory responses to hypoglycemia. *Pediatric Endocrinology Reviews*, 9:463–473; quiz 474–475. [PubMed](https://pubmed.ncbi.nlm.nih.gov/22783644/).
 8. Dagogo-Jack S. (2015). Philip E. Cryer, MD: seminal contributions to the understanding of hypoglycemia and glucose counterregulation and the discovery of HAAF (Cryer Syndrome). *Diabetes Care*, 38:2193–2199. [PubMed](https://pubmed.ncbi.nlm.nih.gov/26604275/).
-9. Boyle PJ, et al. (1995). Brain glucose uptake and unawareness of hypoglycemia in patients with insulin-dependent diabetes mellitus. *New England Journal of Medicine*, 333:1726–1731. [PubMed](https://pubmed.ncbi.nlm.nih.gov/7491135/). Abstract-level use.
+9. Boyle PJ, et al. (1995). Brain glucose uptake and unawareness of hypoglycemia in patients with insulin-dependent diabetes mellitus. *New England Journal of Medicine*, 333:1726–1731. [PubMed](https://pubmed.ncbi.nlm.nih.gov/7491135/). Original methods and uptake results appraised.
 10. Jacobson AM, et al. (2021). Cognitive performance declines in older adults with type 1 diabetes: results from 32 years of follow-up in the DCCT and EDIC Study. *Lancet Diabetes & Endocrinology*, 9:436–445. [PubMed](https://pubmed.ncbi.nlm.nih.gov/34051936/). Abstract-level use.
 11. Azova S, Rapaport R, Wolfsdorf J. (2021). Brain injury in children with diabetic ketoacidosis: review of the literature and a proposed pathophysiologic pathway for the development of cerebral edema. *Pediatric Diabetes*, 22:148–160. [PubMed](https://pubmed.ncbi.nlm.nih.gov/33197066/).
 12. Kuppermann N, et al. (2018). Clinical trial of fluid infusion rates for pediatric diabetic ketoacidosis. *New England Journal of Medicine*, 378:2275–2287. [PubMed](https://pubmed.ncbi.nlm.nih.gov/29897851/). Abstract-level use; protocol boundaries additionally appraised through Azova et al.

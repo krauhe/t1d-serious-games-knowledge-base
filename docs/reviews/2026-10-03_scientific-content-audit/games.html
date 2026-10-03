@@ -1,0 +1,102 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Games and study corpus: scientific-content audit</title><style>
+  :root{font-family:Georgia,'Times New Roman',serif;color:#172c38;background:#ecf0ed;font-size:18px;line-height:1.65}
+  body{max-width:1060px;margin:2rem auto;padding:2.4rem 3rem;background:#fffef9;border-top:7px solid #26746d;box-shadow:0 8px 32px #1232}
+  h1,h2,h3{font-family:system-ui,sans-serif;line-height:1.2;color:#14354b}h1{font-size:2.15rem}h2{font-size:1.4rem;margin-top:2.4rem}h3{font-size:1.12rem;margin-top:1.7rem}
+  a{color:#12615a;text-underline-offset:3px}code{font-size:.78em;overflow-wrap:anywhere;background:#edf2ee;padding:.1em .2em}
+  table{border-collapse:collapse;width:100%;font-size:.88rem;line-height:1.5}th,td{border:1px solid #becdc8;padding:.6rem;vertical-align:top}th{background:#e5efea;text-align:left}
+  li{margin:.7rem 0}p{margin:.9rem 0}strong{font-weight:700}header{font-family:system-ui,sans-serif;font-size:.8rem;color:#596d73}
+  @media(max-width:750px){body{margin:0;padding:1.25rem;font-size:1rem}h1{font-size:1.65rem}table{display:block;overflow-x:auto}}
+  @media print{body{box-shadow:none;margin:0;padding:0;max-width:none;background:white}h1,h2,h3{break-after:avoid}tr{break-inside:avoid}a{color:inherit}header{display:none}}
+  </style></head><body><header>Scientific content audit · 3 October 2026 · Local audit and correction status; not published</header><main><h1>Games and study corpus: scientific-content audit</h1>
+<p>Review date: 3 October 2026. Repository revision at audit: <code>040e2af</code>; working tree already contained unrelated concurrent changes. The findings below record the audit; targeted implementation status is recorded after them.</p>
+<h2>Scope and method</h2>
+<p>All 46 <code>data/games.json</code> records, all 23 <code>data/studies.json</code> records, five <code>knowledge/games/*.qmd</code> files, and <code>knowledge/comparisons/comparative-analysis.qmd</code> were inspected. The current <code>_site/explorer.html</code> contains 46 game profiles and 23 study disclosures, and its stale statements agree with the source data; no new build was run because the build replaces <code>_site</code> and synchronises physiology. Product links, current prices and installations were <strong>not</strong> rechecked; 41 rendered profiles still explicitly date their access observation to 24 August 2026. The audit therefore must not be described as a current-access update or a playtest.</p>
+<p>This pass newly checked relevant passages and original PDF page images in Brown et al. (1997), D&#39;Aprile et al. (2019; online 2017), Tınmaz and Altundağ (2025), and Hejlesen et al. (2000). Extracted Markdown was used for discovery only. Brown&#39;s PDF page 10 and D&#39;Aprile&#39;s pages 8–11 were checked visually for numerical/denominator claims, as were Tınmaz&#39;s pages 9–10. The older 22 September audit documented targeted primary checks for nine other study records; those checks were not repeated, and the remaining study records are not newly source-verified here. The source hashes and finding-level records are in the accompanying JSON ledgers.</p>
+<h2>Priority findings</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Severity; status</th>
+<th>Located claim and evidence</th>
+<th>Recommended correction</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>G01</td>
+<td>Major; new since 22 September</td>
+<td><code>knowledge/games/evidence-map.qmd:40</code>: “Effect magnitudes, outcome-specific denominators and a full risk-of-bias appraisal remain unavailable without the full text.” The original Brown Table 1 (PDF p. 10; printed p. 86) reports group headings <strong>31/28</strong>, baseline/six-month/change means and SDs for all six outcomes; p. 8 describes stratification by sex and clinic. The full text is now held locally. Table headings are not proof of complete outcome-specific follow-up; no outcome flow was located in the checked pages.</td>
+<td>Replace the abstract-only/access claim with the actual measured contrasts (e.g. parent-rated self-care change +0.28 vs −0.38, <em>P</em>=.003), group sizes and explicit uncertainty about per-outcome missingness, concealment and confidence intervals. Synchronise <code>data/games.json:1344–1350</code>, <code>data/studies.json:101–136</code> and the rendered explorer; do not equate table header n with verified complete-case n. Preserve the dated August source-register snapshot.</td>
+</tr>
+<tr>
+<td>G02</td>
+<td>Major; new nuance</td>
+<td><code>data/games.json:1344</code>, <code>knowledge/games/evidence-map.qmd:40</code>: “self-care <em>P</em>=.003”. Brown&#39;s Methods (PDF p. 9; printed p. 85) defines this as <strong>five parent-rated items</strong> about motivation/behaviour, while family communication and urgent visits are also parent recall. The trial did not directly observe self-care performance.</td>
+<td>Name the instrument and informant beside the result, and avoid calling it observed behavioural improvement. Preserve the active entertainment-game comparator and the non-significant knowledge/HbA1c findings.</td>
+</tr>
+<tr>
+<td>G03</td>
+<td>Minor; new</td>
+<td><code>data/games.json:1305–1307</code> lists Packy &amp; Marlon language only as “English”. Brown&#39;s original PDF p. 3 (printed p. 79) states that the game “may be played in English, Spanish or French”.</td>
+<td>Add Spanish and French as reported historical language options, with the source/version qualification; this is not a fresh cartridge or localisation test.</td>
+</tr>
+<tr>
+<td>G04</td>
+<td>Major; newly actionable</td>
+<td><code>data/games.json:2490–2495</code> calls the Tako Dojo role “adolescent with T1D”, while <code>data/studies.json:497</code> says the diabetes type was not specified by the abstract. The acquired full article likewise calls the 124 participants “diabetics” aged 11–17 (PDF p. 8; printed p. 332) and does not establish individual diabetes type.</td>
+<td>Do not present the sample as T1D-only. Use “adolescents with diabetes; type composition not reported in the inspected article”, and classify its outcome evidence as mixed/unspecified rather than direct T1D evidence until independent documentation resolves the group.</td>
+</tr>
+<tr>
+<td>G05</td>
+<td>Major; new detail</td>
+<td><code>data/games.json:2497–2508</code> and <code>:2575–2584</code> present a “mobile game” and “substantial feasibility sample”; <code>data/studies.json:507–509</code> says only “after a training/game-use session”. <code>knowledge/games/evidence-map.qmd:36</code> says the full report is still needed. D&#39;Aprile&#39;s original pp. 7–9 (printed pp. 331–333) describe a proposed web/iOS/Android/Facebook design. <strong>Six training sessions were organised across the 124 participants; each session lasted about two hours, and each participant played for 20 minutes</strong>, then completed one post-play questionnaire. The full text provides game areas (Ramen Master, e-diary, library, social square), but no release/installation verification.</td>
+<td>Describe the evaluated exposure and multi-platform design accurately; do not promote 124 post-session responses into a longitudinal feasibility or learning-effect sample. Keep website/app availability unverified. Replace the redundant “full text unavailable” phrases in <code>data/games.json:2534–2540</code>, <code>:2580–2584</code>, its description and the evidence map with the actual full-text appraisal.</td>
+</tr>
+<tr>
+<td>G06</td>
+<td>Major; new denominator caveat</td>
+<td><code>data/studies.json:499–509</code> uses 124 as “analysed” and the denominator of the combined outcome. The overall regression in D&#39;Aprile Table 2 (PDF p. 11; printed p. 335) uses 124 (50 male, 74 female; F[2,121]); the sex-comparison tests on PDF p. 10 have df 117 for game experience and df 99 for reported adherence, implying <strong>119</strong> and <strong>101</strong> observations under the stated unpaired two-group test. The report does not reconcile item-level missingness.</td>
+<td>Give 124 as recruited/overall model N only, and mark variable-specific denominators as apparently smaller and incompletely reported. The scales are ad hoc game experience, Diabetes Empowerment Scale and self-reported Adherence in Diabetes Questionnaire, not objective adherence. Do not infer mediation or treatment effects from cross-sectional regression.</td>
+</tr>
+<tr>
+<td>G07</td>
+<td>Minor; new source status</td>
+<td><code>data/studies.json</code>&#39;s Turkish trial entry and <code>data/games.json</code> still say abstract-only/full text unavailable. The acquired Tınmaz Table 5 (PDF p. 9; printed p. 150) gives 27 versus 28 children and no significant <strong>between-group HbA1c</strong> contrast at baseline (<em>P</em>=.484), three months (<em>P</em>=.453) or six months (<em>P</em>=.090); within-group changes were significant. Thus the catalogue&#39;s cautious inference is substantively right, but extraction depth and six-month values are stale.</td>
+<td>Update source depth and specify the 3/6-month follow-up, group sizes, and absence of a between-group HbA1c difference. Do not attribute the bundled game-plus-video effect to the game alone; assess the QoL table separately before adding numerical QoL effects.</td>
+</tr>
+<tr>
+<td>G08</td>
+<td>Editorial; new</td>
+<td><code>data/games.json</code>&#39;s Captain Novolin publication link is a Lieberman (2001) discussion/review, but <code>tools/catalogue.mjs:115–124</code> renders any unrecognised publication as generic “Research article”. By contrast Reinders 2024 and Kamel Boulos 2015 get explicit secondary labels.</td>
+<td>Label this as a historical/secondary source, not a product-level outcome report. Keep direct study links and review mentions visually distinct throughout explorer. No current access claim follows from either.</td>
+</tr>
+<tr>
+<td>G09</td>
+<td>Editorial; inherited status now stale</td>
+<td>The current product/study profiles (<code>data/games.json:1344–1350</code>, <code>:2534–2540</code>; <code>data/studies.json:135–136</code>, <code>:520–521</code>) still say Brown and D&#39;Aprile originals are unavailable; <code>references/PAYWALLED-WISHLIST.md:98–101</code> records their 3 October acquisition. <code>references/SOURCE-INDEX.md:111–112</code> is explicitly a <strong>24 August historical snapshot</strong>, so its “not downloaded” entries are correct for that date and are not counted as errors.</td>
+<td>Update only current catalogue/source-depth statements after the audit decisions are accepted, and optionally add a dated current-status pointer without altering the historical register. Retain Wu/WeCan as abstract-only; its full text remains an acquisition request.</td>
+</tr>
+</tbody></table>
+<p>G01, G04–G07 and G09 appear in <code>_site/explorer.html</code> because the renderer consumes the stale canonical JSON; this is a source-content issue, not evidence of a renderer divergence. The two short redirect pages, <code>catalogue.qmd</code> and <code>profiles.qmd</code>, duplicate a catalogue pointer but add no scientific claim; they can be consolidated later as an editorial choice, not an audit correction.</p>
+<h2>Implementation status (3 October 2026)</h2>
+<p>The audit claim quotations and old line locators above are retained as the pre-correction record. Targeted changes were made in the canonical game/study records, the evidence map and the publication-link renderer; no new product-access or playtest claim was made.</p>
+<ol>
+<li><strong>G01 — ✅ FIKSET (2026-10-03):</strong> Brown&#39;s original-reported contrasts and 31/28 group headings replace abstract-only wording. Outcome-specific complete-case denominators, concealment and confidence intervals remain explicitly unresolved.</li>
+<li><strong>G02 — ✅ FIKSET (2026-10-03):</strong> The self-care outcome is now identified as five parent-rated items, not directly observed self-care; the communication change is a parent-recalled monthly count of child-initiated discussions about care and feelings, summed across two questions; urgent visits are also parent recall.</li>
+<li><strong>G03 — ✅ FIKSET (2026-10-03):</strong> Spanish and French were added as historically reported language options, with an explicit no-retest qualification in the profile.</li>
+<li><strong>G04 — ✅ FIKSET (2026-10-03):</strong> Tako Dojo&#39;s evaluated group is labelled adolescents with diabetes of unspecified type, not a T1D-only sample.</li>
+<li><strong>G05 — ✅ FIKSET (2026-10-03):</strong> The multi-platform design, six <em>cohort-wide</em> facilitated sessions, 20-minute <em>per-participant</em> play and one post-play survey are stated. The retained “pre/post or feasibility study” category is only a broad navigation bucket; exact design fields identify a post-session observational analysis and do not claim a pre/post effect.</li>
+<li><strong>G06 — ✅ FIKSET (2026-10-03):</strong> Overall-model N=124 is separated from the apparently smaller variable-specific test samples. The 119/101 values are labelled as conditional inferences from t-test degrees of freedom, not reported participant counts; missingness remains unreconciled.</li>
+<li><strong>G07 — ✅ FIKSET (2026-10-03):</strong> Source depth, age, allocation and 3/6-month HbA1c comparisons reflect original Table 5. Companion S01 verified Figure 1 and Table 4 on original pages: six-month total PedsQL 83.10 versus 52.36 (<em>P</em>&lt;.001), with a baseline treatment-barriers subscale difference (<em>P</em>=.014). This was reconciled into the catalogue and evidence map; the bundled game/video limitation and unresolved outcome-specific completeness remain explicit.</li>
+<li><strong>G08 — ✅ FIKSET (2026-10-03):</strong> Captain Novolin&#39;s Lieberman publication link is rendered as an overview/discussion, not generic product outcome research. The original Lieberman full text was not acquired.</li>
+<li><strong>G09 — ✅ FIKSET (2026-10-03):</strong> Brown, D&#39;Aprile and Tınmaz current catalogue profiles no longer say original full text is unavailable. The explicitly dated 24 August source-index table was preserved; Wu/WeCan remains abstract-only.</li>
+</ol>
+<p><code>node tools/check-scientific-regressions.mjs</code> passed for 46 games and 23 study/report records; both edited JSON files and the claim ledger parsed, <code>tools/catalogue.mjs</code> passed syntax check, and the edited tracked files passed <code>git diff --check</code>. <code>node tools/validate.mjs</code> could not finish because the concurrently edited physiology snapshot was stale; no sync or site build was run within this games-owned correction. Product links were not rechecked.</p>
+<h2>Newly screened original outside the catalogue</h2>
+<p>Hejlesen, Plougmann and Cavan (2000), <em>DiasNet</em>, is an Internet/desktop decision-support and patient-education prototype. Its original PDF pp. 1, 3 and 5 distinguishes prior <strong>Dias</strong> clinician decision-support trials from the then-new <strong>DiasNet</strong> prototype, tested in a small, unquantified patient group. The paper documents retrospective meal/insulin what-if use, not a structured game loop or a DiasNet outcome trial. Its absence from the 46-game catalogue is defensible; the older Dias trial results must not be relabelled as serious-game or DiasNet effects. This screening decision is not a recommendation to add a game record.</p>
+<h2>Source access, date boundaries and next sequence</h2>
+<p>The four newly inspected original PDFs are already in the private archive, with identity-checked source hashes; no new download or external URL was added by this pass. Brown, D&#39;Aprile and Tınmaz are no longer acquisition gaps; Wu/WeCan remains the material full-text gap, documented in the existing wishlist with prior lawful access attempts. Other inherited study-depth gaps remain as listed in the 22 September games revision; this audit did not silently turn them into verified evidence. No product-access observation after its inherited 24 August–15 September date was made. No live link check or site rebuild was performed.</p>
+<p>The correction sequence was Brown and Tako evidence scope/instruments/denominators, then Turkish source depth, historical languages and source-link labelling, and current-profile status reconciliation. The broad Tako navigation category was retained with exact design details in the study record. The remaining task is authorised site regeneration/validation; this games-owned pass did not rebuild the public explorer.</p>
+<h2>Source and terminology note</h2>
+<p>Originals inspected: Brown et al. (1997), DOI 10.3109/14639239709089835, local source hash <code>ae27c781…</code>; D&#39;Aprile et al. (2019; online 2017), DOI 10.1007/s10758-017-9344-x, hash <code>61209e42…</code>; Tınmaz and Altundağ (2025), DOI 10.1016/j.pedn.2025.01.023, hash <code>704bab4f…</code>; Hejlesen et al. (2000), <em>DiasNet</em>, hash <code>4e930d05…</code>. PDF page numbers above are file page numbers and printed page numbers are given separately. HbA1c means glycated haemoglobin; QoL means quality of life; T1D means type 1 diabetes.</p>
+</main></body></html>

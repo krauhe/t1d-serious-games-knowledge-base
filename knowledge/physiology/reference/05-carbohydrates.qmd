@@ -1,13 +1,13 @@
 ---
 title: "Carbohydrates — from mouth to blood glucose"
 description: "Detailed physiological reference: mechanisms, quantitative evidence and limitations."
-source-version: "2026-09-22-v2"
+source-version: "2026-10-03-v1"
 status: "Canonical physiology reference; source appraisal varies by claim"
 ---
 
 <!-- Generated from BG-SCIENCE.md; make scientific changes in the canonical source. -->
 
-[Physiology contents and evidence scope](../index.qmd) · Source version 2026-09-22-v2.
+[Physiology contents and evidence scope](../index.qmd) · Source version 2026-10-03-v1.
 
 <a id="carbohydrates"></a>
 
@@ -77,7 +77,7 @@ Food structure, processing, viscosity and nutrient feedback alter carbohydrate d
 | First-pass splanchnic glucose extraction (75 g OGTT, healthy) | ~25–40% (one HVC study: 37.8 ± 5.9%) | Hepatic vein catheterisation; small samples; method-dependent estimates | [Ludvik et al., 1997](https://pubmed.ncbi.nlm.nih.gov/9410915/); [Ferrannini et al., 1985](https://pubmed.ncbi.nlm.nih.gov/3893478/) |
 | Plasma glucose peak time, 75 g OGTT, healthy | ~30–45 min | Substantial inter-individual variation | [Horowitz et al., 1993](https://pubmed.ncbi.nlm.nih.gov/8405758/) |
 | Plasma glucose peak time, mixed solid meal, healthy | ~60–90 min | Composition-dependent | [Marathe et al., 2013](https://pubmed.ncbi.nlm.nih.gov/23613599/) |
-| Bioavailability of digestible CHO (sugar + starch) | ~95–100% to portal blood | Excludes resistant starch (typically 1–10% of total starch depending on preparation) | [Englyst & Cummings, 1986](https://pubmed.ncbi.nlm.nih.gov/3789750/) |
+| Banana starch reaching the terminal ileum | Depends strongly on ripeness; this is not a portal-glucose-appearance fraction | In three ileostomists, substantial ingested starch and derivative oligosaccharides were recovered from ileal effluent, particularly from less-ripe fruit. | [Englyst and Cummings, 1986](https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A3014853%20AND%20SRC%3AMED&format=json&resultType=core) |
 
 ### T1D-specific aspects
 
@@ -193,7 +193,7 @@ Source-identity caveat: the previously conflicting Mönnikes, Thompson, Leiper, 
 > - Würsch P, Pi-Sunyer FX. (1997). "The role of viscous soluble fiber in the metabolic control of diabetes. A review with special emphasis on cereals rich in beta-glucan." *Diabetes Care*, 20(11):1774–1780. [PubMed](https://pubmed.ncbi.nlm.nih.gov/9353622/)
 > - Liljeberg H, Björck I. (1996). "Delayed gastric emptying rate as a potential mechanism for lowered glycemia after eating sourdough bread." *American Journal of Clinical Nutrition*, 64(6):886–893. [PubMed](https://pubmed.ncbi.nlm.nih.gov/8942411/)
 > - Frost GS, Brynes AE, Dhillo WS, et al. (2003). "The effects of fiber enrichment of pasta and fat content on gastric emptying, GLP-1, glucose, and insulin responses to a meal." *European Journal of Clinical Nutrition*, 57(2):293–298. [PubMed](https://pubmed.ncbi.nlm.nih.gov/12571662/)
-> - Englyst HN, Cummings JH. (1986). "Digestion of the carbohydrates of banana (Musa paradisiaca sapientum) in the human small intestine." *American Journal of Clinical Nutrition*, 44(1):42–50. [PubMed](https://pubmed.ncbi.nlm.nih.gov/3789750/) -- numbers cited from open abstract; full text on paywalled wishlist.
+> - Englyst HN, Cummings JH. (1986). "Digestion of the carbohydrates of banana (Musa paradisiaca sapientum) in the human small intestine." *American Journal of Clinical Nutrition*, 44(1):42–50. [Indexed abstract, PMID 3014853](https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A3014853%20AND%20SRC%3AMED&format=json&resultType=core); DOI: 10.1093/ajcn/44.1.42. Ileostomy/terminal-ileal endpoint, not portal glucose appearance.
 > - Jenkins DJ, Wolever TM, Taylor RH, et al. (1981). "Glycemic index of foods: a physiological basis for carbohydrate exchange." *American Journal of Clinical Nutrition*, 34(3):362–366. [PubMed](https://pubmed.ncbi.nlm.nih.gov/6259925/)
 > - Atkinson FS, Foster-Powell K, Brand-Miller JC. (2008). "International tables of glycemic index and glycemic load values: 2008." *Diabetes Care*, 31(12):2281–2283. [PubMed](https://pubmed.ncbi.nlm.nih.gov/18835944/) [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2584181/)
 > - Ludvik B, Nolan JJ, Roberts A, Baloga J, Joyce M, Bell JM, Olefsky JM. (1997). "Evidence for decreased splanchnic glucose uptake after oral glucose administration in non-insulin-dependent diabetes mellitus." *Journal of Clinical Investigation*, 100(9):2354–2361. [PubMed](https://pubmed.ncbi.nlm.nih.gov/9410915/) [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC508433/)

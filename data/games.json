@@ -1,9 +1,9 @@
 {
   "catalogue_title": "Serious Games for Type 1 Diabetes Education and Self-Management",
-  "catalogue_version": "2026-09-22",
+  "catalogue_version": "2026-10-03",
   "verification_date": "2026-09-05",
   "scope": "Structured scoping-review catalogue of T1D-specific digital serious games, selected experiential games, and clearly labelled adjacent gamified products.",
-  "epistemic_note": "Game evidence categories are broad navigation labels, not study quality or current-version efficacy. The exact design and source depth are given in each study record. Availability dates are independent of the 2026-09-22 targeted scientific revision. All design assessments are desk-research inferences, not playtests.",
+  "epistemic_note": "Game evidence categories are broad navigation labels, not study quality or current-version efficacy. The exact design and source depth are given in each study record. Availability dates are independent of the 2026-09-22 and 2026-10-03 targeted scientific revisions. All design assessments are desk-research inferences, not playtests.",
   "required_record_status": "not_playtested",
   "games": [
     {
@@ -1303,7 +1303,9 @@
         "Super Nintendo Entertainment System"
       ],
       "languages": [
-        "English"
+        "English",
+        "Spanish",
+        "French"
       ],
       "genre": "action-platform game with diabetes self-care decisions",
       "learning_objectives": [
@@ -1341,17 +1343,17 @@
             "citation": "Brown et al. 1997",
             "design": "six-month randomised trial; assessments at baseline, three and six months",
             "sample_size": 59,
-            "outcomes": "self-care P=.003 and parent communication P=.025; no effect magnitudes in abstract no statistically significant knowledge or HbA1c difference; self-efficacy P=.07 and urgent visits P=.08 are non-significant trends",
-            "limitations": "small historical trial; effect sizes, confidence intervals and complete risk-of-bias appraisal unavailable"
+            "outcomes": "At six months, parent-rated five-item self-care change was +0.28 in the game group versus −0.38 in the entertainment-game control (P=.003); parent-recalled diabetes communication also differed (P=.025). Knowledge (P=.64) and HbA1c (P=.67) had no statistically significant between-group difference; child self-efficacy (P=.07) and parent-recalled urgent visits (P=.08) were non-significant.",
+            "limitations": "Small historical trial; Table 1 group headings are 31 and 28 but do not establish outcome-specific complete-case denominators; confidence intervals, allocation concealment and attrition remain unclear. Parent reports are not observed self-care performance."
           }
         ],
-        "summary": "Abstract-supported randomised comparison found reported self-care and parent-communication differences, but no significant knowledge or HbA1c difference; full-text appraisal remains outstanding.",
+        "summary": "Original-report randomised comparison (31 game, 28 entertainment control) found a parent-rated self-care difference at six months but no statistically significant knowledge or HbA1c between-group difference.",
         "limitations": [
-          "small historical trial; effect sizes, confidence intervals and complete risk-of-bias appraisal unavailable"
+          "Small historical trial; self-care and communication relied on parent report, and outcome-specific missingness, confidence intervals and allocation concealment remain unclear."
         ],
         "design_detail": "six-month randomised entertainment-game-controlled trial",
-        "appraisal_date": "2026-09-22",
-        "search_scope": "Inherited literature searches through 2026-08-24; targeted source checks and editorial correction 2026-09-22, not a systematic search update. Availability dates are unchanged.",
+        "appraisal_date": "2026-10-03",
+        "search_scope": "Inherited literature searches through 2026-08-24; original PDF pages 3 and 8–10 checked 2026-10-03, not a systematic search update. Availability dates are unchanged.",
         "study_ids": [
           "packy-and-marlon-1"
         ]
@@ -1386,10 +1388,10 @@
       "design_assessment": {
         "strengths": [
           "integrates self-care into narrative play",
-          "measured behavioural and relational outcomes"
+          "measured parent-reported self-care and family communication"
         ],
         "limitations": [
-          "no HbA1c or knowledge effect",
+          "no statistically significant between-group HbA1c or knowledge difference",
           "inaccessible"
         ],
         "design_relevance": [
@@ -1398,7 +1400,7 @@
         "evidence_basis": "Desk-research design inference unless a specific study is cited; not a playtest or measured comparative advantage."
       },
       "playtest_status": "not_playtested",
-      "description": "Players guide two elephant protagonists through an adventure while making contextual decisions about food, insulin and glucose monitoring. Diabetes tasks are embedded in the action and story rather than presented only as separate quizzes. A six-month controlled trial tested self-care, family communication, knowledge and clinical outcomes; these did not all improve.",
+      "description": "Players guide two elephant protagonists through an adventure while making contextual decisions about food, insulin and glucose monitoring. The original trial reported English, Spanish and French play options for its historical version; these have not been retested. In a six-month randomised comparison with entertainment games, parent-rated self-care improved relative to control, while knowledge and HbA1c did not show statistically significant between-group differences.",
       "catalogue_date": {
         "year": 1997,
         "kind": "study",
@@ -2488,24 +2490,24 @@
       ],
       "scope_group": "research_prototype",
       "target_population": {
-        "diabetes_specificity": "diabetes education; T1D-only study population not established from the accessible abstract",
-        "age_range": "adolescents",
+        "diabetes_specificity": "diabetes education; T1D-only composition not reported in the inspected full article",
+        "age_range": "11–17 years in study",
         "roles": [
-          "adolescent with T1D"
+          "adolescent with diabetes (type unspecified in study)"
         ]
       },
       "platforms": [
-        "mobile game"
+        "web/iOS/Android/Facebook design described; current release not verified"
       ],
       "languages": [
         "Italian"
       ],
-      "genre": "educational mobile game",
+      "genre": "educational digital game with multiple themed areas",
       "learning_objectives": [
-        "T1D knowledge",
+        "diabetes knowledge",
         "self-management choices"
       ],
-      "core_gameplay_loop": "Complete themed challenges and diabetes knowledge activities across a martial-arts-inspired progression.",
+      "core_gameplay_loop": "The report describes Ramen Master food-slicing, a blood-glucose e-diary with rewards, an online library and a social square; independent playtesting was not performed.",
       "game_mechanisms": [
         "narrative theme",
         "levels",
@@ -2519,9 +2521,9 @@
       ],
       "developer": {
         "names": [
-          "D'Aprile et al."
+          "Grifo Multimedia with Bari clinicians"
         ],
-        "classification": "academic/clinical",
+        "classification": "commercial/clinical collaboration",
         "lived_experience_involvement": "adolescent testing documented"
       },
       "evidence": {
@@ -2529,19 +2531,19 @@
         "studies": [
           {
             "citation": "D'Aprile et al. 2019",
-            "design": "post-session observational questionnaire study with regression analyses; not a pre/post intervention-effect study",
+            "design": "Six approximately two-hour facilitated sessions were organised across the cohort; each participant played for 20 minutes within one session, then completed post-play questionnaires. Observational regression analysis, not a pre/post intervention-effect study.",
             "sample_size": 124,
-            "outcomes": "regression associations reported, including gender-related differences; no pre/post knowledge gain or causal treatment effect established by the abstract",
-            "limitations": "full text unavailable; cross-sectional associations cannot establish benefit, direction of causation or durable change"
+            "outcomes": "Game experience correlated with empowerment (r=.28), and empowerment with self-reported adherence (r=.52); game experience–adherence correlation (r=.15) was not significant. No pre/post knowledge gain or treatment effect was measured.",
+            "limitations": "Single post-play survey after 20 minutes of game use; type composition unspecified. Overall regression N=124, but variable-specific sex comparisons imply smaller denominators (df 117 and 99); missingness is not reconciled. Associations do not establish benefit or causal direction."
           }
         ],
-        "summary": "Post-session questionnaire associations in 124 young people; no pre/post knowledge gain or causal benefit established by the accessible abstract.",
+        "summary": "The full article reports post-session questionnaire associations in 124 adolescents with diabetes of unspecified type after 20 minutes of play; it does not establish learning gain, adherence change or causal benefit.",
         "limitations": [
-          "full text unavailable; cross-sectional associations cannot establish benefit, direction of causation or durable change"
+          "Single brief exposure and post-play self-report; incomplete variable-specific denominators; no controlled or longitudinal effect estimate."
         ],
         "design_detail": "post-session observational questionnaire and regression study",
-        "appraisal_date": "2026-09-22",
-        "search_scope": "Inherited literature searches through 2026-08-24; targeted source checks and editorial correction 2026-09-22, not a systematic search update. Availability dates are unchanged.",
+        "appraisal_date": "2026-10-03",
+        "search_scope": "Inherited literature searches through 2026-08-24; original PDF pages 7–11 checked 2026-10-03, not a systematic search update. Product availability dates are unchanged.",
         "study_ids": [
           "tako-dojo-1"
         ]
@@ -2575,7 +2577,7 @@
       "design_assessment": {
         "strengths": [
           "adolescent-specific presentation",
-          "substantial feasibility sample"
+          "multiple game areas described in the primary report"
         ],
         "limitations": [
           "weak access and sustainability",
@@ -2587,7 +2589,7 @@
         "evidence_basis": "Desk-research design inference unless a specific study is cited; not a playtest or measured comparative advantage."
       },
       "playtest_status": "not_playtested",
-      "description": "Players complete diabetes-related activities within a themed mobile game. The accessible study abstract describes 124 Italian young people completing game-experience, empowerment and adherence questionnaires after a game-use session. These are post-session associations, not a pre/post learning effect; detailed gameplay and full-text appraisal remain incomplete.",
+      "description": "The article describes Ramen Master food-slicing, a blood-glucose e-diary, an online library and a social square in a multi-platform design; no current public release was verified. Across six organised training sessions, 124 Italian adolescents with diabetes of unspecified type each played for 20 minutes in one session and then completed post-play questionnaires. Associations among game experience, empowerment and self-reported adherence do not establish learning or treatment effects.",
       "catalogue_date": {
         "year": 2019,
         "kind": "study",
@@ -3422,7 +3424,7 @@
       "scope_group": "new_research_game",
       "target_population": {
         "diabetes_specificity": "T1D-specific",
-        "age_range": "children",
+        "age_range": "8–12 years in trial",
         "roles": [
           "child with T1D"
         ]
@@ -3440,7 +3442,7 @@
         "quality of life",
         "glycaemic management"
       ],
-      "core_gameplay_loop": "Use a digital educational game alongside a video animation; product details are incompletely reported in the abstract.",
+      "core_gameplay_loop": "Use a computer-based diabetes-education game alongside video animation; individual game mechanics were not newly appraised in this source check.",
       "game_mechanisms": [
         "educational challenges",
         "feedback"
@@ -3463,17 +3465,17 @@
             "citation": "Tınmaz and Altundağ (2025), doi:10.1016/j.pedn.2025.01.023",
             "design": "single-blind two-arm randomised trial of a combined digital-game and animated-video intervention",
             "sample_size": 55,
-            "outcomes": "between-group quality-of-life difference P<.05; effect magnitude and confidence interval unavailable within-group decrease in intervention and increase in control, each P<.05; abstract does not report a between-group HbA1c contrast",
-            "limitations": "abstract omits age, follow-up, effect magnitudes, uncertainty and attrition; bundled intervention prevents game-component attribution"
+            "outcomes": "Original Table 4 reports six-month total PedsQL 3.0 diabetes-module means of 83.10 versus 52.36 points (between-group P<.001). Table 5 reports no statistically significant between-group HbA1c difference at baseline (P=.484), three months (P=.453) or six months (P=.090), although within-arm time changes were significant.",
+            "limitations": "Figure 1 reports no follow-up loss, but outcome-specific completeness was not independently established; a treatment-barriers subscale differed at baseline (P=.014). No joint group-by-time model was reported. The bundled game-plus-video design prevents attribution to the game alone."
           }
         ],
-        "summary": "Abstract reports a between-group quality-of-life difference; HbA1c statements concern within-group changes, not an extracted between-group contrast.",
+        "summary": "In 27 intervention and 28 control children aged 8–12, the combined game-plus-video package had higher six-month PedsQL total scores (83.10 versus 52.36; P<.001), while Table 5 shows no statistically significant between-group HbA1c contrast at three or six months.",
         "limitations": [
-          "abstract omits age, follow-up, effect magnitudes, uncertainty and attrition; bundled intervention prevents game-component attribution"
+          "Baseline treatment-barriers imbalance, unresolved outcome-specific completeness and no joint group-by-time model limit inference; the game cannot be separated from the video component."
         ],
-        "design_detail": "randomised game-plus-animation trial; abstract-supported extraction",
-        "appraisal_date": "2026-09-22",
-        "search_scope": "Inherited literature searches through 2026-08-24; targeted source checks and editorial correction 2026-09-22, not a systematic search update. Availability dates are unchanged.",
+        "design_detail": "randomised game-plus-animation trial; targeted original-report Figure 1 and Tables 4–5 checks",
+        "appraisal_date": "2026-10-03",
+        "search_scope": "Inherited literature searches through 2026-08-24; original PDF pages 3, 8–10 checked by the 2026-10-03 games and synthesis audits, not a systematic search update. Availability dates are unchanged.",
         "study_ids": [
           "turkish-game-video-rct-1"
         ]
@@ -3519,7 +3521,7 @@
         "evidence_basis": "Desk-research design inference unless a specific study is cited; not a playtest or measured comparative advantage."
       },
       "playtest_status": "not_playtested",
-      "description": "Children received a diabetes-education intervention combining a digital game with animated video. The randomised study assessed diabetes-related quality of life and HbA1c, but the accessible abstract does not separate the contribution of the game from the video. Its HbA1c statements describe changes within each arm; a between-group HbA1c effect, magnitude and follow-up require full-text verification.",
+      "description": "Children aged 8–12 received a computer-based diabetes-education game combined with animated video. The trial compared 27 intervention with 28 routine-education participants at baseline, three and six months. Original Table 4 reports higher six-month total PedsQL scores with the combined package (83.10 versus 52.36; P<.001), while Table 5 reports no statistically significant between-group HbA1c difference at either follow-up. The game component cannot be isolated, and a treatment-barriers subscale already differed at baseline.",
       "catalogue_date": {
         "year": 2025,
         "kind": "study",

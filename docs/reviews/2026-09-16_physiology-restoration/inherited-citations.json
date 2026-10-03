@@ -92,7 +92,7 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/25305282/",
     "labels": [
       "Basu et al., 2015",
-      "PubMed abstract"
+      "PubMed record"
     ],
     "used_in": [
       "knowledge/physiology/reference/01-glucose-distribution.qmd"
@@ -477,6 +477,17 @@
     "labels": [
       "Groop et al., 2020",
       "PubMed"
+    ],
+    "used_in": [
+      "knowledge/physiology/reference/03-renal-glucose-handling.qmd"
+    ],
+    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
+    "acquisition_status": "Unreconciled"
+  },
+  {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A11213896%20AND%20SRC%3AMED&format=json&resultType=core",
+    "labels": [
+      "Verified bibliographic record"
     ],
     "used_in": [
       "knowledge/physiology/reference/03-renal-glucose-handling.qmd"
@@ -871,10 +882,10 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/3789750/",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A3014853%20AND%20SRC%3AMED&format=json&resultType=core",
     "labels": [
-      "Englyst & Cummings, 1986",
-      "PubMed"
+      "Englyst and Cummings, 1986",
+      "Indexed abstract, PMID 3014853"
     ],
     "used_in": [
       "knowledge/physiology/reference/05-carbohydrates.qmd"
@@ -1589,6 +1600,18 @@
     "acquisition_status": "Unreconciled"
   },
   {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39951019/",
+    "labels": [
+      "Dao et al., 2025",
+      "PubMed"
+    ],
+    "used_in": [
+      "knowledge/physiology/reference/06-fat-and-protein.qmd"
+    ],
+    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
+    "acquisition_status": "Unreconciled"
+  },
+  {
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5064639/",
     "labels": [
       "Paterson et al., 2016",
@@ -1613,10 +1636,10 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/39951019/",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12158204/fullTextXML",
     "labels": [
-      "Dao et al., 2025",
-      "PubMed"
+      "Li, Wainwright et al., 2025",
+      "Original full text"
     ],
     "used_in": [
       "knowledge/physiology/reference/06-fat-and-protein.qmd"
@@ -2507,6 +2530,28 @@
     "acquisition_status": "Unreconciled"
   },
   {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A1629073%20AND%20SRC%3AMED&format=json",
+    "labels": [
+      "Verified bibliographic record"
+    ],
+    "used_in": [
+      "knowledge/physiology/reference/10-exercise-inflammation.qmd"
+    ],
+    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
+    "acquisition_status": "Unreconciled"
+  },
+  {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A8779957%20AND%20SRC%3AMED&format=json",
+    "labels": [
+      "Verified bibliographic record"
+    ],
+    "used_in": [
+      "knowledge/physiology/reference/10-exercise-inflammation.qmd"
+    ],
+    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
+    "acquisition_status": "Unreconciled"
+  },
+  {
     "url": "https://pubmed.ncbi.nlm.nih.gov/37755243/",
     "labels": [
       "Hamasaki, 2023",
@@ -3025,9 +3070,9 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/13617276/",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A13617275%20AND%20SRC%3AMED&format=json&resultType=core",
     "labels": [
-      "PubMed"
+      "Bibliographic record"
     ],
     "used_in": [
       "knowledge/physiology/reference/13-somogyi-effect.qmd"
@@ -3318,7 +3363,8 @@
   {
     "url": "https://pubmed.ncbi.nlm.nih.gov/19255424/",
     "labels": [
-      "PubMed"
+      "PubMed",
+      "Scheer et al., 2009"
     ],
     "used_in": [
       "knowledge/physiology/reference/14-diurnal-variation-isf.qmd",
@@ -3656,9 +3702,9 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://diabetesjournals.org/care/article/45/11/2594/147675/",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A36166593%20AND%20SRC%3AMED&format=json&resultType=core",
     "labels": [
-      "Diabetes Journals"
+      "Bibliographic record and abstract"
     ],
     "used_in": [
       "knowledge/physiology/reference/16-seasonal-variation.qmd"
@@ -4383,7 +4429,7 @@
   {
     "url": "https://pubmed.ncbi.nlm.nih.gov/7000239/",
     "labels": [
-      "Koivisto's 1980 sauna study",
+      "Koivisto 1980 sauna study",
       "PubMed"
     ],
     "used_in": [
@@ -4407,7 +4453,7 @@
   {
     "url": "https://pubmed.ncbi.nlm.nih.gov/19797814/",
     "labels": [
-      "Indian J Med Res, 2009",
+      "Vimalavathini and Gitanjali (2009)",
       "PubMed"
     ],
     "used_in": [
@@ -4419,7 +4465,7 @@
   {
     "url": "https://pubmed.ncbi.nlm.nih.gov/37930742/",
     "labels": [
-      "Richter et al., Cochrane Database Syst Rev, 2023",
+      "Richter et al. (2023) Cochrane review",
       "PubMed"
     ],
     "used_in": [
@@ -4431,8 +4477,9 @@
   {
     "url": "https://pubmed.ncbi.nlm.nih.gov/6444267/",
     "labels": [
-      "Koivisto and Felig, 1980",
-      "PubMed"
+      "Koivisto and Felig (1980)",
+      "PubMed",
+      "Koivisto and Felig, 1980"
     ],
     "used_in": [
       "knowledge/physiology/reference/21-temperature-climate.qmd",
@@ -4444,7 +4491,7 @@
   {
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4861190/",
     "labels": [
-      "Kenny et al., Temperature, 2016",
+      "Kenny et al., 2016",
       "PMC"
     ],
     "used_in": [
@@ -5293,9 +5340,9 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/9886964/",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A9886961%20AND%20SRC%3AMED&format=json&resultType=core",
     "labels": [
-      "PubMed"
+      "Verified bibliographic record and abstract"
     ],
     "used_in": [
       "knowledge/physiology/reference/25-nonlinear-insulin.qmd"
@@ -5351,6 +5398,28 @@
     "url": "https://doi.org/10.2337/diabetes.54.6.1615",
     "labels": [
       "DOI"
+    ],
+    "used_in": [
+      "knowledge/physiology/reference/26-glucotoxicity.qmd"
+    ],
+    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
+    "acquisition_status": "Unreconciled"
+  },
+  {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A14523042%20AND%20SRC%3AMED&format=json",
+    "labels": [
+      "Verified bibliographic record"
+    ],
+    "used_in": [
+      "knowledge/physiology/reference/26-glucotoxicity.qmd"
+    ],
+    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
+    "acquisition_status": "Unreconciled"
+  },
+  {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A24979806%20AND%20SRC%3AMED&format=json",
+    "labels": [
+      "Verified bibliographic record"
     ],
     "used_in": [
       "knowledge/physiology/reference/26-glucotoxicity.qmd"
@@ -5502,9 +5571,9 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/11935147/",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A11508267%20AND%20SRC%3AMED&format=json&resultType=core",
     "labels": [
-      "PubMed"
+      "Indexed abstract, PMID 11508267"
     ],
     "used_in": [
       "knowledge/physiology/reference/26-glucotoxicity.qmd"

@@ -21,6 +21,8 @@ A whole-base review covers all navigable source chapters, all game records, rele
 
 Read the relevant content completely before judging it. Start with `data/navigation.json`, `data/games.json`, `methods.qmd`, `references/SOURCE-INDEX.md`, `references/PAYWALLED-WISHLIST.md`, and the applicable policies. Inspect existing local literature and acquisition logs before downloading again. Resolve all paths from this repository, not the T1D Simulator working directory.
 
+For archive access and acquisition, first read the shared `scientific-article-handling` skill (installed in the user's `.codex/skills/`; repository source: `tools/literature/skill/scientific-article-handling/SKILL.md`). Run `tools/literature/archive.ps1` before archive use and after each newly archived batch. It supplies incremental local reading copies; it does not perform scientific appraisal. Follow its original-page verification and difficult-region procedure rather than treating extracted Markdown as verified evidence.
+
 Read [claim and source verification](references/claim-verification.md) for every scientific review or revision. Read [domain appraisal](references/domain-appraisal.md) for the relevant subject areas. Read [outputs and verification](references/outputs.md) for whole-base reviews and completed deliverables.
 
 Read [academic review writing](references/academic-review-writing.md) before planning or rewriting review prose. Use it to distinguish a critical synthesis from an annotated bibliography, product catalogue, or developer guide. A chapter revision normally uses the existing Quarto source and site/tablet build; do not create a separate review PDF unless requested.

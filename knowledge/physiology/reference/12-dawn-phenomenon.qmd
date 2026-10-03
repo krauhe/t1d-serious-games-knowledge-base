@@ -1,13 +1,13 @@
 ---
 title: "The dawn phenomenon — pre-awakening glucose rise"
 description: "Detailed physiological reference: mechanisms, quantitative evidence and limitations."
-source-version: "2026-09-22-v2"
+source-version: "2026-10-03-v1"
 status: "Canonical physiology reference; source appraisal varies by claim"
 ---
 
 <!-- Generated from BG-SCIENCE.md; make scientific changes in the canonical source. -->
 
-[Physiology contents and evidence scope](../index.qmd) · Source version 2026-09-22-v2.
+[Physiology contents and evidence scope](../index.qmd) · Source version 2026-10-03-v1.
 
 <a id="dawn-phenomenon"></a>
 
@@ -39,7 +39,7 @@ A separate phenomenon must be distinguished. The classical dawn phenomenon refer
 
 A dawn-related rise is not a behavioral failure. It can reflect a mismatch between the time course of insulin availability and changing metabolic demand, but it does not identify a universal basal-rate increase or breakfast bolus adjustment. Basal pharmacokinetics and the post-breakfast response need separate evaluation. The physiological distinction is between insulin delivery, hepatic glucose production and peripheral insulin action; individualized treatment decisions require clinical assessment ([Porcellati et al., 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3836156/)).
 
-CGM has transformed the differential diagnosis of morning hyperglycaemia. A gradual, monotonic rise from a stable nocturnal plateau beginning at ~03:00 is characteristic of dawn phenomenon; a fall to <3.5 mmol/L overnight followed by a rebound to hyperglycaemia is the Somogyi pattern (see [§13](13-somogyi-effect.qmd)); and a flat or rising trace from bedtime onward without a clear pre-dawn inflection points to insufficient basal insulin rather than dawn-driven hyperglycaemia. CGM-based prevalence estimates in T1D range from approximately 50% (well-treated pump cohorts, strict thresholds) to approaching 90% (overnight Biostator titration, looser thresholds) — the discrepancy reflecting threshold and methodology rather than true biological variability ([Carlson et al., 2019](https://pubmed.ncbi.nlm.nih.gov/31630987/); [Perriello et al., 1991](https://pubmed.ncbi.nlm.nih.gov/2055337/)).
+CGM describes the timing of morning hyperglycaemia but does not uniquely identify its cause. A pre-awakening rise without a preceding low is compatible with dawn-related physiology; a nocturnal low followed by hyperglycaemia is a **post-hypoglycaemic rise**, not a diagnosis of hormonal Somogyi rebound. Insulin exposure, treatment carbohydrate, delayed nutrient absorption and sensor error must be considered (see [§13](13-somogyi-effect.qmd)). Reported dawn frequencies of approximately 50% in selected pump cohorts and 89% during overnight Biostator titration use different populations, definitions and measurement methods; they should not be described as directly comparable CGM prevalence estimates ([Carlson et al., 2019](https://pubmed.ncbi.nlm.nih.gov/31630987/); [Perriello et al., 1991](https://pubmed.ncbi.nlm.nih.gov/2055337/)).
 
 ### Controversies and limitations
 

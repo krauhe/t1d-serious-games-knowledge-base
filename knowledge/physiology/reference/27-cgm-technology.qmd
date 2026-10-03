@@ -1,13 +1,13 @@
 ---
 title: "CGM technology — continuous glucose monitoring sensors and algorithms"
 description: "Detailed physiological reference: mechanisms, quantitative evidence and limitations."
-source-version: "2026-09-22-v2"
+source-version: "2026-10-03-v1"
 status: "Canonical physiology reference; source appraisal varies by claim"
 ---
 
 <!-- Generated from BG-SCIENCE.md; make scientific changes in the canonical source. -->
 
-[Physiology contents and evidence scope](../index.qmd) · Source version 2026-09-22-v2.
+[Physiology contents and evidence scope](../index.qmd) · Source version 2026-10-03-v1.
 
 <a id="cgm-technology"></a>
 
@@ -25,7 +25,7 @@ Interstitial glucose and plasma glucose are related through transport and local 
 
 Basu et al. (2013) studied glucose tracer transport in healthy participants, not a T1D "clamp-and-decay" experiment. The healthy-human experiment and the subsequent T1D study must remain separate ([§1](01-glucose-distribution.qmd#glucose-distribution)).
 
-Basu et al. (2015) used intravenous glucose tracers and abdominal subcutaneous microdialysis in six overnight-fasted adults with T1D maintained on intravenous insulin. The indexed abstract reports a median tracer appearance time of 6.8 minutes, range 4.8–9.8. Time to tracer detection is not a sensor time constant, a dynamic cross-correlation lag or a validated delay during exercise or meals. Detailed protocol appraisal awaits the original full text.
+Basu et al. (2015) used intravenous glucose tracers and abdominal subcutaneous microdialysis in six overnight-fasted adults with T1D maintained on intravenous insulin. After subtracting 6.2 minutes of catheter dead-space transit, the Results report tracer-specific first-appearance delays of 7.1 ± 0.8 and 8.1 ± 1.0 minutes (mean ± standard error). The abstract instead summarises a median of 6.8 minutes, range 4.8–9.8; these are different statistics. The Results also give complete-detection times of 10.8 and 9.8 minutes before calling 9.8 the overall maximum, an unresolved reporting inconsistency. None of these values identifies a sensor time constant, a dynamic cross-correlation lag or a validated delay during exercise or meals.
 
 During changing glucose concentrations, interstitial and displayed values may diverge from contemporaneous blood glucose. Rate-of-change units must remain explicit: 2 mg/dL/min is approximately 0.11 mmol/L/min, and 3 mg/dL/min approximately 0.17 mmol/L/min. These conversions do not establish a universal physiological rate limit or a fixed discrepancy during rapid excursions.
 
@@ -33,7 +33,7 @@ During changing glucose concentrations, interstitial and displayed values may di
 
 | Quantity | What it describes | Interpretation boundary |
 |---|---|---|
-| Tracer appearance time | Detection of labelled glucose in sampled interstitial fluid | Basu 2015: median 6.8 minutes, range 4.8–9.8, in six fasting adults with T1D; indexed abstract |
+| Tracer appearance time | First detectable labelled glucose in sampled interstitial fluid | Basu 2015: tracer-specific means 7.1 and 8.1 minutes in six fasting adults with T1D, after correcting sampling transit; no reliable universal maximum |
 | Physiological compartment time constant | Parameter fitted to a specified transport model and dataset | Not interchangeable with tracer detection time |
 | Sensor response and processing delay | Conversion and filtering of a device's local signal | Requires device-specific measurement |
 | Apparent blood–CGM displacement | Difference observed during a particular glucose trajectory | Can combine physiological, sensor and algorithmic contributions |
@@ -66,7 +66,9 @@ ISPAD's paediatric sick-day guidance notes that rapid glucose changes, poor perf
 
 Time in range (TIR) describes the percentage of monitored time within a specified glucose interval. The 2019 international consensus uses 3.9–10.0 mmol/L for the usual adult T1D/T2D reporting range and recommends, for most adults in these groups, TIR >70%, time below 3.9 mmol/L <4%, time below 3.0 mmol/L <1%, and time above 10.0 mmol/L <25%. Targets differ for pregnancy and for older or high-risk individuals; these population recommendations are not universal personal thresholds ([Battelino et al., 2019](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6973648/fullTextXML)).
 
-TIR and HbA1c are related but noninterchangeable outcomes. Battelino et al., Table 5, distinguish a T1D dataset of 545 adults from a mixed-diabetes analysis: their tabulated cross-sectional slopes are approximately 0.5 and 0.8 HbA1c percentage points per 10 percentage points of TIR, respectively. The original Beck et al. (2019) abstract reports an average longitudinal HbA1c decrease of 0.6 percentage points with a 10-percentage-point TIR increase, with wide individual variation. These different populations and contrasts should not be merged into a universal conversion table.
+TIR and HbA1c are related but noninterchangeable outcomes. Battelino et al., Table 5, distinguish a T1D dataset of 545 adults from a mixed-diabetes analysis: their tabulated cross-sectional slopes are approximately 0.5 and 0.8 HbA1c percentage points per 10 percentage points of TIR, respectively. Beck et al. (2019) pooled CGM intervention arms from four trials, with 545 observations at six months and 455 in the baseline/change analyses. These are associations within selected trial arms, not randomisation to a specified TIR increment.
+
+In Beck's Table 5, a 10-percentage-point increase in TIR predicts a mean HbA1c change of −0.57 percentage points, with a 95% individual prediction interval of −1.74 to +0.60. The fitted relation is ΔHbA1c = −0.24 − 0.033 × ΔTIR, with both changes expressed in percentage points: the prediction includes an intercept and is not a slope of −0.06 per TIR point. Baseline HbA1c also matters; predicted changes for the same TIR increment were −0.40 points with baseline HbA1c 7.0–7.9% and −0.99 with baseline ≥8.0%. These population associations cannot provide a universal individual conversion or a fixed causal treatment effect.
 
 A given TIR does not uniquely predict an individual's HbA1c or describe the severity of excursions outside the range. Time below and above range, their distribution, data completeness and the monitoring interval remain necessary for interpretation. A short CGM sampling interval and the longer glycaemic exposure represented by HbA1c also answer different temporal questions.
 
@@ -79,7 +81,7 @@ When a sensor contributes feedback to automated insulin delivery, the consequenc
 > **Sources:**
 
 > - Basu A, Dube S, Slama M, et al. (2013). "Time lag of glucose from intravascular to interstitial compartment in humans." *Diabetes*, 62(12):4083–4087. PMID: 24009261. Healthy-human tracer study; see [§1](01-glucose-distribution.qmd).
-> - Basu A, Dube S, Veettil S, et al. (2015). "Time lag of glucose from intravascular to interstitial compartment in type 1 diabetes." *Journal of Diabetes Science and Technology*, 9(1):63–68. DOI: 10.1177/1932296814554797. PMID: 25305282. Indexed abstract appraised; original full text not obtained.
+> - Basu A, Dube S, Veettil S, et al. (2015). "Time lag of glucose from intravascular to interstitial compartment in type 1 diabetes." *Journal of Diabetes Science and Technology*, 9(1):63–68. DOI: 10.1177/1932296814554797. PMID: 25305282. Original methods and Results appraised; inconsistent maximum-delay reporting remains unresolved.
 > - Battelino T, Danne T, Bergenstal RM, et al. (2019). "Clinical Targets for Continuous Glucose Monitoring Data Interpretation: Recommendations From the International Consensus on Time in Range." *Diabetes Care*, 42(8):1593–1603. [Full text](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6973648/fullTextXML).
-> - Beck RW, Bergenstal RM, Cheng P, et al. (2019). "The Relationships Between Time in Range, Hyperglycemia Metrics, and HbA1c." *Journal of Diabetes Science and Technology*, 13(4):614–626. DOI: 10.1177/1932296818822496. PMID: 30636519. PMCID: PMC6610606. Indexed abstract appraised; original full-text retrieval unresolved.
+> - Beck RW, Bergenstal RM, Cheng P, et al. (2019). "The Relationships Between Time in Range, Hyperglycemia Metrics, and HbA1c." *Journal of Diabetes Science and Technology*, 13(4):614–626. DOI: 10.1177/1932296818822496. PMID: 30636519. PMCID: PMC6610606. Original methods and Tables 4–5 appraised.
 > - Phelan H, Hanas R, Hofer SE, et al. (2022). "Sick day management in children and adolescents with diabetes." *Pediatric Diabetes*, 23:912–925. [Full text](https://www.ispad.org/static/6551d05a-156c-4772-a32a6d663fcfc2d4/2022CGCh13PediatricDiabetes-2.pdf).

@@ -1,0 +1,62 @@
+{
+  "review_date": "2026-10-03",
+  "repository_revision": "040e2af",
+  "scope": "Five assigned learning/design/human-factors pages and relevant glossary entries; chapters inspected completely, three new originals checked at the located claims only.",
+  "coverage": [
+    { "path": "knowledge/design/index.qmd", "content_inspected": "complete", "new_original_claim_checks": 0 },
+    { "path": "knowledge/design/learning-science.qmd", "content_inspected": "complete", "new_original_claim_checks": 1 },
+    { "path": "knowledge/design/game-mechanisms.qmd", "content_inspected": "complete", "new_original_claim_checks": 1 },
+    { "path": "knowledge/design/evaluation.qmd", "content_inspected": "complete", "new_original_claim_checks": 1 },
+    { "path": "knowledge/human-factors/onboarding-and-accessibility.qmd", "content_inspected": "complete", "new_original_claim_checks": 1 },
+    { "path": "glossary.qmd", "content_inspected": "relevant learning/evidence/PXI/SDT entries", "new_original_claim_checks": 1 }
+  ],
+  "findings": [
+    {
+      "id": "L01",
+      "severity": "minor",
+      "status": "new evidence opportunity; current claim not false",
+      "prior_status": "Cai omitted from 2026-09-22 pilot because only abstract-level evidence was available",
+      "locations": ["knowledge/design/learning-science.qmd:31-37", "knowledge/design/game-mechanisms.qmd:60-65"],
+      "existing_claim": "Enhanced within-game scaffolding favours learning, but mixed support forms cannot identify a universal hint system.",
+      "source_sha256": "696864773bf3511129711d31e45f70f9cc3eb28b55b978cfba685c6bbdcd1b87",
+      "source_locator": "Cai et al. 2022 original PDF pp. 11-12, 16, 19-21; Tables 2-3",
+      "evidence_basis": "original_pdf_visual",
+      "finding": "A same-game-with/without-scaffolding synthesis directly informs the feature question: 49 studies, 65 samples, 5906 participants, 154 dependent effects, pooled g 0.43 (95% CI 0.30-0.56). Scaffold type and learning-outcome omnibus moderators were not significant. Outcomes include game performance; delayed tests were excluded.",
+      "proposed_correction": "Add a bounded adjacent-evidence paragraph after Clark; identify mixed post-test outcomes, no delayed inference, no T1D specificity, no proven optimal support type; do not pool with Clark.",
+      "implementation": { "status": "fixed", "date": "2026-10-03", "file": "knowledge/design/learning-science.qmd", "note": "Added adjacent same-game contrast and all interpretive boundaries; no numerical pooling with Clark." },
+      "verification_limits": "Constituent studies not independently screened; overlap with Clark not checked; no full currency search."
+    },
+    {
+      "id": "L02",
+      "severity": "minor",
+      "status": "new source qualification; no blanket contradiction",
+      "prior_status": "Deci removed from 2026-09-22 mechanisms revision because original was unavailable",
+      "locations": ["knowledge/design/game-mechanisms.qmd:26-28", "knowledge/design/game-mechanisms.qmd:40", "knowledge/design/game-mechanisms.qmd:68-70", "knowledge/human-factors/onboarding-and-accessibility.qmd:81"],
+      "existing_claim": "Coins, rewards and scores may influence participation or pressure, but their contribution to learning and autonomy is unresolved.",
+      "source_sha256": "5ce8f08055206504223e340f73b69f3f3ccac356fffd0803c4270692f9379940",
+      "source_locator": "Deci et al. 1999 original PDF pp. 1, 12; abstract and primary meta-analysis results",
+      "evidence_basis": "original_pdf_visual",
+      "finding": "The original separates expected reward contingencies and free-choice post-reward behaviour from self-reported interest. The all-rewards free-choice estimate was d -0.24 across 101 studies, versus d 0.04 for self-reported interest across 84; task/reward/age heterogeneity limits transfer.",
+      "proposed_correction": "Specify contingency, anticipation, endpoint and measurement timing when discussing rewards; present this as adjacent evidence, not a T1D virtual-coin or learning effect.",
+      "implementation": { "status": "fixed", "date": "2026-10-03", "file": "knowledge/design/game-mechanisms.qmd", "note": "Added free-choice versus self-report distinction and reward-contingency limits." },
+      "verification_limits": "Primary experiments not individually reappraised; no digital T1D intervention inference."
+    },
+    {
+      "id": "L03",
+      "severity": "minor",
+      "status": "conditional instrument-use clarification; existing glossary statement accurate",
+      "prior_status": "PXI citation removed from 2026-09-22 evaluation revision because original was unavailable",
+      "locations": ["glossary.qmd:101", "knowledge/design/evaluation.qmd:14-23", "knowledge/design/evaluation.qmd:55", "knowledge/design/game-mechanisms.qmd:32-40"],
+      "existing_claim": "PXI covers functional and psychosocial player experience dimensions, not learning outcomes.",
+      "source_sha256": "f5a9e32b3cb0b3a57878920fbcb3c1a301b28abca3085b8e054fe7ad8212e183",
+      "source_locator": "Vanden Abeele et al. 2020 original PDF p. 18 Figure 2; p. 34 Limitations",
+      "evidence_basis": "original_pdf_visual",
+      "finding": "PXI contains autonomy and mastery but not relatedness, learning or distress. Original validation was predominantly in young adult men, with no metric invariance across immediate/delayed recall datasets; authors note possible missing relatedness/narrative constructs.",
+      "proposed_correction": "If PXI is named as an example, state its target constructs and the need to check wording and psychometrics for child/T1D/language/administration context. Do not use PXI alone for relatedness, learning or distress.",
+      "implementation": { "status": "fixed", "date": "2026-10-03", "file": "knowledge/design/evaluation.qmd", "note": "Added conditional PXI caveat; no claim that PXI is required or validated for T1D children." },
+      "verification_limits": "No independent psychometric reanalysis or later validation search."
+    }
+  ],
+  "acquisition": "Three cited full texts already retained; no new acquisition or wishlist edit.",
+  "search": "No new external literature search. During implementation, new citation URLs were checked from the local PC; the institutional Cai and PXI pages were identity-matched bibliographic records and Deci served a full PDF."
+}

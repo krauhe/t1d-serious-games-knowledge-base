@@ -1,13 +1,13 @@
 ---
 title: "How glucose moves through the body"
 description: "Detailed physiological reference: mechanisms, quantitative evidence and limitations."
-source-version: "2026-09-22-v2"
+source-version: "2026-10-03-v1"
 status: "Canonical physiology reference; source appraisal varies by claim"
 ---
 
 <!-- Generated from BG-SCIENCE.md; make scientific changes in the canonical source. -->
 
-[Physiology contents and evidence scope](../index.qmd) · Source version 2026-09-22-v2.
+[Physiology contents and evidence scope](../index.qmd) · Source version 2026-10-03-v1.
 
 <a id="glucose-distribution"></a>
 
@@ -41,7 +41,7 @@ These affinity estimates are apparent Michaelis constants (*K*m) from experiment
 | GLUT3 apparent *K*m | ~1–2 mmol/L | High affinity does not remove dependence on cerebral glucose delivery | [Holman, 2020](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7462842/fullTextXML) |
 | GLUT4 apparent *K*m | ~5 mmol/L | Does not establish linear whole-body disposal across physiological glucose concentrations | [Chadt and Al-Hasani, 2020](https://pubmed.ncbi.nlm.nih.gov/32591906/) |
 | Plasma → subcutaneous interstitial glucose lag (healthy adults, fasting) | mean 5.3–6.2 min (95th-percentile upper bound ~9.8 min) | Microdialysis with 6,6-²H₂ and 1-¹³C glucose tracers | [Basu et al., 2013](https://pubmed.ncbi.nlm.nih.gov/24009261/) |
-| Plasma → abdominal subcutaneous interstitial tracer appearance, fasting T1D | Median 6.8 min; range 4.8–9.8 min | Six adults; intravenous insulin maintained near-euglycaemia. Time to tracer detection, not total CGM delay; abstract-level evidence | [Basu et al., 2015](https://pubmed.ncbi.nlm.nih.gov/25305282/) |
+| Plasma → abdominal subcutaneous interstitial tracer appearance, fasting T1D | Tracer-specific means 7.1 ± 0.8 and 8.1 ± 1.0 min (SE) | Six adults on intravenous insulin; first detectable enrichment after correction for catheter transit. Not total CGM delay; see [§27](27-cgm-technology.qmd) for inconsistent maximum-delay reporting | [Basu et al., 2015](https://pubmed.ncbi.nlm.nih.gov/25305282/) |
 
 ### T1D-specific aspects
 
@@ -55,13 +55,13 @@ Insulin deficiency affects disposal and production through different mechanisms.
 
 4. **Contraction-stimulated uptake.** Muscle contraction can increase GLUT4-mediated transport without initiating the insulin-signalling pathway. Its contribution to glucose lowering depends on simultaneous glucose production and circulating insulin; transport recruitment alone does not predict the direction or magnitude of the blood-glucose response ([Sylow et al., 2017](https://pubmed.ncbi.nlm.nih.gov/27739515/); see §[§8](08-aerobic-exercise.qmd)–9).
 
-5. **Measurement delay.** Tracer studies quantify the appearance of labelled glucose in sampled interstitial fluid. The healthy-adult experiment and the six-person T1D experiment support a physiological delay of several minutes under fasting conditions, not a universal offset applicable during meals or exercise. The T1D estimate above is available from the abstract; full-text access remains unresolved. Device filtering and calibration require separate evaluation when interpreting rapid excursions ([Basu et al., 2013](https://pubmed.ncbi.nlm.nih.gov/24009261/); [Basu et al., 2015](https://pubmed.ncbi.nlm.nih.gov/25305282/); see [§27](27-cgm-technology.qmd)).
+5. **Measurement delay.** Tracer studies quantify the appearance of labelled glucose in sampled interstitial fluid. The healthy-adult experiment and the six-person T1D experiment support a physiological delay of several minutes under fasting conditions, not a universal offset applicable during meals or exercise. Basu's T1D analysis subtracts 6.2 minutes of catheter dead-space transit; this sampling delay must not be added to the physiological estimate. Device filtering and calibration require separate evaluation when interpreting rapid excursions ([Basu et al., 2013](https://pubmed.ncbi.nlm.nih.gov/24009261/); [Basu et al., 2015](https://pubmed.ncbi.nlm.nih.gov/25305282/); see [§27](27-cgm-technology.qmd)).
 
 ### Sources
 
 > - Chadt A, Al-Hasani H. (2020). "Glucose transporters in adipose tissue, liver, and skeletal muscle in metabolic health and disease." *Pflügers Archiv – European Journal of Physiology*, 472(9):1273–1298. [PubMed](https://pubmed.ncbi.nlm.nih.gov/32591906/) [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7462924/)
 > - Holman GD. (2020). "Structure, function and regulation of mammalian glucose transporters of the SLC2 family." *Pflügers Archiv*, 472:1155–1175. [Repository full text (XML)](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7462842/fullTextXML). DOI: 10.1007/s00424-020-02411-3.
-> - Basu A, Dube S, Veettil S, et al. (2015). "Time lag of glucose from intravascular to interstitial compartment in type 1 diabetes." *Journal of Diabetes Science and Technology*, 9(1):63–68. [PubMed abstract](https://pubmed.ncbi.nlm.nih.gov/25305282/). DOI: 10.1177/1932296814554797. Abstract inspected; full text on acquisition wishlist; local landing-page access restricted.
+> - Basu A, Dube S, Veettil S, et al. (2015). "Time lag of glucose from intravascular to interstitial compartment in type 1 diabetes." *Journal of Diabetes Science and Technology*, 9(1):63–68. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/25305282/) (local landing-page access restricted). DOI: 10.1177/1932296814554797. Original methods and Results appraised; inconsistent maximum-delay reporting remains unresolved.
 > - Sun B, Chen H, Xue J, Li P, Fu X. (2023). "The role of GLUT2 in glucose metabolism in multiple organs and tissues." *Molecular Biology Reports*, 50(8):6963–6974. [PubMed](https://pubmed.ncbi.nlm.nih.gov/37358764/) [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10374759/)
 > - Sylow L, Kleinert M, Richter EA, Jensen TE. (2017). "Exercise-stimulated glucose uptake — regulation and implications for glycaemic control." *Nature Reviews Endocrinology*, 13(3):133–148. [PubMed](https://pubmed.ncbi.nlm.nih.gov/27739515/)
 > - DeFronzo RA, Jacot E, Jequier E, Maeder E, Wahren J, Felber JP. (1981). "The effect of insulin on the disposal of intravenous glucose. Results from indirect calorimetry and hepatic and femoral venous catheterization." *Diabetes*, 30(12):1000–1007. [PubMed](https://pubmed.ncbi.nlm.nih.gov/7030826/)

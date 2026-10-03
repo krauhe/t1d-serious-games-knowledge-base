@@ -1,0 +1,53 @@
+{
+  "audit_date": "2026-10-03",
+  "scope": [
+    {"file": "index.qmd", "inspected_complete": true},
+    {"file": "knowledge/sustainability/index.qmd", "inspected_complete": true},
+    {"file": "knowledge/sustainability/why-games-disappear.qmd", "inspected_complete": true},
+    {"file": "knowledge/sustainability/maintenance-patterns.qmd", "inspected_complete": true},
+    {"file": "knowledge/discussion.qmd", "inspected_complete": true}
+  ],
+  "findings": [
+    {
+      "id": "S01",
+      "severity": "major",
+      "status": "new_omission",
+      "file": "knowledge/discussion.qmd",
+      "lines": [13, 19, 64, 70],
+      "exact_claim_or_gap": "The direct T1D synthesis discusses the 30-child injection-distress trial and six-person MyDiabetic beta test but does not integrate the now-acquired 55-child Tınmaz and Altundağ randomised game-plus-video education trial and its six-month quality-of-life outcome.",
+      "quoted_text": "Direct ==type 1 diabetes (T1D)== evidence also favours specific claims over a general verdict that games work.",
+      "source": "Tınmaz and Altundağ (2025), DOI 10.1016/j.pedn.2025.01.023",
+      "source_sha256": "704bab4f41ab1bb151b1d6cb5fa2736c7b454f1966cc2109b29f7faedb17ad89",
+      "source_locator": "Original PDF p. 3/printed 144, Figure 1; p. 6/printed 147, Implementation phase; p. 8/printed 149, Table 4; p. 9/printed 150, Table 5",
+      "evidence_read": "55 children 8–12 years; 27 added game+video education, 28 routine nurse education; zero reported follow-up loss. Six-month total PedsQL 3.0 mean 83.10 vs 52.36; between-group p<.001. Six-month HbA1c mean 8.17% vs 8.57%; between-group p=.090. Baseline treatment-barriers subscale p=.014. Figure 1 exclusion count is internally inconsistent: labelled 274 but listed reasons sum to 345 including 71 refusals.",
+      "support_status": "omitted_direct_evidence",
+      "recommended_correction": "Add a compact outcome-level appraisal to the direct T1D synthesis. Name the combined game/video intervention, routine-care comparator, PedsQL outcome and six-month timing, while explicitly stating that HbA1c did not differ significantly between arms and the game alone was not isolated. Coordinate with the evidence-map appraisal.",
+      "implementation": { "status": "fixed", "date": "2026-10-03", "file": "knowledge/discussion.qmd", "note": "Added trial and outcome-level appraisal; retained combined-package and null HbA1c boundaries." },
+      "reuse_records": ["private-literature/verified-claims/704bab4f41ab1bb151b1d6cb5fa2736c7b454f1966cc2109b29f7faedb17ad89/KB-S01-qol.json", "private-literature/verified-claims/704bab4f41ab1bb151b1d6cb5fa2736c7b454f1966cc2109b29f7faedb17ad89/KB-S01-hba1c.json"]
+    },
+    {
+      "id": "S02",
+      "severity": "major",
+      "status": "new_qualification",
+      "file": "knowledge/sustainability/maintenance-patterns.qmd",
+      "lines": [77],
+      "exact_claim_or_gap": "The paragraph describes 75 second-phase participants as randomised and interprets no clear completion-time or code-quality difference, without stating the 225 assigned denominator or the 72 valid completion-time observations.",
+      "quoted_text": "In Borg et al.'s two-phase experiment, 75 second-phase participants were randomised to extend previously AI-assisted or unassisted solutions without using AI themselves. There was no clear difference in completion time or code quality; small or moderate effects remained uncertain.",
+      "source": "Borg et al. (2026), Echoes of AI, DOI 10.1007/s10664-026-10889-1",
+      "source_sha256": "270a2f6d362ebbf20231e0519ba1663a3a683308d7de98cbc20bf496ea8feed4",
+      "source_locator": "Original PDF p. 28/78 §4.1.2 and Figure 9; p. 32/78 §4.2.1 and Figure 13",
+      "evidence_read": "225 people assigned to Task 2; 75 (33.3%) submitted valid solutions, 40 treatment and 35 control. Completion-time distribution includes 72 observations, 39 treatment and 33 control. Direction of any selection effect was not established.",
+      "support_status": "partially_supported_denominator_omitted",
+      "recommended_correction": "Report allocated, valid-completer and time-analysis denominators next to the null result; retain uncertainty rather than treating non-significance as equivalence.",
+      "implementation": { "status": "fixed", "date": "2026-10-03", "file": "knowledge/sustainability/maintenance-patterns.qmd", "note": "Reported 225 assigned, 75 valid solutions and 72 recorded times next to conditional result." },
+      "reuse_records": ["private-literature/verified-claims/270a2f6d362ebbf20231e0519ba1663a3a683308d7de98cbc20bf496ea8feed4/KB-S02.json"]
+    }
+  ],
+  "checked_without_new_finding": [
+    {"id": "S03", "file": "knowledge/sustainability/why-games-disappear.qmd", "lines": [9, 21], "claim": "21 of 23 research-origin mixed-diabetes games were not publicly available at review assessment, not a T1D retirement rate or proof of cause.", "source_locator": "Reinders et al. (2024), original PDF pp. 8–10/printed 7–9, §§3.5–5", "support_status": "supported_with_current_qualification", "severity": "none", "status": "known_september_correction_retained", "recommended_correction": null},
+    {"id": "S04", "file": "knowledge/sustainability/why-games-disappear.qmd", "lines": [41, 43], "claim": "Braithwaite: 92 studies, 27 definitions, 11 post-funding evaluations; Zurynski: 124 studies, factor counts 61/54/50, eight discontinued programmes.", "source_locator": "Braithwaite et al. (2020), original XML Results/Defining sustainability; Zurynski et al. (2023), original HTML Results/Table 2", "support_status": "supported_as_review_report_counts_not_causal_effects", "severity": "none", "status": "known_september_correction_retained", "recommended_correction": null},
+    {"id": "S05", "file": "knowledge/sustainability/why-games-disappear.qmd", "lines": [49, 53], "claim": "Stenov's adjacent T2D analogue-game evaluation reports 16 positive professional ratings and ten reports of too little time, without demonstrating digital T1D referrals.", "source_locator": "Stenov et al. (2021), original XML §3.6 and Table 5", "support_status": "supported_with_current_qualification", "severity": "none", "status": "known_september_correction_retained", "recommended_correction": null},
+    {"id": "S06", "file": "index.qmd", "lines": [17, 49], "claim": "Guided-experimentation benefit and H1–H4 are explicitly framed as untested hypotheses, not established causal accounts.", "source_locator": "Cross-read knowledge/discussion.qmd:33–70 and knowledge/sustainability/why-games-disappear.qmd:21–63", "support_status": "internally_consistent", "severity": "none", "status": "known_september_structure_retained", "recommended_correction": null},
+    {"id": "S07", "file": "knowledge/sustainability/maintenance-patterns.qmd", "lines": [13, 89], "claim": "Handover, open source and AI are proposals to be tested; continued availability is not equated with benefit or perpetual operation.", "source_locator": "Chapter text, cross-read knowledge/discussion.qmd:50–58", "support_status": "internally_consistent", "severity": "none", "status": "known_september_structure_retained", "recommended_correction": null}
+  ]
+}

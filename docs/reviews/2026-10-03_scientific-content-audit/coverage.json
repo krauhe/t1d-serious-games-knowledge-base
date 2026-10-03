@@ -1,0 +1,507 @@
+{
+  "date": "2026-10-03",
+  "documents": [
+    {
+      "path": "index.qmd",
+      "sha256": "3197c2e8789ea0e3005cc43e4fbd5a52683385d1ec36f1759cf0ee2006c7a85c",
+      "words": 645,
+      "content_review": "complete_source_reading",
+      "reviewer": "synthesis",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "glossary.qmd",
+      "sha256": "26498a12cd6f28dbb2972906260cdacc358771a50efd363d11dadbf73264b92f",
+      "words": 1189,
+      "content_review": "complete_source_reading",
+      "reviewer": "root",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/games/index.qmd",
+      "sha256": "51eeefdd14f70f7365087b949209ad384075685e4197e2e4d3635536d89c6d3a",
+      "words": 372,
+      "content_review": "complete_source_reading",
+      "reviewer": "games",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/games/evidence-map.qmd",
+      "sha256": "21d7af2809555b1f54b0ba4dd76799d42e13520b52f4853f43d29834e1c57f7d",
+      "words": 1711,
+      "content_review": "complete_source_reading",
+      "reviewer": "games",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/games/availability.qmd",
+      "sha256": "7dc17981b03a78a7b321aec2b06aa066ce5f0f63ba5017ea918a5acbf4f10fd1",
+      "words": 293,
+      "content_review": "complete_source_reading",
+      "reviewer": "games",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/comparisons/comparative-analysis.qmd",
+      "sha256": "b1f30e24addd0123bfb99ebe9a27a84f469689591570cf41af310c895b7d2895",
+      "words": 898,
+      "content_review": "complete_source_reading",
+      "reviewer": "games",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/design/index.qmd",
+      "sha256": "c2f82e8e9a87e811b1f80141d09a2c25ce9810fe27773baef43febc31e033e6b",
+      "words": 112,
+      "content_review": "complete_source_reading",
+      "reviewer": "learning",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/design/learning-science.qmd",
+      "sha256": "07ba4f1915dca6a5647fa6dbae632628fa71566a5208f40690760c3fc6bc8f43",
+      "words": 3241,
+      "content_review": "complete_source_reading",
+      "reviewer": "learning",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/design/game-mechanisms.qmd",
+      "sha256": "73f2371aee7b5f202fc99ec06dd4311b2aafe10a01631cf6d6e1c0be9f799c0c",
+      "words": 2256,
+      "content_review": "complete_source_reading",
+      "reviewer": "learning",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/design/evaluation.qmd",
+      "sha256": "2a8b3b0ff1469cb22f3cc2d934aa1d0049bda693b15c88b5b24d172da8a42754",
+      "words": 2470,
+      "content_review": "complete_source_reading",
+      "reviewer": "learning",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/human-factors/onboarding-and-accessibility.qmd",
+      "sha256": "c2058b087b326dda8679aff264dd5d3572212887edcc360d90cf5c8931f856e4",
+      "words": 2448,
+      "content_review": "complete_source_reading",
+      "reviewer": "learning",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/physiology/index.qmd",
+      "sha256": "907a8cb506584da34d70020c0c13a7a1272f7c36812dad3c08decfa743555c58",
+      "words": 361,
+      "content_review": "complete_source_reading",
+      "reviewer": "root",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/physiology/glucose-insulin-system.qmd",
+      "sha256": "b04549d3973e152ce596bf9464b0e49ec203de81b8e5099fad57d7c4e05f4e75",
+      "words": 2022,
+      "content_review": "complete_source_reading",
+      "reviewer": "root",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/physiology/meals-insulin-exercise.qmd",
+      "sha256": "c027f03c2f711b75282250f46c006086a485f99aedb4b4c712851a358b73694d",
+      "words": 2239,
+      "content_review": "complete_source_reading",
+      "reviewer": "root",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/physiology/variability-and-safety.qmd",
+      "sha256": "61facca3b333a152cc67566eb4124e16c07f63184a4a734d4cfa6e3333621834",
+      "words": 2293,
+      "content_review": "complete_source_reading",
+      "reviewer": "root",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/physiology/model-families.qmd",
+      "sha256": "de55ab3fa40b530673c249cd17640397c3b285d133f46828dac6d597912fb09c",
+      "words": 448,
+      "content_review": "complete_source_reading",
+      "reviewer": "root",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/physiology/reference/01-glucose-distribution.qmd",
+      "sha256": "6125e2b4e9d7952b0d448b662f229007769abb5a383f2aa1bc795d57252319ee",
+      "words": 1430,
+      "content_review": "prior_same_day_upstream_reading_plus_exact_snapshot_check",
+      "reviewer": "BG audit reused; root integration",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/physiology/reference/02-hepatic-glucose-production.qmd",
+      "sha256": "fecb97380f4b2ca331f88d2bcf46ed4713c411965562bb6a0eb9ef7492607a60",
+      "words": 1683,
+      "content_review": "prior_same_day_upstream_reading_plus_exact_snapshot_check",
+      "reviewer": "BG audit reused; root integration",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/physiology/reference/03-renal-glucose-handling.qmd",
+      "sha256": "427ea42cc3a9b356b1040520875191137a52e4305f28937922724490e660a6f7",
+      "words": 1901,
+      "content_review": "prior_same_day_upstream_reading_plus_exact_snapshot_check",
+      "reviewer": "BG audit reused; root integration",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/physiology/reference/04-brain-glucose-consumption.qmd",
+      "sha256": "215d4e52f9717d444f1addfd7122b834a57c0ad670f5fecf019f7ce93f91c306",
+      "words": 2574,
+      "content_review": "prior_same_day_upstream_reading_plus_exact_snapshot_check",
+      "reviewer": "BG audit reused; root integration",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/physiology/reference/05-carbohydrates.qmd",
+      "sha256": "719d89236bc4d8a07c55d460ff3071c6df45ec8699667e95da65678c0e47d94a",
+      "words": 6688,
+      "content_review": "prior_same_day_upstream_reading_plus_exact_snapshot_check",
+      "reviewer": "BG audit reused; root integration",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/physiology/reference/06-fat-and-protein.qmd",
+      "sha256": "dbecf1b602198829b007c152d38206e74cf7d31da9b3142138d9b9c1ec0b9c13",
+      "words": 2750,
+      "content_review": "prior_same_day_upstream_reading_plus_exact_snapshot_check",
+      "reviewer": "BG audit reused; root integration",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/physiology/reference/07-insulin-pharmacology.qmd",
+      "sha256": "78ea9fe6cda2284f9426ec04324614d6b1110d583655cfd1799feba81269a28f",
+      "words": 3172,
+      "content_review": "prior_same_day_upstream_reading_plus_exact_snapshot_check",
+      "reviewer": "BG audit reused; root integration",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/physiology/reference/08-aerobic-exercise.qmd",
+      "sha256": "7bb24656f6c8206c30cf4727df5e48f1a05fbcb1c4a048a242e3d130d976cffe",
+      "words": 2677,
+      "content_review": "prior_same_day_upstream_reading_plus_exact_snapshot_check",
+      "reviewer": "BG audit reused; root integration",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/physiology/reference/09-anaerobic-exercise.qmd",
+      "sha256": "94e93b94764e923232b130eff586b436de23f7c81255da2a29a276b6f66c3ada",
+      "words": 3622,
+      "content_review": "prior_same_day_upstream_reading_plus_exact_snapshot_check",
+      "reviewer": "BG audit reused; root integration",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/physiology/reference/10-exercise-inflammation.qmd",
+      "sha256": "65e12a4272507c82c6a495403d062bf064e047e278f5ae51a6d29726b5bd7654",
+      "words": 1266,
+      "content_review": "prior_same_day_upstream_reading_plus_exact_snapshot_check",
+      "reviewer": "BG audit reused; root integration",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/physiology/reference/10b-relaxation-yoga.qmd",
+      "sha256": "d0e216e2e918d134256a58757fc313b0fc8ed67b17874bf87875bc17a239199e",
+      "words": 1324,
+      "content_review": "prior_same_day_upstream_reading_plus_exact_snapshot_check",
+      "reviewer": "BG audit reused; root integration",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/physiology/reference/11-counterregulatory-hormones.qmd",
+      "sha256": "45596a78f84c9285e40cb32b231c90f6993bc92493e063f9c57146de77edae14",
+      "words": 2244,
+      "content_review": "prior_same_day_upstream_reading_plus_exact_snapshot_check",
+      "reviewer": "BG audit reused; root integration",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/physiology/reference/12-dawn-phenomenon.qmd",
+      "sha256": "c712012f35f25c825a98bc37e6b24e58c560804a76643acf4c290e221106912f",
+      "words": 2109,
+      "content_review": "prior_same_day_upstream_reading_plus_exact_snapshot_check",
+      "reviewer": "BG audit reused; root integration",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/physiology/reference/13-somogyi-effect.qmd",
+      "sha256": "74d1db4056ba0196cfba5eeb4d29fbe33b145f210157d8365628459a4864034e",
+      "words": 1577,
+      "content_review": "prior_same_day_upstream_reading_plus_exact_snapshot_check",
+      "reviewer": "BG audit reused; root integration",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/physiology/reference/14-diurnal-variation-isf.qmd",
+      "sha256": "d2c8655f3b37abc61f682cce6c947529d4fe3fe69e9f276b6298dd5b61fca436",
+      "words": 3330,
+      "content_review": "prior_same_day_upstream_reading_plus_exact_snapshot_check",
+      "reviewer": "BG audit reused; root integration",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/physiology/reference/15-menstrual-cycle.qmd",
+      "sha256": "6ff4b35143d3e12db90e8509af817990b0149ab9edad525e51f7970d8eb5d3b5",
+      "words": 1659,
+      "content_review": "prior_same_day_upstream_reading_plus_exact_snapshot_check",
+      "reviewer": "BG audit reused; root integration",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/physiology/reference/16-seasonal-variation.qmd",
+      "sha256": "d9a599aeb423360dde412243ea30b2539d910f64dca560ebd92fe3d8b96e7d60",
+      "words": 1475,
+      "content_review": "prior_same_day_upstream_reading_plus_exact_snapshot_check",
+      "reviewer": "BG audit reused; root integration",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/physiology/reference/17-illness-infection.qmd",
+      "sha256": "7458e0fffbda039ba4f053b1e18212ce141d5bf5f6aaa83ed792e0465aa09642",
+      "words": 2030,
+      "content_review": "prior_same_day_upstream_reading_plus_exact_snapshot_check",
+      "reviewer": "BG audit reused; root integration",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/physiology/reference/18-sleep-deprivation.qmd",
+      "sha256": "44037fdfba32c5aed503c12e3081a1f3ff2ad470110c2966dcdb35893c26bfb4",
+      "words": 2258,
+      "content_review": "prior_same_day_upstream_reading_plus_exact_snapshot_check",
+      "reviewer": "BG audit reused; root integration",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/physiology/reference/19-alcohol.qmd",
+      "sha256": "45b893ed73e3f671d7a1b6e7777f105ce1c94e94444ed842c51061d8f2d76792",
+      "words": 1075,
+      "content_review": "prior_same_day_upstream_reading_plus_exact_snapshot_check",
+      "reviewer": "BG audit reused; root integration",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/physiology/reference/20-psychological-stress.qmd",
+      "sha256": "61aed538b0bba0dc02529e979de6f51357b31e02c7336fefef6dd0d5c7c43fd1",
+      "words": 2250,
+      "content_review": "prior_same_day_upstream_reading_plus_exact_snapshot_check",
+      "reviewer": "BG audit reused; root integration",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/physiology/reference/21-temperature-climate.qmd",
+      "sha256": "c4f38c283f7af3345a7ecd48e68ef4ed542db428911550e9f6b56f2cd9946fe3",
+      "words": 2074,
+      "content_review": "prior_same_day_upstream_reading_plus_exact_snapshot_check",
+      "reviewer": "BG audit reused; root integration",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/physiology/reference/22-injection-site.qmd",
+      "sha256": "0b9e2c31fe55fb785fb977c9c4b809afd842c8c957de17abd53edbb2fb98112e",
+      "words": 1988,
+      "content_review": "prior_same_day_upstream_reading_plus_exact_snapshot_check",
+      "reviewer": "BG audit reused; root integration",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/physiology/reference/23-ketones-dka.qmd",
+      "sha256": "4276ba1cd81fb4e3c172e245d56930efcfd186dc36771fe9ca70fc08fb205cc6",
+      "words": 2936,
+      "content_review": "prior_same_day_upstream_reading_plus_exact_snapshot_check",
+      "reviewer": "BG audit reused; root integration",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/physiology/reference/24-insulin-overdose.qmd",
+      "sha256": "27aecaf62563bcb2482dcc17b673bf75563cc4f777e038f849920d296f5b74a1",
+      "words": 1408,
+      "content_review": "prior_same_day_upstream_reading_plus_exact_snapshot_check",
+      "reviewer": "BG audit reused; root integration",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/physiology/reference/25-nonlinear-insulin.qmd",
+      "sha256": "0f322fd92bdb19e0523c58c355374830adfec9e883ea8562725a58ac58b63b6b",
+      "words": 2458,
+      "content_review": "prior_same_day_upstream_reading_plus_exact_snapshot_check",
+      "reviewer": "BG audit reused; root integration",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/physiology/reference/26-glucotoxicity.qmd",
+      "sha256": "64a94aad084c08016b56a40b07149d0bdfbb4f7d851ac5b80827fe1e8654f93c",
+      "words": 3443,
+      "content_review": "prior_same_day_upstream_reading_plus_exact_snapshot_check",
+      "reviewer": "BG audit reused; root integration",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/physiology/reference/27-cgm-technology.qmd",
+      "sha256": "a47543685e687eb7f67d25e1ee2f39996b856d1f12b2ae1907d7bf1ced57b270",
+      "words": 1444,
+      "content_review": "prior_same_day_upstream_reading_plus_exact_snapshot_check",
+      "reviewer": "BG audit reused; root integration",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/physiology/reference/28-mathematical-models.qmd",
+      "sha256": "0680ffe0aeaf0bfe1617173551e6c862f4646fe9f78b1e709f81267f6e71f892",
+      "words": 2221,
+      "content_review": "prior_same_day_upstream_reading_plus_exact_snapshot_check",
+      "reviewer": "BG audit reused; root integration",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/physiology/reference/29-model-comparison.qmd",
+      "sha256": "b99ae0d79bff21857cea556e789cbe87883ac264923bfe44ce1248c91ab26d70",
+      "words": 3373,
+      "content_review": "prior_same_day_upstream_reading_plus_exact_snapshot_check",
+      "reviewer": "BG audit reused; root integration",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/regulation/regulatory-boundaries.qmd",
+      "sha256": "9ad658113ff0a2cc2bd6adee1fd346086a6c9e7892ebfbc13ac4efe274d1d4fd",
+      "words": 2751,
+      "content_review": "complete_source_reading",
+      "reviewer": "root",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/sustainability/index.qmd",
+      "sha256": "5a4fa66c1ffe3f34d262805ccc48a461857625f412ff1d0cae81c38936e71a94",
+      "words": 155,
+      "content_review": "complete_source_reading",
+      "reviewer": "synthesis",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/sustainability/why-games-disappear.qmd",
+      "sha256": "ab4f3f497c3c7e5d938962fcc1525071f058fc6153e615e97a61e0d7fe2ab261",
+      "words": 1873,
+      "content_review": "complete_source_reading",
+      "reviewer": "synthesis",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/sustainability/maintenance-patterns.qmd",
+      "sha256": "09a6cfacc2468bf5aea438b964d7598827f648341697821805b8304a6b68fd0d",
+      "words": 1859,
+      "content_review": "complete_source_reading",
+      "reviewer": "synthesis",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "knowledge/discussion.qmd",
+      "sha256": "af0c49c2879e64e20a086045185fcfa42303390a51ff770e9aa0be3a470f67f2",
+      "words": 2423,
+      "content_review": "complete_source_reading",
+      "reviewer": "synthesis",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "methods.qmd",
+      "sha256": "2976cbfd60349576b54a7eb46cd58461a21a638990aab12d9c9d4e8f094add40",
+      "words": 637,
+      "content_review": "complete_source_reading",
+      "reviewer": "root",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "references/SOURCE-INDEX.md",
+      "sha256": "515b04604a510d642c5358db600925c57beeff718f9641887636aa752fb139a4",
+      "words": 2211,
+      "content_review": "complete_source_reading",
+      "reviewer": "root",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "references/ELIGIBILITY-DECISIONS.md",
+      "sha256": "0dbd1b05726aa542cedf01fd69ed5ac2ada6bce913349ac0279631c8defc57e4",
+      "words": 414,
+      "content_review": "complete_source_reading",
+      "reviewer": "root",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "references/PAYWALLED-WISHLIST.md",
+      "sha256": "099c76abb56e4ec21d9db2dfe8abd73356b8e95c4f23f9b18ff481d34e54a5ee",
+      "words": 3124,
+      "content_review": "complete_source_reading",
+      "reviewer": "root",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "docs/reviews/2026-09-06_scientific-content-audit/full-text-backlog.md",
+      "sha256": "4d709d56cdb993933f07bf3b5cd87b43a53501a14a8449db777510f0280e01fe",
+      "words": 2488,
+      "content_review": "complete_source_reading",
+      "reviewer": "root",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "README.md",
+      "sha256": "e19bdb3afefa1d09c15d6fcdff63df40cb94eaa3c319f833fc0866d5f489ebd3",
+      "words": 607,
+      "content_review": "complete_source_reading",
+      "reviewer": "root",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "EDITORIAL-POLICY.md",
+      "sha256": "b0355a392c54f7b345f407e322906e816d72a948f4d9803b43d3065cac796c95",
+      "words": 735,
+      "content_review": "complete_source_reading",
+      "reviewer": "root",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "GOVERNANCE.md",
+      "sha256": "1f68c7e25d059c49fd3ab2979aaa0d45d6f8a617f890287f8718b551a8fb23e0",
+      "words": 394,
+      "content_review": "complete_source_reading",
+      "reviewer": "root",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha256": "f5b7f9643f1dc304739972453791c148b2637529875f0d03a34e6943b933c84f",
+      "words": 359,
+      "content_review": "complete_source_reading",
+      "reviewer": "root",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "LICENSING.md",
+      "sha256": "86579cb92329eb2d6e2c8f03b967ec6ada836c5dd2207a17a2f3971a91448485",
+      "words": 471,
+      "content_review": "complete_source_reading",
+      "reviewer": "root",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    },
+    {
+      "path": "CITATION.cff",
+      "sha256": "d7f5a1b4a77078596c29b8d0106f9ebfba8573184a6396ee022bade383bf1620",
+      "words": 64,
+      "content_review": "complete_source_reading",
+      "reviewer": "root",
+      "evidence_review": "selected claims only; see domain ledger; not every citation newly appraised"
+    }
+  ],
+  "additional_relocation_sources": [
+    "knowledge/games/catalogue.qmd",
+    "knowledge/games/profiles.qmd"
+  ],
+  "catalogue_coverage": "games-coverage.json",
+  "rendered_body_check": "render-consistency.json"
+}

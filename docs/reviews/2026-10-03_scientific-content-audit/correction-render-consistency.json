@@ -1,0 +1,338 @@
+[
+  {
+    "source": "index.qmd",
+    "output": "_site/index.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "glossary.qmd",
+    "output": "_site/glossary.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/games/index.qmd",
+    "output": "_site/knowledge/games/index.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/games/evidence-map.qmd",
+    "output": "_site/knowledge/games/evidence-map.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/games/availability.qmd",
+    "output": "_site/knowledge/games/availability.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/comparisons/comparative-analysis.qmd",
+    "output": "_site/knowledge/comparisons/comparative-analysis.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/design/index.qmd",
+    "output": "_site/knowledge/design/index.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/design/learning-science.qmd",
+    "output": "_site/knowledge/design/learning-science.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/design/game-mechanisms.qmd",
+    "output": "_site/knowledge/design/game-mechanisms.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/design/evaluation.qmd",
+    "output": "_site/knowledge/design/evaluation.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/human-factors/onboarding-and-accessibility.qmd",
+    "output": "_site/knowledge/human-factors/onboarding-and-accessibility.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/physiology/index.qmd",
+    "output": "_site/knowledge/physiology/index.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/physiology/glucose-insulin-system.qmd",
+    "output": "_site/knowledge/physiology/glucose-insulin-system.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/physiology/meals-insulin-exercise.qmd",
+    "output": "_site/knowledge/physiology/meals-insulin-exercise.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/physiology/variability-and-safety.qmd",
+    "output": "_site/knowledge/physiology/variability-and-safety.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/physiology/model-families.qmd",
+    "output": "_site/knowledge/physiology/model-families.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/physiology/reference/01-glucose-distribution.qmd",
+    "output": "_site/knowledge/physiology/reference/01-glucose-distribution.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/physiology/reference/02-hepatic-glucose-production.qmd",
+    "output": "_site/knowledge/physiology/reference/02-hepatic-glucose-production.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/physiology/reference/03-renal-glucose-handling.qmd",
+    "output": "_site/knowledge/physiology/reference/03-renal-glucose-handling.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/physiology/reference/04-brain-glucose-consumption.qmd",
+    "output": "_site/knowledge/physiology/reference/04-brain-glucose-consumption.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/physiology/reference/05-carbohydrates.qmd",
+    "output": "_site/knowledge/physiology/reference/05-carbohydrates.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/physiology/reference/06-fat-and-protein.qmd",
+    "output": "_site/knowledge/physiology/reference/06-fat-and-protein.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/physiology/reference/07-insulin-pharmacology.qmd",
+    "output": "_site/knowledge/physiology/reference/07-insulin-pharmacology.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/physiology/reference/08-aerobic-exercise.qmd",
+    "output": "_site/knowledge/physiology/reference/08-aerobic-exercise.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/physiology/reference/09-anaerobic-exercise.qmd",
+    "output": "_site/knowledge/physiology/reference/09-anaerobic-exercise.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/physiology/reference/10-exercise-inflammation.qmd",
+    "output": "_site/knowledge/physiology/reference/10-exercise-inflammation.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/physiology/reference/10b-relaxation-yoga.qmd",
+    "output": "_site/knowledge/physiology/reference/10b-relaxation-yoga.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/physiology/reference/11-counterregulatory-hormones.qmd",
+    "output": "_site/knowledge/physiology/reference/11-counterregulatory-hormones.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/physiology/reference/12-dawn-phenomenon.qmd",
+    "output": "_site/knowledge/physiology/reference/12-dawn-phenomenon.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/physiology/reference/13-somogyi-effect.qmd",
+    "output": "_site/knowledge/physiology/reference/13-somogyi-effect.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/physiology/reference/14-diurnal-variation-isf.qmd",
+    "output": "_site/knowledge/physiology/reference/14-diurnal-variation-isf.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/physiology/reference/15-menstrual-cycle.qmd",
+    "output": "_site/knowledge/physiology/reference/15-menstrual-cycle.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/physiology/reference/16-seasonal-variation.qmd",
+    "output": "_site/knowledge/physiology/reference/16-seasonal-variation.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/physiology/reference/17-illness-infection.qmd",
+    "output": "_site/knowledge/physiology/reference/17-illness-infection.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/physiology/reference/18-sleep-deprivation.qmd",
+    "output": "_site/knowledge/physiology/reference/18-sleep-deprivation.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/physiology/reference/19-alcohol.qmd",
+    "output": "_site/knowledge/physiology/reference/19-alcohol.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/physiology/reference/20-psychological-stress.qmd",
+    "output": "_site/knowledge/physiology/reference/20-psychological-stress.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/physiology/reference/21-temperature-climate.qmd",
+    "output": "_site/knowledge/physiology/reference/21-temperature-climate.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/physiology/reference/22-injection-site.qmd",
+    "output": "_site/knowledge/physiology/reference/22-injection-site.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/physiology/reference/23-ketones-dka.qmd",
+    "output": "_site/knowledge/physiology/reference/23-ketones-dka.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/physiology/reference/24-insulin-overdose.qmd",
+    "output": "_site/knowledge/physiology/reference/24-insulin-overdose.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/physiology/reference/25-nonlinear-insulin.qmd",
+    "output": "_site/knowledge/physiology/reference/25-nonlinear-insulin.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/physiology/reference/26-glucotoxicity.qmd",
+    "output": "_site/knowledge/physiology/reference/26-glucotoxicity.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/physiology/reference/27-cgm-technology.qmd",
+    "output": "_site/knowledge/physiology/reference/27-cgm-technology.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/physiology/reference/28-mathematical-models.qmd",
+    "output": "_site/knowledge/physiology/reference/28-mathematical-models.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/physiology/reference/29-model-comparison.qmd",
+    "output": "_site/knowledge/physiology/reference/29-model-comparison.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/regulation/regulatory-boundaries.qmd",
+    "output": "_site/knowledge/regulation/regulatory-boundaries.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/sustainability/index.qmd",
+    "output": "_site/knowledge/sustainability/index.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/sustainability/why-games-disappear.qmd",
+    "output": "_site/knowledge/sustainability/why-games-disappear.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/sustainability/maintenance-patterns.qmd",
+    "output": "_site/knowledge/sustainability/maintenance-patterns.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "knowledge/discussion.qmd",
+    "output": "_site/knowledge/discussion.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "methods.qmd",
+    "output": "_site/methods.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "references/SOURCE-INDEX.md",
+    "output": "_site/references/SOURCE-INDEX.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "references/ELIGIBILITY-DECISIONS.md",
+    "output": "_site/references/ELIGIBILITY-DECISIONS.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "references/PAYWALLED-WISHLIST.md",
+    "output": "_site/references/PAYWALLED-WISHLIST.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  },
+  {
+    "source": "docs/reviews/2026-09-06_scientific-content-audit/full-text-backlog.md",
+    "output": "_site/docs/reviews/2026-09-06_scientific-content-audit/full-text-backlog.html",
+    "body_matches": true,
+    "scope": "HTML body string, not browser layout or scientific validity"
+  }
+]

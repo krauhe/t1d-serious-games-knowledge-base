@@ -1,13 +1,13 @@
 ---
 title: "Seasonal variation in glycemia and insulin requirements"
 description: "Detailed physiological reference: mechanisms, quantitative evidence and limitations."
-source-version: "2026-09-22-v2"
+source-version: "2026-10-03-v1"
 status: "Canonical physiology reference; source appraisal varies by claim"
 ---
 
 <!-- Generated from BG-SCIENCE.md; make scientific changes in the canonical source. -->
 
-[Physiology contents and evidence scope](../index.qmd) · Source version 2026-09-22-v2.
+[Physiology contents and evidence scope](../index.qmd) · Source version 2026-10-03-v1.
 
 <a id="seasonal-variation"></a>
 
@@ -27,11 +27,11 @@ Daylight hours and ambient temperature jointly drive an outdoor-activity gradien
 
 ### 16.4 Mechanism 3 — vitamin D and insulin sensitivity
 
-25-hydroxyvitamin D follows a strong seasonal cycle at temperate latitudes (winter trough roughly 30–50% below summer peak), and observational studies link low 25(OH)D to higher HbA1c and lower insulin sensitivity. However, Mendelian randomization in 443,734 Europeans found no causal effect of genetically lowered vitamin D on T1D risk [Manousaki 2021], and randomized supplementation trials in established T1D have not produced clinically meaningful HbA1c reductions. The most defensible position is that vitamin D is a *marker* of light exposure and outdoor activity rather than a major independent driver of seasonal glycemia in T1D; any direct β-cell or muscle insulin-signaling effect is small relative to the activity and absorption mechanisms above.
+Vitamin D, daylight exposure and outdoor activity are correlated candidate explanations for seasonal glycaemia, but their independent contributions require endpoint-matched evidence. Manousaki et al. (2021) examined genetically predicted vitamin D in relation to **T1D incidence risk**, not HbA1c or insulin sensitivity in established T1D. Their Mendelian-randomisation result therefore cannot establish that vitamin D is merely a marker of activity, exclude an effect on established-disease glycaemia, or rank that effect against insulin absorption. The contribution of vitamin D to seasonal HbA1c remains unresolved by this source.
 
 ### 16.5 Mechanism 4 — winter respiratory infections
 
-Winter respiratory virus seasons (influenza, RSV, rhinovirus, since 2020 SARS-CoV-2) drive transient insulin resistance via cytokine release (TNF-α, IL-6) and counter-regulatory hormone activation (mechanism in [§17](17-illness-infection.qmd), illness/infection). Infection episodes are typically days-to-weeks long, which is short relative to the 8–12 week HbA1c integration window, but their winter clustering biases the integrated signal upward. The SWEET registry showed that pandemic-era disruption changed not only T1D incidence seasonality but the timing of glycemic control nadirs, supporting infection load as a real contributor [SWEET 2022]. *Caveat:* corticosteroid prescriptions for respiratory illness amplify the effect and are not consistently captured in registry data.
+Acute infection can alter insulin action through inflammatory and counterregulatory pathways ([§17](17-illness-infection.qmd)). Seasonal clustering could therefore contribute to annual glycaemic variation, but the size of that contribution requires repeated infection and glucose measurements in established T1D. Reschke et al. (2022), from the SWEET registry, examined pandemic-era seasonality of **new-onset paediatric T1D** and first-year HbA1c. Its indexed abstract does not establish a changed seasonal HbA1c nadir in established T1D or quantify infection-mediated insulin resistance. The proposed seasonal mechanism should not be presented as a result of that study; its full-text appraisal remains pending.
 
 ### 16.6 Mechanism 5 — diet, light exposure and circadian alignment
 
@@ -52,6 +52,6 @@ Whether climate-change-driven warming and milder winters will compress the seaso
 > - Moltchanova EV, Schreier N, Lammi N, Karvonen M. (2009). "Seasonal variation of diagnosis of Type 1 diabetes mellitus in children worldwide." *Diabet Med*, 26(7):673-678. [PubMed](https://pubmed.ncbi.nlm.nih.gov/19573115/)
 > - Manousaki D, Harroud A, Mitchell RE, et al. (2021). "Vitamin D levels and risk of type 1 diabetes: A Mendelian randomization study." *PLoS Med*, 18(2):e1003536. [PubMed](https://pubmed.ncbi.nlm.nih.gov/33630834/) [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7906317/)
 > - Pereira MT, Lira D, Bacelar C, et al. (2015). "Seasonal variation of haemoglobin A1c in a Portuguese adult population." *Arq Bras Endocrinol Metabol*, 59(3):231-235. [PubMed](https://pubmed.ncbi.nlm.nih.gov/26154091/)
-> - Kamrath C, Rosenbauer J, Eckert AJ, et al. (2022). "The COVID-19 Pandemic Affects Seasonality, With Increasing Cases of New-Onset Type 1 Diabetes in Children, From the Worldwide SWEET Registry." *Diabetes Care*, 45(11):2594-2601. [Diabetes Journals](https://diabetesjournals.org/care/article/45/11/2594/147675/)
+> - Reschke F, et al. (2022). "The COVID-19 Pandemic Affects Seasonality, With Increasing Cases of New-Onset Type 1 Diabetes in Children, From the Worldwide SWEET Registry." *Diabetes Care*, 45(11):2594–2601. DOI: 10.2337/dc22-0278. [Bibliographic record and abstract](https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A36166593%20AND%20SRC%3AMED&format=json&resultType=core). Indexed abstract appraised; publisher full text was not accessible from this computer.
 > - Sapra A, et al. (2024). "Seasonal variation of HbA1c levels in diabetic and non-diabetic patients" (North India). [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11070616/)
 >

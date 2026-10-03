@@ -1,13 +1,13 @@
 ---
 title: "Insulin — from injection to effect"
 description: "Detailed physiological reference: mechanisms, quantitative evidence and limitations."
-source-version: "2026-09-22-v2"
+source-version: "2026-10-03-v1"
 status: "Canonical physiology reference; source appraisal varies by claim"
 ---
 
 <!-- Generated from BG-SCIENCE.md; make scientific changes in the canonical source. -->
 
-[Physiology contents and evidence scope](../index.qmd) · Source version 2026-09-22-v2.
+[Physiology contents and evidence scope](../index.qmd) · Source version 2026-10-03-v1.
 
 <a id="insulin-pharmacology"></a>
 
@@ -25,7 +25,7 @@ In skeletal muscle and adipose, activated Akt phosphorylates AS160/TBC1D4, relie
 
 #### Subcutaneous depot kinetics and analogue chemistry
 
-Soluble insulin in pharmaceutical formulation exists as a concentration-dependent mixture of zinc-coordinated hexamers (~36 kDa), dimers (~12 kDa), and monomers (~6 kDa). The capillary endothelium of subcutaneous tissue is permeable to monomers and dimers but excludes hexamers; absorption is therefore rate-limited by the hexamer → dimer → monomer dissociation that follows dilution of the depot in interstitial fluid. Oligomer distributions depend on formulation and concentration. The exact concentration cut-offs and oligomer-specific absorption times attributed to Søeborg et al. are not retained because the full paper was not acquired; the general association mechanism is discussed in [Gradel et al. (2018)](https://pubmed.ncbi.nlm.nih.gov/30116732/).
+Soluble insulin in pharmaceutical formulation exists as a concentration-dependent mixture of zinc-coordinated hexamers (~36 kDa), dimers (~12 kDa), and monomers (~6 kDa). The capillary endothelium of subcutaneous tissue is permeable to monomers and dimers but excludes hexamers; absorption is therefore rate-limited by the hexamer → dimer → monomer dissociation that follows dilution of the depot in interstitial fluid. Oligomer distributions depend on formulation and concentration. Søeborg et al. (2009) modelled soluble-human-insulin association using equilibrium constants from experiments that differed in formulation, pH, temperature and method. Those concentration relationships are not universal absorption cut-offs for modern analogues or T1D depots. The general association mechanism is also discussed in [Gradel et al. (2018)](https://pubmed.ncbi.nlm.nih.gov/30116732/).
 
 Rapid-acting analogues are engineered to destabilise the hexamer:
 - **Lispro (Humalog):** B28 Pro→Lys and B29 Lys→Pro reverse the canonical dimer-interface charge pattern.

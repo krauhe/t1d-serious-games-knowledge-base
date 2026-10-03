@@ -1,13 +1,13 @@
 ---
 title: "Exercise-induced inflammation and impaired insulin action"
 description: "Detailed physiological reference: mechanisms, quantitative evidence and limitations."
-source-version: "2026-09-22-v2"
+source-version: "2026-10-03-v1"
 status: "Canonical physiology reference; source appraisal varies by claim"
 ---
 
 <!-- Generated from BG-SCIENCE.md; make scientific changes in the canonical source. -->
 
-[Physiology contents and evidence scope](../index.qmd) · Source version 2026-09-22-v2.
+[Physiology contents and evidence scope](../index.qmd) · Source version 2026-10-03-v1.
 
 <a id="exercise-inflammation"></a>
 
@@ -27,11 +27,13 @@ Exercise-associated cytokine release, muscle damage and reduced insulin action a
 
 | Study and population | Exposure and comparison | Measured finding | Interpretive boundary |
 |---|---|---|---|
-| Asp et al. (1996), seven participants without T1D | One-legged eccentric exercise; exercise and control clamps in random order, two days after exercise | Maximal whole-body glucose infusion rate 81.3 ± 3.2 versus 96.4 ± 8.8 µmol·kg⁻¹·min⁻¹, a reported 15.7% reduction, *P* < .05 | Maximal, not submaximal, insulin response; the exercised-leg difference was smaller and *P* = .08. Dispersion is reproduced from the accessible abstract without assuming it is a standard deviation |
+| Asp et al. (1996), seven participants without T1D | One-legged eccentric exercise; exercise and control clamps in random order, two days after exercise | Maximal whole-body glucose infusion rate 81.3 ± 3.2 versus 96.4 ± 8.8 µmol·kg⁻¹·min⁻¹ (mean ± SEM), a reported 15.7% reduction, *P* < .05 | Maximal, not submaximal, insulin response; the exercised-leg difference was smaller and *P* = .08. Figure 3 of the original article specifies SEM |
+| Kirwan et al. (1992), six healthy untrained adults | Downhill running (eccentric) versus cycle ergometry (concentric) and rest; clamp after 48 h | Insulin-mediated disposal 3.47 ± 0.51 versus 5.55 ± 0.94 and 5.48 ± 1.0 mg·kg⁻¹·min⁻¹, respectively (mean ± SE); hepatic glucose output did not differ significantly | Controlled exercise-mode contrast in people without T1D; it does not identify a cytokine mediator or a T1D insulin-dose factor |
+| Tuominen et al. (1996), 19 male runners without T1D | Morning after a 42 km marathon versus before the race | Muscle glycogen 37% lower and glycogen-synthase fractional activity 56% higher, yet clamp whole-body glucose disposal 12% lower and glucose oxidation 36% lower | An extreme endurance protocol; lower glycogen is not sufficient to predict greater net insulin action (see [§8](08-aerobic-exercise.qmd)), and IL-6 mediation was not measured |
 | Philippe et al. (2016), seven sedentary healthy men | One hour uphill versus downhill at equal walking speed, in fixed order; assessment after 24 h | One-hour OGTT glucose decreased 10.12 ± 3.22% after uphill and 5.03 ± 5.48% after downhill; both within-condition comparisons significant | No significant between-condition difference in the post-exercise metabolic outcomes; metabolic energy expenditure was not matched; no significant CK increase |
 | de Sousa et al. (2021), 57 male amateur marathon finishers | Before, immediately after, 24 h and 72 h after a marathon | Cytokine-specific changes, with substantial immediate IL-6 and IL-10 increases | Observational race cohort; complete-case samples differed across assays; no clamp or T1D insulin-requirement endpoint |
 
-Sources: [Asp et al. (1996)](https://pmc.ncbi.nlm.nih.gov/articles/PMC1160686/), [Philippe et al. (2016)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4885626/) and [de Sousa et al. (2021)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8554198/). Philippe reports means ± standard deviations. The Asp HTML contains the original abstract but not machine-readable full methods; its original PDF remains an acquisition/appraisal priority.
+Sources: [Asp et al. (1996)](https://pmc.ncbi.nlm.nih.gov/articles/PMC1160686/), [Philippe et al. (2016)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4885626/) and [de Sousa et al. (2021)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8554198/). Philippe reports means ± standard deviations; Asp reports means ± SEM in Figure 3. Kirwan and Tuominen measured different exercise exposures and recovery states, so their effect sizes are not pooled.
 
 The apparently different results are physiologically compatible. Asp examined damaging exercise and maximal insulin responsiveness; Philippe deliberately used a non-damaging downhill protocol and measured oral glucose tolerance. The latter integrates insulin secretion, glucose appearance and disposal, whereas a clamp tests responses under imposed insulin and glucose conditions. Contraction type alone therefore cannot classify a session as insulin-sensitising or insulin-resistance-inducing.
 
@@ -46,6 +48,8 @@ A useful physiological investigation would distinguish damaging from non-damagin
 ### References
 
 > - Asp S, Daugaard JR, Kristiansen S, Kiens B, Richter EA. (1996). “Eccentric exercise decreases maximal insulin action in humans: muscle and systemic effects.” *Journal of Physiology*, 494:891–898. [PMC abstract and archived article](https://pmc.ncbi.nlm.nih.gov/articles/PMC1160686/). DOI: 10.1113/jphysiol.1996.sp021541.
+> - Kirwan JP, Hickner RC, Yarasheski KE, et al. (1992). “Eccentric exercise induces transient insulin resistance in healthy individuals.” *Journal of Applied Physiology*, 72:2197–2202. Healthy-adult 48 h clamp comparison. [Verified bibliographic record](https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A1629073%20AND%20SRC%3AMED&format=json).
+> - Tuominen JA, Ebeling P, Bourey R, et al. (1996). “Postmarathon paradox: insulin resistance in the face of glycogen depletion.” *American Journal of Physiology*, 270:E336–E343. Non-T1D marathon recovery experiment. [Verified bibliographic record](https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A8779957%20AND%20SRC%3AMED&format=json).
 > - Philippe M, Krüsmann PJ, Mersa L, et al. (2016). “Acute effects of concentric and eccentric exercise on glucose metabolism and interleukin-6 concentration in healthy males.” *Biology of Sport*, 33:153–158. [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC4885626/). DOI: 10.5604/20831862.1198634.
 > - Ueki K, Kondo T, Kahn CR. (2004). “Suppressor of cytokine signaling 1 (SOCS-1) and SOCS-3 cause insulin resistance through inhibition of tyrosine phosphorylation of insulin receptor substrate proteins by discrete mechanisms.” *Molecular and Cellular Biology*, 24:5434–5446. [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC419873/). DOI: 10.1128/MCB.24.12.5434-5446.2004.
 > - de Sousa CAZ, Sierra APR, Martínez Galán BS, et al. (2021). “Time course and role of exercise-induced cytokines in muscle damage and repair after a marathon race.” *Frontiers in Physiology*, 12:752144. [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC8554198/).

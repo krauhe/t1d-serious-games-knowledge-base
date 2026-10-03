@@ -1,13 +1,13 @@
 ---
 title: "The kidneys in glucose homeostasis"
 description: "Detailed physiological reference: mechanisms, quantitative evidence and limitations."
-source-version: "2026-09-22-v2"
+source-version: "2026-10-03-v1"
 status: "Canonical physiology reference; source appraisal varies by claim"
 ---
 
 <!-- Generated from BG-SCIENCE.md; make scientific changes in the canonical source. -->
 
-[Physiology contents and evidence scope](../index.qmd) · Source version 2026-09-22-v2.
+[Physiology contents and evidence scope](../index.qmd) · Source version 2026-10-03-v1.
 
 <a id="renal-glucose-handling"></a>
 
@@ -30,6 +30,8 @@ Direct T1D observations illustrate the variation. Johansen et al. infused glucos
 The renal cortex produces glucose through gluconeogenesis, using substrates including lactate, glutamine and glycerol. Insulin suppresses renal glucose production, while epinephrine can stimulate it. Renal glucose uptake, particularly in glycolytic medullary tissue, occurs simultaneously. Consequently, net renal glucose release can be small even when gross renal production is substantial; arteriovenous balance alone does not resolve both opposing fluxes ([Gerich, 2010](https://pubmed.ncbi.nlm.nih.gov/20546255/), renal gluconeogenesis section and Table 2).
 
 In the overnight-fasted human physiology summarized by Gerich, renal production is approximately 2.0–2.5 μmol/kg/min, representing 20–25% of total endogenous glucose production; the remainder is hepatic. This is a fasting-state estimate rather than a fixed T1D parameter, and renal contribution increases during prolonged fasting. Reports of substantially increased renal production and uptake in type 2 diabetes (T2D) establish that both fluxes can change together. They do not directly quantify either flux in insulin-deficient T1D. Reduced insulin suppression provides a mechanistic reason to expect altered renal production in T1D, but its magnitude requires T1D-specific measurements.
+
+The uncertainty is apparent in the earlier synthesis by Gerich et al. (2001, Table 2): ten studies in normal postabsorptive humans reported renal shares of total glucose release from 5% to 28%, with an unweighted study mean of 20%. This is between-study variation, not an individual reference interval or a participant-weighted meta-analysis. A renal share near 20% of total production can correspond to approximately 40% of gluconeogenesis when gluconeogenesis supplies half of total production; the two percentages use different denominators.
 
 ### Hyperfiltration and renal disease in T1D
 
@@ -70,3 +72,4 @@ Access/appraisal note (22 September 2026): the retained review and Phillip et al
 5. Poudel RR. (2013). Renal glucose handling in diabetes and sodium glucose cotransporter 2 inhibition. *Indian Journal of Endocrinology and Metabolism*, 17:588–593. [PubMed](https://pubmed.ncbi.nlm.nih.gov/23961473/).
 6. Phillip M, et al. (2021). Long-term efficacy and safety of dapagliflozin in patients with inadequately controlled type 1 diabetes: pooled 52-week outcomes from the DEPICT-1 and -2 studies. *Diabetes, Obesity and Metabolism*, 23:549–560. [Institutional full text](https://eprints.whiterose.ac.uk/id/eprint/169674/1/dom.14248.pdf).
 7. Groop PH, et al. (2020). Effect of dapagliflozin as an adjunct to insulin over 52 weeks in individuals with type 1 diabetes: post-hoc renal analysis of the DEPICT randomised controlled trials. *Lancet Diabetes & Endocrinology*, 8:845–854. [PubMed](https://pubmed.ncbi.nlm.nih.gov/32946821/). Abstract-level use.
+8. Gerich JE, Meyer C, Woerle HJ, Stumvoll M. (2001). Renal gluconeogenesis: its importance in human glucose homeostasis. *Diabetes Care*, 24:382–391. [Verified bibliographic record](https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A11213896%20AND%20SRC%3AMED&format=json&resultType=core). Table 2 and adjacent interpretation appraised in the original full text.

@@ -1,13 +1,13 @@
 ---
 title: "Menstrual cycle and insulin requirements"
 description: "Detailed physiological reference: mechanisms, quantitative evidence and limitations."
-source-version: "2026-09-22-v2"
+source-version: "2026-10-03-v1"
 status: "Canonical physiology reference; source appraisal varies by claim"
 ---
 
 <!-- Generated from BG-SCIENCE.md; make scientific changes in the canonical source. -->
 
-[Physiology contents and evidence scope](../index.qmd) · Source version 2026-09-22-v2.
+[Physiology contents and evidence scope](../index.qmd) · Source version 2026-10-03-v1.
 
 <a id="menstrual-cycle"></a>
 
@@ -27,7 +27,7 @@ Euglycemic-hyperinsulinemic clamp data in non-diabetic women are remarkably cons
 
 Because women with T1D lack endogenous insulin and beta-cell counter-regulation, any phase-dependent change in insulin sensitivity translates more directly into glucose excursions. The literature here is genuinely heterogeneous.
 
-The most-cited mechanistic study is **Widom, Diamond & Simonson ([1992](https://pubmed.ncbi.nlm.nih.gov/1547678/))**, who performed hyperglycemic-hyperinsulinemic clamps (glucose 11.7 mmol/L, insulin ~24 mU/L) in 16 IDDM women at follicular and luteal phases. Seven subjects ("deteriorators") showed luteal-phase glucose disposal falling from ~30.2 to 24.5 µmol/kg/min — a ~19% reduction — and this group also had a larger luteal-phase rise in estradiol (164 → 352 pmol/L). The remaining nine subjects ("non-deteriorators") had unchanged or improved disposal. This within-study heterogeneity does not establish the prevalence of a corresponding phenotype in the wider T1D population.
+**Widom, Diamond and Simonson ([1992](https://pubmed.ncbi.nlm.nih.gov/1547678/))** performed hyperglycaemic-hyperinsulinaemic clamps (glucose 11.7 mmol/L) in 16 women with T1D at follicular and luteal phases. Seven were grouped by a prior history of premenstrual hyperglycaemia, not by a newly demonstrated clamp response. Their glucose disposal declined from 30.2 ± 3.8 to 24.5 ± 2.0 μmol·kg⁻¹·min⁻¹ (mean ± SE), approximately 19%, but the within-subgroup comparison was not statistically significant (*P*=0.09). Estradiol increased from 164 ± 39 to 352 ± 59 pmol/L (*P*=0.006). The nine without that prior history showed unchanged or improved disposal. These selected subgroups illustrate heterogeneity, not a 7/16 prevalence of a confirmed response phenotype.
 
 **Trout ([2007](https://pubmed.ncbi.nlm.nih.gov/17425444/))** used frequently-sampled IVGTT (intravenous glucose tolerance test with minimal-model analysis) in five T1D pump users and found three of five with reduced luteal-phase insulin sensitivity, with no significant group-level effect. **Goldner ([2004](https://pubmed.ncbi.nlm.nih.gov/15321002/))** used early-generation CGM over three consecutive cycles in four T1D women and found two with reproducible luteal-phase hyperglycemia patterns and two without — again a roughly 50-50 split. **Brown ([2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4667305/))** estimated nocturnal insulin sensitivity using Kalman-filtered CGM and pump data in 12 T1D women across 3 cycles each (33/36 ovulatory). Group-mean insulin sensitivity index fell from 4.6 ± 0.5 (early follicular) to 4.0 ± 0.9 (early-mid luteal, P = 0.05) and 4.0 ± 1.0 (late luteal, P = 0.03) — a ~13% reduction. Across the 36 cycles, 42% showed >5% luteal sensitivity reduction, 36% showed increased sensitivity, and 22% were unchanged; 9/12 subjects had a *consistent* pattern across at least two of their cycles. The latter is the strongest evidence to date that cyclic effects are individually reproducible even when the population mean is modest.
 
