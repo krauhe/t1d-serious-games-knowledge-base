@@ -1,0 +1,4 @@
+﻿docling[rapidocr,vlm]==2.132.0
+markdown-it-py>=3,<5
+pypdf>=6,<7
+fonttools>=4,<5

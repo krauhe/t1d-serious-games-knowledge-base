@@ -1,0 +1,12 @@
+{
+  "description": "Representative local conversion pilot. Page numbers refer to PDF sequence, not printed journal pagination.",
+  "articles": [
+    {"filename": "DallaMan_2014_UVAPadovaT1DSimulator.pdf", "inspect_pages": [2, 6, 8], "features": ["equations", "table and figure on one page"]},
+    {"filename": "Somogyi_1959_InsulinDosageCarbohydrateUtilization.pdf", "inspect_pages": [2, 3, 4], "features": ["historic print", "tables", "graph"]},
+    {"filename": "Frid_2016_InsulinDeliveryRecommendations.pdf", "inspect_pages": [3, 6], "features": ["recommendation tables", "two columns"]},
+    {"filename": "Gerich_2001_RW_RenalGluconeogenesis.pdf", "inspect_pages": [1, 3, 6], "features": ["two columns", "units", "figures"]},
+    {"filename": "VanCauter_1991_CircadianRhythmicityAndSleep.pdf", "inspect_pages": [5, 6], "features": ["table", "multi-panel graphs"]},
+    {"filename": "Reinders_2026_SugarVitaSeriousGameRCT.pdf", "inspect_pages": [4, 6], "features": ["game image", "results table"]},
+    {"filename": "Cahill_1959_RW_BloodGlucoseLiver.pdf", "inspect_pages": [3, 13], "features": ["historic diagram", "multi-panel figure"]}
+  ]
+}

@@ -25,5 +25,17 @@ This file is the primary working agreement for Codex and other coding agents ope
 
 ## Scientific review skill
 
+### Shared article filenames (user decision, 29 September 2026)
+
+- Use the T1D Simulator naming convention for all newly acquired reading copies: `Surname_Year[_RW]_ShortTitle.ext`, for example `Lieberman_2001_RW_InteractiveHealthGames.pdf`. Use ASCII filenames without spaces; `RW` is reserved for review articles and is omitted for primary studies. Prefer PDF; complete HTML/XML remain accepted alternatives.
+- This rule supersedes the older `FirstAuthor Year - RW - Short Title.pdf` convention in acquisition-skill references. Keep the existing storage locations: `private-literature/articles/` for knowledge-base literature and the sibling simulator's `docs/references/` for shared physiological reading copies.
+- Do not rename existing files as part of routine acquisition. Any future bulk rename must update dependent references and acquisition registers together and preserve the original content.
+
 - For scientific audits, literature updates and evidence-based chapter revisions, use [.agents/skills/t1d-kb-scientific-review/SKILL.md](.agents/skills/t1d-kb-scientific-review/SKILL.md). Verify that sources support the actual claims; a citation or successful link check alone is insufficient.
 - Acquire used full texts when lawfully available and record unresolved sources in the existing full-text wishlist. Keep acquisition records separate from public explanatory prose.
+
+### Local machine-readable literature
+
+- The private PDF-to-Markdown workflow is documented in `tools/literature/README.md`. Its latest reading index is `private-literature/derived/docling-torch-v4/index.json`; shared simulator PDFs are deduplicated by file hash.
+- Use the structured Markdown and independent `native-text.md` to find relevant passages. Check original PDF pages for quantitative claims, equations, table associations and figure interpretation; machine extraction may omit or reorder text. Read the article's `conversion.json` warnings and manual quality notes.
+- Keep derivatives private and preserve source PDFs. Conversion success is not bibliographic verification or scientific appraisal. Do not merge experimental generative transcription into the source evidence silently.
