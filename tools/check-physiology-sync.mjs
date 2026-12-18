@@ -22,6 +22,7 @@ fs.mkdirSync(path.dirname(canonical), {recursive:true});
 let source = '<!-- doc-version: 2026-09-16-v1 -->\n\n' + Array.from({length:30}, (_, i) =>
   `<a name="topic-${i+1}"></a>\n## ${i+1}. Topic ${i+1}\n\nScientific paragraph ${i+1}.\n\n*Implementation: fixture-specific footer.*\n\n`
 ).join('');
+source = source.replace('Scientific paragraph 1.', 'Scientific paragraph 1. See [another chapter](#topic-2). Source article Methods §2.5, Results §3.2 and review §6. Bare internal §2 remains text.');
 fs.writeFileSync(canonical, source, 'utf8');
 const run = (args, success=true) => {
   // Et eventuelt personligt kilde-override må ikke påvirke fixture-testen.
@@ -39,6 +40,11 @@ const hashes = () => manifest().sections.map(row => crypto.createHash('sha256').
 run(sync);
 assert.equal(manifest().sections.length, 30);
 assert.equal(manifest().source_version, '2026-09-16-v1');
+const semanticChapter = fs.readFileSync(path.join(fixture, manifest().sections[0].output), 'utf8');
+assert.match(semanticChapter, /\[another chapter\]\(02-topic-2\.qmd#topic-2\)/);
+assert.match(semanticChapter, /Methods §2\.5, Results §3\.2 and review §6/);
+assert.ok(!semanticChapter.includes('[§'), 'Article locators must not become internal chapter links');
+
 const first = fs.readFileSync(manifestPath, 'utf8');
 run(sync);
 assert.equal(fs.readFileSync(manifestPath, 'utf8'), first, 'Repeat sync must be idempotent');

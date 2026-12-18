@@ -7,7 +7,36 @@ import {fileURLToPath} from 'node:url';
 import {renderCatalogue} from './catalogue.mjs';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = file => fs.readFileSync(path.join(root,file), 'utf8');
+// Exercise the actual cleanup helpers against directory locks, without deleting files.
+const builder = read('tools/build-site.mjs');
+const cleanupCode = builder.slice(builder.indexOf('function clearOutputDirectory('), builder.indexOf('function copyFileIfPresent('));
+function cleanupFixture({blockedFile=false, symlink=false}={}) {
+  const base = path.join(root, '_site'), branch = path.join(base, 'docs'), leaf = path.join(branch, 'empty');
+  const removed = [];
+  const entry = (name,directory,link=false) => ({name,isDirectory:()=>directory,isSymbolicLink:()=>link});
+  const locked = code => Object.assign(new Error(code),{code});
+  const fakeFs = {
+    mkdirSync(){}, lstatSync:()=>({isSymbolicLink:()=>false}),
+    readdirSync(directory){
+      if (directory === base) return [entry('docs',true)];
+      if (directory === branch) return blockedFile ? [entry('private.pdf',false)] : [entry('empty',true,symlink)];
+      if (directory === leaf && !symlink) return [];
+      throw Error('Unexpected traversal: ' + directory);
+    },
+    rmdirSync(directory){throw locked(directory === leaf ? 'EPERM' : 'ENOTEMPTY');},
+    unlinkSync(file){if(blockedFile) throw locked('EPERM'); removed.push(file);}
+  };
+  vm.runInNewContext(cleanupCode + '\nclearOutputDirectory(expectedOutputDirectory);', {fs:fakeFs,path,expectedOutputDirectory:base});
+  return removed;
+}
+assert.deepEqual(cleanupFixture(),[], 'Nested empty locked directories are harmless');
+assert.throws(()=>cleanupFixture({blockedFile:true}),/EPERM/, 'An undeletable file must block a public build');
+// A symbolic link is never traversed; if a directory entry reappears, cleanup fails closed.
+assert.throws(()=>cleanupFixture({symlink:true}),/ENOTEMPTY/);
+
 const games = JSON.parse(read('data/games.json')).games;
+const studies = JSON.parse(read('data/studies.json')).studies;
+const comparisons = JSON.parse(read('data/game-comparisons.json')).records;
 
 // A small DOM test double drives the actual shared scripts, without a browser dependency.
 class Element {
@@ -19,11 +48,12 @@ class Element {
   focus() { this.focused = true; }
   contains(target) { return target === this; }
 }
-const elements = Object.fromEntries(['game-table','game-search','availability-filter','evidence-filter','platform-filter','language-filter','game-result-count','catalogue-empty','catalogue-reset'].map(id => { const e=new Element(); e.id=id; return [id,e]; }));
+const elements = Object.fromEntries(['game-table','game-search','availability-filter','evidence-filter','platform-filter','language-filter','family-filter','use-filter','game-result-count','catalogue-empty','catalogue-reset'].map(id => { const e=new Element(); e.id=id; return [id,e]; }));
 const table = elements['game-table'];
 const rows = games.map(game => {
   const row = new Element(); row.id = 'game-' + game.id;
-  row.dataset = { title:game.title, year:game.catalogue_date.year ?? '', language:game.languages.join('; '), platform:game.platforms.join('; '), audience:game.target_population.age_range, objectives:game.learning_objectives.join('; '), availability:game.availability.status, evidence:game.evidence.level, price:game.availability.price, platforms:game.platforms.join('|'), languages:game.languages.join('|'), search:[game.title,game.description,...game.languages,...game.learning_objectives].join(' ').toLowerCase() };
+  const comparison = comparisons.find(item => item.game_id === game.id);
+  row.dataset = { family:comparison.primary_family, use:comparison.intended_use_stratum, title:game.title, year:game.catalogue_date.year ?? '', language:game.languages.join('; '), platform:game.platforms.join('; '), audience:game.target_population.age_range, objectives:game.learning_objectives.join('; '), availability:game.availability.status, evidence:game.evidence.level, price:game.availability.price, platforms:game.platforms.join('|'), languages:game.languages.join('|'), search:[game.title,game.description,...game.languages,...game.learning_objectives].join(' ').toLowerCase() };
   row.toggle = new Element(); row.toggle.setAttribute('aria-expanded','false');
   row.detail = new Element(); row.detail.hidden = true; row.label = new Element();
   row.toggle.closest = selector => selector === '.game-entry' ? row : selector === '.game-toggle' ? row.toggle : null;
@@ -46,9 +76,13 @@ const cachedFailure = imageFixture(true,0), loadedImage = imageFixture(true,400)
 table.querySelectorAll = selector => selector === '.game-entry' ? rows : selector === '[data-sort]' ? headers : selector === '.game-figure img' ? [cachedFailure,loadedImage,pendingImage] : [];
 let order = [...rows];
 table.append = row => { order = order.filter(item => item !== row); order.push(row); };
-const window = new Element(); window.location = {hash:''};
+for (const key of ['availability','evidence','platform','language','family','use']) {
+  const values = rows.flatMap(row => key === 'platform' || key === 'language' ? row.dataset[key + 's'].split('|') : [row.dataset[key]]);
+  elements[key + '-filter'].options = [{value:''}, ...[...new Set(values)].map(value => ({value}))];
+}
+const window = new Element(); window.location = {hash:'',search:'?family=Causal%20system&use=Education&language=unrecognised-value'};
 const document = {getElementById:id => elements[id]};
-vm.runInNewContext(read('tools/catalogue.js'), {window,document});
+vm.runInNewContext(read('tools/catalogue.js'), {window,document,URLSearchParams});
 assert.equal(cachedFailure.figure.removed,true);
 assert.equal(loadedImage.figure.removed,false);
 assert.equal(pendingImage.figure.removed,false);
@@ -56,7 +90,21 @@ table.emit('error',{target:pendingImage});
 assert.equal(pendingImage.figure.removed,true);
 // Andre ressourcers fejl må ikke fjerne spilelementer.
 table.emit('error',{target:{tagName:'SCRIPT'}});
-assert.equal(rows.filter(row => !row.hidden).length,46);
+assert.equal(elements['family-filter'].value, 'Causal system');
+assert.equal(elements['use-filter'].value, 'Education');
+assert.equal(elements['language-filter'].value, '', 'Unknown query filters are ignored');
+assert.equal(rows.filter(row => !row.hidden).length, comparisons.filter(row => row.primary_family === 'Causal system' && row.intended_use_stratum === 'Education').length);
+elements['catalogue-reset'].emit('click');
+assert.equal(rows.filter(row => !row.hidden).length,games.length);
+elements['family-filter'].value = 'Causal system'; elements['family-filter'].emit('input');
+assert.ok(rows.filter(row => !row.hidden).every(row => row.dataset.family === 'Causal system'));
+assert.equal(rows.filter(row => !row.hidden).length, comparisons.filter(row => row.primary_family === 'Causal system').length);
+elements['use-filter'].value = 'Education'; elements['use-filter'].emit('input');
+assert.ok(rows.filter(row => !row.hidden).every(row => row.dataset.use === 'Education'));
+elements['catalogue-reset'].emit('click');
+assert.equal(elements['family-filter'].value, '');
+assert.equal(elements['use-filter'].value, '');
+
 elements['game-search'].value = 'Danish'; elements['game-search'].emit('input');
 assert.ok(rows.some(row => !row.hidden && row.id === 'game-t1d-simulator'));
 assert.ok(rows.filter(row => !row.hidden).every(row => row.dataset.search.includes('danish')));
@@ -109,7 +157,23 @@ menu.button.emit('click'); menu.doc.emit('click',{target:new Element()}); assert
 menu=sidebarTest(); menu.media.matches=true; menu.media.emit('change'); assert.equal(menu.sidebar.hidden,true);
 
 const html=read('_site/explorer.html');
+assert.match(html, /id="family-filter"/);
+assert.match(html, /id="use-filter"/);
+assert.match(html, /Assessment to consider \(proposal\)/);
+assert.ok(html.includes('data-family="Causal system"'));
+
 const renderWithoutImage = game => renderCatalogue([game],{renderStudyDetails:()=>'',imageFor:()=>'',studies:[]});
+// Datokilder skal følge med både årstalsvisning og den samlede læseudgave.
+for (const [id,date,kind] of [['t1d-simulator','2026-07-30','source_release'],['dextro-dash-2000','2026-09-05','public_prototype']]) {
+  const game = games.find(item => item.id === id);
+  assert.equal(game.catalogue_date.year, 2026);
+  assert.equal(game.catalogue_date.date, date);
+  assert.equal(game.catalogue_date.kind, kind);
+  const dateLink = `href="${game.catalogue_date.source_url}"`;
+  assert.ok(renderWithoutImage(game).includes(dateLink), id + ': missing date source');
+  assert.ok(html.includes(dateLink), id + ': missing built date source');
+  assert.ok(read('_site/reading.html').includes(dateLink), id + ': missing reading-edition date source');
+}
 const sourceGame = games.find(game=>game.id==='level-one');
 const noImage = renderWithoutImage(sourceGame);
 assert.doesNotMatch(noImage,/<figure\b|<img\b/,'No reserved image area without an image');
@@ -129,11 +193,12 @@ assert.equal((html.match(/class="product-record"/g)||[]).length,games.length);
 for (const profile of html.matchAll(/<div class="game-profile">([\s\S]*?)<\/div>/g)) {
   assert.match(profile[1], /<strong>Play and learning\.<\/strong>[\s\S]*<strong>Development\.<\/strong>[\s\S]*<strong>Evidence\.<\/strong>[\s\S]*<strong>Access\.<\/strong>/);
 }
-assert.equal((html.match(/class="study-appraisal"/g)||[]).length,23);
+assert.equal((html.match(/class="study-appraisal"/g)||[]).length,studies.length);
 assert.equal((html.match(/class="game-table"/g)||[]).length,1);
 assert.doesNotMatch(html,/Image not reproduced|Open verified access link|\[object Object\]|undefined/);
 assert.match(html,/Mentioned in Reinders et al\. \(2024\) — review/);
 assert.match(html,/No current public game-access link verified/);
+assert.match(renderWithoutImage(games.find(game=>game.id==='sims4-medical-wearables')),/Representation in an entertainment game/);
 for(const game of games) {
   assert.ok(html.includes('id="game-'+game.id+'"'));
   assert.ok(html.includes('id="details-'+game.id+'" hidden'));

@@ -1,31 +1,47 @@
 ---
 title: "T1D Serious Games Knowledge Base"
 description: "Games, evidence and design knowledge for type 1 diabetes education."
-date: "2026-10-03"
+date: "2026-10-15"
 ---
 
 # Learning Type 1 Diabetes Through Play
 
 Explore games for ==type 1 diabetes (T1D)== education, self-management and psychosocial learning—and the evidence needed to design better ones. This resource is written for researchers, clinicians, educators and developers.
 
+The intended learners include people with T1D, parents and other caregivers, friends, teachers and colleagues. Understanding another person's needs and learning how to support them are educational purposes in their own right, alongside self-management.
+
 <span id="from-information-to-experience"></span>
 
 ## From information to experience
 
+> “After being diagnosed with type 1 diabetes in 2025, I wondered why learning to manage it depended so much on experimenting on myself. Learning this way felt slow and potentially risky, with so many factors changing at once that it was difficult to understand what had caused a particular glucose response. In 2025, why wasn’t I offered a safe, simulated environment in which to learn about diabetes management?”
+>
+> — Kristian Rauhe Harreby, project initiator and person living with T1D; wording approved 3 October 2026.
+
+This experience prompted the review's central question: what can serious games add to existing T1D education, and what determines whether useful games become accessible and remain available?
+
 Written information and professional guidance are important parts of diabetes education, alongside structured training in self-management skills ([NICE, 2022](https://www.nice.org.uk/guidance/ng17/chapter/recommendations)). A written explanation, however, cannot respond to a learner’s decisions. Learning through everyday experience presents a different difficulty: situations cannot be reset, several influences change simultaneously, and actions have real consequences.
 
-This knowledge base examines whether serious games can help address that gap. **Our central hypothesis is that guided experimentation in simulated situations can develop understanding that learners can use beyond the situations they have practised.** Rather than only receiving an explanation, learners can predict an outcome, make a decision, inspect what happened, revise their explanation and try again. Guidance becomes part of this process, helping learners make sense of experience.
+This knowledge base examines whether serious games can help address that gap. Our central hypothesis is that guided experimentation in simulated situations can develop understanding that learners can use beyond the situations they have practised. Rather than only receiving an explanation, learners can predict an outcome, make a decision, inspect what happened, revise their explanation and try again. Guidance becomes part of this process, helping learners make sense of experience.
 
-**The competing hypothesis is that games provide no additional educational benefit over suitable teaching without a game.** For some tasks or learners they may work less well. The question is therefore not only why games are not more readily available, but whether their contribution justifies their use. Where benefit is demonstrated, the next question is what enables—or prevents—their development, recommendation and continued availability.
+The competing hypothesis is that games provide no additional educational benefit over suitable teaching without a game. For some tasks or learners they may work less well. The question is therefore not only why games are not more readily available, but whether their contribution justifies their use. Where benefit is demonstrated, the next question is what enables—or prevents—their development, recommendation and continued availability.
+
+## From the catalogue to a learning decision
+
+The catalogue becomes useful when a game is matched to a specific learner and capability. A physiology simulation can support prediction and explanation; a procedure game can prepare someone for an unfamiliar routine; a narrative can create a setting for discussing coping or support. Their value requires different assessments.
+
+Start with [what the learner should be able to do](knowledge/comparisons/comparative-analysis.qmd), then compare the activities and feedback that practise it. The [catalogue](explorer.html) filters by activity family and intended use as well as audience, evidence and access. Its proposed assessment questions are separate from measured study outcomes.
+
+[Onboarding and participation](knowledge/human-factors/onboarding-and-accessibility.qmd) connects the first meaningful action to useful practice and completion. [Learning science](knowledge/design/learning-science.qmd) explains when performance in a game can, and cannot, support a claim about retained learning or transfer. Together these routes help educators select a task, developers formulate a testable design choice, and researchers choose a comparison that can establish added value.
 
 ## Find what you need
 
-1. **[Game catalogue](explorer.html):** compare games by year, language, platform, audience, learning goals, evidence, access and price. Open a row for its gameplay description, developer and sources.
-2. **[Evidence map](knowledge/games/evidence-map.qmd):** what studies found about knowledge, coping, behaviour and glycaemic outcomes.
-3. **[Learning science](knowledge/design/learning-science.qmd) and [design comparisons](knowledge/comparisons/comparative-analysis.qmd):** how to structure practice, feedback, narrative and progression.
-4. **[T1D Physiology and Modelling](knowledge/physiology/index.qmd):** scientific foundations for games that represent glucose or treatment dynamics; not a requirement for every psychosocial game.
-5. **[Human factors](knowledge/human-factors/onboarding-and-accessibility.qmd) and [sustainability](knowledge/sustainability/index.qmd):** how to make games easier to enter, use and maintain.
-6. **[Regulatory boundaries](knowledge/regulation/regulatory-boundaries.qmd):** education, disease self-management and medical-device development in the European Union and United States.
+1. [Game catalogue](explorer.html): compare games by year, language, platform, audience, learning goals, evidence, access and price. Open a row for its gameplay description, developer and sources.
+2. [Evidence map](knowledge/games/evidence-map.qmd): what studies found about knowledge, coping, behaviour and glycaemic outcomes.
+3. [Learning science](knowledge/design/learning-science.qmd) and [design comparisons](knowledge/comparisons/comparative-analysis.qmd): how to structure practice, feedback, narrative and progression.
+4. [T1D Physiology and Modelling](knowledge/physiology/index.qmd): scientific foundations for games that represent glucose or treatment dynamics; not a requirement for every psychosocial game.
+5. [Human factors](knowledge/human-factors/onboarding-and-accessibility.qmd) and [sustainability](knowledge/sustainability/index.qmd): how to make games easier to enter, use and maintain.
+6. [Regulatory boundaries](knowledge/regulation/regulatory-boundaries.qmd): education, disease self-management and medical-device development in the European Union and United States.
 
 ## Evidence and access
 
@@ -41,10 +57,10 @@ This knowledge base grew out of research for [T1D Simulator](https://github.com/
 
 Alongside the competing hypothesis of no added educational benefit, four working hypotheses concern practical reasons for limited uptake and continuity:
 
-1. **H1 — Development and maintenance burden.** Compared with static educational materials, serious games may require more work and coordination across clinical, educational, design and software expertise.
-2. **H2 — Dependence on funding and key contributors.** Projects may become unavailable or unsupported when funding ends or essential contributors leave without a viable handover.
-3. **H3 — Professional familiarity.** Healthcare professionals may preferentially recommend familiar educational resources; limited first-hand experience with games may restrict their recommendation and use.
-4. **H4 — Fit with learners and care delivery.** Even an available, familiar game may see limited uptake if its learning purpose, language, accessibility or delivery requirements do not fit the intended learners and educational setting.
+1. H1 — Development and maintenance burden. Compared with static educational materials, serious games may require more work and coordination across clinical, educational, design and software expertise.
+2. H2 — Dependence on funding and key contributors. Projects may become unavailable or unsupported when funding ends or essential contributors leave without a viable handover.
+3. H3 — Professional familiarity. Healthcare professionals may preferentially recommend familiar educational resources; limited first-hand experience with games may restrict their recommendation and use.
+4. H4 — Fit with learners and care delivery. Even an available, familiar game may see limited uptake if its learning purpose, language, accessibility or delivery requirements do not fit the intended learners and educational setting.
 
 Never being released, not being offered, not being used and becoming unsupported are different outcomes. The [adoption chapters](knowledge/sustainability/why-games-disappear.qmd) examine possible explanations; the final [Discussion and Conclusions](knowledge/discussion.qmd) evaluates each hypothesis alongside the principal findings across learning, games, physiology, regulation and sustainability. Proposed responses are considered there, separately from the hypotheses.
 

@@ -9,11 +9,11 @@ toc: true
 
 The mixed-diabetes audit by [Reinders et al. (2024)](https://doi.org/10.1016/j.diabres.2024.111833) covered 21 studies, 23 research-origin games and 13 app-store games:
 
-1. **21 of 23 research-origin games were not publicly available.**
+1. 21 of 23 research-origin games were not publicly available.
 2. No identified web or personal-computer research game could be located; only one of 11 research mobile games was free in Google Play.
 3. All 13 app-store games were visible in Apple's store, five in Google Play and 11 were free; these products generally lacked peer-reviewed product-level outcome evaluation.
 
-This is a point-in-time finding, **not a disappearance rate**: it does not establish prior public release or why access was absent. The sample combines type 1 diabetes (T1D) and type 2 diabetes (T2D), so the proportions are not T1D-specific estimates.
+This is a point-in-time finding, not a disappearance rate: it does not establish prior public release or why access was absent. The sample combines type 1 diabetes (T1D) and type 2 diabetes (T2D), so the proportions are not T1D-specific estimates.
 
 ## Finding a usable product
 

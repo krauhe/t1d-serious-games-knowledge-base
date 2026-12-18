@@ -1,0 +1,92 @@
+{
+  "date": "2026-10-16",
+  "scope": "Targeted evidence closeout; not a new systematic review or complete independent scientific appraisal",
+  "checks": [
+    {
+      "name": "structure",
+      "exit_code": 0,
+      "output": "Physiology source and generated chapters unchanged; snapshot verified.\nScientific regression checks: OK (56 games, 29 study/report records). Incomplete appraisal remains explicitly labelled.\nPDF export: print lifecycle, fallback, contents, profiles, anchors and public-image separation passed (no browser rendering test).\nKnowledge-base validation: OK\n  - 56 structured game records checked.\n  - 60 rendered HTML pages checked for headings, markup, links, and assets.\n  - 56 navigable source pages checked.\n"
+    },
+    {
+      "name": "interface",
+      "exit_code": 0,
+      "output": "Reading interface: filters, compound filters, empty results, both year-sort directions, unknown dates, expansion, deep links, menu persistence, tablet defaults, denied storage and Escape passed.\nStatic output checks passed. No browser rendering or visual inspection performed.\n"
+    },
+    {
+      "name": "physiology",
+      "exit_code": 0,
+      "output": "Physiology sync: source updates, snapshot integrity, idempotence, no-overwrite, late failures and offline/CI passed.\n"
+    },
+    {
+      "name": "summary",
+      "exit_code": 0,
+      "output": "Construct-labelled outcome summaries: 29 report records checked.\n"
+    },
+    {
+      "name": "render",
+      "exit_code": 0,
+      "output": "{\n  \"checked\": 56,\n  \"matches\": 56,\n  \"mismatches\": []\n}\n"
+    },
+    {
+      "name": "diff",
+      "exit_code": 0,
+      "output": "git diff --check passed; existing LF/CRLF notices only"
+    }
+  ],
+  "build": {
+    "reading_chapters": 57,
+    "search_entries": 113,
+    "public_safe": true,
+    "private_images": false
+  },
+  "archive": {
+    "cached_before": 165,
+    "new_derivatives": 7,
+    "indexed": 172,
+    "pending_valid_pdfs": 0,
+    "blocked_non_pdf": 1,
+    "inventory_problems": 0,
+    "literature_unit_tests": 48
+  },
+  "limitations": [
+    "No full-site external URL recheck or remote publication was performed; added/reused source routes have targeted local identity/access checks recorded separately.",
+    "Print-media browser emulation and existing export regressions passed; no new exported PDF was visually audited.",
+    "AI reviews cover the approved packet, not the entire final website."
+  ],
+  "browser": {
+    "checked_at": "2026-10-16T09:11:28.416Z",
+    "browser": "155.0.4283.45",
+    "surfaces": [
+      {
+        "surface": "desktop catalogue",
+        "width": 1440,
+        "records": 56,
+        "search_and_expand": "passed"
+      },
+      {
+        "surface": "desktop synthesis",
+        "width": 1440,
+        "loaded": true
+      },
+      {
+        "surface": "mobile catalogue",
+        "width": 390,
+        "search_and_expand": "passed",
+        "menu_escape": "passed",
+        "horizontal_overflow": false
+      },
+      {
+        "surface": "complete reading edition",
+        "print_emulation": {
+          "chapterCount": 57,
+          "bodyTextLength": 887628,
+          "scrollWidth": 390
+        }
+      }
+    ],
+    "javascript_errors": [],
+    "status": "passed"
+  },
+  "visual_inspection": "Desktop catalogue and synthesis plus mobile catalogue screenshots inspected; corrected new-category label; no overlapping content observed. Comparison table intentionally scrolls within its own container.",
+  "canonical_physiology_byte_sha256": "18f51ecaf6a4fd953a723f4519845c26ab1cc176440f49220d7d7e9d7b420c65"
+}

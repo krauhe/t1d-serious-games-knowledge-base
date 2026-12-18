@@ -1,13 +1,13 @@
 ---
 title: "Temperature and climate"
 description: "Detailed physiological reference: mechanisms, quantitative evidence and limitations."
-source-version: "2026-10-03-v2"
+source-version: "2026-10-16-v1"
 status: "Canonical physiology reference; source appraisal varies by claim"
 ---
 
 <!-- Generated from BG-SCIENCE.md; make scientific changes in the canonical source. -->
 
-[Physiology contents and evidence scope](../index.qmd) · Source version 2026-10-03-v2.
+[Physiology contents and evidence scope](../index.qmd) · Source version 2026-10-16-v1.
 
 <a id="temperature-climate"></a>
 
@@ -15,7 +15,7 @@ Ambient and tissue temperature can modify subcutaneous (SC) insulin absorption t
 
 ### Subcutaneous blood flow as the rate-limiting step
 
-Regional skin and SC-adipose perfusion respond to thermal conditions, but dermal blood flow is not itself a measure of clearance from an insulin depot. Studies with soluble regular insulin support a contribution of local perfusion to absorption, with formulation and injection site affecting the resulting pharmacokinetic profile ([Berger et al., 1979](https://pubmed.ncbi.nlm.nih.gov/488572/); [Heinemann, 2002](https://pubmed.ncbi.nlm.nih.gov/12450450/)).
+Regional skin and SC-adipose perfusion respond to thermal conditions, but dermal blood flow is not itself a measure of clearance from an insulin depot. Studies with soluble regular insulin support a contribution of local perfusion to absorption, with formulation and injection site affecting the resulting pharmacokinetic profile ([Heinemann, 2002](https://pubmed.ncbi.nlm.nih.gov/12450450/)).
 
 Cold exposure can reduce local perfusion, while shivering and catecholamine release alter glucose turnover by separate mechanisms. The net glycaemic response depends on their relative timing and the insulin already present; a tissue-temperature coefficient for insulin absorption cannot be inferred from ambient temperature alone.
 
@@ -25,11 +25,11 @@ The historical [Koivisto 1980 sauna study](https://pubmed.ncbi.nlm.nih.gov/70002
 
 ### Cold injection and reduced ambient temperature
 
-Cold-site effects on insulin absorption have less direct human quantification than heat effects in the cited older work ([Berger et al., 1979](https://pubmed.ncbi.nlm.nih.gov/488572/); [Heinemann, 2002](https://pubmed.ncbi.nlm.nih.gov/12450450/)). Local vasoconstriction and formulation-dependent depot kinetics provide plausible mechanisms for delayed absorption, but refrigerated-product comfort, site selection and pharmacokinetic delay are different endpoints.
+Cold-site effects on insulin absorption have less direct human quantification than heat effects in the cited older work ([Heinemann, 2002](https://pubmed.ncbi.nlm.nih.gov/12450450/)). Local vasoconstriction and formulation-dependent depot kinetics provide plausible mechanisms for delayed absorption, but refrigerated-product comfort, site selection and pharmacokinetic delay are different endpoints.
 
-### Fever as endogenous heat - amplifying [§17](17-illness-infection.qmd) illness risk
+### Fever as endogenous heat - amplifying §17 illness risk
 
-Febrile illness can alter glycaemia through counterregulatory hormones, inflammation, food intake and insulin delivery (see [§17](17-illness-infection.qmd)). Increased tissue temperature could also change SC absorption, but these concurrent processes cannot be separated from glucose readings alone. A fever-specific absorption coefficient requires a controlled pharmacokinetic comparison for the insulin formulation used.
+Febrile illness can alter glycaemia through counterregulatory hormones, inflammation, food intake and insulin delivery (see §17). Increased tissue temperature could also change SC absorption, but these concurrent processes cannot be separated from glucose readings alone. A fever-specific absorption coefficient requires a controlled pharmacokinetic comparison for the insulin formulation used.
 
 ### Insulin product thermal stability and storage
 
@@ -37,7 +37,7 @@ Insulin-product stability depends on formulation, container, temperature and exp
 
 ### Exercise-induced muscle warmth and absorption from active limbs
 
-Exercise increases temperature and perfusion in active tissue, potentially changing absorption from a nearby SC depot while contraction independently changes glucose disposal. The injection-site comparison by [Koivisto and Felig (1980)](https://pubmed.ncbi.nlm.nih.gov/6444267/) concerned soluble regular insulin. The size and timing of any additional absorption effect depend on exercise type, depot site and formulation (see [§10](10-exercise-inflammation.qmd)).
+Exercise increases temperature and perfusion in active tissue, potentially changing absorption from a nearby SC depot while contraction independently changes glucose disposal. The injection-site comparison by [Koivisto and Felig (1980)](https://pubmed.ncbi.nlm.nih.gov/6444267/) concerned soluble regular insulin. The size and timing of any additional absorption effect depend on exercise type, depot site and formulation (see [chapter §8](08-aerobic-exercise.qmd#aerobic-exercise)).
 
 ### Hot weather, sweating, and dehydration
 
@@ -51,11 +51,10 @@ Repeated heat or cold exposures can change thermoregulatory responses, but acute
 
 Sensor, adhesive and pump performance may vary with ambient temperature and moisture. Operating ranges and wear recommendations differ by manufacturer, model and version; temperature effects on sensor electrochemistry, adhesive retention and insulin in a pump reservoir or tubing are separate failure modes. Device-specific instructions and experiments are required to quantify each.
 
-> **Sources:**
+> Sources:
 > - Koivisto VA. (1980). "Sauna-induced acceleration in insulin absorption from subcutaneous injection site." *Br Med J*, 280(6229):1411-1413. [PubMed](https://pubmed.ncbi.nlm.nih.gov/7000239/) [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1601709/)
 > - Koivisto VA, Fortney S, Hendler R, Felig P. (1981). "A rise in ambient temperature augments insulin absorption in diabetic patients." *Metabolism*, 30(4):402-405. [PubMed](https://pubmed.ncbi.nlm.nih.gov/7010077/)
 > - Koivisto VA, Felig P. (1980). "Alterations in insulin absorption and in blood glucose control associated with varying insulin injection sites in diabetic patients." *Ann Intern Med*, 92(1):59-61. [PubMed](https://pubmed.ncbi.nlm.nih.gov/6444267/)
-> - Berger M, Cüppers HJ, Hegner H, Jörgens V, Berchtold P. (1979). "Absorption kinetics and biological effects of subcutaneously injected insulin preparations." *Diabetologia*, 17(2):97-103. [PubMed](https://pubmed.ncbi.nlm.nih.gov/488572/)
 > - Heinemann L. (2002). "Variability of insulin absorption and insulin action." *Diabetes Technol Ther*, 4(5):673-682. [PubMed](https://pubmed.ncbi.nlm.nih.gov/12450450/)
 > - Pitt JP, McCarthy OM, Hoeg-Jensen T, Wellman BM, Bracken RM. (2020). "Factors Influencing Insulin Absorption Around Exercise in Type 1 Diabetes." *Front Endocrinol (Lausanne)*, 11:573275. [PubMed](https://pubmed.ncbi.nlm.nih.gov/33193089/) [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7609903/)
 > - Vimalavathini R, Gitanjali B. (2009). "Effect of temperature on the potency & pharmacological action of insulin." *Indian J Med Res*, 130(2):166-169. [PubMed](https://pubmed.ncbi.nlm.nih.gov/19797814/)
@@ -63,4 +62,4 @@ Sensor, adhesive and pump performance may vary with ambient temperature and mois
 > - Kenny GP, Sigal RJ, McGinn R. (2016). "Body temperature regulation in diabetes." *Temperature (Austin)*, 3(1):119-145. [PubMed](https://pubmed.ncbi.nlm.nih.gov/27227101/) [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4861190/)
 > - American Diabetes Association Professional Practice Committee. (2024). "Standards of Care in Diabetes - 2024." *Diabetes Care*, 47(Suppl 1) - storage and travel guidance.
 >
-> **Cross-references:** This section interacts with [§10 Exercise and physical activity](08-aerobic-exercise.qmd#aerobic-exercise) (limb warmth + absorption), [§16 Seasonal variation](16-seasonal-variation.qmd#seasonal-variation) (ambient temperature as a year-round modifier), and [§17 Illness and infection](17-illness-infection.qmd#illness-infection) (fever as endogenous heat on top of counterregulatory load).
+> Cross-references: This section interacts with [§8 Aerobic exercise and physical activity](08-aerobic-exercise.qmd#aerobic-exercise) (limb warmth + absorption), [§16 Seasonal variation](16-seasonal-variation.qmd#seasonal-variation) (ambient temperature as a year-round modifier), and [§17 Illness and infection](17-illness-infection.qmd#illness-infection) (fever as endogenous heat on top of counterregulatory load).

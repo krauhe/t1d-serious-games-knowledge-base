@@ -14,7 +14,8 @@
     "sync:physiology": "node tools/sync-physiology.mjs",
     "validate": "node tools/validate.mjs",
     "validate:links": "node tools/check-external-links.mjs",
-    "check": "pnpm run validate && pnpm run build"
+    "check": "pnpm run validate && pnpm run build",
+    "sync:study-summaries": "node tools/study-summaries.mjs --write"
   },
   "devDependencies": {
     "marked": "17.0.5"

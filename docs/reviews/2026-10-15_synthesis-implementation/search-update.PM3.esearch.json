@@ -1,0 +1,35 @@
+{
+  "header": {
+    "type": "esearch",
+    "version": "0.3"
+  },
+  "esearchresult": {
+    "count": "20",
+    "retmax": "20",
+    "retstart": "0",
+    "idlist": [
+      "42766979",
+      "42323588",
+      "40329670",
+      "41860840",
+      "41773664",
+      "41462455",
+      "41393847",
+      "40685667",
+      "40421259",
+      "40392587",
+      "42527500",
+      "40140045",
+      "40144388",
+      "38444153",
+      "39734952",
+      "39388720",
+      "39179114",
+      "38853730",
+      "38295584",
+      "38345856"
+    ],
+    "translationset": [],
+    "querytranslation": "\"diabetes\"[Title/Abstract] AND (\"game*\"[Title/Abstract] OR \"gamif*\"[Title/Abstract]) AND (\"review\"[Title] OR \"meta-analysis\"[Title]) AND 2024/01/01:2026/10/15[Date - Publication]"
+  }
+}

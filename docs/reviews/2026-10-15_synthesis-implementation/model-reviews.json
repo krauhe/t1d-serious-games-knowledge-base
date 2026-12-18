@@ -1,0 +1,185 @@
+{
+  "date": "2026-10-15",
+  "models_requested_by_user": [
+    "Argon",
+    "Opus"
+  ],
+  "flash_used_this_implementation": false,
+  "runs": [
+    {
+      "run": "argon-implementation",
+      "provider_model": "gemini-4-argon",
+      "status": "MAX_TOKENS",
+      "input_sha256": "735c02a5aa621933093587ccb42404cf4be7deeb8dba10cfd2bbfb59c0015f1e",
+      "response_sha256": "156ce2512735e316caf0178c54767c922bc6c8cd9d1f984708f34a763d18040f",
+      "usage": {
+        "promptTokenCount": 20336,
+        "candidatesTokenCount": 1665,
+        "totalTokenCount": 28528,
+        "trafficType": "ON_DEMAND",
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 20336
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1665
+          }
+        ],
+        "thoughtsTokenCount": 6527
+      },
+      "scope": "Bounded supplied-text review; no original-source verification by external model",
+      "outcome": "Partial output; superseded by completed follow-up"
+    },
+    {
+      "run": "argon-followup",
+      "provider_model": "gemini-4-argon",
+      "status": "STOP",
+      "input_sha256": "d09fb495720dabffea69e28212e8d519fa0a32b27603ff73e46401a743e54321",
+      "response_sha256": "f8748305382f4761e77df8d896c6afa416829c9de326bd912352cad5e29790cb",
+      "usage": {
+        "promptTokenCount": 17720,
+        "candidatesTokenCount": 1192,
+        "totalTokenCount": 18912,
+        "trafficType": "ON_DEMAND",
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 17720
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1192
+          }
+        ]
+      },
+      "scope": "Bounded supplied-text review; no original-source verification by external model",
+      "outcome": "Follow-up found no further blockers; minor nomenclature clarification applied"
+    },
+    {
+      "run": "opus-implementation",
+      "provider_model": "claude-opus-5-5-high",
+      "status": "SUCCESS",
+      "input_sha256": "92860f36348b8396efebc98545b17b8ebc57c02c352c2924664ee9144420d897",
+      "response_sha256": "924dcb188397111ce87d2681491c8b29a24430a8b1f5103bb269117bc28c31ed",
+      "usage": {
+        "input_tokens": 54796,
+        "output_tokens": 11574,
+        "thinking_tokens": 0,
+        "cache_read_tokens": 0,
+        "total_tokens": 66370
+      },
+      "scope": "Bounded supplied-text review; no original-source verification by external model",
+      "outcome": "Six findings and targeted source checks sent for editorial adjudication"
+    },
+    {
+      "run": "opus-followup",
+      "provider_model": "claude-opus-5-5-high",
+      "status": "SUCCESS",
+      "input_sha256": "a66c94e5dfa464205970923d239dd543684ac38add5758d04953add45c36c6d4",
+      "response_sha256": "ce3024aa8d92ffb91f3b27c4eb6b1e59080107b66a7f86abed4893d4e60db1a5",
+      "usage": {
+        "input_tokens": 30540,
+        "output_tokens": 9641,
+        "thinking_tokens": 0,
+        "cache_read_tokens": 0,
+        "total_tokens": 40181
+      },
+      "scope": "Focused text follow-up on six prior physiology findings and replacements; no original-source verification by external reviewer",
+      "outcome": "All six findings resolved. Minor AGE-list consequence and two bounded source/wording checks referred for final editorial resolution."
+    }
+  ],
+  "status": "Complete: external review findings adjudicated; final minor corrections verified against original sources or narrowed without replacement claims",
+  "adjudications": [
+    {
+      "review": "Argon first pass",
+      "finding": "Field-level provenance overstatement",
+      "decision": "accepted",
+      "action": "Comparison chapter now distinguishes recommended field-level coding from current row-level inferred groups and canonical joins"
+    },
+    {
+      "review": "Argon first pass",
+      "finding": "Strata alignment",
+      "decision": "accepted",
+      "action": "All eight operational strata stated; later prose-label note connects narrative activity families to filters"
+    },
+    {
+      "review": "Argon first pass",
+      "finding": "Outcome recoding status",
+      "decision": "accepted",
+      "action": "Public methods explicitly state full outcome recoding/appraisal remains incomplete"
+    },
+    {
+      "review": "Argon first pass",
+      "finding": "Adaptive onboarding versus fixed exposure",
+      "decision": "accepted",
+      "action": "Two distinct experiment designs and dose/time-to-competence interpretation now described"
+    },
+    {
+      "review": "Argon first pass",
+      "finding": "Kato denominator and metabolites",
+      "decision": "partly accepted; factual replacement rejected",
+      "action": "Original e309/e311 checked:371 is post-exclusion study population, not universal analysed denominator; individual6MMP and jointmodel favourable, individual6TGnonsignificant. Current prose names analyses and endpointN"
+    },
+    {
+      "review": "Argon first pass and followup",
+      "finding": "Habgood comparator and printed probability bound",
+      "decision": "clarified; source discrepancy retained",
+      "action": "Both comparison groups stated; printedp<.14 and same-dayrefresher retained; no inventedp correction"
+    },
+    {
+      "review": "Opus first pass source requests",
+      "finding": "Norlev participation/diagnosis duration and Koodak distress",
+      "decision": "originals checked; Norlev refined",
+      "action": "NorlevPDFpp4,5,10 andTable1 establish4childrenwithparents,2testerswith1and4yearsduration; study/game/comparison revised. KoodakoriginalXMLMethods3.2 confirmsmother-completedOSBD-R. No independent injection competence inferred"
+    },
+    {
+      "review": "Opus first pass",
+      "finding": "Comparative chapter self-evaluation",
+      "decision": "accepted",
+      "action": "Replaced unsupported praise of model-comparison chapters with explicit purpose and link"
+    },
+    {
+      "review": "Opus first pass and followup",
+      "finding": "Dawn mechanisms, prevalence, source identity and protocols",
+      "decision": "accepted and corrected",
+      "action": "Removed cortisol/nonredundancy overclaim; distinguished duration from age; corrected Ostrovski identity, cases versus magnitude IQR, and Perriello IV Harvard-pump protocol; extended-dawn T2D findings bounded"
+    },
+    {
+      "review": "Opus first pass and followup",
+      "finding": "Sleep summary and HRV interpretation",
+      "decision": "qualified acceptance",
+      "action": "Initial review packet omitted unchanged Buxton context; full original checked nevertheless. Cortisol rise and null correlation are now distinct, and absent mediation is not inferred"
+    },
+    {
+      "review": "Opus first pass and followup",
+      "finding": "Stress study setting",
+      "decision": "accepted",
+      "action": "Ambulatory Riazi and laboratory Gonder-Frederick separated"
+    },
+    {
+      "review": "Opus first pass and followup",
+      "finding": "AGE chemistry and persistent feedback loop",
+      "decision": "accepted and corrected",
+      "action": "Unverified methylglyoxal formation step removed rather than replaced; RAGE mechanism bounded and self-sustaining clinical-memory assertion removed; MG-H1 then removed from the simplified precursor example list."
+    },
+    {
+      "review": "Opus source requests",
+      "finding": "Further unsupported quantities in already-revised passages",
+      "decision": "corrected or narrowed from specific records",
+      "action": "Removed unverified BioCycle, GH, Schmidt threshold and ketone ranges; distinguished splanchnic total/first-pass uptake and sleep-experiment populations. Fisher source-reported42.1% retained with full-text denominator open"
+    },
+    {
+      "review": "Opus followup final checks",
+      "finding": "AGE list, Jones awakening, Spiegel HRV and Fisher abstract status",
+      "decision": "complete; unverified replacement rejected",
+      "action": "MG-H1 removed. Jones absolute experimental statement confirmed in original abstract. Original Spiegel Methods/Results identifies successive-RR autocorrelation, so proposed LF/HF replacement rejected and actual proxy named. Fisher already explicitly marks abstract basis/full-text gap. See physiology ledger."
+    }
+  ],
+  "canonical_physiology_sha256": "e0636ff1becbb997d719f2b0be56013db0fc10b4c460d91d3d4f72c1a0bd0171"
+}

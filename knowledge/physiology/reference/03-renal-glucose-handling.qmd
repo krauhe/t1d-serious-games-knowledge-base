@@ -1,13 +1,13 @@
 ---
 title: "The kidneys in glucose homeostasis"
 description: "Detailed physiological reference: mechanisms, quantitative evidence and limitations."
-source-version: "2026-10-03-v2"
+source-version: "2026-10-16-v1"
 status: "Canonical physiology reference; source appraisal varies by claim"
 ---
 
 <!-- Generated from BG-SCIENCE.md; make scientific changes in the canonical source. -->
 
-[Physiology contents and evidence scope](../index.qmd) · Source version 2026-10-03-v2.
+[Physiology contents and evidence scope](../index.qmd) · Source version 2026-10-16-v1.
 
 <a id="renal-glucose-handling"></a>
 
@@ -21,7 +21,7 @@ Glucose enters proximal tubular cells through apical sodium–glucose cotranspor
 
 Transporter affinity must be distinguished from whole-kidney capacity. Ghezzi et al. summarize measurements of expressed human transporters under specified experimental conditions—150 mmol/L extracellular sodium, −50 mV membrane potential and 37°C—with glucose half-saturation concentrations of approximately 5 mmol/L for SGLT2 and 2 mmol/L for SGLT1. Their sodium:glucose coupling ratios are 1:1 and 2:1, respectively. These cell-level kinetic values are not plasma thresholds for glucosuria; different assay conditions help explain differing affinity estimates in older reviews. Nor does a small normal SGLT1 contribution imply a low maximum capacity when more glucose is delivered to the late tubule.
 
-The whole-kidney maximum glucose reabsorptive rate, TmG, is an aggregate transport capacity. Urinary glucose begins to appear *before* that maximum is reached because individual nephrons differ in filtration and transport capacity. The resulting curved transition between near-complete recovery and saturated reabsorption is termed **splay**. Reviews often use approximately 10–11 mmol/L as an illustrative onset range and approximately 375 mg/min as an absolute adult TmG; neither is a universal value or interchangeable with a body-surface-area-indexed rate ([Gerich, 2010](https://pubmed.ncbi.nlm.nih.gov/20546255/); [Poudel, 2013](https://pubmed.ncbi.nlm.nih.gov/23961473/)).
+The whole-kidney maximum glucose reabsorptive rate, TmG, is an aggregate transport capacity. Urinary glucose begins to appear *before* that maximum is reached because individual nephrons differ in filtration and transport capacity. The resulting curved transition between near-complete recovery and saturated reabsorption is termed splay. Reviews often use approximately 10–11 mmol/L as an illustrative onset range and approximately 375 mg/min as an absolute adult TmG; neither is a universal value or interchangeable with a body-surface-area-indexed rate ([Gerich, 2010](https://pubmed.ncbi.nlm.nih.gov/20546255/); [Poudel, 2013](https://pubmed.ncbi.nlm.nih.gov/23961473/)).
 
 Direct T1D observations illustrate the variation. Johansen et al. infused glucose gradually in 23 people with T1D and detected the threshold at the first trace of urinary glucose. Thresholds ranged from 6.0 to 14.3 mmol/L, and maximal reabsorption from 0.93 to 1.98 mmol/min ([Johansen et al., 1984](https://pubmed.ncbi.nlm.nih.gov/6714538/), original abstract inspected; full-text methods appraisal pending). These are observed ranges in one small study, not diagnostic limits. Urinary glucose alone cannot identify contemporaneous plasma glucose without knowing the individual's filtration and excretion relationship.
 
@@ -45,7 +45,7 @@ Glycaemic improvement can reduce hyperfiltration. The review cites an insulin-pu
 
 Whether hyperfiltration independently predicts progressive kidney disease is less certain than its mechanistic plausibility. Some measured-GFR cohorts associate it with later albuminuria, whereas larger estimated-GFR studies have not consistently reproduced that association. Confounding by glycaemia, disease stage and the method used to estimate filtration complicates causal interpretation. Hyperfiltration, albuminuria and subsequent GFR decline are related but distinct endpoints; an acute haemodynamic reduction in GFR is not itself evidence of long-term renal protection ([Tonneijck et al., 2017](https://pubmed.ncbi.nlm.nih.gov/28143897/), clinical significance section).
 
-Increased reabsorptive capacity has also been reported in diabetes. However, the expression evidence summarized by Poudel includes cultured urinary proximal tubular cells from people with **T2D**, and should not be described as a uniform increase in SGLT2 mRNA and protein in intact T1D kidneys. Historical increases in TmG cannot by themselves identify which transporter, cell number or regulatory process accounts for the difference ([Poudel, 2013](https://pubmed.ncbi.nlm.nih.gov/23961473/), “Renal glucose handling in diabetes”).
+Increased reabsorptive capacity has also been reported in diabetes. However, the expression evidence summarized by Poudel includes cultured urinary proximal tubular cells from people with T2D, and should not be described as a uniform increase in SGLT2 mRNA and protein in intact T1D kidneys. Historical increases in TmG cannot by themselves identify which transporter, cell number or regulatory process accounts for the difference ([Poudel, 2013](https://pubmed.ncbi.nlm.nih.gov/23961473/), “Renal glucose handling in diabetes”).
 
 ### Glucosuria, water balance and SGLT inhibition
 
@@ -53,7 +53,7 @@ Glucose retained in tubular fluid contributes to osmotic diuresis, but there is 
 
 SGLT2 inhibition lowers reabsorption and increases glucose delivery to downstream SGLT1. Partial recovery by SGLT1 explains why blocking SGLT2 does not cause excretion of all filtered glucose; this does not require assuming compensatory upregulation of SGLT1 expression. The effect depends on glucose concentration, filtration and residual transport. Dapagliflozin and empagliflozin principally inhibit SGLT2; sotagliflozin inhibits both SGLT1 and SGLT2 and should not be treated as pharmacologically identical ([Ghezzi et al., 2018](https://pubmed.ncbi.nlm.nih.gov/30132032/)).
 
-The clinical balance in T1D differs from that in T2D. In the exploratory pooled Dapagliflozin Evaluation in Patients With Inadequately Controlled Type 1 Diabetes (DEPICT-1/2) analysis, adults with T1D and HbA1c 7.5–10.5% received adjunctive dapagliflozin or placebo for up to 52 weeks. The efficacy population comprised 530, 529 and 532 participants receiving 5 mg, 10 mg and placebo; 55 incorrectly allocated participants were excluded from efficacy analyses but retained in safety analyses. At week 24, adjusted HbA1c changes were −0.40, −0.43 and 0.00 percentage points; at week 52 they were −0.20, −0.23 and +0.07 points. These are within-group changes, not all placebo-adjusted differences ([Phillip et al., 2021](https://eprints.whiterose.ac.uk/id/eprint/169674/1/dom.14248.pdf), Methods [§2](02-hepatic-glucose-production.qmd).5 and Results [§3](03-renal-glucose-handling.qmd).2).
+The clinical balance in T1D differs from that in T2D. In the exploratory pooled Dapagliflozin Evaluation in Patients With Inadequately Controlled Type 1 Diabetes (DEPICT-1/2) analysis, adults with T1D and HbA1c 7.5–10.5% received adjunctive dapagliflozin or placebo for up to 52 weeks. The efficacy population comprised 530, 529 and 532 participants receiving 5 mg, 10 mg and placebo; 55 incorrectly allocated participants were excluded from efficacy analyses but retained in safety analyses. At week 24, adjusted HbA1c changes were −0.40, −0.43 and 0.00 percentage points; at week 52 they were −0.20, −0.23 and +0.07 points. These are within-group changes, not all placebo-adjusted differences ([Phillip et al., 2021](https://eprints.whiterose.ac.uk/id/eprint/169674/1/dom.14248.pdf), Methods §2.5 and Results §3.2).
 
 In the safety populations, adjudicated definite diabetic ketoacidosis (DKA) affected 22/548 participants (4.0%) with 5 mg, 20/566 (3.5%) with 10 mg and 6/532 (1.1%) with placebo. Glucosuria can moderate hyperglycaemia while insufficient insulin still permits lipolysis and hepatic ketogenesis. Consequently, marked hyperglycaemia is not required for DKA. The trial classified euglycaemic DKA using glucose below 250 mg/dL (13.9 mmol/L) near peak β-hydroxybutyrate, not a universal 200 mg/dL cutoff; percentages of “euglycaemic” events depend on that definition. Missed insulin and pump failure were frequently assigned precipitating factors (Phillip et al., Table 2). The physiological implication is that glucose concentration alone cannot establish adequate suppression of ketogenesis.
 

@@ -1,5 +1,6 @@
 """Test opdateringshookets filbeskyttelse og inkrementelle adfærd uden GPU-modeller."""
 import json
+import shutil
 from pathlib import Path
 import socket
 import tempfile
@@ -105,6 +106,42 @@ class ArchiveRefreshTests(unittest.TestCase):
         self.assertEqual(status, 'blocked')
         self.assertIn('changed bytes', reason)
 
+    def test_moved_tree_reuses_identical_source_without_rewriting_derivative(self):
+        source = self.source()
+        info = self.extract(source, self.output, {})
+        article = self.output / info['directory']
+        before = {p.name: p.read_bytes() for p in article.iterdir()}
+        moved = self.root / 'new computer'
+        moved.mkdir()
+        shutil.move(str(Path(source['path'])), str(moved / 'Example_2026_Article.pdf'))
+        shutil.move(str(self.output), str(moved / 'derived'))
+        source = source | {'path': str(moved / 'Example_2026_Article.pdf')}
+        report = refresh.refresh([source], moved / 'derived', index_only=True)
+        self.assertEqual(report['counts']['cached'], 1)
+        self.assertEqual(report['counts']['blocked'], 0)
+        after = {p.name: p.read_bytes() for p in (moved / 'derived' / info['directory']).iterdir()}
+        self.assertEqual(before, after)
+        index = convert.read_json(moved / 'derived/index.json')
+        self.assertEqual(index[0]['original_pdf'], '../Example_2026_Article.pdf')
+
+    def test_identical_alias_does_not_excuse_a_broken_reader_link(self):
+        source = self.source()
+        self.extract(source, self.output, {})
+        alias = self.root / 'renamed.pdf'
+        Path(source['path']).rename(alias)
+        source['path'] = str(alias)
+        self.assertEqual(refresh.inspect_derivative(source, self.output)[0], 'blocked')
+
+    def test_index_only_never_converts_pending_sources(self):
+        source = self.source()
+        extractor = Mock(side_effect=AssertionError('must never run'))
+        report = refresh.refresh([source], self.output, index_only=True, extractor=extractor)
+        extractor.assert_not_called()
+        self.assertEqual(report['mode'], 'index-only')
+        self.assertEqual(report['counts']['pending'], 1)
+        self.assertEqual(set(p.name for p in self.output.iterdir()),
+                         {'index.json', 'index.html', 'refresh-status.json'})
+
     def test_unsafe_artifact_path_rejected(self):
         source = self.source()
         info = self.extract(source, self.output, {})
@@ -183,6 +220,29 @@ class IntakeDiscoveryTests(unittest.TestCase):
                 sources = convert.sources('all-pdfs', problems)
             self.assertEqual(sources[0]['identity_status'], 'not_verified_by_converter')
             self.assertEqual(len(problems), 1)
+
+    def test_stale_alias_is_recovered_only_by_identical_canonical_bytes(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            private = root / 'private-literature'
+            articles = private / 'articles'
+            articles.mkdir(parents=True)
+            pdf = articles / 'Moved.pdf'
+            pdf.write_bytes(b'identical original')
+            record = {'sha256': convert.sha256(pdf), 'archive_status': 'canonical_reading_copy',
+                      'title': 'Verified title', 'doi': None,
+                      'destinations': [str(root / 'other computer/Moved.pdf')]}
+            (private / 'intake-2026-01-01.json').write_text(json.dumps({'records': [record]}))
+            problems = []
+            with patch.object(convert, 'ROOT', root):
+                sources = convert.sources('all-pdfs', problems)
+            self.assertEqual(problems, [])
+            self.assertEqual(sources[0]['title'], 'Verified title')
+            pdf.write_bytes(b'different bytes with same filename')
+            with patch.object(convert, 'ROOT', root):
+                changed = convert.sources('all-pdfs', problems)
+            self.assertEqual(len(problems), 1)
+            self.assertEqual(changed[0]['identity_status'], 'not_verified_by_converter')
 
     def test_missing_old_destination_does_not_abort_inventory(self):
         with tempfile.TemporaryDirectory() as folder:

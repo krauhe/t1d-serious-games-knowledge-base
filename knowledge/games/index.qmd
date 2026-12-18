@@ -17,9 +17,11 @@ A paediatric T1D review identified 23 reports, including developmental work and 
 
 ## Different purposes require different evidence
 
-A **serious game** has a purpose beyond entertainment. **Gamification** adds game elements to an otherwise non-game activity; rewarding logging is therefore distinct from practising glucose interpretation. A **simulation** represents a system, whereas an **experiential game** represents aspects of an experience. These categories can overlap.
+A serious game has a purpose beyond entertainment. Gamification adds game elements to an otherwise non-game activity; rewarding logging is therefore distinct from practising glucose interpretation. A simulation represents a system, whereas an experiential game represents aspects of an experience. These categories can overlap.
 
 Physiological fidelity matters when a game teaches glucose dynamics. A narrative about disclosure or social burden needs appropriate experiential and psychosocial appraisal, not necessarily a glucose model. Neither interface polish nor mechanistic detail establishes learning.
+
+The catalogue also labels community spaces and diabetes representation within entertainment games. Visible medical devices, a sponsored island or a meeting place can make diabetes part of a shared game world without teaching glucose management. These entries document representation and access; they are not counted as evaluated educational interventions.
 
 Research on newly diagnosed adults, delayed transfer and long-term use remains limited in the reviewed corpus. Read the [evidence map](evidence-map.qmd) for the specific findings and uncertainty, [design comparisons](../comparisons/comparative-analysis.qmd) for interaction differences and [availability](availability.qmd) for the gap between studied and obtainable products.
 

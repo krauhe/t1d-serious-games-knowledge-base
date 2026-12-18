@@ -47,13 +47,23 @@ def inspect_derivative(source, output):
                 raise ValueError('Reading artifact changed: ' + name)
         # Et ændret originalfilnavn må ikke efterlade læseren med et forkert PDF-link.
         original = Path(info['source']['path'])
-        if not original.is_file() or convert.sha256(original) != source['sha256']:
+        if original.is_file() and convert.sha256(original) != source['sha256']:
             raise ValueError('Original PDF link is missing or points to changed bytes')
+        # Relative reader links survive a moved checkout. Accept relocation only
+        # after every local PDF link resolves to exactly the recorded bytes.
+        linked_originals = convert.reader_pdf_paths(target / 'reader.html')
+        if not linked_originals or any(not p.is_file() or convert.sha256(p) != source['sha256']
+                                       for p in linked_originals):
+            raise ValueError('Original PDF link is missing or points to changed bytes')
+        current_source = Path(source['path'])
+        if not current_source.is_file() or convert.sha256(current_source) != source['sha256']:
+            raise ValueError('Scanned original changed after inventory')
         # Indekset skal afspejle nutidige identitetsregistre uden at omskrive
         # den historiske konverteringsmanifest eller dens læsetekst.
         info = dict(info)
         info['source'] = info['source'] | {key: source[key] for key in
             ('title', 'doi', 'identity_status', 'aliases')}
+        info['source']['path'] = str(linked_originals[0])
         return 'cached', info, None
     except (OSError, ValueError, KeyError, TypeError) as exc:
         return 'blocked', None, str(exc)
@@ -136,13 +146,16 @@ def extract_new(source, output, state):
     return info
 
 
-def refresh(sources, output, *, ensure=False, limit=10, runtime=None, quality_notes=None,
+def refresh(sources, output, *, ensure=False, index_only=False, limit=10, runtime=None, quality_notes=None,
             extractor=extract_new, inventory_problems=None):
     """Afgrænset batch. Fejl på én artikel må ikke overskrive eller blokere andre."""
     if limit < 1:
         raise ValueError('limit must be positive')
+    if ensure and index_only:
+        raise ValueError('ensure and index_only are mutually exclusive')
     converted = []
-    with refresh_lock(output) if ensure else nullcontext():
+    write = ensure or index_only
+    with refresh_lock(output) if write else nullcontext():
         rows, ready = scan(sources, output)
         if ensure:
             state = {'runtime': runtime or convert.DEFAULT_RUNTIME, 'quality_notes': quality_notes or {}}
@@ -163,15 +176,16 @@ def refresh(sources, output, *, ensure=False, limit=10, runtime=None, quality_no
                     converted.append(source['sha256'])
                 except Exception as exc:
                     row['status'], row['reason'] = 'blocked', str(exc)
-            # Kun gyldige læsekopier indekseres. Fejl/forældede kopier beholdes på disk.
+        if write:
+            # Index-only never loads extraction dependencies or creates article directories.
             convert.write_index(output, ready)
         counts = {status: sum(row['status'] == status for row in rows) for status in ['cached', 'converted', 'pending', 'blocked']}
-        report = {'checked_at': datetime.now(timezone.utc).isoformat(), 'mode': 'ensure' if ensure else 'check',
+        report = {'checked_at': datetime.now(timezone.utc).isoformat(), 'mode': 'ensure' if ensure else ('index-only' if index_only else 'check'),
             'counts': counts, 'converted_hashes': converted,
             'inventory_problems': inventory_problems or [], 'index': str(output / 'index.json'),
             'verification_scope': 'Source hashes, artifact existence and reading-text hashes; not full image integrity or scientific appraisal.',
             'needs_attention': [row for row in rows if row['status'] in {'pending', 'blocked'}]}
-        if ensure:
+        if write:
             # Den private rapport indeholder kildestier; den hører aldrig til på websitet.
             (output / 'refresh-status.json').write_text(json.dumps(report, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
     return report
@@ -181,6 +195,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     modes = parser.add_mutually_exclusive_group()
     modes.add_argument('--check', action='store_true', help='Read-only inventory (default)')
+    modes.add_argument('--index-only', action='store_true', help='Refresh only index/status files; never convert articles')
     modes.add_argument('--ensure', action='store_true', help='Create missing derivatives, then refresh the private index')
     parser.add_argument('--limit', type=int, default=10, help='Maximum new PDFs per run; pending remainder is reported')
     parser.add_argument('--runtime', type=Path, default=convert.DEFAULT_RUNTIME)
@@ -192,7 +207,7 @@ def main():
     notes = convert.ROOT / 'private-literature/derived/pilot-quality-notes.json'
     output = convert.ROOT / 'private-literature/derived/docling-torch-v4'
     try:
-        report = refresh(sources, output, ensure=args.ensure, limit=args.limit, runtime=args.runtime,
+        report = refresh(sources, output, ensure=args.ensure, index_only=args.index_only, limit=args.limit, runtime=args.runtime,
                          quality_notes=convert.read_json(notes) if notes.exists() else {}, inventory_problems=problems)
     except (OSError, ValueError, RuntimeError) as exc:
         print(json.dumps({'status': 'blocked', 'error': str(exc)}))

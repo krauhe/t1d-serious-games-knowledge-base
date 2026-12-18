@@ -1,0 +1,70 @@
+[
+  {
+    "sha256": "8b56d0b1926d84b79f23cb23f6ec4012c70537da78aa54b631dd3823c4f5a7a4",
+    "id": "journey2022",
+    "retrieved_at": "2026-10-15T21:00:04.3180552Z",
+    "status": 200,
+    "bytes": 227629,
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9580427/fullTextXML",
+    "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9580427/fullTextXML",
+    "identity": "Schmidt et al. 2022; DOI 10.1007/s11423-022-10160-6; PMC9580427",
+    "response_kind": "complete JATS full text in task working archive",
+    "reading_boundary": "Program description and article identity/structure checked; no full outcome appraisal",
+    "archive_status": "canonical_reading_copy; acquired 2026-10-15; original response hash matched by coordinating reviewer",
+    "canonical_filename": "Schmidt_2022_DiabetesJourneyLearningDesign.xml",
+    "archive_intake": "private-literature/intake-2026-10-15-synthesis.json (private metadata)"
+  },
+  {
+    "sha256": "7cec4a9c204eb8e4bde3d26c3eef8ee58c783956762f028c020632a045a651d3",
+    "id": "diactive2024",
+    "retrieved_at": "2026-10-15T21:00:11.1082069Z",
+    "status": 200,
+    "bytes": 1041675,
+    "url": "https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2024.1354734/full",
+    "final_url": "https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2024.1354734/full",
+    "response_kind": "publisher HTML retained; numerical appraisal not performed",
+    "reading_boundary": "Scope also confirmed against 2026 original intervention description and registry"
+  },
+  {
+    "sha256": "f20cf3d7b4b2c8892057dac55f72a2a3993a947b00f112c2a37ac2863da0ffb1",
+    "id": "journey2026",
+    "retrieved_at": "2026-10-15T21:00:11.7876829Z",
+    "status": 200,
+    "bytes": 2659,
+    "url": "https://doi.org/10.1016/j.jpeds.2026.115155",
+    "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022347626001836",
+    "response_kind": "Elsevier linking shell; NOT full text",
+    "reading_boundary": "No original outcome appraisal"
+  },
+  {
+    "sha256": "3b69597ae346ce0324aad9f761a0a151bd07c604c6270ebbd87e60e5d8f75266",
+    "id": "diactive2026",
+    "retrieved_at": "2026-10-15T21:00:13.5709799Z",
+    "status": 200,
+    "bytes": 139960,
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13140196/fullTextXML",
+    "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13140196/fullTextXML",
+    "identity": "Effects of Diactive-1-Supported Progressive Resistance Training on Body Composition in Youth With Type 1 Diabetes; DOI 10.1002/jcsm.70257; PMC13140196",
+    "response_kind": "complete JATS full text in task working archive",
+    "reading_boundary": "Methods/interventions and trial identity checked; numerical outcomes not entered in evidence register",
+    "archive_status": "canonical_reading_copy; acquired 2026-10-15; original response hash matched by coordinating reviewer",
+    "canonical_filename": "MunozPardeza_2026_DiactiveBodyComposition.xml",
+    "archive_intake": "private-literature/intake-2026-10-15-synthesis.json (private metadata)"
+  },
+  {
+    "retrieved_at": "2026-10-15T21:01:21.0780761Z",
+    "url": "https://www.jpeds.com/article/S0022-3476(26)00183-6/fulltext",
+    "status": "failed",
+    "error": "Response status code does not indicate success: 403 (Forbidden).",
+    "id": "journey2026-publisher",
+    "response_kind": "failed lawful publisher retrieval; not proof of a subscription paywall"
+  },
+  {
+    "retrieved_at": "2026-10-15T21:01:21.1665982Z",
+    "url": "https://diabetesjournals.org/care/article/48/10/1803/163201/Effect-of-Diactive-1-mHealth-Supported-Progressive",
+    "status": "failed",
+    "error": "Response status code does not indicate success: 403 (Forbidden).",
+    "id": "diactive2025-publisher",
+    "response_kind": "failed lawful publisher retrieval; not proof of a subscription paywall"
+  }
+]

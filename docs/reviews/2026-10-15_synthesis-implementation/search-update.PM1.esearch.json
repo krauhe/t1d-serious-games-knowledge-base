@@ -1,0 +1,17 @@
+{
+  "header": {
+    "type": "esearch",
+    "version": "0.3"
+  },
+  "esearchresult": {
+    "count": "2",
+    "retmax": "2",
+    "retstart": "0",
+    "idlist": [
+      "42789256",
+      "42666156"
+    ],
+    "translationset": [],
+    "querytranslation": "(\"diabetes mellitus, type 1\"[MeSH Terms] OR \"type 1 diabetes\"[Title/Abstract] OR \"T1D\"[Title/Abstract]) AND (\"game*\"[Title/Abstract] OR \"gamif*\"[Title/Abstract] OR \"virtual reality\"[Title/Abstract]) AND 2026/08/25:2026/10/15[Date - Entry]"
+  }
+}

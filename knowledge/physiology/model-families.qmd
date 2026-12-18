@@ -13,13 +13,13 @@ The detailed model comparison now has one primary home: [research-model profiles
 
 For ==type 1 diabetes (T1D)== games, physiological modelling is relevant when the player is intended to learn relationships among actions, bodily processes and glucose responses. A game about coping, communication or social support need not contain a glucose–insulin simulation.
 
-The following are **design and appraisal recommendations**, not evidence that a particular model improves learning.
+The following are design and appraisal recommendations, not evidence that a particular model improves learning.
 
-1. **Define the relationship the learner should understand.** Exploring delayed insulin action requires different representations from identifying carbohydrate-containing foods. Do not select a model by its number of organs, states or equations.
-2. **Identify what the player can change and what the model actually represents.** A glucose-ingestion input does not establish a mixed-food model. If two foods differ only in an assigned absorption parameter, explain that abstraction rather than implying that their separate metabolic pathways are simulated.
-3. **Separate repetition from variability.** Repeating the same scenario with one changed input supports comparison. When variation is introduced, distinguish stable character traits, changing physiological conditions and measurement noise. Their educational benefit and tolerability need evaluation with learners.
-4. **Make explanations consistent with the mechanism.** An explanatory display should not attribute a rise to a hormone that the model does not represent. An effective parameter may be useful computationally without identifying a unique biological cause.
-5. **Evaluate physiological and educational validity separately.** Plausible trajectories do not demonstrate improved understanding, transfer to unfamiliar scenarios or appropriate interpretation of the game's limits. Those outcomes require [learning-outcome evaluation](../design/evaluation.qmd).
+1. Define the relationship the learner should understand. Exploring delayed insulin action requires different representations from identifying carbohydrate-containing foods. Do not select a model by its number of organs, states or equations.
+2. Identify what the player can change and what the model actually represents. A glucose-ingestion input does not establish a mixed-food model. If two foods differ only in an assigned absorption parameter, explain that abstraction rather than implying that their separate metabolic pathways are simulated.
+3. Separate repetition from variability. Repeating the same scenario with one changed input supports comparison. When variation is introduced, distinguish stable character traits, changing physiological conditions and measurement noise. Their educational benefit and tolerability need evaluation with learners.
+4. Make explanations consistent with the mechanism. An explanatory display should not attribute a rise to a hormone that the model does not represent. An effective parameter may be useful computationally without identifying a unique biological cause.
+5. Evaluate physiological and educational validity separately. Plausible trajectories do not demonstrate improved understanding, transfer to unfamiliar scenarios or appropriate interpretation of the game's limits. Those outcomes require [learning-outcome evaluation](../design/evaluation.qmd).
 
 ## Evidence needed before extending a model
 
@@ -27,4 +27,4 @@ A published model's validation belongs to its specified population, inputs and p
 
 For an educational extension, retain the original model version, explain the added mechanism, identify the supporting measurements and test the combined behaviour. Then assess the intended interpretation with learners. This is a proposed development workflow, not a formally validated assessment instrument.
 
-**Abbreviations:** T1D — type 1 diabetes; T2D — type 2 diabetes.
+Abbreviations: T1D — type 1 diabetes; T2D — type 2 diabetes.

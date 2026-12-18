@@ -6,7 +6,7 @@ A scientific resource for discovering, comparing, designing and maintaining game
 
 **[Open the formatted and searchable edition.](https://krauhe.github.io/t1d-serious-games-knowledge-base/)**
 
-The [game catalogue](https://krauhe.github.io/t1d-serious-games-knowledge-base/explorer.html) compares 46 games and related interventions by year, language, platform, audience, learning goals, evidence, access and price. Open a game for a short profile, direct product links and study details.
+The [game catalogue](https://krauhe.github.io/t1d-serious-games-knowledge-base/explorer.html) compares games and related experiences by year, language, platform, audience, learning goals, evidence, access and price. Open a game for a short profile, direct product links and study details.
 
 | Question | Chapter |
 |---|---|
@@ -31,7 +31,7 @@ Reusable evidence, design patterns and evaluation methods are intended to reduce
 
 ## Scope and evidence
 
-This is a structured scoping review and evidence map, not a registered systematic review or individual medical advice. The inherited search reports a cut-off of **24 August 2026**, but complete historical search exports were not recovered. Later corrections and product checks carry separate dates; see [methods](methods.qmd).
+This is a critical narrative synthesis with a structured evidence map and maintained catalogue, not a registered systematic review or individual medical advice. The inherited search reports a cut-off of **24 August 2026**, but complete historical search exports were not recovered. A bounded PubMed/ClinicalTrials.gov update was executed on **15 October 2026**, with exact queries and screening decisions; it is not a complete systematic search update. See [methods](methods.qmd) for coding, source-reading depth and remaining limits.
 
 Knowledge, engagement, transfer and clinical benefit are assessed separately. Catalogue inclusion is not endorsement, and project-affiliated games receive the same evidentiary treatment as other products.
 

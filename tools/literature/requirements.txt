@@ -1,4 +1,6 @@
 ﻿docling[rapidocr,vlm]==2.132.0
+# Match the verified extraction runtime; 3.10.0 lacks the expected vocabulary API.
+rapidocr==3.9.2
 markdown-it-py>=3,<5
 pypdf>=6,<7
 fonttools>=4,<5

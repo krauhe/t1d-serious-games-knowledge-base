@@ -12,7 +12,7 @@ The canonical content is written in scientific English. Specialist terms are def
 
 Material claims must be identifiable as one of the following:
 
-1. **Direct evidence:** a T1D serious-game study directly relevant to the stated population and outcome.
+1. **Direct evidence:** a T1D-related game study directly relevant to the stated learner role, population and outcome. Learners need not have T1D: caregiver, peer and professional education are independent purposes. Lack of a diagnosis is an applicability boundary for some claims, not an intrinsic methodological defect.
 2. **Adjacent evidence:** evidence from another disease, population, intervention type, or learning context.
 3. **Industry practice:** a documented production convention that is not presented as health-effect evidence.
 4. **Design inference:** a reasoned but untested proposal.

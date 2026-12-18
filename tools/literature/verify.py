@@ -13,6 +13,11 @@ from urllib.parse import unquote, urlsplit
 from PIL import Image
 from pypdf import PdfReader
 
+try:
+    from .convert import reader_pdf_paths
+except ImportError:
+    from convert import reader_pdf_paths
+
 
 def sha256(path: Path) -> str:
     """Beregn SHA-256 uden at indlæse hele filen i hukommelsen."""
@@ -137,6 +142,13 @@ def verify(output_directory: Path) -> dict:
         if not isinstance(source_aliases, list):
             source_aliases = [source_aliases]
         aliases = list(dict.fromkeys([*source_aliases, source['path']] if source.get('path') else source_aliases))
+        reader_path = article_dir / 'reader.html'
+        if reader_path.is_file():
+            try:
+                aliases = list(dict.fromkeys([*aliases, *map(str, reader_pdf_paths(reader_path))]))
+            except (OSError, ValueError) as exc:
+                add_error(report, 'reader_unreadable', 'Cannot resolve the reader original-PDF links.',
+                          error=str(exc), **context)
         available_sources = []
         for alias in aliases:
             if not alias:

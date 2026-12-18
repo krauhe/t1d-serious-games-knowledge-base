@@ -1,0 +1,865 @@
+[
+  {
+    "pmid": "22564332",
+    "queries": [
+      "PM2",
+      "PM4"
+    ],
+    "title": "Design of an mHealth app for the self-management of adolescent type 1 diabetes: a pilot study.",
+    "doi": "10.2196/jmir.2058",
+    "pmcid": "PMC3799540",
+    "decision": "retain_source",
+    "reason": "bant pilot; distinguish from later randomised report and bant II.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "22891486",
+    "queries": [
+      "PM4"
+    ],
+    "title": "[Type 2 diabetes: journey in the heart of a complex disease].",
+    "doi": "",
+    "pmcid": "",
+    "decision": "exclude",
+    "reason": "General T2D pathophysiology; incidental phrase diabetes journey, no game intervention.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "25791276",
+    "queries": [
+      "PM2"
+    ],
+    "title": "Digital games for type 1 and type 2 diabetes: underpinning theory with three illustrative examples.",
+    "doi": "10.2196/games.3930",
+    "pmcid": "PMC4382565",
+    "decision": "retain_source",
+    "reason": "Diabetes-game design examples; conceptual/developer account, not effect evaluation.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "26440963",
+    "queries": [
+      "PM2"
+    ],
+    "title": "Impact of a Serious Videogame Designed for Flexible Insulin Therapy on the Knowledge and Behaviors of Children with Type 1 Diabetes: The LUDIDIAB Pilot Study.",
+    "doi": "10.1089/dia.2015.0227",
+    "pmcid": "",
+    "decision": "retain_source",
+    "reason": "LUDIDIAB original report; knowledge, behaviour, low use and glycaemic outcomes require separate interpretation.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "26455762",
+    "queries": [
+      "PM4"
+    ],
+    "title": "The Systematic Design of a Behavioural Mobile Health Application for the Self-Management of Type 2 Diabetes.",
+    "doi": "10.1016/j.jcjd.2015.06.007",
+    "pmcid": "",
+    "decision": "adjacent_candidate",
+    "reason": "bant II is a distinct T2D management app; do not merge with adolescent T1D bant.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "28630037",
+    "queries": [
+      "PM2",
+      "PM4"
+    ],
+    "title": "A Mobile App for the Self-Management of Type 1 Diabetes Among Adolescents: A Randomized Controlled Trial.",
+    "doi": "10.2196/mhealth.7336",
+    "pmcid": "PMC5495971",
+    "decision": "retain_source",
+    "reason": "bant T1D RCT; already used in September appraisal. Primary and exploratory analyses must remain separate.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "28929540",
+    "queries": [
+      "PM4"
+    ],
+    "title": "Diabetes management in a foreign land: A case study on Chinese Australians.",
+    "doi": "10.1111/hsc.12501",
+    "pmcid": "",
+    "decision": "exclude",
+    "reason": "Migrant T2D care experience, no game intervention.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "32590404",
+    "queries": [
+      "PM2"
+    ],
+    "title": "Type I Diabetes Self-management With Game-Based Interventions for Pediatric and Adolescent Patients.",
+    "doi": "10.1097/CIN.0000000000000646",
+    "pmcid": "",
+    "decision": "review_candidate",
+    "reason": "T1D game-based review; citation discovery only until full appraisal and primary-study overlap check.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "33223771",
+    "queries": [
+      "PM4"
+    ],
+    "title": "Health Care Transition in Youth With Type 1 Diabetes and an A1C >9%: Qualitative Analysis of Pre-Transition Perspectives.",
+    "doi": "10.2337/ds20-0011",
+    "pmcid": "PMC7666607",
+    "decision": "exclude",
+    "reason": "Transition-care qualitative research; no game intervention identified.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "33628230",
+    "queries": [
+      "PM2"
+    ],
+    "title": "Caregiver's Opinions on the Design of the Screens of a Future Gamified Mobile Application for Self-Management of Type 1 Diabetes in Children in Saudi Arabia.",
+    "doi": "10.1155/2021/8822676",
+    "pmcid": "PMC7880719",
+    "decision": "retain_source",
+    "reason": "T1D gamified-screen requirements; design evidence, not tested learning/health benefit.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "35348466",
+    "queries": [
+      "PM2"
+    ],
+    "title": "Using Distance Communication for the User-Centered Development of a Smartphone-Based Serious Game for Children With Type 1 Diabetes: Participatory Design Approach.",
+    "doi": "10.2196/33955",
+    "pmcid": "PMC9006140",
+    "decision": "retain_source",
+    "reason": "T1D serious-game participatory design; retain documented difficulty/content mismatch as well as acceptability.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "36278247",
+    "queries": [
+      "PM2",
+      "PM4"
+    ],
+    "title": "Learning experience design of an mHealth self-management intervention for adolescents with type 1 diabetes.",
+    "doi": "10.1007/s11423-022-10160-6",
+    "pmcid": "PMC9580427",
+    "decision": "retain_source",
+    "reason": "Diabetes Journey design/usability report; original Program description checked for game-layer eligibility.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "37051775",
+    "queries": [
+      "PM4"
+    ],
+    "title": "Is fear of hypoglycemia a major barrier to an active lifestyle in children and adolescents with type 1 diabetes? The Diactive-1 Study.",
+    "doi": "10.1111/sms.14369",
+    "pmcid": "",
+    "decision": "exclude",
+    "reason": "Diactive observational cohort on fear/activity, not evaluation of the app intervention.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "38295584",
+    "queries": [
+      "PM3"
+    ],
+    "title": "Smartphone applications for nutrition Support: A systematic review of the target outcomes and main functionalities.",
+    "doi": "10.1016/j.ijmedinf.2024.105351",
+    "pmcid": "",
+    "decision": "adjacent_candidate",
+    "reason": "Broad nutrition-app review; not a T1D-game effectiveness set.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "38345856",
+    "queries": [
+      "PM3"
+    ],
+    "title": "Electronic Interactive Games for Glycemic Control in Individuals With Diabetes: Systematic Review and Meta-Analysis.",
+    "doi": "10.2196/43574",
+    "pmcid": "PMC10897792",
+    "decision": "review_candidate",
+    "reason": "Diabetes interactive-game review; mixed disease/activity scope and primary-study overlap need checking.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "38379866",
+    "queries": [
+      "PM4"
+    ],
+    "title": "Comprehensive management of children and adolescents with type 1 diabetes mellitus through personalized physical exercise and education using an mHealth system: The Diactive-1 study protocol.",
+    "doi": "10.3389/fendo.2024.1354734",
+    "pmcid": "PMC10877052",
+    "decision": "retain_source",
+    "reason": "Diactive-1 exercise/app trial protocol NCT06048757; planned endpoints, not results.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "38444153",
+    "queries": [
+      "PM3"
+    ],
+    "title": "Effectiveness of gamified exercise programs on the level of physical activity in adults with chronic diseases: a systematic review.",
+    "doi": "10.1080/09638288.2024.2323614",
+    "pmcid": "",
+    "decision": "adjacent_candidate",
+    "reason": "Adult chronic-disease gamified exercise review; context for supervision, not direct T1D learning.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "38713496",
+    "queries": [
+      "PM2"
+    ],
+    "title": "A Serious Game (MyDiabetic) to Support Children's Education in Type 1 Diabetes Mellitus: Iterative Participatory Co-Design and Feasibility Study.",
+    "doi": "10.2196/49478",
+    "pmcid": "PMC11109855",
+    "decision": "retain_source",
+    "reason": "MyDiabetic co-design/feasibility; existing report, no new effect extraction in this search.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "38821377",
+    "queries": [
+      "PM4"
+    ],
+    "title": "A pilot study to assess the feasibility and uptake of MindDEC, a mindfulness-based self-management course for type 2 diabetes.",
+    "doi": "10.1016/j.ctim.2024.103059",
+    "pmcid": "",
+    "decision": "exclude",
+    "reason": "T2D mindfulness course, no substantive game layer identified.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "38853730",
+    "queries": [
+      "PM3"
+    ],
+    "title": "[New educational approaches to the patient. A scoping review of systematic reviews.].",
+    "doi": "10.1701/4274.42527",
+    "pmcid": "",
+    "decision": "adjacent_candidate",
+    "reason": "Umbrella patient-education/gamification review; mixed contexts and overlapping reviews.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "38935014",
+    "queries": [
+      "PM2"
+    ],
+    "title": "Delivering a Smartphone Serious Game-Based Intervention to Promote Resilience for Adolescents With Type 1 Diabetes: A Feasibility Study.",
+    "doi": "10.1016/j.pedhc.2024.05.009",
+    "pmcid": "",
+    "decision": "retain_source",
+    "reason": "WeCan feasibility; original full text still required, abstract cannot resolve all denominators.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "38954647",
+    "queries": [
+      "PM4"
+    ],
+    "title": "Association of Physical Activity Patterns With Nocturnal Hypoglycemia Events in Youth With Type 1 Diabetes.",
+    "doi": "10.1210/clinem/dgae451",
+    "pmcid": "PMC11747692",
+    "decision": "exclude",
+    "reason": "Diactive cohort activity/hypoglycaemia association, not app trial.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "39179114",
+    "queries": [
+      "PM3"
+    ],
+    "title": "Serious digital games for diabetes Mellitus: A scoping review of its current State, Accessibility, and functionality for patients and healthcare providers.",
+    "doi": "10.1016/j.diabres.2024.111833",
+    "pmcid": "",
+    "decision": "review_candidate",
+    "reason": "Diabetes-game availability and functionality review; useful scope comparator, not new independent trials.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "39388720",
+    "queries": [
+      "PM3"
+    ],
+    "title": "Categorization of mHealth Coaching Technologies for Children or Adolescents With Type 1 Diabetes: Systematic Review.",
+    "doi": "10.2196/50370",
+    "pmcid": "PMC11486482",
+    "decision": "review_candidate",
+    "reason": "Broader paediatric T1D mHealth coaching review; game subset must be separated.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "39543404",
+    "queries": [
+      "PM4"
+    ],
+    "title": "Is physical fitness associated with leucocyte telomere length in youth with type 1 diabetes?",
+    "doi": "10.1038/s41390-024-03732-0",
+    "pmcid": "",
+    "decision": "exclude",
+    "reason": "Diactive cohort fitness/telomere association, not app trial.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "39650570",
+    "queries": [
+      "PM4"
+    ],
+    "title": "Handgrip strength, cardiometabolic risk and body composition in youth with type 1 diabetes: the Diactive-1 Cohort Study.",
+    "doi": "10.1136/bmjsem-2024-002177",
+    "pmcid": "PMC11624725",
+    "decision": "exclude",
+    "reason": "Diactive cohort handgrip association, not app trial.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "39734952",
+    "queries": [
+      "PM3"
+    ],
+    "title": "Exploring Gamification and Serious Games for Mental Health: A Narrative Review.",
+    "doi": "10.7759/cureus.74637",
+    "pmcid": "PMC11681964",
+    "decision": "adjacent_candidate",
+    "reason": "Mental-health game narrative review; broad context, no direct T1D effectiveness inference.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "39828111",
+    "queries": [
+      "PM4"
+    ],
+    "title": "Comparative lipidomic profiling in adolescents with obesity and adolescents with type 1 diabetes.",
+    "doi": "10.1016/j.cpcardiol.2025.102991",
+    "pmcid": "",
+    "decision": "exclude",
+    "reason": "Lipidomic cohort comparison, no game intervention.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "39986651",
+    "queries": [
+      "PM4"
+    ],
+    "title": "Intervention to reduce barriers to type 1 diabetes self-management: Diabetes Journey study design and participant characteristics.",
+    "doi": "10.1016/j.cct.2025.107849",
+    "pmcid": "PMC11994281",
+    "decision": "retain_source",
+    "reason": "Diabetes Journey design/baseline report; link corrigendum and results, do not count as independent trial.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "40041977",
+    "queries": [
+      "PM4"
+    ],
+    "title": "Physical Fitness and Activity Levels as Predictors of Subjective Well-Being in Youths With Type 1 Diabetes Mellitus: A 2-Year Longitudinal Analysis of the Diactive-1 Cohort Study.",
+    "doi": "10.1111/sms.70033",
+    "pmcid": "",
+    "decision": "exclude",
+    "reason": "Diactive cohort well-being/activity association, not app trial.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "40102083",
+    "queries": [
+      "PM4"
+    ],
+    "title": "Corrigendum to \"Intervention to reduce barriers to type 1 diabetes self-management: Diabetes Journey study design and participant characteristics\" [Contemporary Clinical Trials 152 (2025) 107849].",
+    "doi": "10.1016/j.cct.2025.107880",
+    "pmcid": "PMC12042737",
+    "decision": "linked_correction",
+    "reason": "Corrigendum to Diabetes Journey design paper; no abstract supplied. Correction content still needs original inspection.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "40140045",
+    "queries": [
+      "PM3"
+    ],
+    "title": "Gamified Interventions for Obesity and Overweight Prevention and Treatment: A Scoping Review.",
+    "doi": "10.1097/AJN.0000000000000056",
+    "pmcid": "",
+    "decision": "adjacent_candidate",
+    "reason": "Obesity gamification review; disease and target differ from T1D education.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "40144388",
+    "queries": [
+      "PM3"
+    ],
+    "title": "Using 3D and 4D digital human modeling in extended reality-based rehabilitation: a systematic review.",
+    "doi": "10.3389/fbioe.2025.1496168",
+    "pmcid": "PMC11937100",
+    "decision": "adjacent_candidate",
+    "reason": "XR rehabilitation review; different clinical purposes and populations.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "40248752",
+    "queries": [
+      "PM2",
+      "PM4"
+    ],
+    "title": "Evaluating the usability of Diactive-1: mHealth for personalized exercise and education in children and adolescents with type 1 diabetes.",
+    "doi": "10.21037/mhealth-24-63",
+    "pmcid": "PMC12004306",
+    "decision": "retain_source",
+    "reason": "Diactive app usability report associated with exercise intervention; do not count as separate efficacy trial without linkage.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "40329670",
+    "queries": [
+      "PM3"
+    ],
+    "title": "Telemedicine and digital health for chronic conditions in pediatrics: A systematic review.",
+    "doi": "10.1177/1357633X251334423",
+    "pmcid": "",
+    "decision": "adjacent_candidate",
+    "reason": "Broad paediatric telemedicine review; game subset not established in this screening.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "40392587",
+    "queries": [
+      "PM3"
+    ],
+    "title": "Mobile- and Web-Based Interventions for Promoting Healthy Diets, Preventing Obesity, and Improving Health Behaviors in Children and Adolescents: Systematic Review of Randomized Controlled Trials.",
+    "doi": "10.2196/60602",
+    "pmcid": "PMC12134700",
+    "decision": "adjacent_candidate",
+    "reason": "Paediatric digital dietary behaviour review; adjacent learning/transfer question, not T1D-specific.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "40421259",
+    "queries": [
+      "PM3"
+    ],
+    "title": "Effectiveness of mobile health technology-enabled interventions to improve management and control of hypertension and diabetes in India- a systematic review.",
+    "doi": "10.1016/j.pmedr.2025.103094",
+    "pmcid": "PMC12104709",
+    "decision": "exclude",
+    "reason": "General mHealth hypertension/diabetes review; game-changing wording does not identify a game component.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "40468996",
+    "queries": [
+      "PM4"
+    ],
+    "title": "The Role of Muscular Fitness on Bone Mineral Content and Areal Bone Mineral Density in Youth With Type 1 Diabetes.",
+    "doi": "10.1210/clinem/dgaf328",
+    "pmcid": "PMC12712995",
+    "decision": "exclude",
+    "reason": "Diactive cohort bone/fitness association, not app trial.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "40599715",
+    "queries": [
+      "PM2"
+    ],
+    "title": "The Need for Peer Support and Codesigned Services: A Qualitative Study to Understand Diabetes Education Program Needs of Adolescents With Type 1 Diabetes.",
+    "doi": "10.1155/pedi/1843544",
+    "pmcid": "PMC12213036",
+    "decision": "retain_source",
+    "reason": "T1D adolescent education needs and proposed gamification; requirements evidence, not an evaluated game.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "40677251",
+    "queries": [
+      "PM2"
+    ],
+    "title": "A Serious Game \"DiaPed\": Impact on Therapeutic Education for Children with Type 1 Diabetes in Tunisia.",
+    "doi": "10.1177/30502225251357044",
+    "pmcid": "PMC12268136",
+    "decision": "retain_source",
+    "reason": "DiaPed pre/post knowledge report; full original appraisal needed before updating inherited extraction.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "40685667",
+    "queries": [
+      "PM2",
+      "PM3"
+    ],
+    "title": "Robotics Use in the Care and Management of People Living With Diabetes Mellitus: A Scoping Review.",
+    "doi": "10.1177/19322968251356298",
+    "pmcid": "PMC12279771",
+    "decision": "review_candidate",
+    "reason": "Diabetes social-robot review; relevant game/support subset, waning engagement and implementation gaps need primary-source checking.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "40745070",
+    "queries": [
+      "PM4"
+    ],
+    "title": "Compositional analysis of the association between 24 h movement behaviours, HbA1c and interstitial glucose in children and adolescents with type 1 diabetes mellitus: a two-year longitudinal analysis of the Diactive-1 cohort study.",
+    "doi": "10.1007/s00125-025-06496-2",
+    "pmcid": "PMC12423199",
+    "decision": "exclude",
+    "reason": "Diactive cohort movement/glycaemia association, not app trial.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "40784567",
+    "queries": [
+      "PM4"
+    ],
+    "title": "Sex-specific thresholds of peak oxygen consumption for detecting cardiometabolic risk in children and adolescents with type 1 diabetes.",
+    "doi": "10.1016/j.diabres.2025.112410",
+    "pmcid": "",
+    "decision": "exclude",
+    "reason": "Diactive cohort fitness thresholds, not app trial.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "40802196",
+    "queries": [
+      "PM4"
+    ],
+    "title": "Effect of Diactive-1 mHealth-Supported Progressive Resistance Training on Insulin Requirements, Glycemic Stability, and Muscular Strength in Children and Adolescents With Type 1 Diabetes: A Parallel-Group Randomized Controlled Trial.",
+    "doi": "10.2337/dc25-0985",
+    "pmcid": "",
+    "decision": "retain_source",
+    "reason": "Diactive-1 24-week RCT outcomes; full publisher route failed. Abstract results not promoted into outcome register.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "41113700",
+    "queries": [
+      "PM2"
+    ],
+    "title": "The impact of the emoTICare program on socioemotional adjustment and psychological well-being in adolescents with type 1 diabetes mellitus.",
+    "doi": "10.3389/fendo.2025.1668398",
+    "pmcid": "PMC12531854",
+    "decision": "retain_source",
+    "reason": "emoTICare report already represented; no new effect interpretation from this abstract.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "41339733",
+    "queries": [
+      "PM2"
+    ],
+    "title": "Narrative-driven virtual reality serious game to support type 1 diabetes self-management in children.",
+    "doi": "10.1038/s41598-025-30114-1",
+    "pmcid": "PMC12775479",
+    "decision": "retain_source",
+    "reason": "Tangbao VR feasibility report; check evaluated version and existing record before any new sample count.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "41393847",
+    "queries": [
+      "PM3"
+    ],
+    "title": "Bridging the gap in digital health: A framework for leveraging digital health technologies in cardiovascular diseases, hypertension, and diabetes-a narrative review.",
+    "doi": "10.1177/20552076251406654",
+    "pmcid": "PMC12701246",
+    "decision": "adjacent_candidate",
+    "reason": "Broad chronic-disease digital-health narrative framework; no game-specific comparative effect.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "41462455",
+    "queries": [
+      "PM3"
+    ],
+    "title": "Effect of digital interventions on adherence to the management of type 1 diabetes mellitus patients: a systematic review.",
+    "doi": "10.1186/s12902-025-02100-1",
+    "pmcid": "PMC12752127",
+    "decision": "review_candidate",
+    "reason": "T1D digital-intervention review; distinguish CGM/telemedicine from games and check constituent studies.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "41494834",
+    "queries": [
+      "PM4"
+    ],
+    "title": "Optimising type 1 diabetes mellitus management in children and adolescents from a non-pharmacological approach based on muscle-strengthening activities using an mHealth: Diactive-1 study (PhD Academy Award).",
+    "doi": "10.1136/bjsports-2025-110718",
+    "pmcid": "",
+    "decision": "linked_report",
+    "reason": "Diactive thesis/award overview with no abstract; not a new independent trial.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "41553960",
+    "queries": [
+      "PM4"
+    ],
+    "title": "Emotional Challenges Experienced along the Diabetes Technology Journey by Caregivers of Black and Hispanic/Latino Youth with Type 1 Diabetes.",
+    "doi": "10.1159/000550507",
+    "pmcid": "PMC13003613",
+    "decision": "exclude",
+    "reason": "Caregiver diabetes-technology experience; diabetes journey phrase does not identify the named game intervention.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "41773664",
+    "queries": [
+      "PM2",
+      "PM3"
+    ],
+    "title": "Digital Health Interventions in Children and Adolescents With Type 1 Diabetes Mellitus and Their Impact on Clinical and Behavioral Outcomes: Scoping Review.",
+    "doi": "10.2196/79338",
+    "pmcid": "PMC12954698",
+    "decision": "review_candidate",
+    "reason": "Broader paediatric T1D mHealth review; existing adjacent review, full game-subset appraisal pending.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "41854192",
+    "queries": [
+      "PM4"
+    ],
+    "title": "Effects of Diactive-1-Supported Progressive Resistance Training on Body Composition in Youth With Type 1 Diabetes.",
+    "doi": "10.1002/jcsm.70257",
+    "pmcid": "PMC13140196",
+    "decision": "retain_source",
+    "reason": "Diactive body-composition report, same NCT06048757 trial. Full XML obtained and intervention scope inspected; numerical appraisal pending.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "41860840",
+    "queries": [
+      "PM3"
+    ],
+    "title": "Features of mobile apps for diabetic kidney disease self-management: A scoping review.",
+    "doi": "10.1371/journal.pone.0331604",
+    "pmcid": "PMC13004320",
+    "decision": "adjacent_candidate",
+    "reason": "Adult kidney/diabetes app review; broad functionality context, not core T1D game evidence.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "42176729",
+    "queries": [
+      "PM4"
+    ],
+    "title": "A Pilot Randomized Controlled Clinical Trial to Improve Adherence Barriers for Adolescents with Type 1 Diabetes.",
+    "doi": "10.1016/j.jpeds.2026.115155",
+    "pmcid": "",
+    "decision": "retain_source",
+    "reason": "Diabetes Journey RCT outcome report; abstract identified, full original not acquired. Highest-priority follow-up.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "42207974",
+    "queries": [
+      "PM2"
+    ],
+    "title": "Exploring User Experiences With the Lift App for Emotional Well-Being Among Youth With Type 1 Diabetes: Qualitative Study.",
+    "doi": "10.2196/79896",
+    "pmcid": "PMC13218564",
+    "decision": "retain_source",
+    "reason": "Lift qualitative user experience; screen substantive gamified layer and link parent feasibility sample before catalogue decision.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "42323588",
+    "queries": [
+      "PM2",
+      "PM3"
+    ],
+    "title": "Application of gamified interventions in children with type 1 diabetes: a scoping review.",
+    "doi": "10.1186/s12887-026-07142-5",
+    "pmcid": "PMC13501593",
+    "decision": "review_candidate",
+    "reason": "Recent paediatric T1D gamification scoping review; priority for full appraisal, reference harvesting and overlap checking.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "42388292",
+    "queries": [
+      "PM2"
+    ],
+    "title": "Sugar slay: a gamified decision support ecosystem for type 1 diabetes.",
+    "doi": "10.3389/fdgth.2026.1779790",
+    "pmcid": "PMC13319092",
+    "decision": "retain_source",
+    "reason": "Sugar Slay development/need-finding report; predictive model performance is not learning or patient effectiveness.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "42527500",
+    "queries": [
+      "PM3"
+    ],
+    "title": "A systematic review of strategies in digital technologies for motivating adherence to chronic illness self-care.",
+    "doi": "10.1038/s44401-025-00017-4",
+    "pmcid": "PMC13354252",
+    "decision": "adjacent_candidate",
+    "reason": "Chronic-illness adherence strategy review; broader diseases/interventions, no direct T1D-game inference.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "42666156",
+    "queries": [
+      "PM1",
+      "PM2",
+      "PM4"
+    ],
+    "title": "Scale-up of the Diactive-1 mHealth program integrating tailored resistance training as an educational strategy for self-management in children and adolescents with type 1 diabetes: protocol for an 11-hospital multicenter randomized controlled trial.",
+    "doi": "10.3389/fendo.2026.1913568",
+    "pmcid": "PMC13521802",
+    "decision": "retain_source",
+    "reason": "Diactive-1 v2 scale-up protocol, distinct NCT07290868; no outcome results yet in this source.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "42766979",
+    "queries": [
+      "PM3"
+    ],
+    "title": "Disease-state-themed escape room simulations in undergraduate pharmacy education: A systematic review.",
+    "doi": "10.1016/j.cptl.2026.102799",
+    "pmcid": "",
+    "decision": "adjacent_candidate",
+    "reason": "Professional pharmacy escape-room review; identify diabetes subset, not patient-learning evidence.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  },
+  {
+    "pmid": "42789256",
+    "queries": [
+      "PM1"
+    ],
+    "title": "SMARTCLOTH-Odyssey for Nutrition Education in Type 1 Diabetes: Development and Acceptability Study of a Gamified Web-Based Platform for Diabetes Nurse Educators Using a Human-Centered Design Approach.",
+    "doi": "10.2196/79648",
+    "pmcid": "PMC13614223",
+    "decision": "retain_source",
+    "reason": "SMARTCLOTH-Odyssey development/educator acceptability; nurse ratings do not establish adolescent learning.",
+    "screening_basis": "title_and_available_indexed_abstract",
+    "screened_on": "2026-10-15",
+    "reviewer": "Codex methods reviewer; single AI-assisted screen; no independent human duplicate"
+  }
+]

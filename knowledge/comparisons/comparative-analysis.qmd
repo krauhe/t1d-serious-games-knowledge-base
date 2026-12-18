@@ -1,53 +1,126 @@
 ---
-title: "Comparative Analysis of T1D Serious Games"
-description: "A comparative analysis of learning scope, interaction design, evidence, and accessibility across selected type 1 diabetes games."
-date: "2026-09-22"
+title: "What T1D Games Teach and How to Compare Them"
+description: "Learning purposes, player activities, evidence and decisions across T1D-related games."
+date: "2026-10-16"
 ---
 
-# Comparative Analysis of T1D Serious Games
+# What T1D games teach, how they teach it, and how to use the evidence
 
-Games for ==type 1 diabetes (T1D)== differ in what the player repeatedly does: identify food portions, rehearse a procedure, interpret a glucose response, care for a character or respond to an emotionally difficult situation. Those actions provide a more useful basis for comparison than platform or graphical sophistication. Product facts belong in the [catalogue](../../explorer.html), and measured outcomes in the [evidence synthesis](../games/evidence-map.qmd). The comparisons below are design interpretations, not established head-to-head advantages.
+## Different educational problems require different comparisons
 
-## Match the repeated action to the intended learning
+Games related to type 1 diabetes (T1D) address several distinct problems: understanding glucose dynamics, becoming familiar with care routines, recognising food quantities, managing distress, communicating with other people, or making daily monitoring less burdensome. A game that helps a child approach an injection calmly and one that teaches a caregiver to interpret a glucose trajectory serve different purposes. Their contribution becomes visible when the comparison begins with what the learner needs to do.
 
-### Constrained problems and multi-factor simulation
+The present catalogue contains 56 entries, including research prototypes, education products, gamified support tools and adjacent examples. It provides a broad design inventory, not a common denominator for estimating effectiveness. Its 29 linked study/report records also differ in purpose and evidential depth. Development work can explain requirements; feasibility studies can reveal delivery problems; outcome studies can estimate particular effects. These contributions should remain distinguishable.
 
-[Level One](../../explorer.html#game-level-one) organises glucose-related decisions into short levels; broader scenario simulations expose several interacting factors. A constrained problem can make one relationship easier to inspect. A multi-factor scenario can instead ask the learner to distinguish competing explanations for a glucose trajectory. Neither structure guarantees that the learner will identify the intended relationship: repeated success can also come from memorising a level or exploiting its scoring rules.
+The most useful synthesis follows a chain: **learner role → target capability → player activity → feedback and support → assessed outcome → conditions of use**. This chain exposes both opportunities and mismatches. A quiz can rehearse retrieval, but its score does not establish performance in an unfamiliar meal situation. An avatar can make care routines discussable, but its presence does not establish a coping benefit. A simulator can make alternative actions inspectable, but learning requires the player to interpret the difference.
 
-The useful comparison is therefore not simply small versus large simulation. It is whether a constrained introduction followed by combined scenarios improves delayed prediction and explanation compared with either approach alone. Game completion is a process measure for that comparison, not the educational endpoint. Physiological detail is useful only when it supports a relationship that the learner can interpret and that the represented model reproduces adequately.
+## Classify purpose, interaction and evidence on separate axes
 
-### Rehearsing a sequence and explaining its consequences
+“Simulation”, “physiology” and “psychology” are not competing categories. Simulation describes a form of interaction; physiology and psychology concern subject matter or the intended capability. A character-care game can include physiological feedback, procedural rehearsal and emotional normalisation.
 
-[MyDiabetic](../../explorer.html#game-mydiabetic) embeds equipment and care tasks in a character's daily routine. The [augmented-reality food game](../../explorer.html#game-ar-food-game) makes portions visible over a real dish, while [Koodak-e-Tavana](../../explorer.html#game-koodak-e-tavana) combines injection-related activities with simulated procedural practice. Their educational targets differ even when all use interactive representations: recognising a carbohydrate portion, remembering an injection sequence and feeling less distressed during an injection are not the same achievement.
+A workable classification therefore records several dimensions:
 
-Procedural repetition can be assessed with a relevant task, whereas causal understanding requires prediction or explanation under changed conditions. MyDiabetic's shorter in-game task times are not evidence of independent real-world injection competence; the injection game's distress measure is not a competence test at all. These distinctions prevent a favourable result for one task from being used to validate another ([Novak, 2024](https://doi.org/10.2196/49478); [Ebrahimpour et al., 2015](https://doi.org/10.5812/ijp.25(3)2015.427)).
+| Dimension | What to record | Why it changes the comparison |
+|---|---|---|
+| Intended-use stratum | Education; continuing support; mixed education/support; experience/awareness; physical activity/support; professional training; design requirements; unresolved concept | Defines which products belong in a denominator. These are review categories, not regulatory classifications |
+| Learner and context | Child, adult, caregiver, peer, teacher or clinician; prior experience; language; delivery setting and support | A task appropriate for a peer may not assess self-management; intended audience may differ from recruited participants |
+| Target capability | Causal prediction; factual retrieval; estimation; procedural familiarity; coping; communication; monitoring or activity | Determines the appropriate outcome |
+| Interaction form | Simulation, quiz, adventure, narrative, virtual care, social activity, physical activity or reward interface | Describes what the player actually does |
+| Instructional process | Prediction, retrieval, rehearsal, reflection, worked example, feedback, guided inquiry or social discussion | Connects the activity to a proposed learning mechanism |
+| Evaluation | Study design, comparator, version, outcome, timing, assistance, sample and appraisal | Separates described features from demonstrated effects |
+| Delivery and continuity | Access, required device/account, facilitator, expected sessions, maintenance and current versus evaluated version | Determines whether an otherwise suitable intervention can be used |
 
-### Character care, emotional situations and real-data rewards
+A fully extracted comparison should identify the source and status of each value: study-described, developer-described, observed in a documented playtest, reviewer-inferred, not reported or not applicable. The current [catalogue activity and use filters](../../explorer.html) provide provisional reviewer-inferred groupings derived from the canonical product descriptions; audience, objectives and report evidence are joined from the existing registers. This does not yet provide uniform field-level provenance across every product description. “Not reported” must not become “absent”. The [coding manual](../../docs/reviews/2026-10-15_synthesis-implementation/coding-manual.md) states the current rules and limits. No product was playtested in this review.
 
-[Rufus](../../explorer.html#game-rufus) and [GlucoZor](../../explorer.html#game-glucozor) organise activity around caring for a character. [emoTICare](../../explorer.html#game-emoticare) instead uses a narrative to address emotional and social situations. A character may make an experience easier to discuss, but its presence does not establish empathy, coping or knowledge. The relevant design question is whether the narrative changes the decisions and reflection required, rather than simply decorating a quiz.
+## What the main activity families contribute
 
-Rewarding interaction with actual glucose data, as in [eddii](../../explorer.html#game-eddii), creates a different dependency: the intervention operates alongside ongoing diabetes management. A simulated character can be explored without the player's health data; a real-data interface requires compatible devices, data access and appropriate safeguards. A glycaemic effect during continued interface use cannot be assumed to represent learning that persists after the interface is removed. These differences affect both comparator selection and practical access.
+The following families overlap. Their descriptive headings correspond to the shorter activity-filter labels in the [coding manual](../../docs/reviews/2026-10-15_synthesis-implementation/coding-manual.md). They organise comparisons around learning-bearing actions; they do not rank genres or establish that a feature causes benefit. Product examples reflect the current catalogue descriptions, with their original-source and playtest limitations retained in the map.
+
+| Activity family | Illustrative entries | Educational opportunity | Evaluation that would answer the relevant question |
+|---|---|---|---|
+| Manipulating a glucose system | [Level One](../../explorer.html#game-level-one), [AvaType1](../../explorer.html#game-ava-type-1), [FlightGlucose](../../explorer.html#game-flightglucose), [T1D Simulator](../../explorer.html#game-t1d-simulator); [web-based simulation training (WST)](../../explorer.html#game-wst) has a different, personalised scenario context | Compare predictions with simulated consequences; inspect timing and interacting factors | Unpractised predictions and explanations; delayed testing; model errors that could teach a false rule |
+| Caring for a virtual character | [MyDiabetic](../../explorer.html#game-mydiabetic), [Rufus](../../explorer.html#game-rufus), [GlucoZor](../../explorer.html#game-glucozor), [Jerry the Bear](../../explorer.html#game-jerry-the-bear) | Put monitoring, food and insulin into a recognisable routine; externalise care for discussion | Understanding of the routine, task sequencing and role-appropriate explanations, separate from affection or usability |
+| Becoming familiar with a procedure | [Koodak-e-Tavana](../../explorer.html#game-koodak-e-tavana); relevant care tasks in [MyDiabetic](../../explorer.html#game-mydiabetic) | Rehearse equipment and sequence; prepare for an emotionally difficult event | Procedural familiarity, independently observed competence where appropriate, and distress as separate outcomes |
+| Classifying foods and estimating carbohydrate quantities | [AR Diabetes Education Game](../../explorer.html#game-ar-food-game), [Food Quiz](../../explorer.html#game-food-quiz), [Sweet Strategy](../../explorer.html#game-sweet-strategy) | Connect food representations, portions and carbohydrate concepts | New foods/portions and changed representations; distinguish recognition from estimation |
+| Retrieving knowledge through questions or challenges | [DiaPed](../../explorer.html#game-diaped), [Novi-Chek](../../explorer.html#game-novi-chek), [Mission T1D](../../explorer.html#game-mission-t1d), adventure/quiz hybrids | Make factual practice and feedback accessible in manageable episodes | Independent knowledge measures, misconception analysis and delayed retrieval |
+| Reflecting on emotion or social situations | [emoTICare](../../explorer.html#game-emoticare); psychosocial elements in other programmes | Identify emotions, rehearse communication and consider coping options | Construct-appropriate coping/communication measures, relevance and burden; not mandatory HbA1c change |
+| Linking rewards to actual routines or data | [eddii](../../explorer.html#game-eddii), [Monster Manor](../../explorer.html#game-monster-manor), [GlucoBoy/DIDGET](../../explorer.html#game-glucoboy-didget), [stable T1D](../../explorer.html#game-stable-t1d) | Support monitoring or reflection during daily life | Actual behaviour, experience and clinical endpoints where intended; isolate measurement/reward artefacts |
+| Experiencing or representing life with diabetes | [Permanence](../../explorer.html#game-permanence), [Hell Hath No Insulin](../../explorer.html#game-hell-hath-no-insulin), [Holesome](../../explorer.html#game-holesome), [The Sims 4 wearables](../../explorer.html#game-sims4-medical-wearables), [Omnipod Bay](../../explorer.html#game-omnipod-bay) | Make burden or identity visible; support discussion and representation | Understanding, interpretation or stigma-related constructs appropriate to the stated purpose |
+| Learning with social or professional support | [Heroic Diabetes](../../explorer.html#game-heroic-diabetes), [Social Diabetes Learning Platform](../../explorer.html#game-social-diabetes-platform), [PAL](../../explorer.html#game-pal) | Link activity to family, peer or care-team conversation | Contribution of the whole package, facilitator work and communication outcomes; component attribution requires additional comparison |
+
+ExerT1D adds actual physical activity and should not be coded as merely simulating exercise. InsuOnline serves professional decision learning and belongs in an explicitly adjacent stratum. Early design frameworks, including the Brazilian framework and the Nørlev prototype, contribute requirements and co-design knowledge; a completed, evaluated game loop should not be inferred from them. Qare and Qure remains insufficiently characterised for a detailed mechanical classification.
+
+These families suggest a practical design lesson: specificity can be an advantage. A short intervention aimed at one difficult procedure can be useful without covering the entire physiology curriculum. Conversely, a broad simulator needs a clear learning route so that its many controls become interpretable decisions.
+
+## Compare the learning claim with the measured outcome
+
+MyDiabetic illustrates why intended users, design processes and outcome samples need separate treatment. Its development involved distinct co-design and testing stages. For participants with T1D, the reported eligibility criterion was at least one year since diagnosis; peers without T1D also participated in development. Its proposed relevance to newly diagnosed families is therefore an applicability hypothesis. Task completion, usability and short-term knowledge observations help explain feasibility, but do not establish durable self-management transfer. [Novak (2024)](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11109855/fullTextXML).
+
+Koodak-e-Tavana presents a different distinction: the trial measured mother-rated behavioural distress, not independent injection competence. Its repeated-measures and pointwise comparisons also lead to different statistical statements. The appropriate synthesis preserves those differences: it concerns procedural preparation and distress, rather than proof that children can now administer injections independently. [Ebrahimpour et al. (2015)](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4505990/fullTextXML).
+
+For eddii, the inspected trial evaluated a data-linked interface alongside ongoing continuous glucose monitoring (CGM). App access continued during follow-up. Clinical effects during use and learning that persists after withdrawal are different questions; the latter was not tested. Continuing support can be a valid function without producing a permanent, unaided educational effect. The study's allocation changes and analysis exclusions also belong beside the glycaemic conclusion. [Ahmadi and Lucero (2025; online 2024)](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11572176/fullTextXML).
+
+Awareness and experiential games require another assessment logic. A classmate's improved understanding of interruptions or support needs could be meaningful without changing a patient biomarker. Conversely, a moving narrative does not automatically demonstrate improved empathy or helpful behaviour. The outcome must be measured at the level claimed.
 
 ## What participatory research adds
 
-Participatory work is most informative when it shows which design decision changed and whose needs were represented. In the [Nørlev prototype](../../explorer.html#game-norlev-smartphone-prototype), four child–parent dyads contributed remotely and two tested a PowerPoint simulation of the proposed phone interface. The two test families considered some content too basic after more than a year with diabetes. This identifies a concrete design issue—prior knowledge and time since diagnosis—not a population-wide estimate of what children prefer ([Nørlev et al., 2022](https://doi.org/10.2196/33955)).
+Participatory work is most informative when it shows which design decision changed and whose needs were represented. In the [Nørlev prototype](../../explorer.html#game-norlev-smartphone-prototype), four children and their parents contributed remotely; two children, each with a parent, tested a PowerPoint simulation of the proposed phone interface. The two test families considered some content too basic and suggested newly diagnosed users as a better audience. The children’s recorded diabetes durations were one and four years. This identifies a concrete design issue—prior knowledge and time since diagnosis—not a population-wide estimate of what children prefer ([Nørlev et al., 2022](https://doi.org/10.2196/33955)).
 
 MyDiabetic's iterative programme likewise connects clinical and family feedback to revisions, but its T1D eligibility required at least one year since diagnosis. Consequently, intended use by newly diagnosed children was not directly evaluated in the same population. Its six-completer beta learning assessment and its wider co-design participation answer different questions ([Novak, 2024](https://doi.org/10.2196/49478)). Clinical, commercial, nonprofit and lived-experience involvement are recorded separately in the catalogue; those labels alone do not identify design authority, representative participation or a commitment to maintenance.
 
-## Useful comparisons to test
 
-The most informative studies would isolate an actionable design choice: constrained introduction versus immediate multi-factor play; static explanation versus counterfactual replay; or the same learning task with and without decision-relevant narrative. Assessments should include delayed unfamiliar tasks and account for age, prior knowledge and time since diagnosis. These are proposed comparisons, not findings that one format is superior.
+## Separate learning programmes from continuing support
 
-Public access is a separate consideration. A promising research prototype may not be obtainable, while a maintained public product may have no independent outcome evaluation. The [availability chapter](../games/availability.qmd) addresses that distinction; [evaluation](../design/evaluation.qmd) specifies comparator selection, version archiving and assessment of adverse interpretations.
+The newly profiled entries make the intended-use distinction consequential. [Diabetes Journey](../../explorer.html#game-diabetes-journey) uses tailored educational activities and therapist reinforcement to address self-management barriers. [bant](../../explorer.html#game-bant) links continuing monitoring to data feedback and rewards. [Diactive-1](../../explorer.html#game-diactive-1) supports resistance training. They offer different forms of assistance, so neither use frequency nor a clinical measure supplies a common educational ranking.
+
+For bant, the randomised primary HbA1c analysis did not demonstrate benefit despite favourable satisfaction among responding app users. Journey's posted registry means lack adjusted treatment contrasts, and observed follow-up differs by arm and outcome. Diactive-1's secondary body-composition results concern an app-supported exercise programme with instruction and guidance; the app's independent contribution and learning transfer were not tested. Its 2025 primary metabolic result still requires full-text appraisal ([Goyal et al., 2017](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5495971/fullTextXML); [Driscoll et al., 2025 and linked registry](https://pmc.ncbi.nlm.nih.gov/articles/PMC11994281/); [Muñoz-Pardeza et al., 2026](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13140196/fullTextXML)).
+
+The design implication is to specify what support must continue and what capability should persist without it. A useful monitoring aid need not create retained knowledge; an educational programme should be assessed on the capability it claims to teach. A future component comparison could hold exercise, contact and curriculum constant while varying the app or game feature. That is a proposed test, not a result established by these trials.
+
+## Turn features into testable design hypotheses
+
+The catalogue is most useful when it helps formulate and test a design choice. Three statements must remain distinct: a product contains a feature; the feature could support a learning process; an experiment shows that changing that feature changes the outcome. Whole-package trials usually address the package, not each ingredient. The broader game-learning literature similarly distinguishes games versus nongame teaching from comparisons between versions of the same game. [Clark et al. (2016)](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4748544/fullTextXML).
+
+The following examples are proposed designs, not claims that the listed games already implement or validate them.
+
+| Learning need | Proposed activity and feedback | Observable test | Important competing explanation |
+|---|---|---|---|
+| Explain a delayed glucose response | Predict two fictional trajectories, change one scenario factor, compare, then explain the difference | Prediction and explanation for a new scenario without the original cues | Memorised interface rule or a simulation artefact |
+| Understand an injection routine and express concern | Order the steps, identify unfamiliar equipment, discuss the character's concern with an appropriate adult | Separate procedural-understanding and distress measures | Reassurance or adult attention rather than game-specific learning |
+| Estimate carbohydrate in unfamiliar portions | Estimate before receiving feedback, compare visual and numerical representations, then change the food/portion | New items and an assessment outside the original image set | Recognition of repeated pictures |
+| Support a peer without taking over | Encounter a social interruption, choose a response, consider consequences and justify an alternative | Unpractised dialogue or role-play scored for relevant communication | Repeating a socially desirable phrase without understanding |
+| Make a monitoring routine easier to sustain | Offer relevant data reflection and optional rewards linked to meaningful actions | Behaviour, burden and data quality over a stated period | Reward collection, logging without action, or altered reporting |
+
+Physiological detail should be selected against the first of these tasks, rather than accumulated for its own sake. A useful bridge from physiology to design is: misconception → relationship to preserve → simplification permitted → feedback required → assessment capable of detecting the misconception. A model that fits a trajectory does not by itself establish that a learner understands its causes. The [model-comparison chapter](../physiology/reference/29-model-comparison.qmd) distinguishes model purposes and validation tasks; educational evaluation must still test the learner’s understanding.
+
+## Use the overview to make a decision
+
+An educator can begin with a capability and learner role, then inspect games that practise that action. The next questions concern delivery: required support, language, access and the relationship between the available and evaluated version. If the objective cannot be matched to an activity and an assessment, the product should remain an exploratory resource rather than a recommended solution for that objective.
+
+A developer can use the matrix to identify contrasting approaches to the same problem. A quiz, a care routine and a simulation may all contain carbohydrate material while requiring different cognitive actions. Choosing one should produce a falsifiable hypothesis: what will the learner do better, what comparison will test the choice, and what result would show that the extra complexity was unnecessary? The same standard applies to T1D Simulator and other affiliated projects.
+
+A researcher can use the map to find an unresolved contrast. Comparing a game with usual care tests added value of the package. Comparing it with equally intensive nongame instruction tests a different question. Comparing two versions with the same curriculum and support can isolate a design ingredient. Outcomes should follow the target capability, with learner experience, psychosocial effects and clinical outcomes measured separately where relevant.
+
+## What the comparison contributes
+
+The catalogue offers a repertoire of activities and delivery arrangements. The studies show why acceptability, useful participation, learning, coping and clinical change need separate interpretations. Together they support a research agenda built around well-defined educational problems, rather than an undifferentiated question of whether “diabetes games work”.
+
+The strongest immediate use of the knowledgebase is to make a proposed intervention more precise: identify its learner, expose the action that carries the learning, select feedback that makes the result interpretable, and choose an outcome that can disconfirm the intended benefit. A future documented synthesis can then establish which patterns recur across studies, which depend on context and which remain promising design hypotheses.
 
 ## References
 
-[Novak, D. (2024) “A serious game (MyDiabetic) to support children's education in type 1 diabetes mellitus: Iterative participatory co-design and feasibility study”, *JMIR Serious Games*, 12, e49478.](https://doi.org/10.2196/49478)
-
-[Ebrahimpour, F. et al. (2015) ‘Effect of playing interactive computer game on distress of insulin injection among type 1 diabetic children’, *Iranian Journal of Pediatrics*, 25(3), e427.](https://doi.org/10.5812/ijp.25(3)2015.427)
-
-[Nørlev, J. et al. (2022) “Using distance communication for the user-centered development of a smartphone-based serious game for children with type 1 diabetes: Participatory design approach”, *JMIR Serious Games*, 10(1), e33955.](https://doi.org/10.2196/33955)
+- [Novak, D. (2024), A Serious Game (MyDiabetic) to Support Children's Education in Type 1 Diabetes Mellitus: Iterative Participatory Co-Design and Feasibility Study. JMIR Serious Games, 12, e49478.](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11109855/fullTextXML)
+- [Ebrahimpour, F. et al. (2015), Effect of playing interactive computer game on distress of insulin injection among type 1 diabetic children. Iranian Journal of Pediatrics, 25(3), e427.](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4505990/fullTextXML)
+- [Ahmadi, F. and Lucero, A. (2025; online 2024), Gaming the System: A Fun Continuous Glucose Monitor Interface Improves Glycemic Outcomes for Children. Journal of Diabetes Science and Technology.](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11572176/fullTextXML)
+- [Clark, D.B., Tanner-Smith, E.E. and Killingsworth, S.S. (2016), Digital Games, Design, and Learning. Review of Educational Research, 86(1), 79–122.](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4748544/fullTextXML)
+- [Nørlev, J. et al. (2022), Using distance communication for the user-centered development of a smartphone-based serious game for children with type 1 diabetes: Participatory design approach. JMIR Serious Games, 10(1), e33955.](https://doi.org/10.2196/33955)
 
 ## Abbreviation glossary
 
-**T1D - Type 1 diabetes.** An autoimmune disease requiring exogenous insulin because insulin-producing beta cells are destroyed.
+T1D — Type 1 diabetes.
+
+CGM — Continuous glucose monitoring.
+
+HbA1c — Glycated haemoglobin, a measure of average glycaemia rather than an educational outcome.
+
+WST — Web-based simulation training, the adult scenario-based intervention listed in the catalogue.

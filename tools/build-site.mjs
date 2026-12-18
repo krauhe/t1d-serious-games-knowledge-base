@@ -61,10 +61,20 @@ copyFileIfPresent('tools/site.js', 'site.js');
 copyFileIfPresent('tools/sidebar.js', 'sidebar.js');
 copyFileIfPresent('data/games.json', 'data/games.json');
 copyFileIfPresent('data/studies.json', 'data/studies.json');
+copyFileIfPresent('data/game-comparisons.json', 'data/game-comparisons.json');
 copyFileIfPresent('docs/reviews/2026-09-06_scientific-content-audit/source-access-register.json', 'docs/reviews/2026-09-06_scientific-content-audit/source-access-register.json');
 copyFileIfPresent('docs/reviews/2026-09-06_corrections/source-access.json', 'docs/reviews/2026-09-06_corrections/source-access.json');
+for (const directory of ['2026-10-15_synthesis-implementation', '2026-10-16_evidence-closeout']) {
+  for (const file of fs.readdirSync(path.join(projectRoot, 'docs/reviews', directory)).filter(file => /\.(?:json|md)$/.test(file))) {
+    copyFileIfPresent(`docs/reviews/${directory}/${file}`, `docs/reviews/${directory}/${file}`);
+  }
+}
 // Kildeaudit er downloadbare bilag, ikke ekstra kapitler i læseudgaven.
 for (const file of [
+  '2026-10-03_editorial-and-game-update.md',
+  '2026-10-03_scientific-content-audit/games-claims.json',
+  '2026-10-03_scientific-content-audit/learning-claims.json',
+  '2026-10-03_scientific-content-audit/physiology-map.json',
   '2026-09-16_learning-depth.md', '2026-09-16_physiology-restoration.md',
   '2026-09-16_regulatory-sources.md', '2026-09-16_content-depth-restoration.md',
   '2026-09-16_physiology-restoration/full-text-backlog.md',
@@ -199,13 +209,22 @@ function clearGeneratedChildren(directory) {
       try {
         fs.rmdirSync(target);
       } catch (error) {
-        if (!['EPERM', 'EBUSY'].includes(error?.code) || fs.readdirSync(target).length !== 0) throw error;
+        if (!['EPERM', 'EBUSY', 'ENOTEMPTY'].includes(error?.code) || !containsOnlyEmptyDirectories(target)) throw error;
       }
     } else {
       // Følg ikke symbolske links ud af den validerede outputmappe.
       fs.unlinkSync(target);
     }
   }
+}
+
+// A locked child directory can also prevent removal of its parent. Only an
+// entirely empty directory tree may survive cleanup; files and links fail closed.
+function containsOnlyEmptyDirectories(directory) {
+  return fs.readdirSync(directory, {withFileTypes:true}).every(entry =>
+    entry.isDirectory() && !entry.isSymbolicLink() &&
+    containsOnlyEmptyDirectories(path.join(directory, entry.name))
+  );
 }
 
 function copyFileIfPresent(sourceRelativePath, targetRelativePath) {
@@ -253,7 +272,7 @@ function renderMarkdown(markdown) {
   const withHighlights = withCallouts.replace(/==([^=\n]+)==/g, '<mark>$1</mark>');
   return marked.parse(withHighlights)
     .replace(/href="([^"]+)\.(qmd|md)(#[^"]*)?"/g, (match, target, extension, anchor = '') =>
-      /docs\/reviews\/2026-09-(?:16|22)_/.test(target) ? match : `href="${target}.html${anchor}"`)
+      /docs\/reviews\/(?:2026-09-(?:16|22)_|2026-10-03_editorial-and-game-update$|2026-10-(?:15_synthesis-implementation|16_evidence-closeout)\/)/.test(target) ? match : `href="${target}.html${anchor}"`)
     .replace(/<a href="(https?:\/\/[^\"]+)"/g, '<a target="_blank" rel="noopener noreferrer" href="$1"');
 }
 
@@ -326,7 +345,7 @@ function buildExplorer() {
   const games = readJson('data/games.json').games;
   const studies = readJson('data/studies.json').studies;
   const body = renderCatalogue(games, {
-    renderStudyDetails, studies,
+    renderStudyDetails, studies, comparisons:readJson('data/game-comparisons.json').records,
     imageFor(game) {
       const file = findPrivateImageName(game.id);
       return file ? `<img src="assets/game-images/${encodeURIComponent(file)}" alt="Representative image for ${escapeAttribute(game.title)}">` : '';
@@ -365,7 +384,7 @@ function renderStudyDetails(game) {
       '<li><strong>' + escapeHtml(domain.replaceAll('_', ' ')) + ':</strong> ' + escapeHtml(concern) + '</li>'
     ).join('');
     const sources = study.report_urls.map((url, index) =>
-      '<a href="' + escapeAttribute(url) + '" target="_blank" rel="noopener noreferrer">Read ' + escapeHtml(study.report_citation) + (index ? ' (alternative full-text route)' : '') + '</a>'
+      '<a href="' + escapeAttribute(url) + '" target="_blank" rel="noopener noreferrer">Source ' + (index + 1) + ': ' + escapeHtml(study.report_citation) + '</a>'
     ).join(' · ');
     return '<details class="study-appraisal"><summary>' + escapeHtml(study.report_citation) +
       '</summary><p><strong>Extraction:</strong> ' + escapeHtml(study.extraction_status) +

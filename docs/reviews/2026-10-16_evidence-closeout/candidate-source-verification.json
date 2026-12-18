@@ -1,0 +1,173 @@
+{
+  "reviewed_on": "2026-10-16",
+  "scope": "Targeted closeout of three candidates identified in the 15 October search; local retrieval/identity checks and reading boundaries, not a new comprehensive search or formal risk-of-bias certification. Full texts and private paths omitted.",
+  "sources": [
+    {
+      "id": "journey-results-metadata",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42176729&format=json",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42176729&format=json",
+      "status": 200,
+      "sha256": "adf98e34fdcb4b6f7f60b985958401e407391dcc7743ac49de245933e4e4c108",
+      "bytes": 1096,
+      "retrieved_at": "2026-10-16T05:55:01.697007+00:00",
+      "resource_identity": "Modi et al. (2026), A Pilot Randomized Controlled Clinical Trial to Improve Adherence Barriers for Adolescents with Type 1 Diabetes",
+      "content_check": "Bibliographic identity only; DOI 10.1016/j.jpeds.2026.115155, PMID 42176729. Full text unresolved."
+    },
+    {
+      "id": "diactive2025-metadata",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40802196&format=json",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40802196&format=json",
+      "status": 200,
+      "sha256": "936f386aa501667f7987ae67090a627204d1380ecf4fa2cf04659b517a2c08a2",
+      "bytes": 1168,
+      "retrieved_at": "2026-10-16T05:55:01.742531+00:00",
+      "resource_identity": "Muñoz-Pardeza et al. (2025), Effect of Diactive-1 mHealth-Supported Progressive Resistance Training on Insulin Requirements, Glycemic Stability, and Muscular Strength in Children and Adolescents With Type 1 Diabetes",
+      "content_check": "Bibliographic identity only; DOI 10.2337/dc25-0985, PMID 40802196. Original full text unresolved."
+    },
+    {
+      "id": "journey-registry",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT04404556",
+      "final_url": "https://clinicaltrials.gov/api/v2/studies/NCT04404556",
+      "status": 200,
+      "sha256": "4d655406520b519f6fa3ab370857d84186136b00d74ff8953685000da55b59db",
+      "bytes": 33418,
+      "retrieved_at": "2026-10-16T05:55:01.985668+00:00",
+      "resource_identity": "NCT04404556, Diabetes Journey",
+      "content_check": "Original sponsor-posted registry participant flow and outcome-specific results; not substituted for journal analyses."
+    },
+    {
+      "id": "diactive2026",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13140196/fullTextXML",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13140196/fullTextXML",
+      "status": 200,
+      "sha256": "3b69597ae346ce0324aad9f761a0a151bd07c604c6270ebbd87e60e5d8f75266",
+      "bytes": 139960,
+      "retrieved_at": "2026-10-16T05:55:03.001219+00:00",
+      "resource_identity": "Muñoz-Pardeza et al. (2026), Effects of Diactive-1–Supported Progressive Resistance Training on Body Composition in Youth With Type 1 Diabetes",
+      "content_check": "Complete original JATS XML; methods, main results, Table 2 and limitations inspected. PDF page-image verification unavailable; supplementary analyses not fully appraised."
+    },
+    {
+      "id": "journey2022",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9580427/fullTextXML",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9580427/fullTextXML",
+      "status": 200,
+      "sha256": "8b56d0b1926d84b79f23cb23f6ec4012c70537da78aa54b631dd3823c4f5a7a4",
+      "bytes": 227629,
+      "retrieved_at": "2026-10-16T05:55:02.310819+00:00",
+      "resource_identity": "Schmidt et al. (2022), Learning experience design of an mHealth self-management intervention for adolescents with type 1 diabetes",
+      "content_check": "Original full article XML; development, methods, usability tables and limitations inspected; existing PDF available."
+    },
+    {
+      "id": "journey-correction-html",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12042737/",
+      "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12042737/",
+      "status": 200,
+      "sha256": "f86d464ce9d0e28faa9bdb65a255d226912a0d76186ba5a0e746c9d97a36fd1d",
+      "bytes": 110553,
+      "retrieved_at": "2026-10-16T05:55:38.372864+00:00",
+      "resource_identity": "Driscoll et al. (2025), corrigendum to Diabetes Journey study design and participant characteristics",
+      "content_check": "Complete correction paragraph inspected; author affiliations only."
+    },
+    {
+      "id": "bant-xml",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5495971/fullTextXML",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5495971/fullTextXML",
+      "status": 200,
+      "sha256": "6339a7cf3b756ab0b446f51a12f9119af943fa940d9393322aa0998a4c22bf12",
+      "bytes": 136274,
+      "retrieved_at": "2026-10-16T05:56:32.727712+00:00",
+      "resource_identity": "Goyal et al. (2017), A Mobile App for the Self-Management of Type 1 Diabetes Among Adolescents: A Randomized Controlled Trial",
+      "content_check": "Complete original XML and existing PDF; DOI 10.2196/mhealth.7336, PMID 28630037. Methods, outcome tables, use categories and disclosures checked."
+    },
+    {
+      "id": "diactive-registry",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT06048757",
+      "final_url": "https://clinicaltrials.gov/api/v2/studies/NCT06048757",
+      "status": 200,
+      "sha256": "1d443a7e9ea76c4d11542404e60ceec55df77468d792be2e68232da47f18dd20",
+      "bytes": 20929,
+      "retrieved_at": "2026-10-16T05:56:32.905921+00:00",
+      "resource_identity": "NCT06048757, Diactive-1",
+      "content_check": "Original registry inspected for trial identity and linkage; usability and body-composition reports overlap."
+    },
+    {
+      "id": "diactivev2-registry",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07290868",
+      "final_url": "https://clinicaltrials.gov/api/v2/studies/NCT07290868",
+      "status": 200,
+      "sha256": "329f747921e453fec1fa599a7afbd69be65748dd513d71869ed59db25e58a801",
+      "bytes": 15045,
+      "retrieved_at": "2026-10-16T05:56:32.916713+00:00",
+      "resource_identity": "NCT07290868, Diactive-1 version 2.0",
+      "content_check": "Original registry inspected for identity; distinct subsequent trial, not additional results for NCT06048757."
+    },
+    {
+      "id": "journey2025-html",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11994281/",
+      "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11994281/",
+      "status": 200,
+      "sha256": "828b2a9f0556757dc9443cd39787eae561afb88604cf5595771d9c4cdf7f53a8",
+      "bytes": 267212,
+      "retrieved_at": "2026-10-16T05:57:19.777888+00:00",
+      "resource_identity": "Driscoll et al. (2025), Intervention to reduce barriers to type 1 diabetes self-management: Diabetes Journey study design and participant characteristics",
+      "content_check": "Complete PMC author-manuscript HTML and existing PDF; methods and allocation checked. Baseline report, not efficacy results."
+    },
+    {
+      "id": "diactive-usability-xml",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12004306/fullTextXML",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12004306/fullTextXML",
+      "status": 200,
+      "sha256": "12f4f720d972e6f002a454b1e155c412826df26e0dcedf7addaa1479b0518986",
+      "bytes": 88861,
+      "retrieved_at": "2026-10-16T05:58:52.134767+00:00",
+      "resource_identity": "Hormazábal-Aguayo et al. (2025), Evaluating the usability of Diactive-1: mHealth for personalized exercise and education in children and adolescents with type 1 diabetes",
+      "content_check": "Complete original XML and existing PDF; usability methods, Table 2 and limitations checked."
+    },
+    {
+      "id": "bant-trial",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT01899274",
+      "final_url": "https://clinicaltrials.gov/api/v2/studies/NCT01899274",
+      "status": 200,
+      "sha256": "64cdc38ef298be3785f10923237b85af8dc8cde794b69dc2d76556a00dfb91bd",
+      "bytes": 8760,
+      "retrieved_at": "2026-10-16T05:59:14.867976+00:00",
+      "resource_identity": "NCT01899274, bant randomised trial",
+      "content_check": "Original registry inspected for report/trial identity."
+    }
+  ],
+  "unsuccessful_routes": [
+    {
+      "id": "journey-results-publisher",
+      "url": "https://www.jpeds.com/article/S0022-3476(26)00183-6/fulltext",
+      "error": "HTTP Error 403: Forbidden",
+      "interpretation": "Access blocked; no original full text retrieved on this route."
+    },
+    {
+      "id": "journey-results-sciencedirect",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0022347626001836/pdfft",
+      "error": "HTTP Error 403: Forbidden",
+      "interpretation": "Access blocked; no original full text retrieved on this route."
+    },
+    {
+      "id": "diactive2026-pdf",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13140196/pdf/JCSM-17-e70257.pdf",
+      "status": 200,
+      "bytes": 1817,
+      "sha256": "4d6f619fd1e35e2320a075852adb1497cca5afbca751e7e244fd2b618b77451a",
+      "interpretation": "HTTP 200 returned an 1817-byte HTML verification page, not a PDF; not archived as a reading copy."
+    },
+    {
+      "id": "diactive2026-eupdf",
+      "url": "https://europepmc.org/articles/PMC13140196?pdf=render",
+      "error": "HTTP Error 403: Forbidden",
+      "interpretation": "Access blocked; no original full text retrieved on this route."
+    },
+    {
+      "id": "diactive2026-wileypdf",
+      "url": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/jcsm.70257",
+      "error": "HTTP Error 403: Forbidden",
+      "interpretation": "Access blocked; no original full text retrieved on this route."
+    }
+  ],
+  "proposal_sha256": "e4e796ed002bf2f3ef825e187a4b731711f4dcbb0f2b394ca1fdb3feff44eb7e"
+}

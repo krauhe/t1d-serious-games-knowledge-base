@@ -11,6 +11,10 @@ if (-not (Test-Path -LiteralPath (Join-Path $venvPath 'Scripts\python.exe'))) {
     if ($LASTEXITCODE -ne 0) { throw 'Could not create the isolated environment.' }
 }
 $conversionPython = Join-Path $venvPath 'Scripts\python.exe'
+# Older bundled pip rejects underscore/hyphen-normalised wheel names and falls
+# back to source builds on the CUDA-only index. Update only this isolated venv.
+& $conversionPython -m pip install --disable-pip-version-check --upgrade 'pip>=25,<27'
+if ($LASTEXITCODE -ne 0) { throw 'Isolated pip update failed.' }
 # CUDA 12.8-pakken understøtter RTX 50-serien; drivere ændres ikke af dette script.
 & $conversionPython -m pip install --disable-pip-version-check 'torch==2.11.0' 'torchvision==0.26.0' --index-url https://download.pytorch.org/whl/cu128
 if ($LASTEXITCODE -ne 0) { throw 'GPU dependency installation failed.' }

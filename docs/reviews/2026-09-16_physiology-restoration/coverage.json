@@ -1,11 +1,11 @@
 {
   "source": "T1D Simulator/docs/BG-SCIENCE.md",
-  "source_version": "2026-10-03-v2",
-  "source_sha256": "04dcda5f3df3034241927107fe56f09d4d4ac1ba75b6173ef26d228d320b1e0d",
+  "source_version": "2026-10-16-v1",
+  "source_sha256": "f14dd301c028e1d13622b0d85aa1ac21941c59c4405ed9565e11955b81297c0b",
   "hash_normalization": "UTF-8 text with LF line endings",
-  "generator_sha256": "00848190bcd72f1cd0bed5072e98f0efbe2ab38b7af345706792f5ff62561cdc",
+  "generator_sha256": "17eccfc1a7aca3821746feda23744b327501fbe708d122fe8b32372e1c96d986",
   "source_git_at_generation": {
-    "commit": "f8943e01c9db397303db30845218b186b5354013",
+    "commit": "244da116cc8bf93f74652c38649b3a30e207e271",
     "source_dirty": true
   },
   "mode": "Structural transfer from canonical source; no KB-specific scientific corrections; not independent source appraisal",
@@ -15,9 +15,9 @@
       "title": "How glucose moves through the body",
       "source_line": 91,
       "output": "knowledge/physiology/reference/01-glucose-distribution.qmd",
-      "source_words": 1457,
+      "source_words": 1449,
       "restored_words": 1442,
-      "output_sha256": "756868b128bce237b664a6aad6ecb0bd72acaf4781d979307f38ee27d8ab1909",
+      "output_sha256": "87cf9683c61acb241bd12f631f123373cc98f77619cff2572c32168d7d1730c6",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -25,9 +25,9 @@
       "title": "Hepatic glucose production",
       "source_line": 157,
       "output": "knowledge/physiology/reference/02-hepatic-glucose-production.qmd",
-      "source_words": 1729,
-      "restored_words": 1659,
-      "output_sha256": "bcd243c75bd33051aaae02e97883dabb1a814822910952277527803d36551887",
+      "source_words": 1677,
+      "restored_words": 1657,
+      "output_sha256": "5ed2a6633c4610ff2a07f1eb10ebd263f71b848cd1b2435098d3bfc1791d0822",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -35,9 +35,9 @@
       "title": "The kidneys in glucose homeostasis",
       "source_line": 230,
       "output": "knowledge/physiology/reference/03-renal-glucose-handling.qmd",
-      "source_words": 2146,
+      "source_words": 2119,
       "restored_words": 2112,
-      "output_sha256": "8387f8db724e70b28cce4e5befcdd5429dcf219a8e258e8df0ab33b178b6f3d6",
+      "output_sha256": "cc9217d61afe387c08d9c043135d1a857a5aa125d4de991048d22ba4655d130f",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -45,9 +45,9 @@
       "title": "The brain's glucose consumption",
       "source_line": 300,
       "output": "knowledge/physiology/reference/04-brain-glucose-consumption.qmd",
-      "source_words": 2830,
+      "source_words": 2770,
       "restored_words": 2759,
-      "output_sha256": "95997a42ba3db00758193688d4f77c50b4b3e41bd0e7621e1962a434be3029de",
+      "output_sha256": "f94cf7d495d7c12e1caca275d3606091a8886c5168be7207ddf6506088d88832",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -55,99 +55,99 @@
       "title": "Carbohydrates -- from mouth to blood glucose",
       "source_line": 383,
       "output": "knowledge/physiology/reference/05-carbohydrates.qmd",
-      "source_words": 6915,
-      "restored_words": 6879,
-      "output_sha256": "e7ab3175af33a900ce95f04c54348f452fbb9890d565803888087a8f232f7387",
+      "source_words": 6676,
+      "restored_words": 6665,
+      "output_sha256": "6390237bcefc5bd9079b987a013b10743d41adb52dcb876ec7ec83f0dabf3ce2",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "6",
       "title": "Fat and protein in postprandial glucose regulation",
-      "source_line": 608,
+      "source_line": 603,
       "output": "knowledge/physiology/reference/06-fat-and-protein.qmd",
-      "source_words": 2384,
-      "restored_words": 2364,
-      "output_sha256": "c0d9a2f0be7c9e7f5aa76eb60b53aac53a1115ba9091836b3873ccd54e78ccd3",
+      "source_words": 2388,
+      "restored_words": 2372,
+      "output_sha256": "151ce88c3dbc712eabd67662389558911e86ec05b3da3e52a250e70c32b754e4",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "7",
       "title": "Insulin -- from injection to effect",
-      "source_line": 690,
+      "source_line": 685,
       "output": "knowledge/physiology/reference/07-insulin-pharmacology.qmd",
-      "source_words": 3448,
-      "restored_words": 3251,
-      "output_sha256": "19657f695de87c1f0672042470f240d5c4033c304a104833ccb2613566f8a3b4",
+      "source_words": 3096,
+      "restored_words": 3079,
+      "output_sha256": "18f757635c600c2f390052b4661fd28c4217d3f23b364dade5788850874015b8",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "8",
       "title": "Aerobic exercise -- running, cycling, swimming",
-      "source_line": 803,
+      "source_line": 800,
       "output": "knowledge/physiology/reference/08-aerobic-exercise.qmd",
-      "source_words": 2861,
-      "restored_words": 2778,
-      "output_sha256": "fc34469ef2b41458ccc0521f5aa81c0aa48ce35e6dd63e6ce5eefee0ca338358",
+      "source_words": 2725,
+      "restored_words": 2712,
+      "output_sha256": "46f64f0d63b467db913e827731a02034e02d4db79cac21ab279c85557fae7202",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "9",
       "title": "Anaerobic training -- resistance training and sprinting",
-      "source_line": 894,
+      "source_line": 888,
       "output": "knowledge/physiology/reference/09-anaerobic-exercise.qmd",
-      "source_words": 3866,
-      "restored_words": 3677,
-      "output_sha256": "681b492cf66d7e2d22d7985f04d868eb8dcdbbcc2c185ef59b6f26e08f6a8450",
+      "source_words": 3590,
+      "restored_words": 3577,
+      "output_sha256": "803b8d50ba656170a1955ca3a1233b98b464e45a4673830e94ddecfd53156aee",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "10",
       "title": "Exercise-induced inflammation and impaired insulin action",
-      "source_line": 1002,
+      "source_line": 996,
       "output": "knowledge/physiology/reference/10-exercise-inflammation.qmd",
       "source_words": 1483,
       "restored_words": 1483,
-      "output_sha256": "5641093876e044976e62f1e7711f3fcbdced0a5e49db7648abcef9a3a6171dc0",
+      "output_sha256": "5598d83fd676ece6e2aa5546334dcd1500cee059b9be76529555f76e7ad021cd",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "10b",
       "title": "Relaxation, yoga and mindfulness: autonomic and glycaemic outcomes",
-      "source_line": 1051,
+      "source_line": 1045,
       "output": "knowledge/physiology/reference/10b-relaxation-yoga.qmd",
-      "source_words": 1352,
+      "source_words": 1333,
       "restored_words": 1319,
-      "output_sha256": "9e21fb4b04747bf84551ce347f23ce0516099e149c093850d9328b35ae4ce892",
+      "output_sha256": "ee7a461c316b9623ea3519637a9cf6157589c1f860049f2b5adff57b5ef4d89c",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "11",
       "title": "Counterregulatory hormones — the body's defense against hypoglycemia",
-      "source_line": 1110,
+      "source_line": 1104,
       "output": "knowledge/physiology/reference/11-counterregulatory-hormones.qmd",
-      "source_words": 2352,
-      "restored_words": 2333,
-      "output_sha256": "2456120b614d951d1efff642645ef57d09a719322d95fc2b57b8a7b9b0f112da",
+      "source_words": 2472,
+      "restored_words": 2464,
+      "output_sha256": "6f2e717bdc4cb9053f23f8768e0d40d445daaa60428c511566e454fc6ae7af44",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "12",
       "title": "The dawn phenomenon — pre-awakening glucose rise",
-      "source_line": 1205,
+      "source_line": 1200,
       "output": "knowledge/physiology/reference/12-dawn-phenomenon.qmd",
-      "source_words": 2219,
-      "restored_words": 2202,
-      "output_sha256": "a0afaf17b13a820d4e7c72cb86fc8683592c918bca02f230100c71196e234d97",
+      "source_words": 1895,
+      "restored_words": 1886,
+      "output_sha256": "df0991d9fb87da81edb678cfe0ff5086e12f4c743250ca09e67e9c08e8c04b7e",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "13",
-      "title": "The Somogyi effect — rebound hyperglycemia after nocturnal hypoglycemia",
-      "source_line": 1258,
+      "title": "The Somogyi hypothesis and post-hypoglycaemic hyperglycaemia",
+      "source_line": 1259,
       "output": "knowledge/physiology/reference/13-somogyi-effect.qmd",
-      "source_words": 1654,
-      "restored_words": 1635,
-      "output_sha256": "137bf8810b538be72927da58e45af29c5d1e0c4ba3a5ea49947b5013cabd45b6",
+      "source_words": 1650,
+      "restored_words": 1650,
+      "output_sha256": "c3cb8f9ed463333335c3b14339d10d7665b5650cff11c7f09ed32f625acaf28d",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -155,9 +155,9 @@
       "title": "Diurnal variation in insulin sensitivity",
       "source_line": 1327,
       "output": "knowledge/physiology/reference/14-diurnal-variation-isf.qmd",
-      "source_words": 3520,
+      "source_words": 3435,
       "restored_words": 3426,
-      "output_sha256": "c6f8d447ae6525830bec1b8159cffc77737911fdd6c37d7ff11b6fec087ad090",
+      "output_sha256": "88a7d7cfff1cc3caef86fe6bad5f2ee3826e6ef17815dbb7c8c121b82189146d",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
@@ -165,149 +165,149 @@
       "title": "Menstrual cycle and insulin requirements",
       "source_line": 1444,
       "output": "knowledge/physiology/reference/15-menstrual-cycle.qmd",
-      "source_words": 1742,
-      "restored_words": 1731,
-      "output_sha256": "16d6ea5cdaa8c3de8099d57093b8ad3114f710f983443ddc403a68df7de75f9f",
+      "source_words": 1698,
+      "restored_words": 1698,
+      "output_sha256": "57a1026cdad847a2c0800d7ceefbfb89135713eecd82cb175dbecd9ebca50169",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "16",
       "title": "Seasonal variation in glycemia and insulin requirements",
-      "source_line": 1503,
+      "source_line": 1506,
       "output": "knowledge/physiology/reference/16-seasonal-variation.qmd",
-      "source_words": 1501,
-      "restored_words": 1479,
-      "output_sha256": "7bb92414f14021198b69107eee2b853247651d1fd685045a28e96b9daf67524a",
+      "source_words": 1142,
+      "restored_words": 1136,
+      "output_sha256": "25a9191246e62d562c35fd66d9cdac3b5f5f2356e224ef765aa5cfdfc8bf4600",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "17",
       "title": "Acute illness and infection — sick-day physiology",
-      "source_line": 1556,
+      "source_line": 1558,
       "output": "knowledge/physiology/reference/17-illness-infection.qmd",
-      "source_words": 2106,
-      "restored_words": 2073,
-      "output_sha256": "df45b5e9b317c01ceff591335f61dbf58f3747d429c87cb33a7e19ad7794ab6e",
+      "source_words": 1822,
+      "restored_words": 1814,
+      "output_sha256": "f48f4a68f16a183c5907b9be22777a861acbd4513f7842b43bed436d45c3bbdf",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "18",
       "title": "Sleep and sleep deprivation",
-      "source_line": 1631,
+      "source_line": 1634,
       "output": "knowledge/physiology/reference/18-sleep-deprivation.qmd",
-      "source_words": 2354,
-      "restored_words": 2319,
-      "output_sha256": "65e8dbf49a40f9ca830e0ac8815063488a8ef0674bb444a248f73bbb8b9e9a5b",
+      "source_words": 2180,
+      "restored_words": 2176,
+      "output_sha256": "dcd7a45fe32ecfde2862e2f6f28663856f3775aa10d2d5a9ca526e62d922fe7f",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "19",
       "title": "Alcohol -- ethanol metabolism, gluconeogenesis, and delayed hypoglycemia",
-      "source_line": 1695,
+      "source_line": 1701,
       "output": "knowledge/physiology/reference/19-alcohol.qmd",
-      "source_words": 1057,
+      "source_words": 1046,
       "restored_words": 1046,
-      "output_sha256": "af2a29eb9045446677bb00d7b63a73ae755a329b30a47dcb08e7d7c09669cd42",
+      "output_sha256": "5219efb55a656c2338020835856f7b8f1a5a7da8c4eb2b1eed09c1b04786b7de",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "20",
       "title": "Psychological stress",
-      "source_line": 1754,
+      "source_line": 1759,
       "output": "knowledge/physiology/reference/20-psychological-stress.qmd",
-      "source_words": 2360,
-      "restored_words": 2331,
-      "output_sha256": "4df5e02f89ef02de2ab424d758e039d6623e661805a28518195f42d5496146ac",
+      "source_words": 2051,
+      "restored_words": 2047,
+      "output_sha256": "9687ef849a69d867a9b356107e319ba07c755d9faf9adf3a1b36ec8983206f20",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "21",
       "title": "Temperature and climate",
-      "source_line": 1836,
+      "source_line": 1840,
       "output": "knowledge/physiology/reference/21-temperature-climate.qmd",
-      "source_words": 980,
-      "restored_words": 952,
-      "output_sha256": "d656f8bd3243eeb470fc62efc32a929ed635e3b739297fb1c7c7bf49a151712a",
+      "source_words": 927,
+      "restored_words": 919,
+      "output_sha256": "1ca6af7fba4663bdbed53c57a2d4df7ce10f5a8819fbec1543d2d934b0102499",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "22",
       "title": "Injection site, technique, and lipohypertrophy",
-      "source_line": 1896,
+      "source_line": 1899,
       "output": "knowledge/physiology/reference/22-injection-site.qmd",
-      "source_words": 2099,
-      "restored_words": 2058,
-      "output_sha256": "f900116e5b24b082ca451c774c1c0818300bfb314f26ad25b84bad48c9137ae7",
+      "source_words": 2072,
+      "restored_words": 2062,
+      "output_sha256": "dea4fe93ee56d3deec495fd4abb32627dffd78d8a415ff6aa352624c519e1923",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "23",
       "title": "Ketone bodies and diabetic ketoacidosis",
-      "source_line": 1967,
+      "source_line": 1970,
       "output": "knowledge/physiology/reference/23-ketones-dka.qmd",
-      "source_words": 3214,
-      "restored_words": 3121,
-      "output_sha256": "1c9cceecce52d251e856e4ecc99a64befc13dcf13f203a6f10831331482dabc2",
+      "source_words": 3074,
+      "restored_words": 3068,
+      "output_sha256": "b43081aa11469082b0d038d156153ac3770668ee2923c7f1e80c3619f0908c1c",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "24",
       "title": "Insulin overdose and the limitations of counterregulation",
-      "source_line": 2083,
+      "source_line": 2088,
       "output": "knowledge/physiology/reference/24-insulin-overdose.qmd",
-      "source_words": 1443,
-      "restored_words": 1417,
-      "output_sha256": "1abebc6787b3f5e1a94bd2ebd9cc00b782f063c8e3edec7256ab4f8f6676e8a7",
+      "source_words": 1346,
+      "restored_words": 1339,
+      "output_sha256": "0a9519e5c1f4fb94d65c944731f727a88990e6a1db09999f59b0e4694b0d3cdf",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "25",
       "title": "Non-linearity in insulin action — threshold effects and dose-response saturation",
-      "source_line": 2145,
+      "source_line": 2147,
       "output": "knowledge/physiology/reference/25-nonlinear-insulin.qmd",
-      "source_words": 2628,
-      "restored_words": 2549,
-      "output_sha256": "b69c8cd4415bac49d0d90a1927cddedfcc81004e0abb4a487139dbfcdcf85a51",
+      "source_words": 2407,
+      "restored_words": 2400,
+      "output_sha256": "470b8e2dcd26c9b824416edcdfbcec6032c67c806d45c76c42932f194f75c68a",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "26",
       "title": "Glucotoxicity — hyperglycemia-induced insulin resistance and tissue damage",
-      "source_line": 2252,
+      "source_line": 2258,
       "output": "knowledge/physiology/reference/26-glucotoxicity.qmd",
-      "source_words": 3276,
-      "restored_words": 3254,
-      "output_sha256": "dfb52c2d91683c68debf6ff79ff4322e64d18e9cc166a3765db5cb3c4061838c",
+      "source_words": 3241,
+      "restored_words": 3230,
+      "output_sha256": "8de308e03470ca0a107699a212ca6d0162b705816d86b95cf628ee383dc35ee6",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "27",
       "title": "CGM technology — continuous glucose monitoring sensors and algorithms",
-      "source_line": 2361,
+      "source_line": 2371,
       "output": "knowledge/physiology/reference/27-cgm-technology.qmd",
-      "source_words": 1619,
+      "source_words": 1604,
       "restored_words": 1599,
-      "output_sha256": "89a9096fcbc838bafc5c62f16c6863ff55ba99d5bb4d7d3a5125dd421997d5fe",
+      "output_sha256": "f4487aca6bdc1744a12bd019b7ff6d1c4684ba0bff2ecea05b8cefb25c66efbb",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "28",
       "title": "Mathematical models of glucose-insulin dynamics in research",
-      "source_line": 2443,
+      "source_line": 2453,
       "output": "knowledge/physiology/reference/28-mathematical-models.qmd",
-      "source_words": 2241,
-      "restored_words": 2241,
-      "output_sha256": "d12d1302f54c7db058ec42630bf57bce20f9b31f86369daca16448bf35404fff",
+      "source_words": 2217,
+      "restored_words": 2217,
+      "output_sha256": "7a6d1e193a479f23bb29924cfa8a502aa7973bdb0648281742ed22f01760bd6d",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     },
     {
       "id": "29",
       "title": "Comparison of major T1D glucose-insulin research models",
-      "source_line": 2528,
+      "source_line": 2538,
       "output": "knowledge/physiology/reference/29-model-comparison.qmd",
-      "source_words": 3560,
-      "restored_words": 3538,
-      "output_sha256": "c82e7ff351c987cbbb2764387e2657e159e312bc602c86cb08dfb3dd447fe852",
+      "source_words": 3489,
+      "restored_words": 3482,
+      "output_sha256": "768d50799a26ed610f28a9b5986650f0093315bd22726dc5d1ab57cb047f15f2",
       "coverage": "Transferred without scientific rewriting; source appraisal incomplete"
     }
   ],
@@ -315,22 +315,22 @@
     {
       "section": "1",
       "reason": "Affiliated simulator implementation footer",
-      "original": "*Implementation: see [§3 in MODEL-IMPLEMENTATION.md](MODEL-IMPLEMENTATION.md#glucose) for the represented glucose compartments and disposal terms.*"
+      "original": "*Implementation: see [§3 in MODEL-IMPLEMENTATION.md](MODEL-IMPLEMENTATION.md#glucose).*"
     },
     {
       "section": "2",
       "reason": "Affiliated simulator implementation footer",
-      "original": "*Implementation: see [§3 Glucose — The Body's Fuel in MODEL-IMPLEMENTATION.md](MODEL-IMPLEMENTATION.md#glucose) and [§7 Stress Hormones in MODEL-IMPLEMENTATION.md](MODEL-IMPLEMENTATION.md#stress-hormones) for the simulator implementation. NB: the simulator models a basal EGP rate (EGP0) suppressed by insulin and amplified by stress hormones (acute and chronic). Glycogen-vs-gluconeogenesis split, the portal-peripheral insulin gradient asymmetry, and the substrate-specific kinetics are abstracted away. Glycogen depletion limits acute counterregulation in the simulator.*"
+      "original": "*Implementation: see [§3 Glucose — The Body's Fuel in MODEL-IMPLEMENTATION.md](MODEL-IMPLEMENTATION.md#glucose) and [§7 Stress Hormones in MODEL-IMPLEMENTATION.md](MODEL-IMPLEMENTATION.md#stress-hormones).*"
     },
     {
       "section": "3",
       "reason": "Affiliated simulator implementation footer",
-      "original": "*Implementation: see [§3 in MODEL-IMPLEMENTATION.md](MODEL-IMPLEMENTATION.md#glucose). The renal excretion term uses a selected threshold of 9 mmol/L; it does not individually represent renal gluconeogenesis, nephron-level splay, hyperfiltration or SGLT-inhibitor pharmacology.*"
+      "original": "*Implementation: see [§3 in MODEL-IMPLEMENTATION.md](MODEL-IMPLEMENTATION.md#glucose).*"
     },
     {
       "section": "4",
       "reason": "Affiliated simulator implementation footer",
-      "original": "*Implementation: see [§3 in MODEL-IMPLEMENTATION.md](MODEL-IMPLEMENTATION.md#glucose). F01 is a lumped insulin-independent glucose-disposal term, including brain and other tissues, rather than a directly measured cerebral metabolic rate. Its low-glucose adjustment does not establish a universal symptom or injury threshold. Regional metabolism, explicit blood–brain barrier transport, cerebral glycogen dynamics, alternative-fuel use and DKA-associated cerebral injury are not individually represented by that term.*"
+      "original": "*Implementation: see [§3 in MODEL-IMPLEMENTATION.md](MODEL-IMPLEMENTATION.md#glucose).*"
     },
     {
       "section": "4",
@@ -340,12 +340,12 @@
     {
       "section": "5",
       "reason": "Affiliated simulator implementation footer",
-      "original": "*Implementation: see [Food — From Plate to Bloodstream in MODEL-IMPLEMENTATION.md](MODEL-IMPLEMENTATION.md#food). Model-specific absorption structures, assumptions and calibration belong in the implementation chapter and §§28–29; physiological observations above do not directly validate fixed modifier tables.*"
+      "original": "*Implementation: see [Food — From Plate to Bloodstream in MODEL-IMPLEMENTATION.md](MODEL-IMPLEMENTATION.md#food).*"
     },
     {
       "section": "6",
       "reason": "Affiliated simulator implementation footer",
-      "original": "*Implementation: see [Food — From Plate to Bloodstream](MODEL-IMPLEMENTATION.md#food) and [FFA-Induced Insulin Resistance](MODEL-IMPLEMENTATION.md#ffa-resistance) in MODEL-IMPLEMENTATION.md.*"
+      "original": "*Implementation: see [Food — From Plate to Bloodstream](MODEL-IMPLEMENTATION.md#food) and [FFA-Induced Insulin Resistance](MODEL-IMPLEMENTATION.md#ffa-resistance).*"
     },
     {
       "section": "6",
@@ -355,7 +355,7 @@
     {
       "section": "7",
       "reason": "Affiliated simulator implementation footer",
-      "original": "*Implementation: see [§4 Insulin — The Key to the Cells in MODEL-IMPLEMENTATION.md](MODEL-IMPLEMENTATION.md#insulin) for the simulator implementation. NB: the simulator (a) uses a two-compartment Hovorka 2004 SC absorption cascade (S1 → S2 → plasma I) with a single absorption rate constant per insulin source rather than resolving hexamer → dimer → monomer dissociation kinetics; (b) does not differentiate insulin analogues by molecular chemistry — calibration is via lumped Tmax and bioavailability for each insulin \"type\" rather than via the analogue-specific dissociation constants; (c) does not model dose-volume-dependent absorption slowing for large boluses; (d) does not model hepatic first-pass extraction (since SC-injected insulin bypasses portal delivery, the simplification is appropriate for the SC-therapy context but excludes the modelling of physiological/intra-portal infusion modes); (e) does not represent insulin antibodies, lipohypertrophy, or regional injection-site variability as state variables; (f) represents insulin signaling at the kinetic-rate level (x1 transport, x2 disposal, x3 EGP suppression remote effects) rather than as explicit IR–IRS–PI3K–Akt–AS160 cascades. The intra-injection variability noted above is partially captured via a CV ≈ 25% on the absorption time constant (see §13 Variability in MODEL-IMPLEMENTATION.md).*"
+      "original": "*Implementation: see [§4 Insulin — The Key to the Cells in MODEL-IMPLEMENTATION.md](MODEL-IMPLEMENTATION.md#insulin).*"
     },
     {
       "section": "7",
@@ -365,17 +365,17 @@
     {
       "section": "8",
       "reason": "Affiliated simulator implementation footer",
-      "original": "*Implementation: see [Activity -- Four Activity Types with Different Physiology in MODEL-IMPLEMENTATION.md](MODEL-IMPLEMENTATION.md#activity) for the simulator implementation. NB: the simulator uses the Rashid/Resalat extended Hovorka model with a discrete fast (contraction-mediated) and slow (PEIS) component; substrate switching between CHO and fat oxidation is not represented; AMPK / Ca²⁺ / Rac1 activation is collapsed into a single contraction-effect surrogate; and the SC insulin-absorption acceleration during exercise is approximated by a heart-rate-scaled rate constant rather than mechanistic blood-flow / temperature compartments.*"
+      "original": "*Implementation: see [Activity -- Four Activity Types with Different Physiology in MODEL-IMPLEMENTATION.md](MODEL-IMPLEMENTATION.md#activity).*"
     },
     {
       "section": "9",
       "reason": "Affiliated simulator implementation footer",
-      "original": "*Implementation: see [§Activity — Four Activity Types with Different Physiology in MODEL-IMPLEMENTATION.md](MODEL-IMPLEMENTATION.md#activity) for the simulator implementation. The simulator separates contraction-mediated uptake, exercise-specific hepatic glucose production, delayed insulin-mediated sensitivity, perfusion-dependent insulin absorption and muscle-glycogen turnover. Strength training uses a smooth fourth-order Hill latency gate with a 150-minute half-onset time for its insulin-mediated sensitivity response. This keeps the response near baseline during a 45-minute bout and early recovery, consistent with Young et al. (2023), while avoiding an unsupported biological switch at one exact minute. The half-onset time is a conservative implementation parameter rather than an identified molecular constant. The exercise-specific hepatic response is shared by all fictional characters; only the existing weight-based body scale changes. The absolute contraction flux is scaled around the 70 kg reference because the game has no independent lean-mass state. Plasma lactate and MCT1/MCT4 transport are not explicit states; their net hepatic contribution is aggregated in the exercise-specific hepatic-drive term. Prandial state and time of day affect the shared insulin and circadian physiology but are not resistance-specific parameters.*"
+      "original": "*Implementation: see [§Activity — Four Activity Types with Different Physiology in MODEL-IMPLEMENTATION.md](MODEL-IMPLEMENTATION.md#activity).*"
     },
     {
       "section": "10b",
       "reason": "Affiliated simulator implementation footer",
-      "original": "*Implementation: see [Stress hormones in MODEL-IMPLEMENTATION.md](MODEL-IMPLEMENTATION.md#stress-hormones) for the generic stress-input representation. No practice-specific hormonal, autonomic or glycaemic effect is established by that implementation.*"
+      "original": "*Implementation: see [Stress hormones in MODEL-IMPLEMENTATION.md](MODEL-IMPLEMENTATION.md#stress-hormones).*"
     },
     {
       "section": "10b",
@@ -385,32 +385,17 @@
     {
       "section": "11",
       "reason": "Affiliated simulator implementation footer",
-      "original": "> 🔧 **Implementation:** See [Stress Hormones — The Body's Counterplay](MODEL-IMPLEMENTATION.md#stress-hormones) in MODEL-IMPLEMENTATION for how this is modeled in the simulator."
+      "original": "*Implementation: see [Stress Hormones — The Body's Counterplay](MODEL-IMPLEMENTATION.md#stress-hormones).*"
     },
     {
       "section": "12",
       "reason": "Affiliated simulator implementation footer",
-      "original": "> 🔧 **Implementation:** See [The Dawn Phenomenon and Circadian Insulin Sensitivity](MODEL-IMPLEMENTATION.md#dawn) in MODEL-IMPLEMENTATION for how this is modeled."
-    },
-    {
-      "section": "13",
-      "reason": "Affiliated simulator implementation footer",
-      "original": "> 🔧 **Implementation:** Not separately modeled in the simulator; emerges from interaction of the counterregulatory hormone model and basal insulin pharmacokinetics."
+      "original": "*Implementation: see [The Dawn Phenomenon and Circadian Insulin Sensitivity](MODEL-IMPLEMENTATION.md#dawn).*"
     },
     {
       "section": "14",
       "reason": "Affiliated simulator implementation footer",
-      "original": "> 🔧 **Implementation:** See [The Dawn Phenomenon and Circadian Insulin Sensitivity](MODEL-IMPLEMENTATION.md#dawn) in MODEL-IMPLEMENTATION for how this is modeled in the simulator. The simulator uses a ~50% peak-to-trough ISF amplitude (1.20 → 0.70 → 1.20) based on the Toffanin (2013) virtual-patient curve, dampened relative to algorithm-design references. This is an engineering heuristic for educational realism — it is *not* a population-validated T1D physiological curve (Hinshaw 2013 found no statistically significant population-wide diurnal SI rhythm in T1D adults). The choice should be revisited if better quantitative human T1D data become available."
-    },
-    {
-      "section": "15",
-      "reason": "Affiliated simulator implementation footer",
-      "original": "> 🔧 **Implementation:** Not currently modeled in the simulator (deferred — see TODO #24)."
-    },
-    {
-      "section": "16",
-      "reason": "Affiliated simulator implementation footer",
-      "original": "> 🔧 **Implementation:** Not separately modeled in the simulator (subsumed into §21 Temperature/climate effects on insulin absorption)."
+      "original": "*Implementation: see [The Dawn Phenomenon and Circadian Insulin Sensitivity](MODEL-IMPLEMENTATION.md#dawn).*"
     },
     {
       "section": "16",
@@ -420,32 +405,27 @@
     {
       "section": "17",
       "reason": "Affiliated simulator implementation footer",
-      "original": "> 🔧 **Implementation:** Not currently modeled as a discrete event in the simulator. Components (cytokine-induced insulin resistance, counterregulatory hormone activation) draw on the same physiological pathways modeled in [Stress Hormones](MODEL-IMPLEMENTATION.md#stress-hormones) and [Inflammation/FFA Resistance](MODEL-IMPLEMENTATION.md#ffa-resistance)."
+      "original": "*Implementation: see [Stress Hormones](MODEL-IMPLEMENTATION.md#stress-hormones) and [Inflammation/FFA Resistance](MODEL-IMPLEMENTATION.md#ffa-resistance).*"
     },
     {
       "section": "18",
       "reason": "Affiliated simulator implementation footer",
-      "original": "> 🔧 **Implementation:** Not currently modeled in the simulator. Sleep effects (cortisol elevation, sympathetic tone, ISF reduction) are subsumed into the [Stress Hormones](MODEL-IMPLEMENTATION.md#stress-hormones) framework if the player simulates a stressed/sleep-deprived state by adjusting stress inputs."
-    },
-    {
-      "section": "19",
-      "reason": "Affiliated simulator implementation footer",
-      "original": "> 🔧 **Implementation:** Not currently modeled in the simulator (deferred -- see TODO #28)."
+      "original": "*Implementation: see [Stress Hormones](MODEL-IMPLEMENTATION.md#stress-hormones).*"
     },
     {
       "section": "20",
       "reason": "Affiliated simulator implementation footer",
-      "original": "> 🔧 **Implementation:** Acute psychological stress effects are subsumed into the [Stress Hormones](MODEL-IMPLEMENTATION.md#stress-hormones) framework. The simulator's stress-hormone driver is intentionally agnostic to the trigger (illness, exercise overshoot, psychological stress)."
+      "original": "*Implementation: see [Stress Hormones](MODEL-IMPLEMENTATION.md#stress-hormones).*"
     },
     {
       "section": "21",
       "reason": "Affiliated simulator implementation footer",
-      "original": "> 🔧 **Implementation:** Not currently modeled as a discrete temperature input. The exercise-induced absorption acceleration is partly captured in the activity model — see [Activity Effects on Insulin and Glucose](MODEL-IMPLEMENTATION.md#activity)."
+      "original": "*Implementation: see [Activity Effects on Insulin and Glucose](MODEL-IMPLEMENTATION.md#activity).*"
     },
     {
       "section": "22",
       "reason": "Affiliated simulator implementation footer",
-      "original": "> 🔧 **Implementation:** Not currently modeled as a discrete site selection in the simulator. The Hovorka two-compartment subcutaneous absorption model used (see [Insulin Absorption](MODEL-IMPLEMENTATION.md#insulin)) implicitly represents abdominal-region kinetics, the most common site in clinical practice."
+      "original": "*Implementation: see [Insulin Absorption](MODEL-IMPLEMENTATION.md#insulin).*"
     },
     {
       "section": "22",
@@ -455,27 +435,22 @@
     {
       "section": "23",
       "reason": "Affiliated simulator implementation footer",
-      "original": "> 🔧 **Implementation:** See [Ketones and Ketoacidosis (DKA)](MODEL-IMPLEMENTATION.md#ketones) in MODEL-IMPLEMENTATION for how this is modeled in the simulator. Note: as of 2026-06-06 the CPT-1 gate is fed by a combined hepatic FFA pool — adipose-lipolysis-derived FFA plus a weighted fraction of the dietary (chylomicron-remnant + LPL-spillover) pool — so the dietary-fat contribution to ketogenesis discussed above is now represented in lumped form. The chain-length-specific medium-chain triglyceride (MCT) pathway, which bypasses CPT-1 entirely, remains unmodeled and is the residual documented gap relative to the reference physiology."
+      "original": "*Implementation: see [Ketones and Ketoacidosis (DKA)](MODEL-IMPLEMENTATION.md#ketones).*"
     },
     {
       "section": "24",
       "reason": "Affiliated simulator implementation footer",
-      "original": "> 🔧 **Implementation:** Insulin overdose is not a separately modeled scenario; it emerges from the existing insulin pharmacokinetic and counterregulatory hormone models — see [Insulin Pharmacokinetics](MODEL-IMPLEMENTATION.md#insulin) and [Stress Hormones](MODEL-IMPLEMENTATION.md#stress-hormones)."
+      "original": "*Implementation: see [Insulin Pharmacokinetics](MODEL-IMPLEMENTATION.md#insulin) and [Stress Hormones](MODEL-IMPLEMENTATION.md#stress-hormones).*"
     },
     {
       "section": "25",
       "reason": "Affiliated simulator implementation footer",
-      "original": "> 🔧 **Implementation:** The simulator applies a Hill target to the muscle transport and disposal channels (`x1`/`x2`; EC50 55 mU/L, n = 1.5), and post-exercise insulin sensitivity shifts that EC50 leftward. Adipose anti-lipolysis already uses a separate Hill response. The hepatic `x3` channel remains a documented linear early-response approximation because a literal plasma-referenced hepatic Hill curve was incompatible with the model's basal insulin scale. See [Non-linear Insulin Dose-Response](MODEL-IMPLEMENTATION.md#nonlinear-insulin) and the [implementation decision](reviews/2026-06-13_nonlinear-insulin-dose-response-decision.md)."
+      "original": "*Implementation: see [Non-linear Insulin Dose-Response](MODEL-IMPLEMENTATION.md#nonlinear-insulin).*"
     },
     {
       "section": "26",
       "reason": "Affiliated simulator implementation footer",
-      "original": "**Active in simulator**"
-    },
-    {
-      "section": "26",
-      "reason": "Affiliated simulator implementation footer",
-      "original": "> 🔧 **Implementation:** See [Glucotoxic Insulin Resistance](MODEL-IMPLEMENTATION.md#glucotoxicity) in MODEL-IMPLEMENTATION for how this is modeled."
+      "original": "*Implementation: see [Glucotoxic Insulin Resistance](MODEL-IMPLEMENTATION.md#glucotoxicity).*"
     },
     {
       "section": "26",
@@ -485,12 +460,12 @@
     {
       "section": "27",
       "reason": "Affiliated simulator implementation footer",
-      "original": "> 🔧 **Implementation:** See [CGM Sensor Modeling](MODEL-IMPLEMENTATION.md#cgm) in MODEL-IMPLEMENTATION for how the simulator's CGM is modeled (lag, noise, calibration drift)."
+      "original": "*Implementation: see [CGM Sensor Modeling](MODEL-IMPLEMENTATION.md#cgm).*"
     },
     {
       "section": "29",
       "reason": "Affiliated simulator implementation footer",
-      "original": "> 🔧 **Implementation:** See [the Hovorka-based core model](MODEL-IMPLEMENTATION.md#core-model) for the T1D Simulator implementation. The research models compared above are not all implemented there."
+      "original": "*Implementation: see [the Hovorka-based core model](MODEL-IMPLEMENTATION.md#core-model).*"
     }
   ]
 }

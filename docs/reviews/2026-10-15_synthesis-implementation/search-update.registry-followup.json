@@ -1,0 +1,24 @@
+[
+  {
+    "sha256": "b548342fd454a774d6da22554661b106077eccc07761be60988721e140e566a9",
+    "title": "Mobile Application-delivered Resistance Program for Children and Adolescents With Type 1 Diabetes (Diactive-1)",
+    "overallStatus": "COMPLETED",
+    "status": 200,
+    "purpose": "Exact registry follow-up from candidate primary publications; separate from CT1 search denominator",
+    "hasResults": false,
+    "retrieved_at": "2026-10-15T21:01:21.4808802Z",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT06048757",
+    "id": "NCT06048757"
+  },
+  {
+    "sha256": "a8777608fc3ca3c79fa7f85163e9ddf5655f83d6c6930b0f48ab67265e0248a2",
+    "title": "Diactive-1: Scaled-up Personalized mHealth Program for Youth With Type 1 Diabetes",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "status": 200,
+    "purpose": "Exact registry follow-up from candidate primary publications; separate from CT1 search denominator",
+    "hasResults": false,
+    "retrieved_at": "2026-10-15T21:01:21.6707156Z",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07290868",
+    "id": "NCT07290868"
+  }
+]

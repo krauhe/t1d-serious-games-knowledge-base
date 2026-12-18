@@ -1,13 +1,13 @@
 ---
 title: "Relaxation, yoga and mindfulness: autonomic and glycaemic outcomes"
 description: "Detailed physiological reference: mechanisms, quantitative evidence and limitations."
-source-version: "2026-10-03-v2"
+source-version: "2026-10-16-v1"
 status: "Canonical physiology reference; source appraisal varies by claim"
 ---
 
 <!-- Generated from BG-SCIENCE.md; make scientific changes in the canonical source. -->
 
-[Physiology contents and evidence scope](../index.qmd) · Source version 2026-10-03-v2.
+[Physiology contents and evidence scope](../index.qmd) · Source version 2026-10-16-v1.
 
 <a id="relaxation-yoga"></a>
 
@@ -17,15 +17,15 @@ The evidence is uneven. Reviews predominantly concern type 2 diabetes (T2D), whe
 
 ### Mechanistic routes and measurement boundaries
 
-**Stress-endocrine regulation.** Activation of the hypothalamic–pituitary–adrenal (HPA) axis and sympathoadrenal pathways affects hepatic glucose production, substrate mobilisation and insulin action. Cortisol modifies gluconeogenic gene expression and has permissive effects on other counterregulatory hormones; this is not equivalent to an immediate fixed glucose-lowering response when perceived stress falls ([Hatting et al., 2017](https://pubmed.ncbi.nlm.nih.gov/28868790/); see §[§2](02-hepatic-glucose-production.qmd) and 20).
+Stress-endocrine regulation. Activation of the hypothalamic–pituitary–adrenal (HPA) axis and sympathoadrenal pathways affects hepatic glucose production, substrate mobilisation and insulin action. Cortisol modifies gluconeogenic gene expression and has permissive effects on other counterregulatory hormones; this is not equivalent to an immediate fixed glucose-lowering response when perceived stress falls ([Hatting et al., 2017](https://pubmed.ncbi.nlm.nih.gov/28868790/); see §§2 and 20).
 
 [Pascoe et al. (2017)](https://pubmed.ncbi.nlm.nih.gov/28963884/) reviewed 42 randomised trials comparing yoga-containing interventions with active controls and reported changes in several stress-related physiological measures, including waking and evening cortisol. The accessible abstract does not supply a transferable percentage reduction in cortisol exposure. It also groups heterogeneous interventions and populations. It supports investigating the endocrine pathway, not assigning an eight-week programme a universal 15–25% cortisol reduction.
 
-**Respiratory manipulation and cardiac autonomic indices.** Heart rate variability (HRV) measures variation between successive heartbeats. Its interpretation depends on respiration and the selected metric. At six breaths per minute, the respiratory oscillation is approximately 0.1 Hz, within the conventional low-frequency band rather than the 0.15–0.40 Hz high-frequency band. An increase in high-frequency power therefore cannot simply be assumed to represent the response to this breathing rate.
+Respiratory manipulation and cardiac autonomic indices. Heart rate variability (HRV) measures variation between successive heartbeats. Its interpretation depends on respiration and the selected metric. At six breaths per minute, the respiratory oscillation is approximately 0.1 Hz, within the conventional low-frequency band rather than the 0.15–0.40 Hz high-frequency band. An increase in high-frequency power therefore cannot simply be assumed to represent the response to this breathing rate.
 
 In a randomised-order crossover experiment, 59 healthy adults aged 18–26 completed 5-, 10-, 15- and 20-minute paced-breathing conditions and a neutral-documentary control. Root mean square of successive differences (RMSSD), a time-domain HRV index, was higher during all breathing conditions than during control; reported condition contrasts had absolute effect sizes *d* = 1.14–1.26. Longer sessions did not increase the RMSSD response. After cessation, the breathing conditions did not differ from control under the study's multiplicity-adjusted criterion, although spontaneous respiratory frequency remained lower. Diabetes was an exclusion criterion, and glucose, insulin and cortisol were not outcomes ([Laborde et al., 2021](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8656666/fullTextXML), Methods and Tables 1–3).
 
-**Behavioural and movement components.** Improved mood, reduced distress, greater physical activity or more consistent self-management could mediate a glycaemic effect without a large direct autonomic action on glucose disposal. These remain competing explanations unless the intervention measures them and tests mediation. For example, the adolescent yoga trial combined postures, breathing, relaxation and meditation with instructor-led sessions; it did not isolate a breathing-only component or measure the proposed hormonal pathway ([Maurya et al., 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12168419/)).
+Behavioural and movement components. Improved mood, reduced distress, greater physical activity or more consistent self-management could mediate a glycaemic effect without a large direct autonomic action on glucose disposal. These remain competing explanations unless the intervention measures them and tests mediation. For example, the adolescent yoga trial combined postures, breathing, relaxation and meditation with instructor-led sessions; it did not isolate a breathing-only component or measure the proposed hormonal pathway ([Maurya et al., 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12168419/)).
 
 ### What the outcome literature shows
 

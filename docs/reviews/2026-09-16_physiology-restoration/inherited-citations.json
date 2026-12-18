@@ -235,12 +235,14 @@
     "labels": [
       "Bisgaard Bengtsen and Møller, 2021",
       "PubMed",
-      "Bengtsen & Møller, 2021"
+      "Bengtsen & Møller, 2021",
+      "Bisgaard Bengtsen and Møller (2021)"
     ],
     "used_in": [
       "knowledge/physiology/reference/02-hepatic-glucose-production.qmd",
       "knowledge/physiology/reference/06-fat-and-protein.qmd",
-      "knowledge/physiology/reference/09-anaerobic-exercise.qmd"
+      "knowledge/physiology/reference/09-anaerobic-exercise.qmd",
+      "knowledge/physiology/reference/11-counterregulatory-hormones.qmd"
     ],
     "identity_status": "Inherited citation; identity and claim support not fully revalidated",
     "acquisition_status": "Unreconciled"
@@ -382,7 +384,9 @@
     ],
     "used_in": [
       "knowledge/physiology/reference/02-hepatic-glucose-production.qmd",
-      "knowledge/physiology/reference/09-anaerobic-exercise.qmd"
+      "knowledge/physiology/reference/06-fat-and-protein.qmd",
+      "knowledge/physiology/reference/09-anaerobic-exercise.qmd",
+      "knowledge/physiology/reference/11-counterregulatory-hormones.qmd"
     ],
     "identity_status": "Inherited citation; identity and claim support not fully revalidated",
     "acquisition_status": "Unreconciled"
@@ -634,7 +638,8 @@
       "PubMed"
     ],
     "used_in": [
-      "knowledge/physiology/reference/04-brain-glucose-consumption.qmd"
+      "knowledge/physiology/reference/04-brain-glucose-consumption.qmd",
+      "knowledge/physiology/reference/23-ketones-dka.qmd"
     ],
     "identity_status": "Inherited citation; identity and claim support not fully revalidated",
     "acquisition_status": "Unreconciled"
@@ -713,7 +718,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/24587098/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24587162/",
     "labels": [
       "Roder et al., 2014",
       "PubMed"
@@ -725,7 +730,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/34899386/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34950044/",
     "labels": [
       "Afshar et al., 2021",
       "PubMed"
@@ -749,7 +754,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/10677310/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10926839/",
     "labels": [
       "Kellett & Helliwell, 2000",
       "PubMed"
@@ -761,7 +766,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/16186394/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16186415/",
     "labels": [
       "Kellett & Brot-Laroche, 2005",
       "PubMed"
@@ -775,6 +780,7 @@
   {
     "url": "https://pubmed.ncbi.nlm.nih.gov/9410915/",
     "labels": [
+      "Ludvik et al. (1997)",
       "Ludvik et al., 1997",
       "PubMed"
     ],
@@ -785,8 +791,9 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/3893478/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/3891471/",
     "labels": [
+      "Ferrannini et al. (1985)",
       "Ferrannini et al., 1985",
       "PubMed"
     ],
@@ -834,9 +841,9 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/8942411/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8942413/",
     "labels": [
-      "Liljeberg & Björck, 1996",
+      "Liljeberg and Björck (1996)",
       "PubMed"
     ],
     "used_in": [
@@ -894,7 +901,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/22343744/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22085818/",
     "labels": [
       "Choung et al., 2012",
       "PubMed"
@@ -1026,10 +1033,10 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3465511/",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6160344/",
     "labels": [
-      "Tougas et al., 2000",
-      "Tougas et al., 2012 (PMC3465511)"
+      "Desai et al., 2018",
+      "PMC"
     ],
     "used_in": [
       "knowledge/physiology/reference/05-carbohydrates.qmd"
@@ -1038,9 +1045,9 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6160344/",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8620341/",
     "labels": [
-      "Desai et al., 2018",
+      "Bell et al., 2021",
       "PMC"
     ],
     "used_in": [
@@ -1062,75 +1069,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/8281844/",
-    "labels": [
-      "Siegel et al., 1993",
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/05-carbohydrates.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8620341/",
-    "labels": [
-      "Bao et al., 2021",
-      "PMC"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/05-carbohydrates.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7462918/",
-    "labels": [
-      "PMC"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/05-carbohydrates.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3935955/",
-    "labels": [
-      "PMC"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/05-carbohydrates.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3237648/",
-    "labels": [
-      "PMC"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/05-carbohydrates.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1221237/",
-    "labels": [
-      "PMC"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/05-carbohydrates.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8688934/",
     "labels": [
       "PMC"
     ],
@@ -1163,17 +1102,6 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3280088/",
-    "labels": [
-      "PMC"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/05-carbohydrates.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10462699/",
     "labels": [
       "PMC"
@@ -1185,7 +1113,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/22070278/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18727706/",
     "labels": [
       "PubMed"
     ],
@@ -1196,18 +1124,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3210420/",
-    "labels": [
-      "PMC"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/05-carbohydrates.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/11752839/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11752838/",
     "labels": [
       "PubMed"
     ],
@@ -1240,7 +1157,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/26290294/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26290292/",
     "labels": [
       "PubMed"
     ],
@@ -1295,7 +1212,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/18303946/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18385466/",
     "labels": [
       "PubMed"
     ],
@@ -1317,7 +1234,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/24467269/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24708224/",
     "labels": [
       "PubMed"
     ],
@@ -1328,18 +1245,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/15370685/",
-    "labels": [
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/05-carbohydrates.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/15699055/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15370684/",
     "labels": [
       "PubMed"
     ],
@@ -1361,7 +1267,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/13835866/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16992067/",
     "labels": [
       "PubMed"
     ],
@@ -1372,18 +1278,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1359837/",
-    "labels": [
-      "PMC"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/05-carbohydrates.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/38879700/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38634551/",
     "labels": [
       "PubMed"
     ],
@@ -1394,31 +1289,9 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11150091/",
-    "labels": [
-      "PMC"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/05-carbohydrates.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/38062770/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37927173/",
     "labels": [
       "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/05-carbohydrates.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10841973/",
-    "labels": [
-      "PMC"
     ],
     "used_in": [
       "knowledge/physiology/reference/05-carbohydrates.qmd"
@@ -1430,6 +1303,17 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/10894578/",
     "labels": [
       "PubMed"
+    ],
+    "used_in": [
+      "knowledge/physiology/reference/05-carbohydrates.qmd"
+    ],
+    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
+    "acquisition_status": "Unreconciled"
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3465511/",
+    "labels": [
+      "Tougas et al., 2012 (PMC3465511)"
     ],
     "used_in": [
       "knowledge/physiology/reference/05-carbohydrates.qmd"
@@ -1460,7 +1344,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/34836413/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8281844/",
     "labels": [
       "PubMed"
     ],
@@ -1471,7 +1355,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/17226757/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17153204/",
     "labels": [
       "PubMed"
     ],
@@ -1493,20 +1377,9 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/32735467/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32848351/",
     "labels": [
       "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/05-carbohydrates.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7428659/",
-    "labels": [
-      "PMC"
     ],
     "used_in": [
       "knowledge/physiology/reference/05-carbohydrates.qmd"
@@ -1636,17 +1509,6 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8421678/",
-    "labels": [
-      "PMC"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/06-fat-and-protein.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
     "url": "https://pubmed.ncbi.nlm.nih.gov/26499756/",
     "labels": [
       "PubMed"
@@ -1728,19 +1590,6 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/7018254/",
-    "labels": [
-      "Rizza et al., 1981",
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/07-insulin-pharmacology.qmd",
-      "knowledge/physiology/reference/25-nonlinear-insulin.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
     "url": "https://pubmed.ncbi.nlm.nih.gov/30116732/",
     "labels": [
       "Gradel et al. (2018)",
@@ -1780,7 +1629,7 @@
   {
     "url": "https://pubmed.ncbi.nlm.nih.gov/31667789/",
     "labels": [
-      "Heise et al., 2019",
+      "Haahr and Heise, 2020",
       "PubMed"
     ],
     "used_in": [
@@ -1828,6 +1677,20 @@
     "acquisition_status": "Unreconciled"
   },
   {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7018254/",
+    "labels": [
+      "Rizza et al., 1981",
+      "PubMed"
+    ],
+    "used_in": [
+      "knowledge/physiology/reference/07-insulin-pharmacology.qmd",
+      "knowledge/physiology/reference/23-ketones-dka.qmd",
+      "knowledge/physiology/reference/25-nonlinear-insulin.qmd"
+    ],
+    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
+    "acquisition_status": "Unreconciled"
+  },
+  {
     "url": "https://pubmed.ncbi.nlm.nih.gov/12450450/",
     "labels": [
       "Heinemann, 2002",
@@ -1859,6 +1722,19 @@
     ],
     "used_in": [
       "knowledge/physiology/reference/07-insulin-pharmacology.qmd"
+    ],
+    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
+    "acquisition_status": "Unreconciled"
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/6337896/",
+    "labels": [
+      "Bolli et al., 1983",
+      "PubMed"
+    ],
+    "used_in": [
+      "knowledge/physiology/reference/07-insulin-pharmacology.qmd",
+      "knowledge/physiology/reference/24-insulin-overdose.qmd"
     ],
     "identity_status": "Inherited citation; identity and claim support not fully revalidated",
     "acquisition_status": "Unreconciled"
@@ -2182,7 +2058,6 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/11815492/",
     "labels": [
       "Marliss & Vranic, 2002",
-      "Marliss & Vranic (2002)",
       "PubMed"
     ],
     "used_in": [
@@ -2233,7 +2108,6 @@
   {
     "url": "https://pubmed.ncbi.nlm.nih.gov/8445012/",
     "labels": [
-      "Purdon et al. (1993)",
       "Purdon et al., 1993",
       "PubMed"
     ],
@@ -2246,7 +2120,6 @@
   {
     "url": "https://pubmed.ncbi.nlm.nih.gov/12765943/",
     "labels": [
-      "Kreisman et al. (2003)",
       "Kreisman et al., 2003",
       "PubMed"
     ],
@@ -2259,7 +2132,7 @@
   {
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2636990/",
     "labels": [
-      "Wasserman (2009)",
+      "Wasserman, 2009",
       "PMC"
     ],
     "used_in": [
@@ -2572,7 +2445,8 @@
       "PubMed"
     ],
     "used_in": [
-      "knowledge/physiology/reference/11-counterregulatory-hormones.qmd"
+      "knowledge/physiology/reference/11-counterregulatory-hormones.qmd",
+      "knowledge/physiology/reference/24-insulin-overdose.qmd"
     ],
     "identity_status": "Inherited citation; identity and claim support not fully revalidated",
     "acquisition_status": "Unreconciled"
@@ -2580,9 +2454,7 @@
   {
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2493924/",
     "labels": [
-      "Brissova et al., 2005",
-      "Brissova 2005",
-      "PMC"
+      "Brissova et al., 2005"
     ],
     "used_in": [
       "knowledge/physiology/reference/11-counterregulatory-hormones.qmd"
@@ -2603,7 +2475,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/17213323/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17261637/",
     "labels": [
       "Gromada et al., 2007",
       "PubMed"
@@ -2617,7 +2489,7 @@
   {
     "url": "https://pubmed.ncbi.nlm.nih.gov/4581053/",
     "labels": [
-      "Gerich et al., 1973",
+      "Gerich et al. (1973)",
       "PubMed"
     ],
     "used_in": [
@@ -2673,7 +2545,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/16030190/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15923354/",
     "labels": [
       "PubMed"
     ],
@@ -2728,7 +2600,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/2010052/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1991573/",
     "labels": [
       "PubMed"
     ],
@@ -2739,7 +2611,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/8243826/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8405713/",
     "labels": [
       "PubMed"
     ],
@@ -2761,7 +2633,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/6376870/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/6298039/",
     "labels": [
       "PubMed"
     ],
@@ -2772,9 +2644,9 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/7318489/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/6751733/",
     "labels": [
-      "Schmidt et al., 1981",
+      "Schmidt et al. (1981)",
       "PubMed"
     ],
     "used_in": [
@@ -2786,7 +2658,7 @@
   {
     "url": "https://pubmed.ncbi.nlm.nih.gov/6389230/",
     "labels": [
-      "Bolli et al., 1984 — *Diabetes* 33:1150–1153, n = 8 healthy volunteers, half-hourly sampling 01:00–09:00",
+      "Bolli et al. (1984)",
       "Bolli et al., 1984",
       "PubMed"
     ],
@@ -2799,8 +2671,8 @@
   {
     "url": "https://pubmed.ncbi.nlm.nih.gov/31630987/",
     "labels": [
-      "Carlson et al., 2019 — IQR 28.8–110.6%, n = 33 T1D pump users",
-      "Carlson et al., 2019",
+      "Ostrovski et al., 2020; online 2019",
+      "Ostrovski et al., 2020",
       "PubMed"
     ],
     "used_in": [
@@ -2812,21 +2684,9 @@
   {
     "url": "https://pubmed.ncbi.nlm.nih.gov/2055337/",
     "labels": [
-      "Perriello et al., 1991 — *Diabetologia*",
-      "Perriello et al., 1991 — inverse correlation with diabetes duration, r = −0.72",
       "Perriello et al., 1991",
+      "1991",
       "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/12-dawn-phenomenon.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/9415946/",
-    "labels": [
-      "Pruessner et al., 1997 — cited in §11; healthy cohorts"
     ],
     "used_in": [
       "knowledge/physiology/reference/12-dawn-phenomenon.qmd"
@@ -2837,12 +2697,12 @@
   {
     "url": "https://pubmed.ncbi.nlm.nih.gov/2406181/",
     "labels": [
-      "Møller et al., 1990 — somatostatin GH-suppression abolishes the dawn rise in T1D",
       "Perriello et al., 1990",
       "PubMed"
     ],
     "used_in": [
-      "knowledge/physiology/reference/12-dawn-phenomenon.qmd"
+      "knowledge/physiology/reference/12-dawn-phenomenon.qmd",
+      "knowledge/physiology/reference/13-somogyi-effect.qmd"
     ],
     "identity_status": "Inherited citation; identity and claim support not fully revalidated",
     "acquisition_status": "Unreconciled"
@@ -2863,7 +2723,6 @@
     "url": "https://www.endocrinepractice.org/article/S1530-891X(20",
     "labels": [
       "Carroll and Schade, 2005",
-      "Carroll & Schade, 2005",
       "Endocrine Practice full text"
     ],
     "used_in": [
@@ -2952,18 +2811,6 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/2178966/",
-    "labels": [
-      "Perriello et al., 1990",
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/13-somogyi-effect.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
     "url": "https://link.springer.com/article/10.1007/s00125-005-1946-5",
     "labels": [
       "Høi-Hansen et al., 2005",
@@ -3021,7 +2868,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/22487548/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21545675/",
     "labels": [
       "PubMed"
     ],
@@ -3128,10 +2975,12 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/24628249/",
     "labels": [
       "Reutrakul & Van Cauter, 2014",
-      "PubMed"
+      "PubMed",
+      "Reutrakul and Van Cauter, 2014"
     ],
     "used_in": [
-      "knowledge/physiology/reference/14-diurnal-variation-isf.qmd"
+      "knowledge/physiology/reference/14-diurnal-variation-isf.qmd",
+      "knowledge/physiology/reference/18-sleep-deprivation.qmd"
     ],
     "identity_status": "Inherited citation; identity and claim support not fully revalidated",
     "acquisition_status": "Unreconciled"
@@ -3360,7 +3209,8 @@
   {
     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9962060/fullTextXML",
     "labels": [
-      "Gamarra and Trimboli (2023)"
+      "Gamarra and Trimboli (2023)",
+      "Gamarra and Trimboli, 2023"
     ],
     "used_in": [
       "knowledge/physiology/reference/15-menstrual-cycle.qmd"
@@ -3371,7 +3221,7 @@
   {
     "url": "https://pubmed.ncbi.nlm.nih.gov/6376531/",
     "labels": [
-      "1984",
+      "Yki-Järvinen, 1984",
       "PubMed"
     ],
     "used_in": [
@@ -3431,7 +3281,7 @@
   {
     "url": "https://pubmed.ncbi.nlm.nih.gov/35869507/",
     "labels": [
-      "2022",
+      "Tatulashvili et al. (2022)",
       "PubMed"
     ],
     "used_in": [
@@ -3443,7 +3293,7 @@
   {
     "url": "https://pubmed.ncbi.nlm.nih.gov/35099294/",
     "labels": [
-      "2022",
+      "Levy et al. (2022)",
       "PubMed"
     ],
     "used_in": [
@@ -3455,7 +3305,7 @@
   {
     "url": "https://pubmed.ncbi.nlm.nih.gov/39898554/",
     "labels": [
-      "2025, \"780MENS\"",
+      "Monroy et al., 2025",
       "PubMed"
     ],
     "used_in": [
@@ -3534,6 +3384,43 @@
   {
     "url": "https://pubmed.ncbi.nlm.nih.gov/21188352/",
     "labels": [
+      "Mianowska et al., 2011",
+      "PubMed"
+    ],
+    "used_in": [
+      "knowledge/physiology/reference/16-seasonal-variation.qmd"
+    ],
+    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
+    "acquisition_status": "Unreconciled"
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24299617/",
+    "labels": [
+      "Hanberger et al., 2014",
+      "PubMed"
+    ],
+    "used_in": [
+      "knowledge/physiology/reference/16-seasonal-variation.qmd"
+    ],
+    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
+    "acquisition_status": "Unreconciled"
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25415670/",
+    "labels": [
+      "Tsujimoto et al. (2014)",
+      "PubMed"
+    ],
+    "used_in": [
+      "knowledge/physiology/reference/16-seasonal-variation.qmd"
+    ],
+    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
+    "acquisition_status": "Unreconciled"
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19573115/",
+    "labels": [
+      "Moltchanova et al. (2009)",
       "PubMed"
     ],
     "used_in": [
@@ -3554,42 +3441,9 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/24299617/",
-    "labels": [
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/16-seasonal-variation.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/25415670/",
-    "labels": [
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/16-seasonal-variation.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4616344/",
     "labels": [
       "PMC"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/16-seasonal-variation.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/19573115/",
-    "labels": [
-      "PubMed"
     ],
     "used_in": [
       "knowledge/physiology/reference/16-seasonal-variation.qmd"
@@ -3653,12 +3507,14 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/26055086/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26283737/",
     "labels": [
-      "Maahs 2015"
+      "Maahs 2015",
+      "PubMed"
     ],
     "used_in": [
-      "knowledge/physiology/reference/17-illness-infection.qmd"
+      "knowledge/physiology/reference/17-illness-infection.qmd",
+      "knowledge/physiology/reference/23-ketones-dka.qmd"
     ],
     "identity_status": "Inherited citation; identity and claim support not fully revalidated",
     "acquisition_status": "Unreconciled"
@@ -3667,10 +3523,12 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/29900641/",
     "labels": [
       "Wolfsdorf 2018",
-      "PubMed"
+      "PubMed",
+      "Wolfsdorf et al., 2018"
     ],
     "used_in": [
-      "knowledge/physiology/reference/17-illness-infection.qmd"
+      "knowledge/physiology/reference/17-illness-infection.qmd",
+      "knowledge/physiology/reference/23-ketones-dka.qmd"
     ],
     "identity_status": "Inherited citation; identity and claim support not fully revalidated",
     "acquisition_status": "Unreconciled"
@@ -3679,6 +3537,7 @@
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11153295/",
     "labels": [
       "Holt 2024 — Diabetologia, OA",
+      "Holt et al., 2024",
       "PMC OA"
     ],
     "used_in": [
@@ -3688,10 +3547,10 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://diabetesjournals.org/diabetes/article/51/12/3391/34282/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12453891/",
     "labels": [
-      "Senn 2002 — Diabetes",
-      "DOI"
+      "Senn et al., 2002",
+      "PubMed"
     ],
     "used_in": [
       "knowledge/physiology/reference/17-illness-infection.qmd"
@@ -3702,7 +3561,7 @@
   {
     "url": "https://pubmed.ncbi.nlm.nih.gov/12560330/",
     "labels": [
-      "Senn 2003 — JBC, SOCS3",
+      "Senn et al., 2003",
       "PubMed"
     ],
     "used_in": [
@@ -3712,9 +3571,10 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/15199052/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/14764603/",
     "labels": [
-      "de Alvaro 2004 — JBC"
+      "de Alvaro et al., 2004",
+      "PubMed"
     ],
     "used_in": [
       "knowledge/physiology/reference/17-illness-infection.qmd"
@@ -3723,32 +3583,10 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://link.springer.com/article/10.1007/s00125-004-1447-y",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7812538/",
     "labels": [
-      "Pickup 2004 — Diabetologia"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/17-illness-infection.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://www.pnas.org/doi/10.1073/pnas.97.16.9317",
-    "labels": [
-      "Bethin 2000 — PNAS",
-      "DOI OA"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/17-illness-infection.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/3621073/",
-    "labels": [
-      "Manthous 1995"
+      "Manthous et al., 1995",
+      "PubMed"
     ],
     "used_in": [
       "knowledge/physiology/reference/17-illness-infection.qmd"
@@ -3786,7 +3624,7 @@
   {
     "url": "https://diabetesjournals.org/care/article/43/11/e170/35903/",
     "labels": [
-      "Unsworth 2020 — Diabetes Care, OA",
+      "Unsworth et al. (2020)",
       "DOI OA"
     ],
     "used_in": [
@@ -3807,20 +3645,9 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/12453891/",
+    "url": "https://diabetesjournals.org/diabetes/article/51/12/3391/34282/",
     "labels": [
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/17-illness-infection.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/14764603/",
-    "labels": [
-      "PubMed"
+      "DOI"
     ],
     "used_in": [
       "knowledge/physiology/reference/17-illness-infection.qmd"
@@ -3840,9 +3667,9 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/7812538/",
+    "url": "https://www.pnas.org/doi/10.1073/pnas.97.16.9317",
     "labels": [
-      "PubMed"
+      "DOI OA"
     ],
     "used_in": [
       "knowledge/physiology/reference/17-illness-infection.qmd"
@@ -3851,7 +3678,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/14252608/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/14252624/",
     "labels": [
       "PubMed"
     ],
@@ -3906,17 +3733,6 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/26384389/",
-    "labels": [
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/17-illness-infection.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
     "url": "https://pubmed.ncbi.nlm.nih.gov/32816997/",
     "labels": [
       "PubMed"
@@ -3939,9 +3755,58 @@
     "acquisition_status": "Unreconciled"
   },
   {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20585000/",
+    "labels": [
+      "Buxton et al., 2010",
+      "PubMed"
+    ],
+    "used_in": [
+      "knowledge/physiology/reference/18-sleep-deprivation.qmd"
+    ],
+    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
+    "acquisition_status": "Unreconciled"
+  },
+  {
     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2890361/fullTextXML",
     "labels": [
       "Donga et al. (2010)"
+    ],
+    "used_in": [
+      "knowledge/physiology/reference/18-sleep-deprivation.qmd"
+    ],
+    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
+    "acquisition_status": "Unreconciled"
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9614256/",
+    "labels": [
+      "Jones et al. (1998)",
+      "PubMed"
+    ],
+    "used_in": [
+      "knowledge/physiology/reference/18-sleep-deprivation.qmd"
+    ],
+    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
+    "acquisition_status": "Unreconciled"
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12716752/",
+    "labels": [
+      "Banarer and Cryer (2003)",
+      "PubMed"
+    ],
+    "used_in": [
+      "knowledge/physiology/reference/18-sleep-deprivation.qmd"
+    ],
+    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
+    "acquisition_status": "Unreconciled"
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27692274/",
+    "labels": [
+      "Reutrakul et al. (2016)",
+      "Reutrakul et al., 2016",
+      "PubMed"
     ],
     "used_in": [
       "knowledge/physiology/reference/18-sleep-deprivation.qmd"
@@ -3962,17 +3827,6 @@
   },
   {
     "url": "https://pubmed.ncbi.nlm.nih.gov/15583226/",
-    "labels": [
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/18-sleep-deprivation.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/20585000/",
     "labels": [
       "PubMed"
     ],
@@ -4027,17 +3881,6 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/27692274/",
-    "labels": [
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/18-sleep-deprivation.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
     "url": "https://pubmed.ncbi.nlm.nih.gov/27530460/",
     "labels": [
       "PubMed"
@@ -4071,28 +3914,6 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/9614256/",
-    "labels": [
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/18-sleep-deprivation.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/12716752/",
-    "labels": [
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/18-sleep-deprivation.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4693236/fullTextXML",
     "labels": [
       "Steiner et al., 2015",
@@ -4108,6 +3929,7 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/15536020/",
     "labels": [
       "Riazi et al., 2004",
+      "Riazi, Pickup and Bradley (2004)",
       "PubMed"
     ],
     "used_in": [
@@ -4132,6 +3954,7 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/25995123/",
     "labels": [
       "Snoek, Bremmer & Hermanns, 2015",
+      "Snoek et al., 2015",
       "PubMed"
     ],
     "used_in": [
@@ -4141,9 +3964,8 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/19698447/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21061156/",
     "labels": [
-      "Goldstein, 2010 -- review",
       "Goldstein, 2010",
       "PubMed"
     ],
@@ -4156,7 +3978,7 @@
   {
     "url": "https://pubmed.ncbi.nlm.nih.gov/8255414/",
     "labels": [
-      "Kirschbaum, Pirke & Hellhammer, 1993",
+      "Kirschbaum et al., 1993",
       "PubMed"
     ],
     "used_in": [
@@ -4168,7 +3990,7 @@
   {
     "url": "https://pubmed.ncbi.nlm.nih.gov/15122924/",
     "labels": [
-      "Dickerson & Kemeny, 2004 -- meta-analysis",
+      "Dickerson and Kemeny, 2004",
       "PubMed"
     ],
     "used_in": [
@@ -4180,7 +4002,7 @@
   {
     "url": "https://pubmed.ncbi.nlm.nih.gov/16043731/",
     "labels": [
-      "Wiesli et al., 2005",
+      "Wiesli et al. (2005)",
       "PubMed"
     ],
     "used_in": [
@@ -4192,7 +4014,7 @@
   {
     "url": "https://pubmed.ncbi.nlm.nih.gov/2226382/",
     "labels": [
-      "Halford, Cuddihy & Mortimer, 1990",
+      "Halford et al., 1990",
       "PubMed"
     ],
     "used_in": [
@@ -4202,9 +4024,9 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/15226212/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15451897/",
     "labels": [
-      "Sommerfield et al., 2004",
+      "Sommerfield et al. (2004)",
       "PubMed"
     ],
     "used_in": [
@@ -4216,7 +4038,7 @@
   {
     "url": "https://pubmed.ncbi.nlm.nih.gov/1425110/",
     "labels": [
-      "Surwit, Schneider & Feinglos, 1992 -- review",
+      "Surwit et al., 1992",
       "PubMed"
     ],
     "used_in": [
@@ -4228,7 +4050,7 @@
   {
     "url": "https://pubmed.ncbi.nlm.nih.gov/26748793/",
     "labels": [
-      "Hagger et al., 2016 -- review",
+      "Hagger et al., 2016",
       "PubMed"
     ],
     "used_in": [
@@ -4252,7 +4074,7 @@
   {
     "url": "https://pubmed.ncbi.nlm.nih.gov/27118163/",
     "labels": [
-      "Fisher et al., 2016 -- T1D longitudinal study",
+      "Fisher et al. (2016)",
       "PubMed"
     ],
     "used_in": [
@@ -4264,7 +4086,7 @@
   {
     "url": "https://pubmed.ncbi.nlm.nih.gov/24606397/",
     "labels": [
-      "Fisher, Gonzalez & Polonsky, 2014 -- review",
+      "Fisher, Gonzalez and Polonsky (2014)",
       "PubMed"
     ],
     "used_in": [
@@ -4286,18 +4108,6 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/27086134/",
-    "labels": [
-      "Hilliard et al., 2016 -- T1D burnout review",
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/20-psychological-stress.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
     "url": "https://pubmed.ncbi.nlm.nih.gov/11375373/",
     "labels": [
       "PubMed"
@@ -4309,7 +4119,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/22858441/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23062861/",
     "labels": [
       "Roy & Lloyd, 2012 -- T1D depression review",
       "PubMed"
@@ -4321,9 +4131,9 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/27933671/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27472405/",
     "labels": [
-      "Uchendu & Blake, 2017 -- meta-analysis",
+      "Uchendu and Blake (2017)",
       "PubMed"
     ],
     "used_in": [
@@ -4339,18 +4149,6 @@
     ],
     "used_in": [
       "knowledge/physiology/reference/20-psychological-stress.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/488572/",
-    "labels": [
-      "Berger et al., 1979",
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/21-temperature-climate.qmd"
     ],
     "identity_status": "Inherited citation; identity and claim support not fully revalidated",
     "acquisition_status": "Unreconciled"
@@ -4463,7 +4261,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/20602605/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20429833/",
     "labels": [
       "Gibney et al., 2010",
       "PubMed"
@@ -4654,33 +4452,9 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/26180108/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28278308/",
     "labels": [
-      "Maahs et al., 2015",
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/23-ketones-dka.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/32546826/",
-    "labels": [
-      "Dhatariya, 2020",
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/23-ketones-dka.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/29956180/",
-    "labels": [
-      "Wolfsdorf et al., 2018",
+      "Dhatariya, 2016",
       "PubMed"
     ],
     "used_in": [
@@ -4702,33 +4476,9 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/6998753/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/6157353/",
     "labels": [
       "McGarry & Foster, 1980",
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/23-ketones-dka.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/7014664/",
-    "labels": [
-      "Rizza et al., 1981",
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/23-ketones-dka.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/6424550/",
-    "labels": [
-      "Foster, 1984",
       "PubMed"
     ],
     "used_in": [
@@ -4752,7 +4502,6 @@
   {
     "url": "https://pubmed.ncbi.nlm.nih.gov/19564476/",
     "labels": [
-      "Kitabchi et al., 2009",
       "PubMed"
     ],
     "used_in": [
@@ -4762,7 +4511,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/11419433/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11172153/",
     "labels": [
       "PubMed"
     ],
@@ -4773,7 +4522,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/30088006/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/6094292/",
     "labels": [
       "PubMed"
     ],
@@ -4806,7 +4555,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/2523653/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/6707525/",
     "labels": [
       "PubMed"
     ],
@@ -4927,7 +4676,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/6337893/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8450063/",
     "labels": [
       "PubMed"
     ],
@@ -4938,7 +4687,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/8450043/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7914259/",
     "labels": [
       "PubMed"
     ],
@@ -4949,18 +4698,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC288136/",
-    "labels": [
-      "PMC"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/24-insulin-overdose.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/7914299/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/4771102/",
     "labels": [
       "PubMed"
     ],
@@ -4971,7 +4709,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/220280/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8772491/",
     "labels": [
       "PubMed"
     ],
@@ -4982,18 +4720,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC371987/",
-    "labels": [
-      "PMC"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/24-insulin-overdose.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/4762586/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17963523/",
     "labels": [
       "PubMed"
     ],
@@ -5004,7 +4731,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/8772501/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16175061/",
     "labels": [
       "PubMed"
     ],
@@ -5015,7 +4742,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/17976217/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17764782/",
     "labels": [
       "PubMed"
     ],
@@ -5026,18 +4753,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2204022/",
-    "labels": [
-      "PMC"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/24-insulin-overdose.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/17273843/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10500931/",
     "labels": [
       "PubMed"
     ],
@@ -5048,7 +4764,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/18558602/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15628838/",
     "labels": [
       "PubMed"
     ],
@@ -5059,62 +4775,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/18072157/",
-    "labels": [
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/24-insulin-overdose.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/10500929/",
-    "labels": [
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/24-insulin-overdose.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/15460190/",
-    "labels": [
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/24-insulin-overdose.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/8403981/",
-    "labels": [
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/24-insulin-overdose.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/10868855/",
-    "labels": [
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/24-insulin-overdose.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/17083625/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12398568/",
     "labels": [
       "PubMed"
     ],
@@ -5136,7 +4797,19 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/6756541/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11061533/",
+    "labels": [
+      "Stumvoll et al., 2000",
+      "PubMed"
+    ],
+    "used_in": [
+      "knowledge/physiology/reference/25-nonlinear-insulin.qmd"
+    ],
+    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
+    "acquisition_status": "Unreconciled"
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/6757014/",
     "labels": [
       "PubMed"
     ],
@@ -5158,7 +4831,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/10780939/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10780934/",
     "labels": [
       "PubMed"
     ],
@@ -5180,7 +4853,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/8432408/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8093879/",
     "labels": [
       "PubMed"
     ],
@@ -5202,7 +4875,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/11061536/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8971073/",
     "labels": [
       "PubMed"
     ],
@@ -5213,7 +4886,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/8522054/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16439839/",
     "labels": [
       "PubMed"
     ],
@@ -5224,18 +4897,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/16439842/",
-    "labels": [
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/25-nonlinear-insulin.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/10952455/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10952453/",
     "labels": [
       "PubMed"
     ],
@@ -5258,7 +4920,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/2074956/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11460570/",
     "labels": [
       "PubMed"
     ],
@@ -5302,7 +4964,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/6117574/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7287908/",
     "labels": [
       "PubMed"
     ],
@@ -5313,12 +4975,73 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC370854/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16894049/",
     "labels": [
+      "Goldin et al., 2006",
+      "PubMed"
+    ],
+    "used_in": [
+      "knowledge/physiology/reference/26-glucotoxicity.qmd"
+    ],
+    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
+    "acquisition_status": "Unreconciled"
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16339923/",
+    "labels": [
+      "Buse, 2006",
+      "PubMed"
+    ],
+    "used_in": [
+      "knowledge/physiology/reference/26-glucotoxicity.qmd"
+    ],
+    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
+    "acquisition_status": "Unreconciled"
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/2002019/",
+    "labels": [
+      "Marshall et al., 1991",
+      "PubMed"
+    ],
+    "used_in": [
+      "knowledge/physiology/reference/26-glucotoxicity.qmd"
+    ],
+    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
+    "acquisition_status": "Unreconciled"
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8366922/",
+    "labels": [
+      "DCCT Research Group, 1993",
+      "PubMed"
+    ],
+    "used_in": [
+      "knowledge/physiology/reference/26-glucotoxicity.qmd"
+    ],
+    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
+    "acquisition_status": "Unreconciled"
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2630213/",
+    "labels": [
+      "DCCT/EDIC Research Group, 2000",
       "PMC"
     ],
     "used_in": [
-      "knowledge/physiology/reference/25-nonlinear-insulin.qmd"
+      "knowledge/physiology/reference/26-glucotoxicity.qmd"
+    ],
+    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
+    "acquisition_status": "Unreconciled"
+  },
+  {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2671038/fullTextXML",
+    "labels": [
+      "Brasacchio et al., 2009",
+      "Original full text"
+    ],
+    "used_in": [
+      "knowledge/physiology/reference/26-glucotoxicity.qmd"
     ],
     "identity_status": "Inherited citation; identity and claim support not fully revalidated",
     "acquisition_status": "Unreconciled"
@@ -5357,18 +5080,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/1307588/",
-    "labels": [
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/26-glucotoxicity.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/16894049/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1464241/",
     "labels": [
       "PubMed"
     ],
@@ -5401,29 +5113,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/15155879/",
-    "labels": [
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/26-glucotoxicity.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/2002019/",
-    "labels": [
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/26-glucotoxicity.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/12797473/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12797466/",
     "labels": [
       "PubMed"
     ],
@@ -5478,7 +5168,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/1359290/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/3523247/",
     "labels": [
       "PubMed"
     ],
@@ -5489,7 +5179,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/3297886/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/3297883/",
     "labels": [
       "PubMed"
     ],
@@ -5522,29 +5212,7 @@
     "acquisition_status": "Unreconciled"
   },
   {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/16339923/",
-    "labels": [
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/26-glucotoxicity.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
     "url": "https://pubmed.ncbi.nlm.nih.gov/18778246/",
-    "labels": [
-      "PubMed"
-    ],
-    "used_in": [
-      "knowledge/physiology/reference/26-glucotoxicity.qmd"
-    ],
-    "identity_status": "Inherited citation; identity and claim support not fully revalidated",
-    "acquisition_status": "Unreconciled"
-  },
-  {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/8366922/",
     "labels": [
       "PubMed"
     ],

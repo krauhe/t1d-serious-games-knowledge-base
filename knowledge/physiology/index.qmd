@@ -19,7 +19,7 @@ The following short chapters introduce concepts and their relevance to game desi
 
 ## Detailed physiological reference
 
-These 30 chapters retain the mechanisms, quantitative tables, study context and references of the canonical physiological document. They are synchronised from that source, excluding affiliated-game implementation notes. This is a reference for scientific and educational development, not an individual treatment algorithm. Claim-level appraisal remains uneven; source-transfer completeness is not evidence that every underlying result has been independently verified.
+These 30 chapters retain the mechanisms, quantitative tables, study context and references of the canonical physiological document. They are synchronised from that source, excluding affiliated-game implementation notes. The [methods](../../methods.qmd) distinguish this source transfer from subsequent claim-level appraisal.
 
 ### Glucose homeostasis
 

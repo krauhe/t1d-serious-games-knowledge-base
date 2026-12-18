@@ -66,7 +66,7 @@ Clamp experiments address insulin sensitivity more directly than glucose concent
 
 ## Interaction matrix
 
-**Mechanistic synthesis and design inference**, based on the sources discussed above; these qualitative patterns are not individual predictions.
+Mechanistic synthesis and design inference, based on the sources discussed above; these qualitative patterns are not individual predictions.
 
 | Process | Primary near-term effect | Important delayed effect | Main source of uncertainty |
 |---|---|---|---|
@@ -82,7 +82,7 @@ The strongest comparisons here are small, controlled studies under specified ins
 
 ## Representation in a game
 
-**Design inference:** show meal appearance, insulin action and activity as overlapping time courses. Contrast meals with equal carbohydrate but different timing, and contrast the same activity under different insulin and meal states. A small set of interpretable profiles can teach these relationships without claiming food-specific precision. Continue recovery effects after the activity animation ends; do not represent an immediate exercise-related rise as evidence that later glucose lowering is absent.
+Design inference: show meal appearance, insulin action and activity as overlapping time courses. Contrast meals with equal carbohydrate but different timing, and contrast the same activity under different insulin and meal states. A small set of interpretable profiles can teach these relationships without claiming food-specific precision. Continue recovery effects after the activity animation ends; do not represent an immediate exercise-related rise as evidence that later glucose lowering is absent.
 
 ## References
 
@@ -106,7 +106,7 @@ Source-access note: the PubMed destinations returned an access challenge during 
 
 ## Abbreviation glossary
 
-- **GI:** glycaemic index.
-- **CGM:** continuous glucose monitoring.
-- **GLUT4:** glucose transporter type 4.
-- **T1D:** type 1 diabetes.
+- GI: glycaemic index.
+- CGM: continuous glucose monitoring.
+- GLUT4: glucose transporter type 4.
+- T1D: type 1 diabetes.

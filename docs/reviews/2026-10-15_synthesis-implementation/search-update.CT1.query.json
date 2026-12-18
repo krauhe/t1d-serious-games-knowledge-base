@@ -1,0 +1,12 @@
+{
+  "retrieved_at": "2026-10-15T20:58:15.4951834Z",
+  "sha256": "84e0addbcf133681379e382a9716a8853cbb91aa75be11ab77fa89aaa72959da",
+  "returned": 31,
+  "totalCount": 31,
+  "http_status": 200,
+  "nextPageToken": null,
+  "url": "https://clinicaltrials.gov/api/v2/studies?format=json&pageSize=100&countTotal=true&query.cond=Type%201%20Diabetes&query.term=game%20OR%20gamification%20OR%20Diactive%20OR%20bant%20OR%20%22Diabetes%20Journey%22",
+  "query_condition": "Type 1 Diabetes",
+  "id": "CT1",
+  "query_term": "game OR gamification OR Diactive OR bant OR \"Diabetes Journey\""
+}

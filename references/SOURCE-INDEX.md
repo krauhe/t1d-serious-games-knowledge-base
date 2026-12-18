@@ -4,21 +4,45 @@
 
 **Historical search close:** 24 August 2026
 
-**Targeted correction/appraisal:** 6–22 September 2026, with scope and dates recorded below. These are not a comprehensive search update. Complete historical database exports, executed query strings and record-level screening decisions were not recovered in the audit. The tables below preserve the earlier reported search summary, not a fully reproducible search log.
+**Targeted correction/appraisal:** 6 September–16 October 2026, with scope and dates recorded below. These are not a comprehensive search update. Complete historical database exports, executed query strings and record-level screening decisions were not recovered in the audit. The tables below preserve the earlier reported search summary, not a fully reproducible search log.
 
-**Review type:** Structured scoping review and evidence map; not registered or claimed as a formal systematic review.
+**Current review type:** Critical narrative synthesis with a structured evidence map and maintained catalogue. Earlier records used “structured scoping review”; missing historical execution and screening records prevent a complete systematic-scoping-review claim. No target journal has been selected.
 
 **Initial reference-list source:** Nørlev et al. (2022; online 2021), PMID 34024156, PMCID PMC9445355, DOI [10.1177/19322968211018236](https://doi.org/10.1177/19322968211018236).
 
 This register separates bibliographic evidence, product verification and image provenance. A located product page is evidence of point-in-time availability, not evidence of educational or clinical effectiveness. A developer claim is recorded as a claim unless independently measured.
 
+## Evidence completion — 16 October 2026
+
+Targeted original-source work now supports 56 catalogue entries and 29 report records: 24 targeted original-article/thesis extractions, two registry-based outcome extractions, one abstract-based record and two unresolved full-text extractions. Eight of the original records were substantively upgraded; three access limitations were classified; thirteen earlier appraisals were retained. Three candidate profiles and five related report records were added without treating companion reports as independent trials.
+
+The [closeout record](../docs/reviews/2026-10-16_evidence-closeout/implementation.md) links scope, model-review dispositions, source verification and remaining priorities. InsuOnline's protocol/report differences, Virtual Coach's table arithmetic, bant's unfavourable secondary finding, Journey's missing outcomes and Diactive-1's package/endpoint limitations are explicit. Four physiological originals support targeted corrections; three prioritised full texts remain unavailable. This is not a comprehensive new search, formal risk-of-bias assessment or journal-readiness claim. Historical counts and access observations below retain their original dates.
+
+## Methods, coding and bounded update — 15 October 2026
+
+The revised [methods](../methods.qmd) specify product/version, report, sample and outcome units; intended-role relevance; interpretive coding; and concept-led synthesis without pooled effectiveness or success rates. The [coding manual](../docs/reviews/2026-10-15_synthesis-implementation/coding-manual.md) defines the comparison strata/families, provenance, uncertainty and a ten-record source-field pilot. Classification is AI-assisted desk research, not a playtest or independently double-coded human review.
+
+The [bounded search record](../docs/reviews/2026-10-15_synthesis-implementation/search-update.md) documents four actual PubMed queries (70 hits; 61 unique PMIDs), a 31-record ClinicalTrials.gov query and two separate exact registry follow-ups. Every retrieved title/available abstract or registry brief description received a recorded screening decision. Raw responses remain in the task working archive, with public-safe metadata, query translations, hashes and decisions retained here. This is not a replacement for the missing historical exports or a full multi-database update. Scope decisions for bant, Diabetes Journey and Diactive-1 are now explicit in the [eligibility ledger](ELIGIBILITY-DECISIONS.md); full profiling and outcome appraisal remain separate tasks.
+
+At the start of this revision there were **53 catalogue products/related experiences and 24 report records**. Their declared extraction statuses were **13 targeted original-report/full-thesis, one abstract-based and ten inherited incomplete**. This is not a count of independent trials or complete risk-of-bias assessments. Counts in dated September/August sections below remain historical snapshots. Displayed current outcomes and audience/objectives are derived from canonical registers to reduce duplicate-status drift.
+
+Two newly retained original PDFs are Habgood and Ainsworth (2011), DOI `10.1080/10508406.2010.508029`, and Pitchford (2015), DOI `10.3389/fpsyg.2015.00485`. The coordinating reviewer verified identities and selected original methods/results/page images; their claim-specific use and limits are documented in the [learning implementation record](../docs/reviews/2026-10-15_synthesis-implementation/learning-changes.md). They are adjacent learning evidence, not T1D efficacy evidence. Acquisition and selected appraisal are complete for those stated uses, not blanket approval of either article. The private intake register records hashes and exact routes. Archive derivative refresh was unavailable on this PC; original reading copies remained usable.
+
+Two further originals were acquired and canonically archived as JATS XML on 15 October: Schmidt et al. (2022), DOI `10.1007/s11423-022-10160-6`, and Muñoz-Pardeza et al. (2026), DOI `10.1002/jcsm.70257`. Identity, body and original response hashes were verified; their checked programme/intervention descriptions resolve scope, not complete numerical outcome appraisal. The private intake register records the canonical copies.
+
+Eight physiology reading copies were also retained with original title/DOI/body and hash checks: Bengtsen (2021; XML companion to existing copies), Mianowska (2011), Reutrakul (2016), DCCT/EDIC (2000), Brasacchio (2009), Buxton (2010), Porcellati (2013) and Spiegel (1999). The [physiology correction ledger](../docs/reviews/2026-10-15_synthesis-implementation/physiology-changes.md) identifies the relevant original passages and distinguishes them from claims checked only against indexed abstracts. These are targeted checks, not complete appraisal of every underlying study. Private intake metadata retains the copies; no archive derivative refresh was completed.
+
+The [methods implementation record](../docs/reviews/2026-10-15_synthesis-implementation/methods-changes.md) records the status-label corrections. In particular, an acquired original may have targeted claims appraised while protocol, outcome-specific denominators, additional tables or later versions remain unresolved. The current wishlist reflects these distinctions; historical acquisition dates are preserved.
+
 ## Targeted appraisal addendum — 3 October 2026
 
 Targeted original-report appraisal updated Brown et al. (1997; Packy & Marlon), D'Aprile et al. (2019; Tako Dojo) and Tınmaz and Altundağ (2025; game plus video) in the [study records](../data/studies.json), which identify the checked outcomes and remaining methodological uncertainties. This was not a new comprehensive search or product-access check. The 18-reference table below remains the **24 August 2026** full-text-status snapshot, not a statement of current appraisal depth.
 
+A subsequent [editorial and product update](../docs/reviews/2026-10-03_editorial-and-game-update.md) records seven nominated additions, product-source checks and targeted searches. [Oliveira's 2021 Glik thesis](https://doi.org/10.34626/efgn-ww34) was appraised for gameplay, participants, procedures and outcomes. The 2022 proceedings abstract reports the related evaluation and is not counted as another independent sample; its full text remains on the wishlist. Official product material supports descriptions and access observations for the other additions, not effectiveness claims.
+
 ## Whole-base revision — 22 September 2026
 
-The [coverage and integration record](../docs/reviews/2026-09-22_whole-base-revision.md) tracks the current revision. Text inspection and primary-source appraisal have different denominators; neither a retained file nor a complete transfer establishes claim validity.
+The [coverage and integration record](../docs/reviews/2026-09-22_whole-base-revision.md) tracks that dated revision. Text inspection and primary-source appraisal have different denominators; neither a retained file nor a complete transfer establishes claim validity.
 
 | Area | Source and claim records |
 |---|---|

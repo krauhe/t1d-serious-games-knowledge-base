@@ -1,53 +1,69 @@
 ---
 title: "Methods and Sources"
-description: "Scope, search provenance, evidence classification and verification limits."
-date: "2026-09-22"
+description: "Review scope, search provenance, comparison coding, synthesis and verification limits."
+date: "2026-10-16"
 ---
 
-## Scope and search provenance
+## Review purpose and status
 
-This is a structured scoping review and evidence map of type 1 diabetes (T1D) games, not a registered systematic review. It includes education, self-management, coping and experiential games; mixed-diabetes, clinician-training, physical-game, exergame and gamified-utility comparators are labelled separately.
+This knowledge base is a critical narrative synthesis with a structured evidence map and a maintained catalogue of type 1 diabetes (T1D) games and related experiences. It asks what people are invited to learn or do, how play may support that purpose, what has actually been evaluated, and what affects access, transfer and continued use. It is not a registered systematic review, an exhaustive census of games, or a completed journal submission. No target journal has been selected.
 
-The inherited review reports independent database and product searches, backward references and forward citations through **24 August 2026**. [Nørlev et al. (2022; online 2021)](https://pubmed.ncbi.nlm.nih.gov/34024156/) was a starting point for citation searching, not the sole inclusion boundary: its own search ended on 23 September 2020 and concerned children aged 8–14.
+Earlier records use the term *structured scoping review*. Their search history is retained, but missing execution and screening records prevent a claim that the current resource meets all requirements of a reproducible systematic scoping review. Proposed design principles and explanations for implementation problems remain hypotheses where comparative evidence is absent.
 
-Reported routes include PubMed/PubMed Central, Crossref/OpenAlex, JMIR, ACM, IEEE Xplore, ClinicalTrials.gov, app stores and product/distribution sites. OpenAlex and Semantic Scholar were reported as forward-citation indexes. The [source register](references/SOURCE-INDEX.md) preserves query families, summary counts and the 18-article reference-list check.
+## Scope and units of comparison
 
-**Reproducibility limitation:** complete historical exports, executed database-specific queries, deduplication records and individual screening decisions were not recovered. The reported search coverage and citation-index overlap therefore cannot be independently reconstructed. Historical counts are not presented as newly verified searches.
+The core educational question concerns purposeful interactive play relevant to T1D knowledge, practical competence, coping, communication or lived experience. Intended learners may be people with T1D, family members, peers, educators or other audiences. A study in people without T1D is assessed against its intended learner role and outcome; diagnosis alone does not determine relevance or quality.
 
-## Interpreting evidence
+The catalogue also retains labelled comparators: mixed-diabetes or T2D games, professional training, physical activities, real-data gamified support, and representation in entertainment games. These broaden design comparison but are not combined into a single denominator of effective T1D educational games. Conventional information resources, monitoring without a substantive game layer, incidental games during unrelated clinical procedures, and physiological models without a learner-facing intervention are outside the game-effectiveness set. Unresolved or incompletely profiled candidates remain in the [eligibility ledger](references/ELIGIBILITY-DECISIONS.md).
+
+Four units are distinguished: product, evaluated intervention/version, underlying participant sample, and outcome at a specified time point. One product may have several reports; a report may describe a bundled intervention; a protocol and its results are not independent trials. The [game register](data/games.json) holds product descriptions and intended roles, while the [study register](data/studies.json) holds report-level extraction. A report count is not a count of independent trials or participants.
+
+## Search provenance and the bounded update
+
+The inherited search reports database searches, backward references and forward citations through **24 August 2026**. [Nørlev et al. (2022; online 2021)](https://pubmed.ncbi.nlm.nih.gov/34024156/) was a starting point, not the sole inclusion boundary: its own search ended on 23 September 2020 and concerned children aged 8–14. Reported routes include PubMed/PMC, Crossref, OpenAlex, Semantic Scholar, JMIR, ACM, IEEE Xplore, ClinicalTrials.gov, app stores and official product/distribution sites.
+
+Complete historical exports, executed database-specific queries, deduplication records and individual screening decisions were not recovered. The [source register](references/SOURCE-INDEX.md) preserves those earlier summaries and dated counts; they have not been reconstructed or presented as newly executed searches.
+
+On **15 October 2026**, a bounded update was executed in PubMed through NCBI E-utilities and ClinicalTrials.gov through its public API. Four PubMed queries addressed newly indexed T1D game reports, implementation/engagement, recent reviews, and three named candidates. They returned 70 query hits comprising 61 unique PubMed records. All 61 titles and available abstracts were screened. One registry query returned 31 records, whose brief summaries and intervention descriptions were screened; two further records were retrieved by exact identifier from candidate publications. Exact queries, timestamps, metadata exports, deduplication and individual decisions are retained in the [search-update record](docs/reviews/2026-10-15_synthesis-implementation/search-update.md). Raw responses and their hashes were retained separately in the task's working archive; full texts and abstracts are not republished with the site.
+
+There was no language exclusion in retrieval, but screening used available English titles/abstracts and no translation was commissioned. This update did not rerun every historical database, app-store search or citation network, or complete full-text appraisal of all eligible candidates. Registry status is a sponsor-reported dated observation, not proof of effectiveness or a causal explanation for product retirement. Newly located results and reviews remain candidates until their relevant original passages and study relationships are checked.
+
+## Targeted evidence completion — 16 October 2026
+
+The follow-up appraised the queued Diabetes Journey, Diactive-1 and bant material and revisited the incomplete records in the original 24-report register. The current catalogue contains **56 products/related experiences and 29 report records**. Of those reports, 24 have targeted original-article or full-thesis extraction, two use original registry results for their outcome extraction, one remains abstract-based, and two have unresolved full-text extraction. A report supported by registry results may also have its published design paper appraised. These are mutually exclusive extraction-status counts for this snapshot, not counts of independent trials or fully appraised outcomes. Related Diactive-1 reports share a trial; Journey's design, correction, registry and results paper do not constitute separate trials.
+
+Eight existing records received substantive original-source upgrades; three access-limited records were explicitly classified. Thirteen earlier targeted appraisals were retained rather than repeated. The [existing-study disposition table](docs/reviews/2026-10-16_evidence-closeout/existing-study-appraisal.md) and [candidate appraisal](docs/reviews/2026-10-16_evidence-closeout/candidate-appraisal.md) identify coverage, source boundaries and unresolved questions. This was targeted retrieval and appraisal, not another broad database search.
+
+Outcome records now expose allocation versus observed-outcome denominators, protocol/report differences, unfavourable findings and the difference between a package effect and an app component. Numerical source discrepancies remain visible. Original page images were checked where available; Diactive-1's 2026 table was checked in original structured XML, with PDF and supplement access still unresolved. Outcome-specific formal risk-of-bias assessment, independent human methodological review and complete protocol-history adjudication remain unfinished.
+
+## Coding and synthesis
+
+Comparison separates intended use, primary activity family, audience/role, objectives, player activity, proposed assessment and linked report evidence. The [coding manual](docs/reviews/2026-10-15_synthesis-implementation/coding-manual.md) defines categories, tie-breaking rules, missing values and a ten-record source-field pilot. Reviewer groupings and assessment proposals reside in [the comparison register](data/game-comparisons.json); the display joins audience, objectives and report information from canonical registers rather than maintaining a second factual copy.
+
+Classification is an interpretive desk-research exercise, not a playtest, validated taxonomy or measured comparative advantage. The 15 October work used AI-assisted sorting, parallel domain inspection and coordinating editorial review. It did not use independent human double screening or double coding; no inter-rater agreement statistic is claimed. Model suggestions were treated as proposals requiring source checks. The implemented text also underwent bounded critical reviews using Gemini 4 Argon and Claude Opus 5.5; their findings were adjudicated against the text and relevant originals, with follow-up review and [recorded dispositions](docs/reviews/2026-10-15_synthesis-implementation/model-reviews.json). These model reviews were not independent human screening or source verification. A further 16 October review used Argon and Opus on the same approved packet of editorial assessments and physiology prose. Their [source-adjudicated findings](docs/reviews/2026-10-16_evidence-closeout/model-reviews.json) were integrated with original-source checks; neither model reviewed the entire final site.
+
+Synthesis proceeds within purpose and activity families, then across the chain from activity to learning, use in new situations, behaviour and health. Population and role, comparator, supported versus independent use, exposure, instrument, follow-up and uncertainty are considered before findings are compared. Null findings, attrition, low use and implementation failures are retained alongside favourable findings. No pooled effect, vote count of successful games, causal ranking of countries or common certainty score is calculated from this heterogeneous, incompletely appraised set. A proposed assessment is a recommendation, not an assessment already administered by the product's researchers.
+
+## Interpreting evidence and missing results
 
 | Claim basis | Meaning |
 |---|---|
-| Direct evidence | A relevant T1D-game population and measured outcome |
-| Adjacent evidence | A different disease, population or learning context |
+| Direct evidence | A T1D-related intervention study matching the intended learner role and measured outcome |
+| Adjacent evidence | A different disease, population, intervention or learning context, with the differences stated |
 | Industry practice | A documented production convention, not health-effect evidence |
-| Design inference | A reasoned proposal requiring evaluation |
+| Design inference | A reasoned explanation or proposal requiring evaluation |
 | Product claim | A developer or distributor statement, not an independently measured effect |
-| Unknown | The relevant information was not verified |
+| Unknown | The relevant information has not been verified |
 
-The catalogue distinguishes controlled outcomes, uncontrolled change, feasibility, usability/co-design, development work and unevaluated products. These are navigation categories, not quality scores. **Study design and purpose are separate:** a feasibility study can be randomised. The [study register](data/studies.json) records tested versions, participants, denominators, outcomes, source-reading depth and appraisal concerns; empty fields indicate incomplete extraction.
+Broad study classes are navigation categories, not quality scores. A randomised study can be designed for feasibility rather than efficacy. At the start of the 15 October revision, the register contained 24 report records: 13 with targeted original-report/full-thesis extraction, one abstract-based, and ten with inherited incomplete summaries. These are dated extraction-status counts, not 13 fully appraised trials or a completed formal risk-of-bias assessment. Acquisition, bibliographic identity, checked passages and methodological appraisal are separate statuses. The 16 October follow-up above supersedes those extraction-status counts. Formal outcome-by-outcome risk-of-bias appraisal remains incomplete across the current 29 reports. Display summaries derive from canonical records; the entire corpus was not newly reappraised.
 
-Knowledge, competence, transfer, coping, engagement, behaviour and clinical outcomes are not interchangeable. The [evaluation chapter](knowledge/design/evaluation.qmd) maps each to suitable assessments.
+Interpretation is specific to construct, instrument, population, contrast and time point. Knowledge, competence, transfer, coping, engagement, behaviour and clinical outcomes are not interchangeable. *Not tested* requires evidence that the inspected study did not assess that construct; an unreported or unextracted result remains *unknown*. A *null* contrast means the specified analysis did not demonstrate a difference, not equivalence. *Positive* and *mixed* summaries require checked original results and retain design limitations. These labels must not be assigned to whole products from an abstract, objective or empty field. The [evaluation chapter](knowledge/design/evaluation.qmd) develops the measurement implications.
 
-## Product dates and access
+## Product access and continuing maintenance
 
-The [catalogue](explorer.html) distinguishes release dates from study/report years; missing release dates remain unknown. Availability and prices are dated observations, not permanent attributes. Store visibility does not establish installation, regional completeness or operation on every supported device. All records remain **not playtested**.
+Release dates are distinguished from report years. Availability, price, region and version are dated observations. Store visibility does not establish installation or operation. All catalogue records remain `not_playtested`; neither this coding exercise nor a study's playtest changes that reviewer status. Product, repository, trial and publication links have different purposes. Project-affiliated products use the same evidence requirements as other products.
 
-Official, store, repository, trial and publication links have separate labels. A review mentioning a game is not a play link. Project-affiliated products use the same schema and evidence requirements as other games.
-
-## Updates and remaining gaps
-
-September revisions use targeted searches and source checks. They do not replace the historical search, refresh all product-access observations or establish that every inherited citation has been independently appraised.
-
-| Date | Work and record |
-|---|---|
-| 6 September 2026 | Selected citation and claim corrections; unresolved candidates remain in the [eligibility ledger](references/ELIGIBILITY-DECISIONS.md). |
-| 15 September 2026 | DEXTRO DASH 2000 added from nomination and developer documentation, without an outcome evaluation; catalogue and editorial restructuring. |
-| 16 September 2026 | Learning, sustainability and regulatory development; restoration of the detailed canonical physiological reference. Records are linked in the [source register](references/SOURCE-INDEX.md). |
-| 22 September 2026 | [Learning-science pilot](docs/reviews/2026-09-22_learning-pilot.md), [research-model revision](docs/reviews/2026-09-22_model-chapters.md) and [initial integrated synthesis](docs/reviews/2026-09-22_integrated-synthesis.md). |
-| 22 September 2026, subsequent pass | [Whole-base revision](docs/reviews/2026-09-22_whole-base-revision.md): corpus inspection, targeted primary-source correction and cross-domain synthesis, with completion and verification tracked separately. |
-
-Full-text gaps are recorded in the [wishlist](references/PAYWALLED-WISHLIST.md). Source ledgers distinguish bibliographic identity, retained reading copies and the passages actually appraised. The [discussion](knowledge/discussion.qmd) assesses hypotheses developed during this project; they were not prospectively registered or tested in a dedicated causal study.
+The [source register](references/SOURCE-INDEX.md) preserves the revision history, and the [wishlist](references/PAYWALLED-WISHLIST.md) distinguishes unresolved acquisition from partially completed appraisal. The [latest implementation and review record](docs/reviews/2026-10-16_evidence-closeout/implementation.md) and the [15 October record](docs/reviews/2026-10-15_synthesis-implementation/implementation.md) distinguish completed work from remaining gaps. Full-text assessment of queued reports, outcome-level risk-of-bias work and broader reproducible retrieval remain necessary before a systematic-review or journal-ready claim. The working hypotheses in the [discussion](knowledge/discussion.qmd) were developed during this project; they were not prospectively registered or tested in a dedicated causal study.
 
 ## Reference
 

@@ -1,0 +1,42 @@
+[
+  {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=22564332%2C22891486%2C25791276%2C26440963%2C26455762%2C28630037%2C28929540%2C32590404%2C33223771%2C33628230%2C35348466%2C36278247%2C37051775%2C38295584%2C38345856",
+    "raw_export": "search-update.pubmed-records.1.xml",
+    "retrieved_at": "2026-10-15T20:58:55.2225703Z",
+    "ids_requested": 15,
+    "sha256": "c0c1884bdf84adadfc8a165f711dd2cd74556a894c84ef190806efe13359e584",
+    "status": 200
+  },
+  {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=38379866%2C38444153%2C38713496%2C38821377%2C38853730%2C38935014%2C38954647%2C39179114%2C39388720%2C39543404%2C39650570%2C39734952%2C39828111%2C39986651%2C40041977",
+    "raw_export": "search-update.pubmed-records.2.xml",
+    "retrieved_at": "2026-10-15T20:58:56.2068513Z",
+    "ids_requested": 15,
+    "sha256": "3ee09388a48cd5186d0c70ec4df0a273d4cc2089fa8cbb53cf2a4ffebb85afe0",
+    "status": 200
+  },
+  {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=40102083%2C40140045%2C40144388%2C40248752%2C40329670%2C40392587%2C40421259%2C40468996%2C40599715%2C40677251%2C40685667%2C40745070%2C40784567%2C40802196%2C41113700",
+    "raw_export": "search-update.pubmed-records.3.xml",
+    "retrieved_at": "2026-10-15T20:58:57.3544079Z",
+    "ids_requested": 15,
+    "sha256": "0165829ea49b1caa476ad42d3b527ae238a1dff493441d3c3fa807a2453ec076",
+    "status": 200
+  },
+  {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=41339733%2C41393847%2C41462455%2C41494834%2C41553960%2C41773664%2C41854192%2C41860840%2C42176729%2C42207974%2C42323588%2C42388292%2C42527500%2C42666156%2C42766979",
+    "raw_export": "search-update.pubmed-records.4.xml",
+    "retrieved_at": "2026-10-15T20:58:58.3932440Z",
+    "ids_requested": 15,
+    "sha256": "3338cd3b86efdf191b503202c1fd56fcaf7f4fb1a2bb0d6579fa23ef3846739c",
+    "status": 200
+  },
+  {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=42789256",
+    "raw_export": "search-update.pubmed-records.5.xml",
+    "retrieved_at": "2026-10-15T20:58:59.2482172Z",
+    "ids_requested": 1,
+    "sha256": "215f241d28b0225c166e917b71a08ca5629c691c7dba63fc948244f02ea416c3",
+    "status": 200
+  }
+]

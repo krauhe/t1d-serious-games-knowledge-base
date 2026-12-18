@@ -1,7 +1,7 @@
 ---
 title: "Evidence and Design Glossary"
 description: "Operational definitions used across the T1D serious-games knowledge base."
-date: "2026-09-22"
+date: "2026-10-03"
 ---
 
 # Evidence and Design Glossary
@@ -44,7 +44,7 @@ date: "2026-09-22"
 
 ## Epistemic labels
 
-**Direct evidence.** Evidence from a T1D serious-game population and outcome relevant to the claim being made.
+**Direct evidence.** Evidence from a T1D-related game study matching the intended learner role and outcome. The learners may be people with T1D, caregivers or others; relevance depends on the claim, not on diagnosis alone.
 
 **Adjacent evidence.** Evidence from a related population, disease, intervention, platform, or educational setting. It may inform a design hypothesis but does not directly establish the same effect in T1D.
 

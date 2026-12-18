@@ -17,9 +17,9 @@ Plasma glucose is connected to interstitial and intracellular pools. Glucose ent
 
 The three major insulin-sensitive processes are distinct:
 
-1. **Peripheral uptake.** Insulin receptor signalling recruits ==glucose transporter type 4== (GLUT4) to muscle and adipose-cell membranes, increasing glucose entry. Skeletal muscle accounts for most insulin-mediated whole-body glucose disposal under clamp conditions ([Chadt and Al-Hasani, 2020](https://pubmed.ncbi.nlm.nih.gov/32591906/)).
-2. **Hepatic output.** Insulin suppresses glycogen breakdown and new glucose production. Glucagon and catecholamines can increase both processes when glucose availability or energy demand requires it ([Petersen et al., 2017](https://pubmed.ncbi.nlm.nih.gov/28731034/)).
-3. **Adipose lipolysis.** Insulin suppresses the release of glycerol and free fatty acids. This reduces substrates and signals that otherwise support gluconeogenesis and ketogenesis ([Petersen and Shulman, 2018](https://pubmed.ncbi.nlm.nih.gov/30067154/)).
+1. Peripheral uptake. Insulin receptor signalling recruits ==glucose transporter type 4== (GLUT4) to muscle and adipose-cell membranes, increasing glucose entry. Skeletal muscle accounts for most insulin-mediated whole-body glucose disposal under clamp conditions ([Chadt and Al-Hasani, 2020](https://pubmed.ncbi.nlm.nih.gov/32591906/)).
+2. Hepatic output. Insulin suppresses glycogen breakdown and new glucose production. Glucagon and catecholamines can increase both processes when glucose availability or energy demand requires it ([Petersen et al., 2017](https://pubmed.ncbi.nlm.nih.gov/28731034/)).
+3. Adipose lipolysis. Insulin suppresses the release of glycerol and free fatty acids. This reduces substrates and signals that otherwise support gluconeogenesis and ketogenesis ([Petersen and Shulman, 2018](https://pubmed.ncbi.nlm.nih.gov/30067154/)).
 
 These effects have different dose–response characteristics. In a tracer/insulin-infusion experiment in 15 healthy participants, glucose production was more insulin-sensitive than whole-body glucose utilization ([Rizza et al., 1981](https://pubmed.ncbi.nlm.nih.gov/7018254/), abstract inspected; full-text appraisal pending). That experiment does not establish the relative lipolysis threshold.
 
@@ -74,7 +74,7 @@ Insulin concentrations below use microunits per millilitre (μU/mL); the histori
 
 ## Representation in a game
 
-**Design inference:** show glucose production, tissue use, renal excretion and the delayed sensor display as distinct processes. The renal distinction prevents filtered glucose from being counted as disposal; the cerebral distinction prevents a population-level symptom threshold from becoming a deterministic injury rule. Separate insulin's tissue-level actions when those differences are the learning objective, and do not present counterregulation as a guaranteed correction. These physiological distinctions motivate a representation; they do not demonstrate that players will learn it without explanatory tasks and evaluation.
+Design inference: show glucose production, tissue use, renal excretion and the delayed sensor display as distinct processes. The renal distinction prevents filtered glucose from being counted as disposal; the cerebral distinction prevents a population-level symptom threshold from becoming a deterministic injury rule. Separate insulin's tissue-level actions when those differences are the learning objective, and do not present counterregulation as a guaranteed correction. These physiological distinctions motivate a representation; they do not demonstrate that players will learn it without explanatory tasks and evaluation.
 
 ## References
 
@@ -99,8 +99,8 @@ Access note: new kidney and brain citations were checked from the local PC on 22
 
 ## Abbreviation glossary
 
-- **CGM:** continuous glucose monitor.
-- **GLUT4:** glucose transporter type 4.
-- **HAAF:** hypoglycaemia-associated autonomic failure.
-- **SGLT:** sodium–glucose cotransporter.
-- **T1D:** type 1 diabetes.
+- CGM: continuous glucose monitor.
+- GLUT4: glucose transporter type 4.
+- HAAF: hypoglycaemia-associated autonomic failure.
+- SGLT: sodium–glucose cotransporter.
+- T1D: type 1 diabetes.

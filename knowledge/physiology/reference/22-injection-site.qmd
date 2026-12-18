@@ -1,13 +1,13 @@
 ---
 title: "Injection site, technique, and lipohypertrophy"
 description: "Detailed physiological reference: mechanisms, quantitative evidence and limitations."
-source-version: "2026-10-03-v2"
+source-version: "2026-10-16-v1"
 status: "Canonical physiology reference; source appraisal varies by claim"
 ---
 
 <!-- Generated from BG-SCIENCE.md; make scientific changes in the canonical source. -->
 
-[Physiology contents and evidence scope](../index.qmd) · Source version 2026-10-03-v2.
+[Physiology contents and evidence scope](../index.qmd) · Source version 2026-10-16-v1.
 
 <a id="injection-site"></a>
 
@@ -15,7 +15,7 @@ The anatomical location and depth of injection, insulin formulation, and conditi
 
 ### Subcutaneous depot anatomy
 
-The intended target tissue is the subcutaneous adipose layer beneath the dermis but superficial to the deep fascia and skeletal muscle. Skin thickness in adults is remarkably constant across body regions and across BMI -- approximately 1.9--2.4 mm at the abdomen, thigh, arm, and buttock -- whereas overlying subcutaneous fat thickness varies dramatically with sex, BMI, and anatomical region (typically 5--35 mm at the abdomen but as little as 3--8 mm at the thigh in lean adults and children) ([Gibney et al., 2010](https://pubmed.ncbi.nlm.nih.gov/20602605/)). Once delivered, insulin forms a roughly spherical depot at the needle tip; absorption proceeds by diffusion of monomer/dimer species across the capillary endothelium of the surrounding subcutaneous microvasculature, with absorption affected by depot geometry, insulin association or formulation-specific release, diffusion and local microvascular transport ([Hildebrandt, 1991](https://pubmed.ncbi.nlm.nih.gov/1914533/); see also [§7](07-insulin-pharmacology.qmd#insulin-pharmacology) for hexamer dissociation kinetics and [§21](21-temperature-climate.qmd#temperature-climate) for thermal modulation of regional blood flow).
+The intended target tissue is the subcutaneous adipose layer beneath the dermis but superficial to the deep fascia and skeletal muscle. Skin thickness in adults is remarkably constant across body regions and across BMI -- approximately 1.9--2.4 mm at the abdomen, thigh, arm, and buttock -- whereas overlying subcutaneous fat thickness varies dramatically with sex, BMI, and anatomical region (typically 5--35 mm at the abdomen but as little as 3--8 mm at the thigh in lean adults and children) ([Gibney et al., 2010](https://pubmed.ncbi.nlm.nih.gov/20429833/)). Once delivered, insulin forms a roughly spherical depot at the needle tip; absorption proceeds by diffusion of monomer/dimer species across the capillary endothelium of the surrounding subcutaneous microvasculature, with absorption affected by depot geometry, insulin association or formulation-specific release, diffusion and local microvascular transport ([Hildebrandt, 1991](https://pubmed.ncbi.nlm.nih.gov/1914533/); see also [§7](07-insulin-pharmacology.qmd#insulin-pharmacology) for hexamer dissociation kinetics and [§21](21-temperature-climate.qmd#temperature-climate) for thermal modulation of regional blood flow).
 
 ### Site comparison: abdomen, arm, thigh, buttock
 
@@ -51,9 +51,9 @@ Massage of the injection site, exercise of the underlying muscle group (e.g., ru
 
 ### Modern guidance and controversies
 
-The 2010 FIT and 2016 FITTER statements are important historical sources for injection technique ([Frid et al., 2010](https://pubmed.ncbi.nlm.nih.gov/20933208/); [Frid et al., 2016](https://pubmed.ncbi.nlm.nih.gov/27594187/)). This targeted appraisal is not a comprehensive update of clinical guidance. Comparative evidence is still needed for particular rotation patterns, the time course of lesion regression, routine ultrasound screening and device-specific wear intervals. The inherited universal 6–12-month regression and 48-hour variability claims are not retained without directly applicable original evidence.
+The 2010 FIT and 2016 FITTER statements are important historical sources for injection technique ([Frid et al., 2010](https://pubmed.ncbi.nlm.nih.gov/20933208/); [Frid et al., 2016](https://pubmed.ncbi.nlm.nih.gov/27594187/)). This targeted appraisal is not a comprehensive update of clinical guidance. Comparative evidence is still needed for particular rotation patterns, the time course of lesion regression, routine ultrasound screening and device-specific wear intervals. A common lesion-regression or variability-recovery interval cannot be assigned across these different endpoints and exposures.
 
-> **Sources:**
+> Sources:
 > - Frid AH, Kreugel G, Grassi G, Halimi S, Hicks D, Hirsch LJ, Smith MJ, Wellhoener R, Bode BW, Hirsch IB, Kalra S, Ji L, Strauss KW. (2016). "New Insulin Delivery Recommendations." *Mayo Clin Proc*, 91(9):1231-1255. [PubMed](https://pubmed.ncbi.nlm.nih.gov/27594187/) DOI:10.1016/j.mayocp.2016.06.010
 > - Frid A, Hirsch L, Gaspar R, et al. (2010). "New injection recommendations for patients with diabetes." *Diabetes Metab*, 36(Suppl 2):S3-S18. [PubMed](https://pubmed.ncbi.nlm.nih.gov/20933208/)
 > - Koivisto VA, Felig P. (1980). "Alterations in insulin absorption and in blood glucose control associated with varying insulin injection sites in diabetic patients." *Ann Intern Med*, 92(1):59-61. [PubMed](https://pubmed.ncbi.nlm.nih.gov/6444267/)
@@ -62,7 +62,7 @@ The 2010 FIT and 2016 FITTER statements are important historical sources for inj
 > - Vora JP, Burch A, Peters JR, Owens DR. (1990). "Variation in absorption of NPH insulin due to intramuscular injection." *Diabetes Care*, 13(1):74-76. [PubMed](https://pubmed.ncbi.nlm.nih.gov/2404719/)
 > - Ter Braak EW, Woodworth JR, Bianchi R, et al. (1996). "Injection site effects on the pharmacokinetics and glucodynamics of insulin lispro and regular insulin." *Diabetes Care*, 19(12):1437-1440. [PubMed](https://pubmed.ncbi.nlm.nih.gov/8941480/)
 > - Hildebrandt P. (1991). "Subcutaneous absorption of insulin in insulin-dependent diabetic patients. Influence of species, physico-chemical properties of insulin and physiological factors." *Dan Med Bull*, 38(4):337-346. [PubMed](https://pubmed.ncbi.nlm.nih.gov/1914533/)
-> - Gibney MA, Arce CH, Byron KJ, Hirsch LJ. (2010). "Skin and subcutaneous adipose layer thickness in adults with diabetes at sites used for insulin injections: implications for needle length recommendations." *Curr Med Res Opin*, 26(6):1519-1530. [PubMed](https://pubmed.ncbi.nlm.nih.gov/20602605/)
+> - Gibney MA, Arce CH, Byron KJ, Hirsch LJ. (2010). "Skin and subcutaneous adipose layer thickness in adults with diabetes at sites used for insulin injections: implications for needle length recommendations." *Current medical research and opinion*, 26(6):1519-1530. [PubMed](https://pubmed.ncbi.nlm.nih.gov/20429833/) DOI: 10.1185/03007995.2010.481203.
 > - Frid A, Östman J, Linde B. (1990). "Hypoglycemia risk during exercise after intramuscular injection of insulin in thigh in IDDM." *Diabetes Care*, 13(5):473-477. [PubMed](https://pubmed.ncbi.nlm.nih.gov/2190773/)
 > - Tubiana-Rufi N, Belarbi N, Du Pasquier-Fediaevsky L, et al. (1999). "Short needles (8 mm) reduce the risk of intramuscular injections in children with type 1 diabetes." *Diabetes Care*, 22(10):1621-1625. [PubMed](https://pubmed.ncbi.nlm.nih.gov/10526725/)
 > - Hofman PL, Derraik JG, Pinto TE, et al. (2010). "Defining the ideal injection techniques when using 5-mm needles in children and adults." *Diabetes Care*, 33(9):1940-1944. [Diabetes Care](https://diabetesjournals.org/care/article/33/9/1940/27008/)

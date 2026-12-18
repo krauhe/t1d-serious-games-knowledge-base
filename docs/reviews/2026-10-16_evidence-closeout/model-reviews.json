@@ -1,0 +1,109 @@
+{
+  "date": "2026-10-16",
+  "scope": "Two independent model conversations reviewed the same user-approved editorial packet, not full articles or the final complete website. These are AI critical reviews, not independent human source verification or peer review.",
+  "packet": "external-review-packet.md",
+  "packet_text_sha256": "776fc6b739b871018f951da8c37347cfe52d1be36085dcd0b57816220d6d10e0",
+  "models": [
+    {
+      "provider": "Google Cloud",
+      "model": "gemini-4-argon",
+      "response_file": "argon-review.md",
+      "usage": {
+        "promptTokenCount": 8357,
+        "candidatesTokenCount": 2150,
+        "totalTokenCount": 10507,
+        "trafficType": "ON_DEMAND",
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 8357
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2150
+          }
+        ]
+      },
+      "finish_reason": "STOP",
+      "truncated": false
+    },
+    {
+      "provider": "Antigravity",
+      "model": "claude-opus-5-5-high",
+      "response_file": "opus-review.md",
+      "usage": {
+        "input_tokens": 31452,
+        "output_tokens": 13873,
+        "thinking_tokens": 0,
+        "cache_read_tokens": 0,
+        "total_tokens": 45325
+      },
+      "finish_reason": null,
+      "truncated": false
+    }
+  ],
+  "dispositions": [
+    {
+      "review": "Opus 1 / Argon 3",
+      "status": "implemented",
+      "finding": "Diactive package attribution and primary-result gap",
+      "action": "Explicit app-supported exercise-package contrast, no isolated app/game effect, and unresolved primary insulin-dose report in canonical study, game and synthesis."
+    },
+    {
+      "review": "Opus 2 / Argon 4",
+      "status": "partly accepted; speculative denominator rejected",
+      "finding": "Diactive observed versus model denominators",
+      "action": "30/32 identified as allocation/model groups; week-24 observed DXA counts remain unresolved. Original main model distinguished from disease-duration sensitivity analysis. The suggested 27/31 DXA count was not adopted: withdrawals do not establish endpoint-specific observations. The 4.2% missingness is not reconstructed from 4/62."
+    },
+    {
+      "review": "Opus 3",
+      "status": "implemented with qualification",
+      "finding": "Journey follow-up, allocation amendments and support",
+      "action": "Outcome-specific observed/allocated fractions, planned versus implemented missing-data method, exact ratio/stratification changes and active-control educator contact added. No claim of established temporal confounding."
+    },
+    {
+      "review": "Opus 4 / Argon 6",
+      "status": "implemented",
+      "finding": "Dusk mechanism overreach",
+      "action": "Removed unsupported continuum ranking and conflation of whole-body insulin requirement with hepatic production."
+    },
+    {
+      "review": "Opus 5",
+      "status": "implemented after source check",
+      "finding": "bant ascertainment and satisfaction denominator",
+      "action": "Confirmed 45 intervention-arm app-user respondents in original Methods. Intermittent-testing/download ascertainment described as a possible limitation; nominal unfavourable P=.047 remains."
+    },
+    {
+      "review": "Opus 6",
+      "status": "partly accepted; mechanistic inference rejected",
+      "finding": "Perriello peripheral effect and DCCT provenance",
+      "action": "Original Perriello pages support a separate five-person higher-infusion peripheral-disposal experiment. GH perturbation tested hepatic response; did not establish the peripheral mechanism. DCCT citation now identifies original annotated reprint within 1994 documentation."
+    },
+    {
+      "review": "Opus arithmetic observation",
+      "status": "not adopted",
+      "finding": "Reconstructed Fisher baseline count",
+      "action": "Rounded conditional percentages do not identify original baseline cell counts. Exact denominator remains unresolved."
+    },
+    {
+      "review": "Argon 1",
+      "status": "implemented after source check",
+      "finding": "Journey SUS rating unit",
+      "action": "Table 5 confirms six participant-level SUS aggregate scores; timing corrected to after module tasks and before retrospective interview. No seven-module or repeated-rating denominator inferred."
+    },
+    {
+      "review": "Argon 2",
+      "status": "clarified; stronger exposure inference not adopted",
+      "finding": "Journey registry flow and abstract discrepancy",
+      "action": "Registry pre-assignment account explicitly says 162 randomised and Intervention-period STARTED is 97/65. Counts now labelled as registry milestones, not verified receipt/dose. Abstract163 discrepancy remains unresolved; no post-randomisation exclusion invented."
+    },
+    {
+      "review": "Argon 5",
+      "status": "implemented after original page check",
+      "finding": "Perriello infusion-rate denominator",
+      "action": "Original Methods/Results and Figure 1 caption confirm the infusion profile is for all 114 participants; canonical prose now states that denominator."
+    }
+  ]
+}

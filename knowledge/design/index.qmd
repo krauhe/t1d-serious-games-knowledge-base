@@ -1,13 +1,16 @@
 ---
 title: "Learning and Game Design"
-description: "Evidence-aware design knowledge for serious games about type 1 diabetes"
+description: "Connect a learner's goal to game activity, delivery and evidence"
+date: "2026-10-15"
 ---
 
-Start with the capability to be learned, not a reward system. This section connects player actions to learning mechanisms and tests.
+A useful game starts with a capability or experience that matters to a particular learner. The task is to connect that purpose to what the player repeatedly does, the support they receive and an assessment that can establish whether the intended change occurred. A usable interface, enjoyable session, retained explanation and changed clinical outcome answer different questions.
 
-1. [Learning science](learning-science.qmd): explanatory feedback, scaffolding, retrieval, transfer and hypothesis-driven inquiry.
-2. [Game mechanisms](game-mechanisms.qmd): narrative, progression, rewards, autonomy and shared play.
-3. [Evaluation](evaluation.qmd): outcomes, comparators, instruments and replication.
-4. [Human factors](../human-factors/onboarding-and-accessibility.qmd): first-session design, meaningful choice, co-design, emotional safety and accessibility.
+Begin with the [design comparisons](../comparisons/comparative-analysis.qmd) to identify relevant activity families and audiences. Then use this section to examine the proposed learning process and the evidence needed to test it:
 
-For each feature, specify **what the learner does, what that activity should change and how the change will be measured**. Evidence labels are defined in [methods](../../methods.qmd); product implementations are compared in [design comparisons](../comparisons/comparative-analysis.qmd).
+1. [Learning science](learning-science.qmd) distinguishes the educational medium from its instructional design. It compares integrated practice and delivery settings, then examines scaffolding, explanatory feedback, retrieval, retention, transfer and inquiry.
+2. [Game mechanisms](game-mechanisms.qmd) examines motivation, rewards, narrative, progression and shared play. It distinguishes useful return from use for its own sake, and bounded education from continuing support.
+3. [Human factors](../human-factors/onboarding-and-accessibility.qmd) follows the learner from first entry to meaningful participation. It addresses contextual help, interpretable choice, co-design, emotional safety and access to the learning task.
+4. [Evaluation](evaluation.qmd) connects each claim to a comparator, instrument and assessment schedule. It separates supported performance, independent capability, participant experience and clinical endpoints.
+
+For a proposed feature, state what the learner must do, why that action could produce the intended change, and what finding would show that it did not. Then check whether the available evidence concerns the same audience, task and delivery conditions. An adjacent success supplies a hypothesis to test; a feature description alone does not establish an effect. [Methods](../../methods.qmd) defines the evidence categories, and the [evidence map](../games/evidence-map.qmd) evaluates the T1D studies.

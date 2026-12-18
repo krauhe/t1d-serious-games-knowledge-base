@@ -1,22 +1,40 @@
 ---
 title: "Onboarding, Participation, Accessibility and Emotional Safety"
 description: "Evidence on instructional entry, meaningful choice, participatory design and accessible learning"
-date: "2026-09-22"
+date: "2026-10-15"
 ---
 
 ## Remove barriers without removing the learning task
 
 An efficient start is not necessarily a short one. Entering irrelevant settings is interaction friction; making a prediction before observing a consequence can be instructional effort. Counting both as undesirable clicks would favour passive demonstration over reasoning. The relevant human-factors question is whether intended users can reach, understand and control the learning activity, including stopping and returning to it.
 
-The evidence has several distinct roles. Tutorial experiments examine behaviour during entertainment or scientific games; choice research explains decision processes in other settings; participatory studies identify design requirements in people with type 1 diabetes (T1D); clinical guidance informs communication and psychological care; accessibility standards specify technical requirements. Combining them can support an explicit design rationale, but it cannot produce a pooled claim that an onboarding pattern is effective for T1D.
+For type 1 diabetes (T1D) games, three questions guide the design: what instruction users need, how they interpret choices, and whether they can participate on their own terms. Tutorial and choice experiments provide adjacent evidence; T1D co-design studies reveal specific misunderstandings and access needs. Clinical guidance and accessibility standards supply requirements that these experiments do not test.
 
 ## Tutorials: explain what the learner cannot infer
 
-Andersen et al. randomly assigned 45,318 new players to eight tutorial variants across three games. In the complex protein-folding game *Foldit*, contextual tutorials increased median active play from 510 to 660 seconds and completed levels from four to seven relative to no tutorial. Return rates did not improve significantly. The simpler *Refraction* and *Hello Worlds* did not show comparable play-time or level-completion benefits; in *Hello Worlds*, contextual instruction was associated with a lower return rate than no tutorial, 17.96% versus 21.60%. These are measures of gameplay, not independent tests of scientific understanding ([Andersen et al., 2012, Table 3](https://doi.org/10.1145/2207676.2207687)).
+Andersen et al. randomly assigned 45,318 new players to eight tutorial variants across three games. In the complex protein-folding game *Foldit*, contextual tutorials increased median active play from 510 to 660 seconds and completed levels from four to seven relative to no tutorial. Return rates did not improve significantly. The simpler *Refraction* and *Hello Worlds* did not show comparable play-time or level-completion benefits; in *Hello Worlds*, contextual instruction was associated with a lower return rate than no tutorial, 17.96% versus 21.60%. These are measures of gameplay, not independent tests of scientific understanding ([Andersen et al., 2012, Table 3](https://grail.cs.washington.edu/projects/game-abtesting/chi2012/chi2012.pdf)).
 
-The difference between games is compatible with a greater need for instruction when the interaction is unfamiliar or complex. It is not a randomised comparison of complexity itself: the games attracted different self-selected audiences, demographic information was unavailable, and *Foldit* required a download whereas the simpler games ran in browsers. Existing familiarity, willingness to invest effort and the delivery context could also contribute. Restricting unrelated controls until a required action was completed did not produce a general engagement advantage. Consequently, neither “remove the tutorial” nor “force every learner through it” follows from the findings.
+The larger tutorial benefit in *Foldit* is consistent with its greater complexity, but the games also attracted different audiences and used different delivery routes. *Foldit* required a download; the simpler games ran in browsers, and demographic information was unavailable. Complexity, prior familiarity and willingness to invest effort therefore remain competing explanations. Restricting unrelated controls until a required action was completed did not produce a general engagement advantage.
 
 For diabetes learning, interface knowledge and subject knowledge are separate. An experienced patient may need help with unfamiliar controls; a fluent game player may misunderstand a delayed physiological consequence. Successful navigation does not establish the latter understanding. This distinction explains why time to first action alone is an inadequate onboarding endpoint: an interface can become faster while producing more confident misunderstanding. The relevant contrast concerns assistance required, interpretation of the first consequence and subsequent independent performance, not only clicks or elapsed time.
+
+## From first entry to useful participation
+
+The tutorial findings concern different outcomes: reaching and completing activity within a game is not the same as returning, understanding its subject or applying it elsewhere. A first-session objective should therefore identify a meaningful action. The learner should understand the task, make an interpretable decision and know how to find help or stop. Contextual help can explain a control when needed; if it also supplies the correct subject decision, independent understanding remains untested.
+
+The following pathway is a proposed design and assessment framework, not a universal commercial-game sequence or a validated T1D intervention.
+
+| Stage | Concrete design option | What to examine |
+|---|---|---|
+| Understand the offer | State one relevant capability, intended audience and expected session length | Correct interpretation of purpose; reasons for accepting or declining |
+| Enter the activity | Use a guided first action, accessible contextual help and only necessary setup | Time to a meaningful first action, assistance required and access failures |
+| Understand the task | Ask for a decision or explanation before feedback; make the relevant consequence interpretable | Reasoning, misconceptions and confidence calibration, not completion alone |
+| Practise a capability | Vary a relevant constraint and adjust support without silently changing the represented rules | Independent performance, explanations, error types and assistance level |
+| Return when useful | Save task context; offer optional reminders or a new relevant challenge | Useful resumed activity, burden and reasons for non-use |
+| Demonstrate learning | Use independent tasks, including delayed or unfamiliar cases when the claim requires them | Learning retention and explicitly specified transfer outcomes |
+| Finish or step away | Make completion visible and allow stopping without penalty or moral judgement | Achievement of the objective, acceptable burden and reasons for exit |
+
+The pathway does not imply that every learner must return. A short preparation activity may finish after one use; a continuing support companion may depend on repeated use. Nor does delayed testing itself demonstrate transfer. [Game mechanisms](../design/game-mechanisms.qmd#progression-return-and-completion) examines progression and worthwhile return, while [learning science](../design/learning-science.qmd#transfer-applying-a-relation-rather-than-repeating-a-sequence) specifies what must change between practice and a transfer assessment. The immediate design question is what assistance enables access without doing the reasoning for the learner.
 
 ## Choice: when a default helps and what it communicates
 
@@ -38,13 +56,13 @@ Recruitment through a diabetes family network and requirements for Danish or Eng
 
 The *MyDiabetic* programme used several iterations to extend an initial avatar, equipment and carbohydrate-learning game with a library, audio, stories, levels and later device-related content. Novak's report documents different samples across development phases: the 12-person alpha group included five peers without diabetes, and the beta phase included six children. These phase counts should not be summed as unique participants. Eligibility for the T1D participants required at least one year since diagnosis, Czech language and some smartphone experience. The resulting design knowledge is therefore not direct evidence about newly diagnosed or digitally inexperienced children ([Novak, 2024](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11109855/fullTextXML)).
 
-Together, the studies show how iteration can identify content, comprehension and interface needs while leaving causal effectiveness unresolved. Neither compared co-design with an otherwise equivalent development process. Favourable reactions cannot establish that participation caused acceptability, and an immediate knowledge result does not establish that all requested features contribute to learning. A useful participatory account retains what participants changed, which proposals were declined and why, the expertise used to resolve disagreements, and whose circumstances were absent. This makes the study informative beyond the assertion that users were consulted.
+The studies' contribution is the connection between user feedback and particular revisions: ambiguous food drawings, overly basic content and difficulties navigating available choices. Neither compared co-design with an otherwise equivalent development process, so their findings cannot isolate its effect on acceptability or learning. Reports become more useful to other developers when they record which changes participants prompted, how disagreements were resolved and which intended users were absent.
 
 ## Psychosocial objectives and non-judgemental communication
 
 Psychological support is not simply a route to better glucose values. The International Society for Pediatric and Adolescent Diabetes (ISPAD) guideline distinguishes diabetes distress—the emotional burden of living with and managing diabetes—from depression, and emphasises development, family functioning and mutually negotiated caregiver support. Screening or recognising a difficulty is insufficient without an appropriate response pathway ([de Wit et al., 2022](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10107478/fullTextXML)).
 
-This distinction matters because different game activities target different constructs. Procedure familiarisation concerns what happens during an injection; coping practice concerns how someone responds to an uncomfortable situation; communication practice concerns explaining a need or negotiating support; an experiential game for people without diabetes may concern perceived burden or perspective-taking. A favourable response to a character is not interchangeable with reduced distress, and a glucose target is not a suitable score for a conversation about disclosure. Evaluation must follow the actual objective rather than rank these activities by presumed clinical importance.
+Games can address these needs through different activities. Rehearsing an injection sequence targets procedural familiarity; considering responses to discomfort targets coping; discussing when to disclose a diagnosis targets communication. An experiential game for people without diabetes may instead aim to communicate the burden of self-management. Each requires an assessment matched to that aim: liking a character does not measure distress, and achieving a glucose target does not measure communication.
 
 The diabetes-language consensus recommends neutral, person-centred descriptions of facts, actions and physiology rather than blame or moral judgement. It is expert guidance, not a trial demonstrating the superiority of a particular sentence. Applied to a fictional event, it supports explaining the overlap of a delayed meal and continuing insulin action instead of labelling the person or result “bad”. It does not require denying treatment burdens or insisting that users adopt a particular identity label for themselves ([Dickinson et al., 2017](https://doi.org/10.2337/dci17-0041)).
 
@@ -52,7 +70,7 @@ Caregiver involvement presents a parallel tension. It may provide practical and 
 
 ## Accessibility: access to the decision, not only the control
 
-The **Web Content Accessibility Guidelines (WCAG) 2.2** specify a standards-based starting point. Level AA includes a non-dragging alternative where dragging is not essential, a minimum pointer-target criterion of 24 × 24 Cascading Style Sheets (CSS) pixels with defined exceptions, and protection against author-created content entirely obscuring keyboard focus. Ordinary text normally requires at least 4.5:1 contrast and large text 3:1. These are conformance requirements with conditions, not evidence that a particular game is comfortable or cognitively accessible ([W3C, 2024](https://www.w3.org/TR/WCAG22/)).
+The Web Content Accessibility Guidelines (WCAG) 2.2 specify a standards-based starting point. Level AA includes a non-dragging alternative where dragging is not essential, a minimum pointer-target criterion of 24 × 24 Cascading Style Sheets (CSS) pixels with defined exceptions, and protection against author-created content entirely obscuring keyboard focus. Ordinary text normally requires at least 4.5:1 contrast and large text 3:1. These are conformance requirements with conditions, not evidence that a particular game is comfortable or cognitively accessible ([W3C, 2024](https://www.w3.org/TR/WCAG22/)).
 
 For a chart-based learning task, accessible controls are necessary but not sufficient. The learner must perceive which event changed, when it occurred and which consequence is relevant. A text equivalent that announces every animated data point may expose the data while obscuring the comparison. Conversely, a short summary that supplies the correct interpretation could remove the reasoning task being assessed. The accessible representation must preserve the educational decision while changing how information and controls are reached.
 
@@ -69,7 +87,7 @@ Motor demands can confound a reasoning assessment: failure to perform a timed ge
 
 ## Implications for a first-session study
 
-The evidence supports one integrated formative protocol rather than a universal click limit. The following is a proposed application, not a validated intervention:
+These findings suggest a first-session study organised around the learning task:
 
 1. Sample the intended population across relevant diabetes experience, age, language, literacy, access needs and devices; record who cannot participate and why.
 2. Observe unaided entry into a clearly identified fictional task, including the interpretation of a recommended starting route and the distinction from personal advice.
@@ -78,7 +96,13 @@ The evidence supports one integrated formative protocol rather than a universal 
 5. Examine the explanation behind an error before teaching the answer. Record whose reasoning is expressed during caregiver-supported play.
 6. Return documented misunderstandings and access barriers to the design process, with an explicit account of changes and unresolved conflicts.
 
-Ethical safeguards belong in this protocol rather than being inferred from enjoyment. Avoid rewards contingent on health-data disclosure, compulsory public comparison, loss-framed pressure to preserve a streak or purchases needed to avert simulated harm. Establish what researchers will do if testing reveals distress and what support the product can actually provide. These are normative safeguards grounded in the objectives and clinical communication guidance, not claims that each has been independently tested in T1D games.
+A worked onboarding comparison could begin with separate checks of subject understanding and control use. For a fictional glucose graph, introduce one comparison, ask for a prediction, then ask the learner to explain the observed difference before adding another variable. A learner who already demonstrates the prerequisite can move ahead; another can obtain help. For a communication objective, substitute a social situation and a justified response; for a caregiver, assess the relevant support action. These are alternative proposals with distinct outcomes, not a requirement to make every activity a physiology simulation.
+
+Two experimental questions follow. To isolate tutorial presentation at a fixed exposure, compare introductions while keeping the subsequent curriculum, practice opportunity and feedback the same. Measure meaningful first action and help required, then independent performance on the intended task.
+
+To evaluate an adaptive-entry programme, allow practice and assistance to vary according to the assigned route. Record their resulting amounts as possible mediators of the programme effect, and measure time to a prespecified competence criterion as an outcome; measuring these variables alone does not establish mediation. Both comparisons need independent learning assessments. A later assessment should record intervening practice and available assistance; an unfamiliar task should specify what changed. Return use and burden remain separate process measures.
+
+The proposed safeguards are to avoid rewards contingent on health-data disclosure, compulsory public comparison, pressure to preserve a streak and purchases needed to avert simulated harm. Testing should also specify a response to distress and the support the product can actually provide. These recommendations follow the communication and participation principles above.
 
 ## Synthesis
 
@@ -86,9 +110,9 @@ Effective entry preserves the effort needed to learn while reducing obstacles un
 
 ## References
 
-Access note: the Andersen and Dickinson publisher links and the Nørlev article page could not be fully verified from the local computer on 22 September 2026; their claims were checked against retained full texts. The other linked destinations were retrieved and identity-checked locally.
+Access note: Andersen’s author-hosted PDF was retrieved and identity-checked locally on 15 October 2026, including the original tutorial-results table. The Dickinson publisher link and the Nørlev article page could not be fully verified locally on 22 September 2026; their claims were checked against retained full texts. Other linked destinations retain their previously recorded local checks.
 
-- [Andersen, E. et al. (2012) ‘The impact of tutorials on games of varying complexity’, *CHI '12*, pp. 59–68.](https://doi.org/10.1145/2207676.2207687)
+- [Andersen, E. et al. (2012) ‘The impact of tutorials on games of varying complexity’, *CHI '12*, pp. 59–68.](https://grail.cs.washington.edu/projects/game-abtesting/chi2012/chi2012.pdf)
 - [Chernev, A., Böckenholt, U. and Goodman, J. (2015) ‘Choice overload: a conceptual review and meta-analysis’, *Journal of Consumer Psychology*, 25(2), pp. 333–358.](https://chernev.com/wp-content/uploads/2017/02/ChoiceOverload_JCP_2015.pdf) DOI: 10.1016/j.jcps.2014.08.002.
 - [de Wit, M. et al. (2022) ‘ISPAD Clinical Practice Consensus Guidelines 2022: Psychological care of children, adolescents and young adults with diabetes’, *Pediatric Diabetes*, 23(8), pp. 1373–1389.](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10107478/fullTextXML) Full text in XML format. DOI: 10.1111/pedi.13428.
 - [Dickinson, J.K. et al. (2017) ‘The use of language in diabetes care and education’, *Diabetes Care*, 40, pp. 1790–1799.](https://doi.org/10.2337/dci17-0041)

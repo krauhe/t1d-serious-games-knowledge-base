@@ -1,0 +1,32 @@
+{
+  "date": "2026-10-15",
+  "pubmed_query_hits": 70,
+  "pubmed_unique_pmids": 61,
+  "duplicate_query_hits": 9,
+  "pubmed_screen_decisions": {
+    "retain_source": 23,
+    "exclude": 15,
+    "adjacent_candidate": 13,
+    "review_candidate": 8,
+    "linked_correction": 1,
+    "linked_report": 1
+  },
+  "registry_search_records": 31,
+  "registry_direct_followups": 2,
+  "registry_screen_decisions": {
+    "retain_registry": 15,
+    "exclude": 7,
+    "adjacent_registry": 5,
+    "scope_pending": 2,
+    "retain_implementation": 2
+  },
+  "new_catalogue_records_from_this_search": 0,
+  "new_effect_estimates_entered_from_this_search": 0,
+  "raw_response_storage": "Task working archive work/search-update; excluded from repository/site. Exact filenames and SHA-256 in query/fetch logs.",
+  "limits": [
+    "No full systematic update",
+    "No independent human duplicate screening",
+    "No full-text appraisal of every retained candidate",
+    "No trial sample counts inferred from report counts"
+  ]
+}

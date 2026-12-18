@@ -1,13 +1,13 @@
 ---
 title: "CGM technology — continuous glucose monitoring sensors and algorithms"
 description: "Detailed physiological reference: mechanisms, quantitative evidence and limitations."
-source-version: "2026-10-03-v2"
+source-version: "2026-10-16-v1"
 status: "Canonical physiology reference; source appraisal varies by claim"
 ---
 
 <!-- Generated from BG-SCIENCE.md; make scientific changes in the canonical source. -->
 
-[Physiology contents and evidence scope](../index.qmd) · Source version 2026-10-03-v2.
+[Physiology contents and evidence scope](../index.qmd) · Source version 2026-10-16-v1.
 
 <a id="cgm-technology"></a>
 
@@ -78,9 +78,9 @@ Measurement accuracy and clinical effectiveness require different evidence. An a
 
 When a sensor contributes feedback to automated insulin delivery, the consequences of noise, missed readings and delay depend on the full system. No particular clinical effect size or requirement for one predictive algorithm follows from the physiological tracer studies or the TIR–HbA1c associations summarized here.
 
-> **Sources:**
+> Sources:
 
-> - Basu A, Dube S, Slama M, et al. (2013). "Time lag of glucose from intravascular to interstitial compartment in humans." *Diabetes*, 62(12):4083–4087. PMID: 24009261. Healthy-human tracer study; see [§1](01-glucose-distribution.qmd).
+> - Basu A, Dube S, Slama M, et al. (2013). "Time lag of glucose from intravascular to interstitial compartment in humans." *Diabetes*, 62(12):4083–4087. PMID: 24009261. Healthy-human tracer study; see §1.
 > - Basu A, Dube S, Veettil S, et al. (2015). "Time lag of glucose from intravascular to interstitial compartment in type 1 diabetes." *Journal of Diabetes Science and Technology*, 9(1):63–68. DOI: 10.1177/1932296814554797. PMID: 25305282. Original methods and Results appraised; inconsistent maximum-delay reporting remains unresolved.
 > - Battelino T, Danne T, Bergenstal RM, et al. (2019). "Clinical Targets for Continuous Glucose Monitoring Data Interpretation: Recommendations From the International Consensus on Time in Range." *Diabetes Care*, 42(8):1593–1603. [Full text](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6973648/fullTextXML).
 > - Beck RW, Bergenstal RM, Cheng P, et al. (2019). "The Relationships Between Time in Range, Hyperglycemia Metrics, and HbA1c." *Journal of Diabetes Science and Technology*, 13(4):614–626. DOI: 10.1177/1932296818822496. PMID: 30636519. PMCID: PMC6610606. Original methods and Tables 4–5 appraised.

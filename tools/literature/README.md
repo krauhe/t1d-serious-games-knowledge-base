@@ -72,3 +72,10 @@ The skill's maintained source is `tools/literature/skill/scientific-article-hand
 `verify.py` checks source and artifact hashes, page coverage, readable PNGs/JSON and local HTML links. It reports extraction warnings separately from integrity failures. Bibliographic identity is inherited only from the intake register; historical files are explicitly labelled unverified by this converter.
 
 `repair_links.py <output-directory>` fixes the narrow legacy export case where a bare `www` host became a local link. It preserves the address as plain text, verifies the affected files before editing and updates their hashes and formatting audit records. External links copied from article text are not automatically verified or endorsed.
+
+
+## Moving the archive between computers (16 October 2026)
+
+A historical absolute path may name a different drive or computer. The inventory now tolerates a missing registered alias only when an identical SHA-256 is present in a current canonical directory. A cached derivative is reusable only when its text hashes pass and **every local original-PDF link in its reader resolves to the expected source hash**. A present but changed historical source remains blocked. Historical intake records, conversion manifests, reading text and page images are not rewritten to disguise relocation.
+
+`archive.ps1 -IndexOnly -Python <existing-python.exe>` updates only the private `index.json`, `index.html` and `refresh-status.json` (plus its temporary exclusive lock). It does not install software, load conversion models, create reading derivatives or modify originals. This bounded mode can use a standard Python interpreter when the extraction environment is absent. Missing conversions remain pending; the command returns a nonzero status while pending/blocked work remains. `-Check -Python <existing-python.exe>` is entirely read-only. The ordinary mode retains its ten-new-PDF bound and still requires the configured extraction dependencies and cached weights.

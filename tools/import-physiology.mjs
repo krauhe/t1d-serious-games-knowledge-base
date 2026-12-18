@@ -103,13 +103,9 @@ for (const section of sections) {
     if (!destination) throw new Error(`Unresolved source anchor: ${section.id} -> ${anchor}`);
     return `](${destination === section ? '' : path.basename(destination.source)}#${canonical})`;
   }).replace(/<a name="([^"]+)"><\/a>/g, '<a id="$1"></a>');
-  // Plain section references remain meaningful after separating the chapters.
-  // Do not rewrite references already inside Markdown links.
-  body = body.replace(/(?<!\[)§(\d+b?)(?![\d\]])/g, (whole, id, offset, text) => {
-    if (text.slice(Math.max(0, text.lastIndexOf('\n', offset)), offset).lastIndexOf('[') > text.slice(Math.max(0, text.lastIndexOf('\n', offset)), offset).lastIndexOf(']')) return whole;
-    const destination = sections.find(candidate => candidate.id === id);
-    return destination ? `[§${id}](${path.basename(destination.source)})` : whole;
-  });
+  // A bare section number may identify a section in a cited article, including
+  // Methods §2.5 or review §6. Never infer a KB destination from that number.
+  // Only explicit source Markdown anchors above carry internal-link semantics.
   body = body.replace(/\n(?:\s*---\s*\n)+$/g, '\n').trim();
   if (/MODEL-IMPLEMENTATION|Implementation:|this simulator|T1D Simulator|TODO #/.test(body)) throw new Error(`Implementation leakage in section ${section.id}`);
   // Fælles metodeforbehold står én gang i oversigten, ikke som samme afsnit

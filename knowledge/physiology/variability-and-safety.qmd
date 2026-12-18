@@ -19,7 +19,7 @@ The dawn phenomenon concerns an early-morning increase in glucose or insulin req
 
 A high morning value also does not establish a preceding hypoglycaemic episode or a hormonal “Somogyi” rebound. Conversely, post-hypoglycaemic hyperglycaemia does occur. In a retrospective, single-centre study of 755 adults with T1D using FreeStyle Libre 2, [González-Vidal et al. (2025)](https://d-nb.info/1373067012/34) found at least one nocturnal low-to-high sequence in 248 participants (32.8%) over 14 days. Such sequences occurred on 405 of 10,268 observed nights (3.9%). The definition accepted sensor glucose below 70 mg/dL followed by a value above 180 mg/dL before 06:00, without a minimum duration. Carbohydrate treatment, exercise and counterregulatory hormones were not measured sufficiently to establish causation. This is evidence for a temporal pattern, not proof that endogenous hormonal overshoot caused it; participant prevalence and the proportion of nights are different quantities.
 
-Sleep restriction provides a more controlled, but much smaller, example of contextual change. In the randomized crossover experiment by [Donga et al. (2010)](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2890361/fullTextXML), seven adults with T1D contributed analyzable paired clamp data after normal sleep and a night restricted to four hours. Insulin-stimulated glucose disposal fell from 25.5 to 22.0 μmol/kg lean body mass/min, approximately 14%; the glucose infusion required to maintain the clamp fell approximately 21%. These are distinct endpoints, not an interchangeable “14–21% reduction.” Endogenous glucose production did not differ significantly. The experiment supports an acute change in peripheral insulin action, but does not establish a dose adjustment per hour of lost sleep, chronic effects, or the response of children.
+Sleep restriction provides a more controlled, but much smaller, example of contextual change. In the randomized crossover experiment by [Donga et al. (2010)](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2890361/fullTextXML), seven adults with T1D contributed analyzable paired clamp data after normal sleep and a night restricted to four hours. Insulin-stimulated glucose disposal fell from 25.5 to 22.0 μmol/kg lean body mass/min, approximately 14%; the glucose infusion required to maintain the clamp fell approximately 21%. Endogenous glucose production did not differ significantly. The experiment supports an acute change in peripheral insulin action, but does not establish a dose adjustment per hour of lost sleep, chronic effects, or the response of children.
 
 ### Illness and inflammation
 
@@ -47,7 +47,7 @@ Local heat, exercise of nearby muscle, injection depth, anatomical region and su
 
 Exogenous insulin cannot be rapidly switched off by suppression of pancreatic secretion. In T1D, impaired glucagon responses and attenuated autonomic responses can further reduce recovery from falling glucose. Recurrent hypoglycaemia can lower subsequent hormone and symptom responses, contributing to ==hypoglycaemia-associated autonomic failure== (HAAF); this is not simply a property of the current glucose concentration ([McCrimmon and Sherwin, 2010](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3279554/fullTextXML)).
 
-Counterregulatory thresholds are distributions measured under specified experimental conditions, not universal biological switches. In the systematic review of stepped hypoglycaemic clamps by [Verhulst et al. (2022)](https://discovery.dundee.ac.uk/ws/files/77405021/Verhulst2022_Article_GlycaemicThresholdsForCounterr.pdf), the median adrenaline threshold was 3.8 mmol/L in people without diabetes and 3.4 mmol/L in T1D—not the reverse. Lower glucose was generally required to elicit responses in T1D, especially with impaired awareness. Autonomic and neuroglycopenic symptom thresholds were not significantly separated within either group. These findings do not justify waiting for symptoms: laboratory response thresholds and clinical action thresholds answer different questions.
+Counterregulatory thresholds are distributions measured under specified experimental conditions, not universal biological switches. In the systematic review of stepped hypoglycaemic clamps by [Verhulst et al. (2022)](https://discovery.dundee.ac.uk/ws/files/77405021/Verhulst2022_Article_GlycaemicThresholdsForCounterr.pdf), the median adrenaline threshold was 3.8 mmol/L in people without diabetes and 3.4 mmol/L in T1D. Lower glucose was generally required to elicit responses in T1D, especially with impaired awareness. Autonomic and neuroglycopenic symptom thresholds were not significantly separated within either group. These findings do not justify waiting for symptoms: laboratory response thresholds and clinical action thresholds answer different questions.
 
 Games should neither trivialise hypoglycaemia nor use frightening imagery as a default. The educational goal is to communicate delayed causality, recognition, and the need to follow appropriate real-world guidance outside the game.
 
@@ -69,7 +69,7 @@ Time in range, time below range and HbA1c describe different features of exposur
 
 ## A useful uncertainty taxonomy
 
-**Design framework proposed in this knowledge base**, not an empirically validated classification of game effectiveness.
+Design framework proposed in this knowledge base, not an empirically validated classification of game effectiveness.
 
 | Source of variation | Example | Appropriate game treatment |
 |---|---|---|
@@ -90,11 +90,11 @@ Time in range, time below range and HbA1c describe different features of exposur
 
 ## Combined-scenario checks
 
-**Design inference:** test illness with reduced intake, evening exercise followed by sleep, and heat during absorption from an active insulin depot. Test the measured display as well as the underlying state, and distinguish a true low-to-high transition from a sensor artifact. Effects should not simply be multiplied together: two modifiers may act through the same pathway, and evidence for each in isolation does not validate their combined magnitude. Insulin-overdose case series and non-T1D glucotoxicity experiments are particularly unsuitable for deriving ordinary game dose rules. Explain what changed, what remains unmeasured and which response is conditional on the selected virtual profile.
+Design inference: test illness with reduced intake, evening exercise followed by sleep, and heat during absorption from an active insulin depot. Test the measured display as well as the underlying state, and distinguish a true low-to-high transition from a sensor artifact. Effects should not simply be multiplied together: two modifiers may act through the same pathway, and evidence for each in isolation does not validate their combined magnitude. Insulin-overdose case series and non-T1D glucotoxicity experiments are particularly unsuitable for deriving ordinary game dose rules. Explain what changed, what remains unmeasured and which response is conditional on the selected virtual profile.
 
 ## References
 
-Gonder-Frederick and Wiesli remain appraised only from indexed abstracts. Fisher's full PDF is now retained, and its original p. 6 was checked on 3 October 2026 to identify a cited 502-person diabetes-distress cohort as **type 2**, not T1D; the broader review was not newly appraised for this orientation page. Their PubMed destinations returned local access challenges during the September review and have not been reconfirmed as functioning public links. No new quantitative claim about T1D distress is made here.
+Gonder-Frederick and Wiesli remain appraised only from indexed abstracts. Fisher's full PDF is now retained, and its original p. 6 was checked on 3 October 2026 to identify a cited 502-person diabetes-distress cohort as type 2, not T1D; the broader review was not newly appraised for this orientation page. Their PubMed destinations returned local access challenges during the September review and have not been reconfirmed as functioning public links. No new quantitative claim about T1D distress is made here.
 
 - [Battelino, T. et al. (2019). Clinical targets for continuous glucose monitoring data interpretation: recommendations from the international consensus on time in range. *Diabetes Care*, 42, 1593–1603.](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6973648/fullTextXML)
 - [Donga, E. et al. (2010). Partial sleep restriction decreases insulin sensitivity in type 1 diabetes. *Diabetes Care*, 33, 1573–1577.](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2890361/fullTextXML)
@@ -114,7 +114,7 @@ Gonder-Frederick and Wiesli remain appraised only from indexed abstracts. Fisher
 
 ## Abbreviation glossary
 
-- **DKA:** diabetic ketoacidosis.
-- **CGM:** continuous glucose monitoring.
-- **HAAF:** hypoglycaemia-associated autonomic failure.
-- **T1D:** type 1 diabetes.
+- DKA: diabetic ketoacidosis.
+- CGM: continuous glucose monitoring.
+- HAAF: hypoglycaemia-associated autonomic failure.
+- T1D: type 1 diabetes.

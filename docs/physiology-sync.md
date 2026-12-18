@@ -13,3 +13,5 @@ Source version, source hash, generator hash, chapter hashes, omissions and inher
 Local edits to generated chapters stop the import rather than being overwritten. Previously generated chapters are not silently deleted if a source section disappears. Resolve such changes deliberately upstream and review the resulting import.
 
 Verification: `node tools/check-physiology-sync.mjs` exercises isolated fixtures, including updates, unchanged rebuilds, invalid input and overwrite protection. `npm run validate` checks the imported snapshot alongside site and scientific regression checks. These checks establish structural integrity, not scientific validity: inherited claims retain their recorded appraisal and full-text-access limitations.
+
+Explicit Markdown fragment links in the canonical source are mapped to the corresponding imported chapter. Bare section locators such as Methods §2.5 or review §6 are preserved as text: their numbers may refer to an original article rather than a knowledge-base chapter. Use an explicit canonical anchor for an intended internal cross-reference.

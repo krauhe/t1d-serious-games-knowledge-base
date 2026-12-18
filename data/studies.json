@@ -1,8 +1,53 @@
 {
   "schema_version": 1,
-  "updated": "2026-10-03",
-  "scope": "Study/report-level register; incomplete extraction is explicit. Descriptive reports are not outcome trials. Repeated reports must be linked before pooling.",
+  "updated": "2026-10-16",
+  "scope": "Study/report-level register with targeted source appraisals; descriptive reports are not outcome trials. Related protocols/reports are linked within records and must not be counted as independent samples. Formal outcome-specific risk-of-bias assessments and a complete amendment-history audit remain outstanding.",
   "studies": [
+    {
+      "id": "glik-1",
+      "game_id": "glik",
+      "report_citation": "Oliveira (2021), Jogos sérios na diabetes tipo 1; related proceedings abstract Oliveira, Zão Oliveira and Coelho (2022)",
+      "report_urls": [
+        "https://doi.org/10.34626/efgn-ww34",
+        "https://library.iated.org/view/OLIVEIRA2022ASE"
+      ],
+      "intervention_version": "Unity prototype described in thesis chapter 4; public build identifier not provided.",
+      "purpose": "Prototype feasibility, perceived usability and immediate knowledge assessment",
+      "design": "Single-session uncontrolled pre/post study; remote 30-minute sessions on Discord; same eight-question knowledge test before and after play.",
+      "population": "15 young adults aged 19–27; none had T1D. Intended audience included adolescents and young adults with T1D, but that population was not evaluated.",
+      "sample": {
+        "reported": 15,
+        "randomised": null,
+        "analysed": 15
+      },
+      "outcomes": [
+        {
+          "construct": "Perceived usability",
+          "reported_result": "Mean System Usability Scale score 91.3 out of 100, not a percentage learning gain.",
+          "instrument": "Portuguese System Usability Scale; ten items with standard alternating scoring described in the thesis.",
+          "follow_up": "Immediately after the test session",
+          "denominator": 15
+        },
+        {
+          "construct": "Diabetes knowledge",
+          "reported_result": "Descriptive improvement across repeated questions. Thesis reports aggregate counts of people answering correctly; no comparative treatment effect or delayed retention established.",
+          "instrument": "Eight-question test developed with clinical input; repeated after play.",
+          "follow_up": "Same test session",
+          "denominator": 15
+        }
+      ],
+      "appraisal": {
+        "allocation": "No control group or randomisation; participants described as a focus group.",
+        "measurement": "Same knowledge questions repeated; usability is self-report. Thesis figures and results inspected, not an independent test of self-management.",
+        "missing_data": "Fifteen usability response rows shown in Figure 37; no longitudinal follow-up. Recruitment-to-analysis losses not fully reconstructed.",
+        "selective_reporting": "No preregistered protocol located in the targeted search; questionnaire-level aggregate improvement is not treated as a clinical effect.",
+        "conflicts": "Developer-authored master's thesis with academic supervision and clinical consultation.",
+        "limitations": "Small convenience evaluation with no comparator or delayed assessment. Absence of T1D is not itself a methodological weakness: relevance depends on the intended learner role and outcome. The study does not establish self-management in people with T1D or support skills in specific caregiver or peer groups. Claimed quality-of-life implications were not measured."
+      },
+      "extraction_status": "Targeted full-thesis methods, gameplay and outcome appraisal; conference paper abstract only.",
+      "support_depth": "Thesis chapters 3–5 and 6.2 inspected; original PDF pages 73, 84 and 95 visually checked (printed pp. 55, 66, 77). Related conference report is not counted as a second independent sample.",
+      "appraised_on": "2026-10-03"
+    },
     {
       "id": "mydiabetic-1",
       "game_id": "mydiabetic",
@@ -143,35 +188,52 @@
       "report_urls": [
         "https://doi.org/10.2196/games.3930"
       ],
-      "intervention_version": "version tested in cited report; exact build identifier not extracted",
-      "purpose": "requires primary-report extraction",
-      "design": "viewpoint and product description",
-      "population": "requires primary-report extraction; do not substitute current product audience",
+      "intervention_version": "Historical app described in 2015; exact tested builds not reported.",
+      "purpose": "Illustrate the Ayogo design model and describe formative family input.",
+      "design": "Developer-associated theoretical/design article; internal parent interviews are described without a reproducible empirical evaluation.",
+      "population": "Intended audience: children aged 6–10 with T1D, supervised by parents. Actual interview/test participant characteristics not reported.",
       "sample": {
-        "reported": null,
+        "reported": "Parent interviews and child testing described; count not reported.",
         "randomised": null,
         "analysed": null
       },
       "outcomes": [
         {
-          "construct": "requires primary-report extraction",
-          "reported_result": "no controlled outcomes",
-          "instrument": null,
-          "follow_up": null,
-          "denominator": null
+          "construct": "Formative user experience",
+          "reported_result": "Ayogo internally gathered parent interviews to refine successive versions; no extractable results, sample size or longitudinal logging outcome reported.",
+          "instrument": "Parent interviews; procedures/analysis details absent.",
+          "follow_up": "During development; duration unspecified",
+          "denominator": "Not reported",
+          "source_locator": "Original PDF p.4, Monster Manor"
+        },
+        {
+          "construct": "Learning, measured adherence and clinical change",
+          "reported_result": "Not evaluated for Monster Manor in this article.",
+          "instrument": "Not assessed",
+          "follow_up": "Not applicable",
+          "denominator": null,
+          "source_locator": "Original PDF p.4 and article framing",
+          "evidence_status": "not_tested"
         }
       ],
       "appraisal": {
-        "allocation": "not assessed",
-        "measurement": "not assessed",
-        "missing_data": "not assessed",
-        "selective_reporting": "protocol comparison not completed",
-        "conflicts": "not extracted",
-        "limitations": "developer-facing description"
+        "allocation": "Not an intervention comparison; family selection unspecified.",
+        "measurement": "Internal feedback is described, without transparent qualitative analysis or objective adherence measurement. Self-entered glucose can be fictitious and is not interpreted by the app.",
+        "missing_data": "No interview/test denominator or flow.",
+        "selective_reporting": "Theoretical support and product examples cannot establish effectiveness.",
+        "conflicts": "Three authors employed by Ayogo. Monster Manor developed with Sanofi; article states collaborators did not influence conception/writing.",
+        "limitations": "Historical design intent, not an independently evaluated adherence or learning effect."
       },
-      "extraction_status": "incomplete inherited summary; not a completed study appraisal",
-      "support_depth": "not independently established for all reported fields in this correction",
-      "appraised_on": "2026-09-06"
+      "extraction_status": "Targeted original design-report appraisal; empirical methods/outcomes not reported.",
+      "support_depth": "Original PDF p.4, article framing and conflict disclosure inspected; no reviewer playtest.",
+      "appraised_on": "2026-10-16",
+      "appraisal_history": [
+        {
+          "appraised_on": "2026-09-06",
+          "extraction_status": "incomplete inherited summary; not a completed study appraisal",
+          "support_depth": "not independently established for all reported fields in this correction"
+        }
+      ]
     },
     {
       "id": "koodak-e-tavana-1",
@@ -269,72 +331,105 @@
       "report_urls": [
         "https://doi.org/10.1145/1858171.1858219"
       ],
-      "intervention_version": "version tested in cited report; exact build identifier not extracted",
-      "purpose": "requires primary-report extraction",
-      "design": "design paper",
-      "population": "requires primary-report extraction; do not substitute current product audience",
+      "intervention_version": "Food Quiz mobile prototype explored at German diabetes summer camp in 2009, informed by 2008 design work.",
+      "purpose": "Explore motivation, carbohydrate-counting teaching and redesign requirements.",
+      "design": "Participatory design and qualitative camp exploration; not a pre/post knowledge-effect study.",
+      "population": "Young people with T1D: 2008 workshop ages 10–16; 2009 lesson exploration ages 10–15; dietitians also consulted.",
       "sample": {
-        "reported": null,
+        "reported": "24 workshop participants in 2008; 34 across three lessons in 2009; two dietitians. Activity counts must not be summed as unique participants.",
         "randomised": null,
         "analysed": null
       },
       "outcomes": [
         {
-          "construct": "requires primary-report extraction",
-          "reported_result": "no controlled clinical outcomes",
-          "instrument": null,
-          "follow_up": null,
-          "denominator": null
+          "construct": "Design, usability and motivation",
+          "reported_result": "Estimation tasks generally welcomed; calculation tasks produced varied responses, confusion and refusal as well as supported practice. Portion representation, carbohydrate-unit conventions and differing calculation practices constrained teaching.",
+          "instrument": "Observation, informal conversations, dietitian interviews and user design activities.",
+          "follow_up": "Camp sessions 2008–2009; no delayed assessment",
+          "denominator": "24 workshop; 34 lesson participants; other activity denominators unspecified",
+          "source_locator": "Original PDF pp.2–9; counts visually checked pp.2,4"
+        },
+        {
+          "construct": "Knowledge gain, real-world application and clinical change",
+          "reported_result": "No standardised pre/post, controlled or delayed application estimate.",
+          "instrument": "Not assessed as effect endpoints",
+          "follow_up": "Not applicable",
+          "denominator": null,
+          "source_locator": "Original PDF pp.5–9",
+          "evidence_status": "not_tested"
         }
       ],
       "appraisal": {
-        "allocation": "not assessed",
-        "measurement": "not assessed",
-        "missing_data": "not assessed",
-        "selective_reporting": "protocol comparison not completed",
-        "conflicts": "not extracted",
-        "limitations": "concept-oriented"
+        "allocation": "Camp participatory sample; no comparator.",
+        "measurement": "Observed task interactions inform design, not quantified learning gains. Negative and varied feedback retained.",
+        "missing_data": "Activity overlap, invitations/refusals and analysis completeness not reconciled.",
+        "selective_reporting": "Descriptive themes/examples, without complete coding/reflexivity account; no efficacy protocol.",
+        "conflicts": "Design researchers evaluated their prototype; maXi supported by Danish Enterprise and Construction Authority.",
+        "limitations": "Setting-specific qualitative evidence; no prevalence, causal or delayed-transfer estimate."
       },
-      "extraction_status": "incomplete inherited summary; not a completed study appraisal",
-      "support_depth": "not independently established for all reported fields in this correction",
-      "appraised_on": "2026-09-06"
+      "extraction_status": "Targeted original participatory-design appraisal; not an outcome trial.",
+      "support_depth": "Original design/methods/results/conclusion pp.1–9 read; pp.2,4 visually checked for sample/activity counts.",
+      "appraised_on": "2026-10-16",
+      "appraisal_history": [
+        {
+          "appraised_on": "2026-09-06",
+          "extraction_status": "incomplete inherited summary; not a completed study appraisal",
+          "support_depth": "not independently established for all reported fields in this correction"
+        }
+      ]
     },
     {
       "id": "social-diabetes-platform-1",
       "game_id": "social-diabetes-platform",
-      "report_citation": "Brox et al. 2012; Lauritzen et al. 2012; Bomark et al. 2012",
+      "report_citation": "Lauritzen et al. (2012), Social Media and Games as Self-Management Tools for Children and Adolescents with Type 1 Diabetes Mellitus; inherited Brox/Bomark links unresolved",
       "report_urls": [
         "https://doi.org/10.5220/0003874104590466"
       ],
-      "intervention_version": "version tested in cited report; exact build identifier not extracted",
-      "purpose": "requires primary-report extraction",
-      "design": "design and platform papers",
-      "population": "requires primary-report extraction; do not substitute current product audience",
+      "intervention_version": "Proposed counselling, avatar, mixed-reality and quiz modules; evaluation is future work.",
+      "purpose": "Review previous evidence and propose a social-game platform.",
+      "design": "Narrative literature/design proposal, not an empirical platform evaluation.",
+      "population": "Proposed children/adolescents with T1D; no platform-test population enrolled in inspected Lauritzen report.",
       "sample": {
-        "reported": "varied",
+        "reported": "No evaluated platform sample. Thirty patients mentioned as a scenario-data source are not platform outcome participants.",
         "randomised": null,
         "analysed": null
       },
       "outcomes": [
         {
-          "construct": "requires primary-report extraction",
-          "reported_result": "requirements, feasibility and acceptability",
-          "instrument": null,
-          "follow_up": null,
-          "denominator": null
+          "construct": "Platform learning, self-management, HbA1c and user experience",
+          "reported_result": "No outcomes from this proposed platform. HbA1c and family interviews planned; cited effects belong to earlier external interventions.",
+          "instrument": "Planned HbA1c/interviews, not reported results.",
+          "follow_up": "Future project work",
+          "denominator": null,
+          "source_locator": "Original PDF pp.5–7",
+          "evidence_status": "not_tested"
         }
       ],
       "appraisal": {
-        "allocation": "not assessed",
-        "measurement": "not assessed",
-        "missing_data": "not assessed",
-        "selective_reporting": "protocol comparison not completed",
-        "conflicts": "not extracted",
-        "limitations": "no durable outcome evidence"
+        "allocation": "No intervention evaluation.",
+        "measurement": "External intervention effects in the literature review cannot be attributed to the proposed platform.",
+        "missing_data": "No outcome participant flow.",
+        "selective_reporting": "Design proposal is not a registered efficacy protocol.",
+        "conflicts": "Authors describe their planned Tromsø research; Norwegian Research Council grant174934.",
+        "limitations": "Only Lauritzen identified by existing DOI appraised. Bundled Brox/Bomark references need exact identity; no pooled sample or implied validation."
       },
-      "extraction_status": "incomplete inherited summary; not a completed study appraisal",
-      "support_depth": "not independently established for all reported fields in this correction",
-      "appraised_on": "2026-09-06"
+      "extraction_status": "Targeted original Lauritzen proposal appraisal; Brox/Bomark unresolved.",
+      "support_depth": "Original eight-page report read; Methods pp.3–4 and proposed evaluation pp.5–7; DOI matches title page.",
+      "appraised_on": "2026-10-16",
+      "appraisal_history": [
+        {
+          "appraised_on": "2026-09-06",
+          "extraction_status": "incomplete inherited summary; not a completed study appraisal",
+          "support_depth": "not independently established for all reported fields in this correction"
+        }
+      ],
+      "related_reports": [
+        {
+          "relationship": "Unresolved inherited references; not additional appraised outcome samples",
+          "citation": "Brox2012; Bomark2012",
+          "status": "Exact identity and platform relationship require verification."
+        }
+      ]
     },
     {
       "id": "pal-1",
@@ -343,35 +438,53 @@
       "report_urls": [
         "https://doi.org/10.1145/3312714.3312736"
       ],
-      "intervention_version": "version tested in cited report; exact build identifier not extracted",
-      "purpose": "requires primary-report extraction",
-      "design": "objectives/dashboard design study",
-      "population": "requires primary-report extraction; do not substitute current product audience",
+      "intervention_version": "myPAL2.0 prototype children’s Objectives Dashboard; resulting PAL3.0 redesign not the evaluated version.",
+      "purpose": "Identify dashboard usability problems; motivation/usage effects remain to be tested.",
+      "design": "Single-session task-based usability evaluation followed by redesign; no randomised comparison.",
+      "population": "Twelve children aged 8–10 with T1D: six Italian and six Dutch, at PAL-associated camps in October 2017.",
       "sample": {
-        "reported": "reported in source",
+        "reported": 12,
         "randomised": null,
-        "analysed": null
+        "analysed": 12,
+        "analysed_scope": "12 for stated tasks; 30-minute stopping rule means every-task completeness unverified."
       },
       "outcomes": [
         {
-          "construct": "requires primary-report extraction",
-          "reported_result": "usability and engagement",
-          "instrument": null,
-          "follow_up": null,
-          "denominator": null
+          "construct": "Dashboard understandability and task execution",
+          "reported_result": "8/12 did not recognise achievements as personal; 6/12 understood detailed achievement information; 10/12 failed to recognise selected achievement in sidebar. These are interface problems, not learning-effect estimates.",
+          "instrument": "Researcher script/checklist, errors, verbal responses, notes and screen recordings; GQM/ISO-based usability framework.",
+          "follow_up": "One individual session, maximum 30 minutes",
+          "denominator": "12 for stated tasks",
+          "source_locator": "Original PDF pp.3–4, printed24–25; visually checked"
+        },
+        {
+          "construct": "Learning and sustained motivation/usage attributable to dashboard",
+          "reported_result": "Not tested. Preliminary historical-version usage cannot isolate dashboard because other app features changed.",
+          "instrument": "No controlled effect assessment",
+          "follow_up": "Not applicable",
+          "denominator": null,
+          "source_locator": "Original PDF p.5 Discussion",
+          "evidence_status": "not_tested"
         }
       ],
       "appraisal": {
-        "allocation": "not assessed",
-        "measurement": "not assessed",
-        "missing_data": "not assessed",
-        "selective_reporting": "protocol comparison not completed",
-        "conflicts": "not extracted",
-        "limitations": "multi-component system and no isolated clinical effect"
+        "allocation": "Camp convenience sample from partner associations; no comparator.",
+        "measurement": "Facilitated tasks use predefined achievements, not personal goals; this may itself cause confusion.",
+        "missing_data": "All 12 took part; sessions stopped after 30 minutes regardless of completion. Full task-level flow needs supplement.",
+        "selective_reporting": "Selected checklist tasks in main report; linked full task supplement not acquired. No efficacy conclusion.",
+        "conflicts": "Development-team evaluation, EU Horizon 2020 PAL grant 643783.",
+        "limitations": "Small short facilitated usability study; redesign benefit, sustained use and transfer untested."
       },
-      "extraction_status": "incomplete inherited summary; not a completed study appraisal",
-      "support_depth": "not independently established for all reported fields in this correction",
-      "appraised_on": "2026-09-06"
+      "extraction_status": "Targeted original usability appraisal; full task supplement/later trials not appraised.",
+      "support_depth": "Seven-page original read; pp.3–4 visually checked for counts, duration and task denominators.",
+      "appraised_on": "2026-10-16",
+      "appraisal_history": [
+        {
+          "appraised_on": "2026-09-06",
+          "extraction_status": "incomplete inherited summary; not a completed study appraisal",
+          "support_depth": "not independently established for all reported fields in this correction"
+        }
+      ]
     },
     {
       "id": "diaquarium-1",
@@ -392,7 +505,7 @@
       "outcomes": [
         {
           "construct": "requires primary-report extraction",
-          "reported_result": "design and usability",
+          "reported_result": "Inherited description of design/usability remains unverified without the original chapter; no outcome effect extracted.",
           "instrument": null,
           "follow_up": null,
           "denominator": null
@@ -404,11 +517,17 @@
         "missing_data": "not assessed",
         "selective_reporting": "protocol comparison not completed",
         "conflicts": "not extracted",
-        "limitations": "no clinical endpoint"
+        "limitations": "Primary chapter unavailable for appraisal; the presence or absence of clinical or other endpoints is unverified."
       },
       "extraction_status": "incomplete inherited summary; not a completed study appraisal",
       "support_depth": "not independently established for all reported fields in this correction",
-      "appraised_on": "2026-09-06"
+      "appraised_on": "2026-09-06",
+      "source_access_review": {
+        "checked_on": "2026-10-16",
+        "status": "full_text_unresolved",
+        "detail": "Publisher chapter endpoint returned a client-challenge page; no full article verified.",
+        "scientific_reappraisal": "No upgrade to full-text appraisal; previous scientific extraction date retained."
+      }
     },
     {
       "id": "diabetic-mario-1",
@@ -454,35 +573,61 @@
       "report_urls": [
         "https://doi.org/10.18293/DMS2015-035"
       ],
-      "intervention_version": "version tested in cited report; exact build identifier not extracted",
-      "purpose": "requires primary-report extraction",
-      "design": "conference paper",
-      "population": "requires primary-report extraction; do not substitute current product audience",
+      "intervention_version": "Virtual Coach prototype described in 2015; exact tested build not given.",
+      "purpose": "Pilot immediate knowledge change and user-perceived usability.",
+      "design": "Single-group pre/post pilot in two one-hour sessions on consecutive days; no comparison group.",
+      "population": "Twenty children aged 8–12 with diabetes attending the Bari paediatric metabolic-disease service; report frames the game and study as T1D education.",
       "sample": {
-        "reported": null,
+        "reported": 20,
         "randomised": null,
-        "analysed": null
+        "analysed": 20,
+        "analysed_scope": "Twenty paired scores shown in Table 1; recruitment flow not supplied."
       },
       "outcomes": [
         {
-          "construct": "requires primary-report extraction",
-          "reported_result": "conceptual and technical",
-          "instrument": null,
-          "follow_up": null,
-          "denominator": null
+          "construct": "Immediate diabetes knowledge",
+          "reported_result": "The authors report improvement and Wilcoxon P<.05. Table 1 prints means 6.14 before and 7.57 after, but reviewer arithmetic from its 20 visible rows gives 6.2125 and 7.925. These disagree; no corrected effect or uncertainty is substituted for the published result.",
+          "instrument": "Clinician-developed pre/post tests; full item set, psychometric validation and exact Wilcoxon result not provided.",
+          "follow_up": "Second day, after game use",
+          "denominator": "20 paired rows",
+          "source_locator": "Original PDF p.6, Table 1; visually inspected"
+        },
+        {
+          "construct": "Perceived usability and enjoyment",
+          "reported_result": "Positive learnability, efficiency and liking are described, but reporting does not establish an independently validated usability score or durable engagement.",
+          "instrument": "Post-test feedback; construct scoring not sufficiently described for comparison.",
+          "follow_up": "Second day",
+          "denominator": "20 pilot participants; item-level denominators not supplied",
+          "source_locator": "Original PDF p.7"
+        },
+        {
+          "construct": "Delayed learning, independent self-management and glycaemic change",
+          "reported_result": "Not assessed.",
+          "instrument": "Not assessed",
+          "follow_up": "Not applicable",
+          "denominator": null,
+          "source_locator": "Original PDF pp.6–7",
+          "evidence_status": "not_tested"
         }
       ],
       "appraisal": {
-        "allocation": "not assessed",
-        "measurement": "not assessed",
-        "missing_data": "not assessed",
-        "selective_reporting": "protocol comparison not completed",
-        "conflicts": "not extracted",
-        "limitations": "no controlled endpoints"
+        "allocation": "Single group; no control of retesting, time, attention or clinician support.",
+        "measurement": "Proximal clinician-developed knowledge test; Table 1 summary arithmetic is inconsistent with its displayed rows. Coaching/game contributions are not isolated.",
+        "missing_data": "Twenty paired rows shown; recruitment/refusal flow and complete usability response denominators absent.",
+        "selective_reporting": "No prospectively specified outcome/statistical protocol compared; exact Wilcoxon statistic/P value and validated scoring unavailable.",
+        "conflicts": "Authors developed the game with a paediatric clinical team; independent evaluation not established.",
+        "limitations": "Small uncontrolled immediate pilot; inconsistent table summaries prevent reuse of a precise mean gain; no delayed retention or real-world transfer test."
       },
-      "extraction_status": "incomplete inherited summary; not a completed study appraisal",
-      "support_depth": "not independently established for all reported fields in this correction",
-      "appraised_on": "2026-09-06"
+      "extraction_status": "Targeted original pilot-report appraisal; Table 1 inconsistency unresolved.",
+      "support_depth": "Original gameplay, pilot methods, results and conclusion inspected; p.6 visually checked and row arithmetic recomputed privately; no reviewer playtest.",
+      "appraised_on": "2026-10-16",
+      "appraisal_history": [
+        {
+          "appraised_on": "2026-09-06",
+          "extraction_status": "incomplete inherited summary; not a completed study appraisal",
+          "support_depth": "not independently established for all reported fields in this correction"
+        }
+      ]
     },
     {
       "id": "tako-dojo-1",
@@ -557,7 +702,13 @@
       },
       "extraction_status": "incomplete inherited summary; not a completed study appraisal",
       "support_depth": "metadata and secondary review; primary full text not acquired",
-      "appraised_on": "2026-09-06"
+      "appraised_on": "2026-09-06",
+      "source_access_review": {
+        "checked_on": "2026-10-16",
+        "status": "full_text_unresolved",
+        "detail": "Institutional browse endpoint returned a DSpace application shell without article content; no full article verified.",
+        "scientific_reappraisal": "No upgrade to full-text appraisal; previous scientific extraction date retained."
+      }
     },
     {
       "id": "sparapani-prototype-1",
@@ -566,35 +717,60 @@
       "report_urls": [
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC6432989/"
       ],
-      "intervention_version": "version tested in cited report; exact build identifier not extracted",
-      "purpose": "requires primary-report extraction",
-      "design": "qualitative framework",
-      "population": "requires primary-report extraction; do not substitute current product audience",
+      "intervention_version": "Conceptual six-phase game framework, not an implemented game evaluated for effectiveness.",
+      "purpose": "Develop a theory-informed game framework from children’s needs and preferences.",
+      "design": "Qualitative formative research with repeated focus-group participation, followed by conceptual framework development.",
+      "population": "Children aged 7–12 with T1D recruited through a Brazilian university hospital outpatient diabetes-education setting.",
       "sample": {
-        "reported": "reported in article",
+        "reported": "21 unique children and 39 participations reported; first round: 19 children in six focus groups; second round: 15 children in five focus groups. Round counts overlap and must not be summed.",
         "randomised": null,
         "analysed": null
       },
       "outcomes": [
         {
-          "construct": "requires primary-report extraction",
-          "reported_result": "design requirements",
-          "instrument": null,
-          "follow_up": null,
-          "denominator": null
+          "construct": "Learning needs, game preferences and design framework",
+          "reported_result": "Children’s accounts informed six proposed phases aligned with stages of behaviour change and selected theoretical determinants. This supports design rationale, not a tested effect of those phases or determinants.",
+          "instrument": "Deductive and inductive content analysis of focus groups; theoretical mapping by researchers.",
+          "follow_up": "Formative work December 2012–August 2013; framework completed November 2015",
+          "denominator": "21 unique children; repeat participations",
+          "source_locator": "Original PDF p.3 Methods and pp.4–9 framework/examples; p.3 visually checked"
+        },
+        {
+          "construct": "Learning, behaviour and clinical effects of the proposed game",
+          "reported_result": "No implemented-game outcome evaluation reported.",
+          "instrument": "Not assessed",
+          "follow_up": "Not applicable",
+          "denominator": null,
+          "source_locator": "Original PDF pp.9–10 limitations/conclusion",
+          "evidence_status": "not_tested"
         }
       ],
       "appraisal": {
-        "allocation": "not assessed",
-        "measurement": "not assessed",
-        "missing_data": "not assessed",
-        "selective_reporting": "protocol comparison not completed",
-        "conflicts": "not extracted",
-        "limitations": "not an outcome trial"
+        "allocation": "Outpatient convenience sample; repeat participation reflected follow-up visits and willingness.",
+        "measurement": "Children’s statements support contextual design needs; proposed theoretical mechanisms were not experimentally tested.",
+        "missing_data": "21 unique children are distinguished from 39 participations and overlapping round counts. Invitations/refusals and full coding trail not reconstructed.",
+        "selective_reporting": "Examples illustrate a conceptual framework; no efficacy trial or prespecified effect analysis.",
+        "conflicts": "Framework developed and analysed by its research team; FAPESP and CAPES support reported.",
+        "limitations": "Education-group recruitment may omit different needs among children outside such services; no game efficacy or population prevalence inference."
       },
-      "extraction_status": "incomplete inherited summary; not a completed study appraisal",
-      "support_depth": "not independently established for all reported fields in this correction",
-      "appraised_on": "2026-09-06"
+      "extraction_status": "Targeted original qualitative-framework appraisal; related 2017 report not separately reappraised.",
+      "support_depth": "Original methods, framework and limitations inspected; p.3 visually checked for sample, overlap and time period.",
+      "appraised_on": "2026-10-16",
+      "appraisal_history": [
+        {
+          "appraised_on": "2026-09-06",
+          "extraction_status": "incomplete inherited summary; not a completed study appraisal",
+          "support_depth": "not independently established for all reported fields in this correction"
+        }
+      ],
+      "related_reports": [
+        {
+          "id": "sparapani-formative-2017",
+          "relationship": "Related formative focus-group report cited by the 2019 article; not counted as a second sample",
+          "citation": "Sparapani, Fels and Nascimento (2017), The Value of Children’s Voices for a Video Game Development in the Context of Type 1 Diabetes: Focus Group Study; DOI 10.2196/diabetes.7652",
+          "status": "Identity stated in original reference list; separate full-report appraisal and overlap reconciliation pending."
+        }
+      ]
     },
     {
       "id": "tangbao-superman-1",
@@ -722,7 +898,13 @@
       },
       "extraction_status": "targeted abstract extraction; full-text appraisal outstanding",
       "support_depth": "primary publisher or PubMed abstract only; online text inspected, but full text not acquired",
-      "appraised_on": "2026-09-22"
+      "appraised_on": "2026-09-22",
+      "source_access_review": {
+        "checked_on": "2026-10-16",
+        "status": "full_text_unresolved",
+        "detail": "Publisher returned HTTP 403; PubMed XML abstract rechecked, full article not verified.",
+        "scientific_reappraisal": "No upgrade to full-text appraisal; previous scientific extraction date retained."
+      }
     },
     {
       "id": "emoticare-1",
@@ -793,7 +975,7 @@
       "design": "remote participatory workshops, expert interview and prototype testing; not an intervention trial",
       "population": "four Danish children aged 10, 11, 11 and 14 with T1D and their parents; intended product audience 8–14; one diabetes dietitian advised",
       "sample": {
-        "reported": "four child–parent workshop dyads; two children aged 10 and 14 tested the prototype; one professional adviser",
+        "reported": "four children with parents in workshops; two children aged 10 and 14 tested the prototype; one professional adviser",
         "randomised": null,
         "analysed": null
       },
@@ -802,8 +984,8 @@
           "construct": "design requirements, usability and perceived relevance",
           "instrument": "recorded remote workshops, drawings/notes, expert interview and qualitative thematic analysis",
           "follow_up": "iterative design work December 2019–June 2020; no efficacy follow-up",
-          "denominator": "4 child–parent workshop dyads; 2 prototype testers",
-          "reported_result": "children contributed avatar and mini-game preferences; the two test families considered parts of the content too basic after more than a year with diabetes; no measured knowledge or clinical effect"
+          "denominator": "4 children with parents in workshops; 2 prototype testers",
+          "reported_result": "children contributed avatar and mini-game preferences; the two test families considered parts of the content too basic and suggested newly diagnosed users; the testers had recorded diabetes durations of one and four years; no measured knowledge or clinical effect"
         }
       ],
       "appraisal": {
@@ -812,10 +994,10 @@
         "missing_data": "small and digitally equipped family sample; no inference about population prevalence of preferences",
         "selective_reporting": "not an efficacy protocol; no outcome-effect claim",
         "conflicts": "development team conducts design evaluation",
-        "limitations": "four workshop dyads and two testers; digitally equipped, language-restricted sample; implementation and real-world effectiveness not tested"
+        "limitations": "four workshop children with parents and two prototype testers; digitally equipped, language-restricted sample; implementation and real-world effectiveness not tested"
       },
       "extraction_status": "targeted primary-report extraction; protocol-to-report audit not completed",
-      "support_depth": "retained full-text methods, results and relevant tables independently inspected on 2026-09-22",
+      "support_depth": "retained full-text methods, results and relevant tables independently inspected on 2026-09-22; participant design and duration wording rechecked against original PDF pp. 4, 5 and 10 on 2026-10-15",
       "appraised_on": "2026-09-22"
     },
     {
@@ -869,72 +1051,461 @@
     {
       "id": "wst-1",
       "game_id": "wst",
-      "report_citation": "NCT04439903",
-      "report_urls": [],
-      "intervention_version": "version tested in cited report; exact build identifier not extracted",
-      "purpose": "requires primary-report extraction",
-      "design": "pilot",
-      "population": "requires primary-report extraction; do not substitute current product audience",
+      "report_citation": "ClinicalTrials.gov NCT04439903, sponsor-posted results, last update posted 14 November 2024; accessed 16 October 2026",
+      "report_urls": [
+        "https://clinicaltrials.gov/api/v2/studies/NCT04439903"
+      ],
+      "intervention_version": "Personalised replay-simulation research WST with Tandem t:slim X2 pump and Dexcom G6; exact software build not supplied.",
+      "purpose": "Feasibility, technology expectations/acceptance, diabetes distress and exploratory use–outcome associations.",
+      "design": "Single-centre, single-arm uncontrolled pilot: one observation week followed by four intervention weeks; sponsor-posted registry results.",
+      "population": "Adults with T1D; eligible ages 21–65, pump and CGM users for at least six months, Tandem t:slim X2 users willing to use Dexcom G6; selected technology-equipped sample.",
       "sample": {
-        "reported": 15,
+        "reported": 18,
         "randomised": null,
-        "analysed": null
+        "analysed": 15,
+        "analysed_scope": "18 started; 15 completed and are denominators for posted outcomes; two withdrawals and one screen failure."
       },
       "outcomes": [
         {
-          "construct": "requires primary-report extraction",
-          "reported_result": "feasibility",
-          "instrument": null,
-          "follow_up": null,
-          "denominator": null
+          "construct": "Technology burden and benefit",
+          "reported_result": "Median burden increased descriptively from 25.0% (IQR 14.4–38.1) to 42.5% (21.3–51.3); perceived benefit was 58.9% (52.7–68.8) before and 55.4% (38.4–66.1) after. No paired inferential contrast is posted for these summaries; baseline expectations and experienced acceptance are different reference frames.",
+          "instrument": "Technology Expectation/Technology Acceptance questionnaires; burden/benefit item means rescaled to 0–100%; higher burden is worse.",
+          "follow_up": "Baseline to week 5",
+          "denominator": 15,
+          "source_locator": "Registry results: primary outcome 1"
+        },
+        {
+          "construct": "Diabetes distress",
+          "reported_result": "Median total distress was 1.9 (IQR 1.5–2.0) before and 1.8 (1.3–2.4) after; this is a descriptive uncontrolled comparison, not an established benefit.",
+          "instrument": "17-item Diabetes Distress Scale, mean item score 1–6.",
+          "follow_up": "Baseline to week 5",
+          "denominator": 15,
+          "source_locator": "Registry results: secondary outcome"
+        },
+        {
+          "construct": "CGM time in range",
+          "reported_result": "Mean within-person intervention-minus-observation change was −0.8 percentage points (SD 5.8). Regressions of change on simulations/week and minutes/week had P=.5128 and P=.68197 respectively; these test use–change associations, not the mean pre/post difference. No improvement is established.",
+          "instrument": "Sensor-derived time 70–180 mg/dL; one observation week compared with average of four intervention weeks.",
+          "follow_up": "Weeks 1–5",
+          "denominator": 15,
+          "source_locator": "Registry results: first other-prespecified outcome"
+        },
+        {
+          "construct": "Implementation exposure and harms reporting",
+          "reported_result": "Tandem t:connect maintenance prevented up-to-date data access for four participants during a substantial portion of intervention. Their data remained included. No serious adverse events among 15 were posted; one COVID-positive event was recorded.",
+          "instrument": "Sponsor caveat and registry adverse-event reporting; other events assessed nonsystematically.",
+          "follow_up": "Five weeks",
+          "denominator": 15,
+          "source_locator": "Registry More Information limitations and adverse-event module"
         }
       ],
       "appraisal": {
-        "allocation": "not assessed",
-        "measurement": "not assessed",
-        "missing_data": "not assessed",
-        "selective_reporting": "protocol comparison not completed",
-        "conflicts": "not extracted",
-        "limitations": "small and not necessarily a game"
+        "allocation": "No randomisation or concurrent comparator; usage associations cannot establish causation.",
+        "measurement": "Objective CGM with selected pump/CGM users; questionnaires contrast expectations with experience. Clinical and learning effects must not be inferred from simulator plausibility.",
+        "missing_data": "Three of 18 starters did not complete. The 15-person results include four participants affected by data-service downtime; no sensitivity analysis supplied.",
+        "selective_reporting": "Current registry outcomes/results checked. Historical registry versions, full protocol, analysis plan and journal-report reconciliation not completed.",
+        "conflicts": "University of Virginia sponsor; JDRF and Tandem Diabetes Care collaborators. Individual author conflicts not available from this registry result.",
+        "limitations": "Small uncontrolled sponsor-reported pilot, restricted devices and eligibility, short follow-up and disrupted exposure. Registry results are original trial data but not peer-reviewed full-report appraisal."
       },
-      "extraction_status": "incomplete inherited summary; not a completed study appraisal",
-      "support_depth": "not independently established for all reported fields in this correction",
-      "appraised_on": "2026-09-06"
+      "extraction_status": "Targeted original registry-results appraisal; historical protocol/report audit outstanding.",
+      "support_depth": "Identity, dated status, eligibility, participant flow, all six posted outcomes, adverse events and caveats read in official structured registry response; no numerical claim inferred from a search snippet.",
+      "appraised_on": "2026-10-16",
+      "appraisal_history": [
+        {
+          "appraised_on": "2026-09-06",
+          "extraction_status": "incomplete inherited summary; not a completed study appraisal",
+          "support_depth": "not independently established for all reported fields in this correction"
+        }
+      ]
     },
     {
       "id": "insuonline-1",
       "game_id": "insuonline",
-      "report_citation": "NCT01759953",
-      "report_urls": [],
-      "intervention_version": "version tested in cited report; exact build identifier not extracted",
-      "purpose": "requires primary-report extraction",
-      "design": "controlled professional-education study",
-      "population": "requires primary-report extraction; do not substitute current product audience",
+      "report_citation": "Diehl et al. (2017), InsuOnline, an Electronic Game for Medical Education on Insulin Therapy: A Randomized Controlled Trial With Primary Care Physicians; DOI 10.2196/jmir.6944; PMID 28279950; NCT01759953",
+      "report_urls": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5364323/fullTextXML",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3628160/fullTextXML"
+      ],
+      "intervention_version": "InsuOnline desktop version frozen during trial; approximately four-hour programme with 19 simulated clinical cases and NPH/regular insulin options.",
+      "purpose": "Compare clinician insulin-therapy education with an onsite teaching session of matched content and intended duration.",
+      "design": "Open-label randomised active-comparator trial; baseline, immediate and three-month questionnaire assessments; analysis restricted to baseline/immediate respondents.",
+      "population": "Brazilian primary care physicians involved in diabetes care, excluding endocrinology/diabetes specialists. Clinician education for diabetes broadly; not patient T1D self-management.",
       "sample": {
-        "reported": "see registry",
-        "randomised": null,
-        "analysed": null
+        "reported": 170,
+        "randomised": 170,
+        "allocation_groups": {
+          "game": 94,
+          "onsite_control": 76
+        },
+        "analysed": 134,
+        "analysis_groups": {
+          "game": 69,
+          "onsite_control": 65
+        },
+        "three_month_analysed": 123,
+        "three_month_groups": {
+          "game": 65,
+          "onsite_control": 58
+        }
       },
       "outcomes": [
         {
-          "construct": "requires primary-report extraction",
-          "reported_result": "professional knowledge/decision outcomes",
-          "instrument": null,
-          "follow_up": null,
-          "denominator": null
+          "construct": "Insulin-prescribing knowledge and case-vignette decisions",
+          "reported_result": "Immediate mean correct answers 91.7% (SD 8.9) for game versus 85.5% (13.4) for onsite teaching; P=.001. Reported Cohen d=0.4583 (interval 0.093–0.8327). Baseline means were 51.5% and 51.7%. This is a questionnaire outcome, not observed prescribing.",
+          "instrument": "Researcher-created competence subscale: nine factual multiple-choice items and eleven clinical case-vignette items; Cronbach alpha .715.",
+          "follow_up": "Immediately after intervention",
+          "denominator": "69 game / 65 onsite control",
+          "source_locator": "Original XML Results: Competence for Prescribing Insulin; Figure 3 original image for analysed counts"
+        },
+        {
+          "construct": "Delayed questionnaire performance",
+          "reported_result": "At three months, means were 79.8% (SD 14.4) versus 76.2% (16.9); P=.20. Scores declined from immediate post-test in both groups. The nonsignificant comparison does not establish equivalence or durable superiority.",
+          "instrument": "Same competence questionnaire; repeated testing.",
+          "follow_up": "Three months",
+          "denominator": "65 game / 58 onsite control responded; derived from immediate counts minus stated four/seven follow-up nonresponders",
+          "source_locator": "Original Results: User Statistics and Competence for Prescribing Insulin"
+        },
+        {
+          "construct": "Intervention completion/applicability",
+          "reported_result": "Authors report 69/88 (78%) game and 65/73 (89%) control, P=.11. Figure 3 instead lists 69 controls receiving intervention after 76 allocation and seven nonreceipt; the denominator 73 in the applicability paragraph is unreconciled and retained as reported.",
+          "instrument": "Completion among those reported to have received intervention; this denominator differs from all randomised participants.",
+          "follow_up": "Intervention period",
+          "denominator": "Reported 88 game / 73 control; control denominator inconsistent with Figure 3",
+          "source_locator": "Original Results: Applicability and Figure 3 original image"
+        },
+        {
+          "construct": "Transfer to clinical practice",
+          "reported_result": "Participants described perceived practice benefits, but prescribing behaviour, patient outcomes and independent real-world decision performance were not measured.",
+          "instrument": "Researcher-developed self-report importance-for-practice scale.",
+          "follow_up": "Three months",
+          "denominator": "123 respondents overall; item-level completeness not independently checked",
+          "source_locator": "Original Results: Additional Outcomes"
         }
       ],
       "appraisal": {
-        "allocation": "not assessed",
-        "measurement": "not assessed",
-        "missing_data": "not assessed",
-        "selective_reporting": "protocol comparison not completed",
-        "conflicts": "not extracted",
-        "limitations": "not patient education and not T1D-specific"
+        "allocation": "First author used an online random-number generator; open label. Methods state a 2:1 allocation ratio, whereas Figure 3 shows 94/76; ratio implementation and allocation concealment remain unresolved.",
+        "measurement": "Competence assessed by author-created factual/case-vignette questionnaire aligned with content, not observed prescribing. Self-reported attitudes/practice outcomes are more vulnerable to expectancy; attitudes alpha .323 indicates poor internal consistency.",
+        "missing_data": "170 randomised; 134 baseline/immediate completers analysed (69/94 game, 65/76 control); three-month respondents 123 (65/58). Differential post-randomisation loss may bias comparative estimates; no intention-to-treat sensitivity analysis.",
+        "selective_reporting": "Published 2013 protocol planned six-month follow-up, ADA-derived questions, DAS-3 and intention-to-treat with last observation carried forward. 2017 report used three months, researcher-created competence/modified attitude items and completer analysis. Versioned amendments/reasons were not verified; differences warrant clarification, not an inferred motive.",
+        "conflicts": "Authors and Oniria Software Industry funded game development and hold copyright; all authors contributed to design/evaluation.",
+        "limitations": "Immediate questionnaire advantage with attrition and protocol/report differences; delayed between-group superiority unestablished. Adjacent professional-education evidence cannot demonstrate patient learning, T1D self-management or an isolated game mechanism."
       },
-      "extraction_status": "incomplete inherited summary; not a completed study appraisal",
-      "support_depth": "not independently established for all reported fields in this correction",
-      "appraised_on": "2026-09-06"
+      "extraction_status": "Targeted original trial-report appraisal with published protocol comparison; allocation, applicability denominator and amendment history unresolved.",
+      "support_depth": "Original 2017 XML Methods/Results/Discussion/disclosures, author-supplied Figure 3 image, and original 2013 protocol inspected. Numerical results checked in original XML prose; participant flow image visually checked. Publisher PDF unavailable; no PDF-page verification claimed.",
+      "appraised_on": "2026-10-16",
+      "appraisal_history": [
+        {
+          "appraised_on": "2026-09-06",
+          "extraction_status": "incomplete inherited summary; not a completed study appraisal",
+          "support_depth": "not independently established for all reported fields in this correction"
+        }
+      ],
+      "related_reports": [
+        {
+          "id": "insuonline-protocol-2013",
+          "relationship": "Published protocol for the same registered trial, not a separate outcome sample",
+          "citation": "Diehl et al. (2013), InsuOnline, a Serious Game to Teach Insulin Therapy to Primary Care Physicians: Design of the Game and a Randomized Controlled Trial for Educational Validation; DOI 10.2196/resprot.2431; PMID 23612462",
+          "status": "Original XML methods and planned endpoints/analysis compared with 2017 report; amendment history unresolved."
+        },
+        {
+          "id": "NCT01759953",
+          "relationship": "Registration identifier stated in 2013/2017 originals",
+          "status": "Full historical registry-version and protocol amendment reconciliation not completed in this closeout."
+        }
+      ]
+    },
+    {
+      "id": "diabetes-journey-design-2022",
+      "game_id": "diabetes-journey",
+      "report_citation": "Schmidt et al. (2022), Learning experience design of an mHealth self-management intervention for adolescents with type 1 diabetes",
+      "report_urls": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9580427/fullTextXML"
+      ],
+      "intervention_version": "Development version tested April–June 2020; seven modules examined across six sessions, not six complete programme courses.",
+      "purpose": "Programme development, usability and learner experience",
+      "design": "Iterative design with six remote, facilitated think-aloud usability sessions; no efficacy comparator.",
+      "population": "Six English-speaking adolescents aged 13–17 with T1D for more than one year; all reported technology/online-learning experience.",
+      "sample": {
+        "reported": 6,
+        "randomised": null,
+        "analysed": 6
+      },
+      "outcomes": [
+        {
+          "construct": "Perceived usability",
+          "instrument": "System Usability Scale (SUS), adapted to the reviewed module",
+          "follow_up": "After the module-review tasks within the facilitated usability session, before the retrospective interview",
+          "denominator": "6 participants; one participant-level SUS aggregate score per participant is reported in Table 5",
+          "reported_result": "The six reported participant-level SUS scores had a mean of 86.25/100 (SD 9.19; range 77.5–100), Table 5. Five participants reviewed one module each and one reviewed two shorter modules. The score concerns perceived usability after selected module tasks, not programme completion, learning gain or diabetes outcomes."
+        },
+        {
+          "construct": "Learner experience",
+          "instrument": "Think-aloud, observation and retrospective interview",
+          "follow_up": "During/after module review",
+          "denominator": 6,
+          "reported_result": "Participants described useful interactive content and consistent design; navigation labels, unclear instructions and interactive-task defects prompted revisions. No independent learning or clinical effect was tested."
+        }
+      ],
+      "appraisal": {
+        "allocation": "No randomisation or comparator in this design study.",
+        "measurement": "Facilitated self-report/observation; five laptop users and one smartphone user.",
+        "missing_data": "All six supplied SUS; modules and design iterations varied.",
+        "selective_reporting": "Formative evaluation, not a registered efficacy endpoint analysis.",
+        "conflicts": "Developer/research-team evaluation; publicly funded programme.",
+        "limitations": "Small technologically experienced sample, predominantly White; each session covered selected modules. No daily-life transfer or treatment effect inferred."
+      },
+      "extraction_status": "Targeted full-text programme, usability methods/results and limitations appraisal.",
+      "support_depth": "Original XML Program description; Usability testing procedures/participants; Tables 3 and 5–7. Retained PDF Table 5, printed p. 2194/PDF p. 24, visually checked.",
+      "appraised_on": "2026-10-16"
+    },
+    {
+      "id": "diabetes-journey-trial-2025-registry",
+      "game_id": "diabetes-journey",
+      "report_citation": "Driscoll et al. (2025), Intervention to reduce barriers to type 1 diabetes self-management: Diabetes Journey study design and participant characteristics, with affiliation corrigendum; NCT04404556 sponsor-posted results (15 July 2025). Modi et al. (2026) results report linked but not full-text appraised.",
+      "report_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11994281/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12042737/",
+        "https://clinicaltrials.gov/api/v2/studies/NCT04404556",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42176729&format=json"
+      ],
+      "intervention_version": "Therapist-supported web programme delivered in the 2020–2024 trial; session assignment tailored to measured adherence barriers.",
+      "purpose": "Feasibility, acceptability and reduction of self-management barriers",
+      "design": "Randomised parallel trial against enhanced standard of care (T1D Toolkit plus educator contact). The allocation scheme and eligibility were amended during COVID-19. Outcome extraction here is descriptive sponsor-posted registry data, not the inaccessible 2026 journal analyses.",
+      "population": "Adolescents aged 12–17 (lower limit initially 13), T1D for more than one year, English-speaking and elevated Stress/Burnout and/or Time Pressure/Planning barrier scores.",
+      "sample": {
+        "reported": "195 consented; registry pre-assignment account reports 13 screen failures, 20 prerandomisation withdrawals and 162 randomised. The Intervention-period STARTED milestone is 97 Journey/65 control; these are registry milestone counts, not independently verified exposure or dose.",
+        "randomised": 162,
+        "analysed": "Outcome-specific; 126 barrier, 112 HbA1c and 115 quality-of-life observations at 6-month follow-up in registry"
+      },
+      "outcomes": [
+        {
+          "construct": "Barriers to Diabetes Adherence Questionnaire-Youth Report Stress/Burnout Subscale",
+          "instrument": "Stress and Burnout Scale - assesses frustration and feeling burned out by diabetes and its management. Score range from 1-5, with higher scores representing greater barriers.",
+          "follow_up": "6-month follow-up",
+          "denominator": "72/97 Journey; 54/65 control allocated participants observed",
+          "reported_result": "Posted registry means (SD): Diabetes Journey 2.36 (0.90), enhanced standard of care 2.31 (1.05). No adjusted between-group contrast, confidence interval or test is posted; these descriptive values do not establish superiority, equivalence or a null treatment effect."
+        },
+        {
+          "construct": "Barriers to Diabetes Adherence Questionnaire - Youth Report Time Pressure/Planning Subscale",
+          "instrument": "Time Pressure and Planning Subscale - assesses the time and energy it takes to plan for diabetes self-management, including carrying supplies and making management decisions. Score range from 1-5, with higher scores representing greater barriers.",
+          "follow_up": "6-month follow-up",
+          "denominator": "72/97 Journey; 54/65 control allocated participants observed",
+          "reported_result": "Posted registry means (SD): Diabetes Journey 1.92 (0.58), enhanced standard of care 2.03 (0.89). No adjusted between-group contrast, confidence interval or test is posted; these descriptive values do not establish superiority, equivalence or a null treatment effect."
+        },
+        {
+          "construct": "Hemoglobin A1C",
+          "instrument": "A blood test that measures the average blood sugar levels over the past two to three months.",
+          "follow_up": "6-month follow-up",
+          "denominator": "63/97 Journey; 49/65 control allocated participants observed",
+          "reported_result": "Posted registry means (SD): Diabetes Journey 8.06 (1.72), enhanced standard of care 7.98 (1.67). No adjusted between-group contrast, confidence interval or test is posted; these descriptive values do not establish superiority, equivalence or a null treatment effect."
+        },
+        {
+          "construct": "Type 1 Diabetes and Life -Youth Report",
+          "instrument": "Total Quality of Life Scores range from 0-100, with higher scores indicating better quality of life",
+          "follow_up": "6-month follow-up",
+          "denominator": "65/97 Journey; 50/65 control allocated participants observed",
+          "reported_result": "Posted registry means (SD): Diabetes Journey 65.84 (14.71), enhanced standard of care 65.82 (18.32). No adjusted between-group contrast, confidence interval or test is posted; these descriptive values do not establish superiority, equivalence or a null treatment effect."
+        },
+        {
+          "construct": "Diabetes-management behaviour / CGM outcomes",
+          "instrument": "Planned time in range, glucose checks, carbohydrate entries and insulin boluses",
+          "follow_up": "6-month follow-up",
+          "denominator": "Not posted",
+          "reported_result": "Registry marks these four outcomes NOT_POSTED. Journal-result extraction remains unresolved; no result category assigned."
+        },
+        {
+          "construct": "Adverse-event reporting",
+          "instrument": "Sponsor-reported, non-systematic adverse-event collection",
+          "follow_up": "Approximately 9 months",
+          "denominator": "97 Journey; 65 control in the sponsor-posted adverse-event reporting groups, matching the registry Intervention-period STARTED counts",
+          "reported_result": "Registry reports no deaths; 0/97 versus 1/65 with a serious adverse event and 50/97 versus 39/65 with other reported events. These categories include psychological, medical and other events; neither causation nor comparative safety follows from these counts."
+        }
+      ],
+      "appraisal": {
+        "allocation": "Allocation changed from 2:1 to 1:1 in August 2022, when barrier-score and baseline-HbA1c stratification were removed. Eligibility was also amended during recruitment. These changes and period-specific recruitment require attention in the final trial analysis; the available registry means do not resolve their impact.",
+        "measurement": "Patient-reported barrier and quality-of-life outcomes; HbA1c from clinical data. Registry tables contain descriptive means, not the journal model estimates.",
+        "missing_data": "Registry six-month observations: 72/97 Journey versus 54/65 control on each barrier outcome, 63/97 versus 49/65 on HbA1c, and 65/97 versus 50/65 on quality of life. The design paper planned full-information maximum likelihood under a missing-at-random assumption; neither that assumption nor the implemented 2026 handling can be verified from descriptive registry tables. Reasons for every outcome-specific missing observation remain unresolved.",
+        "selective_reporting": "No registry results posted for four planned behaviour/CGM endpoints. The 2026 publication is bibliographically linked, but its full text returned publisher access blocks.",
+        "conflicts": "Programme developers conduct the research; NIH funding recorded.",
+        "limitations": "Do not pool the baseline paper, correction, registry and result paper as independent trials. Baseline abstract says 163 randomised while Methods and registry flow say 162; correction changes affiliations only. No adjusted efficacy conclusion extracted. The comparison is a tailored web programme with therapist reinforcement versus an active education programme with educator contact. It cannot isolate game-content effects from therapist input or identify a learning mechanism as causal. No post-randomisation exclusion or missing individual is inferred to reconcile the abstract/Methods discrepancy."
+      },
+      "extraction_status": "Baseline methods and original correction inspected; original registry results extracted; 2026 journal full text unresolved.",
+      "support_depth": "Driscoll retained PDF pp. 4–7; registry participantFlowModule and outcomeMeasuresModule, group IDs OG000=Journey/OG001=control; correction complete body paragraph. Registry 162 is used with source attribution, not silently substituted into the inconsistent abstract. Additional original checks: baseline PDF pp. 6–7 randomisation/amendments and pp. 9–10 planned analysis; plans are not assigned to posted descriptive results.",
+      "appraised_on": "2026-10-16",
+      "related_reports": [
+        {
+          "relationship": "Results paper for NCT04404556; metadata only, no numerical outcome extraction from abstract",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42176729&format=json"
+        }
+      ]
+    },
+    {
+      "id": "diactive-1-usability-2025",
+      "game_id": "diactive-1",
+      "report_citation": "Hormazábal-Aguayo et al. (2025), Evaluating the usability of Diactive-1: mHealth for personalized exercise and education in children and adolescents with type 1 diabetes",
+      "report_urls": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12004306/fullTextXML"
+      ],
+      "intervention_version": "Research Diactive-1 app used during 24-week resistance-training intervention; no public build identifier established.",
+      "purpose": "User-rated app quality and perceived impact",
+      "design": "Uncontrolled user-quality assessment within the intervention arm of NCT06048757; not an independent randomised usability comparison.",
+      "population": "Spanish-speaking youth aged 8–18 with T1D, recruited in Navarra, with access to a compatible smartphone/tablet and internet.",
+      "sample": {
+        "reported": 29,
+        "randomised": null,
+        "analysed": 27
+      },
+      "outcomes": [
+        {
+          "construct": "User-rated app quality",
+          "instrument": "Spanish User Version of the Mobile Application Rating Scale (uMARS)",
+          "follow_up": "After use during the 24-week intervention",
+          "denominator": 27,
+          "reported_result": "Overall app-quality mean 4.33/5 (SD 0.36); subjective quality 3.94 (SD 0.61), Table 2. These are user ratings, not independent knowledge, behaviour or clinical efficacy measures."
+        }
+      ],
+      "appraisal": {
+        "allocation": "Intervention-arm respondents; two of 29 did not complete the intervention.",
+        "measurement": "Self-reported uMARS; the instrument’s labelled objective domains are still user ratings.",
+        "missing_data": "27 analysed from 29 described here; the later outcome report describes 30 allocated to intervention. Exact person-level overlap is not reconstructed.",
+        "selective_reporting": "No significant demographic subgroup associations do not establish equivalent usability across populations.",
+        "conflicts": "Public Spanish research funding; authors declare no conflicts. Same research group developed and evaluated the programme.",
+        "limitations": "Small single-region responder sample, no complementary qualitative interviews or control group. NCT06048757 linkage prevents treating this as an independent trial."
+      },
+      "extraction_status": "Targeted original full-text methods, Tables 1–4 and limitations appraisal.",
+      "support_depth": "Original PDF pp. 3–7, Table 2 p. 5 visually inspected; matching full XML verified locally.",
+      "appraised_on": "2026-10-16",
+      "related_reports": [
+        {
+          "relationship": "Usability report within the same registered trial as the 2026 secondary analysis; not an additional independent sample",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT06048757"
+        }
+      ]
+    },
+    {
+      "id": "diactive-1-body-composition-2026",
+      "game_id": "diactive-1",
+      "report_citation": "Muñoz-Pardeza et al. (2026), Effects of Diactive-1–Supported Progressive Resistance Training on Body Composition in Youth With Type 1 Diabetes",
+      "report_urls": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13140196/fullTextXML",
+        "https://clinicaltrials.gov/api/v2/studies/NCT06048757"
+      ],
+      "intervention_version": "Diactive-1 programme in NCT06048757, October 2023–September 2024; distinct from the later v2.0 scale-up trial.",
+      "purpose": "Secondary analysis of anthropometry and DXA body composition",
+      "design": "24-week parallel randomised trial: app-supported progressive resistance training plus initial educator instruction versus usual care/waiting list. This report is a secondary analysis of a trial powered for insulin dose.",
+      "population": "62 Spanish-speaking children/adolescents aged 8–18 with T1D for more than six months, recruited through one Spanish hospital; smartphone/internet access required.",
+      "sample": {
+        "reported": 62,
+        "randomised": 62,
+        "analysed": "62 randomised (30 intervention, 32 usual care) in the reported intention-to-treat mixed-model analysis; 58 met per-protocol criteria. These are allocation/model denominators, not confirmed complete week-24 DXA counts. Arm-specific observed week-24 DXA denominators were not established from the main report."
+      },
+      "outcomes": [
+        {
+          "construct": "Lean mass",
+          "instrument": "Dual-energy X-ray absorptiometry (DXA); main intention-to-treat linear mixed model with group-by-time fixed effects and a participant random effect. Disease-duration adjustment is a separate sensitivity analysis.",
+          "follow_up": "Baseline to week 24",
+          "denominator": "30/32 allocation/model groups; arm-specific observed week-24 DXA counts unresolved",
+          "reported_result": "Between-group difference in change 0.88 kg (95% CI 0.09–1.66), Table 2. Secondary outcome; no separate body-composition power calculation."
+        },
+        {
+          "construct": "Bone mineral content",
+          "instrument": "Dual-energy X-ray absorptiometry (DXA); main intention-to-treat linear mixed model with group-by-time fixed effects and a participant random effect. Disease-duration adjustment is a separate sensitivity analysis.",
+          "follow_up": "Baseline to week 24",
+          "denominator": "30/32 allocation/model groups; arm-specific observed week-24 DXA counts unresolved",
+          "reported_result": "Between-group difference in change 33.55 g (95% CI 7.39–59.71), Table 2. Clinical implications and persistence after intervention remain uncertain."
+        },
+        {
+          "construct": "Fat mass and global areal bone mineral density",
+          "instrument": "Dual-energy X-ray absorptiometry (DXA); main intention-to-treat linear mixed model with group-by-time fixed effects and a participant random effect. Disease-duration adjustment is a separate sensitivity analysis.",
+          "follow_up": "Baseline to week 24",
+          "denominator": "30/32 allocation/model groups; arm-specific observed week-24 DXA counts unresolved",
+          "reported_result": "Table 2: fat mass difference 0.39 kg (95% CI −0.49–1.28); global areal bone mineral density difference 0.00 g/cm² (95% CI −0.01–0.01). No significant between-group anthropometric/fat-mass difference reported. Regional findings differ and cannot support a blanket bone-health improvement claim."
+        }
+      ],
+      "appraisal": {
+        "allocation": "Block allocation by principal investigator; data collectors and analysts described as blinded, participants unblinded. No independent concealment reconstruction.",
+        "measurement": "DXA outcomes; main Table 2 header/rows inspected in original JATS. Regional figures/supplement tables and sarcopenia risk estimates are not fully verified in this extraction.",
+        "missing_data": "Three intervention participants and one control participant did not complete the final assessment. The report describes 4.2% missing data, available-observation models without imputation, and an assumption of random missingness after an MCAR test. These statements do not demonstrate that outcome-specific missingness was ignorable; observed week-24 DXA counts remain unresolved.",
+        "selective_reporting": "Secondary outcomes with multiple regional analyses; the original trial was powered for total daily insulin dose. The 2025 primary metabolic result remains unappraised. No universal improvement or safety conclusion.",
+        "conflicts": "Public Spanish/EU funding; authors declare no conflicts. Same group developed/evaluated programme.",
+        "limitations": "Small single-region sample, unblinded activity, baseline disease-duration imbalance, heterogeneous training exposure and no post-intervention persistence assessment. Original JATS sex-count cells are internally inconsistent; no demographic percentage is inferred from them. The contrast estimates an app-supported resistance-training programme with initial instruction and guidance relative to usual care; it cannot isolate the app, rewards or gamification, and did not test learning transfer."
+      },
+      "extraction_status": "Full original XML methods/main results/limitations and Table 2 inspected; PDF routes blocked; supplementary tables not fully appraised.",
+      "support_depth": "Original JATS Methods (Interventions/Statistical Analysis), Results (Study Participants/Intervention Effect), Table jcsm70257-tbl-0002 with original row/column structure, Strengths and Limitations. PDF page-image confirmation remains unavailable; no graph values or secondary sarcopenia estimates extracted.",
+      "appraised_on": "2026-10-16",
+      "related_reports": [
+        {
+          "relationship": "Protocol for NCT06048757; not an independent outcome study",
+          "url": "https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2024.1354734/full"
+        },
+        {
+          "relationship": "2025 primary metabolic/strength report of same NCT06048757; bibliographic identity linked, full-text outcome appraisal remains unresolved",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40802196&format=json"
+        },
+        {
+          "relationship": "Distinct later v2.0 scale-up trial NCT07290868, active-not-recruiting with no posted results at check; do not combine samples",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT07290868"
+        }
+      ]
+    },
+    {
+      "id": "bant-rct-2017",
+      "game_id": "bant",
+      "report_citation": "Goyal et al. (2017), A Mobile App for the Self-Management of Type 1 Diabetes Among Adolescents: A Randomized Controlled Trial",
+      "report_urls": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5495971/fullTextXML",
+        "https://clinicaltrials.gov/api/v2/studies/NCT01899274"
+      ],
+      "intervention_version": "Updated RCT version supplied on iPhone 4S with OneTouch UltraMini and investigational BluGlu adapter, 2013–2016; not the earlier pilot or bant II for T2D.",
+      "purpose": "Clinical and self-management effects of continuing gamified monitoring support",
+      "design": "12-month open-label parallel randomised trial; usual clinical care plus bant versus usual care alone. NCT01899274.",
+      "population": "92 English-speaking adolescents aged 11–16, T1D at least one year and repeated HbA1c 8.0–10.5%, recruited in two Toronto paediatric centres.",
+      "sample": {
+        "reported": 92,
+        "randomised": 92,
+        "analysed": "Figure 2: 46 intervention and 45 control; endpoint data vary"
+      },
+      "outcomes": [
+        {
+          "construct": "Glycaemic control",
+          "instrument": "Clinical HbA1c; longitudinal mixed model",
+          "follow_up": "Baseline through 12 months",
+          "denominator": "46 intervention/45 control in Figure 2; time-specific availability varies",
+          "reported_result": "No significant between-group HbA1c difference over the trial (P=.99). At 12 months mean HbA1c was 8.96% in both arms (SD 1.3 intervention, 1.2 control). This does not establish equivalence."
+        },
+        {
+          "construct": "Mild hypoglycaemic events",
+          "instrument": "Downloaded glucose readings below 3.4 mmol/L during the 50 days before visits; readings in the same or consecutive-hour slots grouped into one event.",
+          "follow_up": "50 days before visits; baseline and 12-month values shown",
+          "denominator": "Endpoint-specific denominator not supplied in Table 3",
+          "reported_result": "Table 3 reports means 10.00 to 11.52 in intervention and 8.49 to 7.54 in control, with between-group P=.047. This is not a favourable secondary finding; no effect confidence interval is supplied. The article’s statement of no secondary improvements must not become “all secondary outcomes were null”. Numerous secondary tests, the skewed event distribution and absent endpoint denominators/interval estimates limit interpretation; this does not by itself establish causal harm."
+        },
+        {
+          "construct": "Exploratory subgroup glycaemic control",
+          "instrument": "HbA1c in participants selected by at least five daily glucose checks at 12 months",
+          "follow_up": "12 months",
+          "denominator": "8 intervention; 5 control",
+          "reported_result": "An exploratory post-randomisation subgroup showed a 0.58-percentage-point within-intervention HbA1c decrease. Selection by subsequent monitoring behaviour and small numbers preclude interpreting this as the randomised treatment effect."
+        },
+        {
+          "construct": "Use and satisfaction",
+          "instrument": "Wireless reading-upload categories; satisfaction questionnaire",
+          "follow_up": "12 months",
+          "denominator": "46 intervention-arm usage records; 45 intervention-arm respondents to the 12-month app-satisfaction questions",
+          "reported_result": "Table 4 classifies 12 users as moderate and four as high engagement; only the high category is at least three upload days per week. At 12 months 34/45 were satisfied/very satisfied. The abstract’s ≥3-days shorthand for moderate+high is not adopted."
+        }
+      ],
+      "appraisal": {
+        "allocation": "Random blocks stratified by site and insulin regimen; participants, delivery and clinical outcomes unblinded.",
+        "measurement": "HbA1c clinical assays; secondary measures combine logs and self-report. Numerous secondary/exploratory tests; mild-event row retained. Mild events were reconstructed from intermittent glucose tests and available device downloads, rather than continuously monitored exposure. Ascertainment can depend on testing frequency and download completeness. This is a potential measurement limitation, not a demonstrated explanation for the nominal between-group difference or proof of artefact.",
+        "missing_data": "One control withdrawal and three intervention discontinuations in flow; mixed models retain available observations. Do not treat 91 as complete data for every endpoint.",
+        "selective_reporting": "Prespecified primary result separated from exploratory ≥5-checks/day subgroup; no substitution of favourable subgroup for null overall contrast.",
+        "conflicts": "Hospital for Sick Children and University Health Network jointly own IP; named authors eligible to benefit commercially, disclosed by article.",
+        "limitations": "Trial hardware and extra-phone burden limit applicability to later consumer versions. Component effects of rewards, trends and social features not isolated. Repeated follow-up under use is not post-withdrawal learning retention."
+      },
+      "extraction_status": "Original trial methods, feature table, results, discussion and disclosures appraised; linked registry identity verified.",
+      "support_depth": "Original PDF pp. 3–9, 11–14; Figure 2 p. 7 and Tables 1/3/4 pp. 3/8/11 visually checked. Matched full XML available.",
+      "appraised_on": "2026-10-16"
     }
   ]
 }

@@ -19,7 +19,8 @@ import re
 import sys
 import time
 import unicodedata
-from urllib.parse import quote
+from urllib.parse import quote, unquote, urlsplit
+from html.parser import HTMLParser
 
 ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_RUNTIME = Path(os.environ.get('USERPROFILE', str(Path.home()))) / '.cache/t1d-literature'
@@ -63,6 +64,23 @@ def unlink_bare_web_hosts(markdown):
     return re.sub(r'\[([^\]\n]+)\]\((www\.[^)\s]+)\)', plain, markdown, flags=re.IGNORECASE)
 
 
+def reader_pdf_paths(reader):
+    """Resolve local PDF links without relying on another computer's absolute paths."""
+    class Links(HTMLParser):
+        def __init__(self):
+            super().__init__(convert_charrefs=True)
+            self.paths = []
+        def handle_starttag(self, tag, attrs):
+            for key, value in attrs:
+                if tag == 'a' and key == 'href' and value:
+                    url = urlsplit(value)
+                    if not url.scheme and not url.netloc and unquote(url.path).lower().endswith('.pdf'):
+                        self.paths.append((reader.parent / unquote(url.path)).resolve())
+    parser = Links()
+    parser.feed(reader.read_text(encoding='utf-8-sig'))
+    return list(dict.fromkeys(parser.paths))
+
+
 def sources(scope, problems=None):
     # Nye modtagelsesregistre skal virke uden at hardkode endnu en dato i værktøjet.
     # Ukendte filer må gerne udtrækkes, men får ikke bibliografisk godkendelse.
@@ -90,14 +108,16 @@ def sources(scope, problems=None):
         paths += [p for p in (ROOT / 'private-literature/articles').glob('*') if p.suffix.lower() == '.pdf']
         sibling = ROOT.parent / 'Diabetes Simulator - Virtuel udforskning af din virkelighed/docs/references'
         paths += [p for p in sibling.glob('*') if p.suffix.lower() == '.pdf']
-    grouped = {}
+    grouped, missing = {}, []
+    expected_by_path = {str(Path(path)): record['sha256'] for record in known.values()
+                        for path in record.get('destinations', [])}
     for path in dict.fromkeys(paths):
         if path.suffix.lower() != '.pdf':
             continue
         try:
             fingerprint = sha256(path)
         except OSError as exc:
-            problems.append({'path': str(path), 'error': str(exc)})
+            missing.append({'path': str(path), 'error': str(exc)})
             continue
         if fingerprint in grouped:
             if str(path) not in grouped[fingerprint]['aliases']:
@@ -110,6 +130,9 @@ def sources(scope, problems=None):
             'identity_status': 'intake_identity_checked' if source else 'not_verified_by_converter',
             'aliases': source.get('destinations', [str(path)]),
         }
+    # A stale machine-specific alias is not a missing article when identical bytes
+    # were found in the current canonical directories. Preserve intake history.
+    problems.extend(item for item in missing if expected_by_path.get(item['path']) not in grouped)
     if scope == 'pilot':
         pilot = read_json(Path(__file__).with_name('pilot.json'))['articles']
         order = {r['filename']: i for i, r in enumerate(pilot)}

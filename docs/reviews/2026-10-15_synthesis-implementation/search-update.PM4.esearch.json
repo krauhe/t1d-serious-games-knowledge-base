@@ -1,0 +1,47 @@
+{
+  "header": {
+    "type": "esearch",
+    "version": "0.3"
+  },
+  "esearchresult": {
+    "count": "27",
+    "retmax": "27",
+    "retstart": "0",
+    "idlist": [
+      "42666156",
+      "42176729",
+      "41854192",
+      "41494834",
+      "41553960",
+      "40468996",
+      "40802196",
+      "40745070",
+      "40784567",
+      "39543404",
+      "40102083",
+      "39986651",
+      "40248752",
+      "40041977",
+      "39828111",
+      "38954647",
+      "39650570",
+      "38821377",
+      "38379866",
+      "37051775",
+      "36278247",
+      "33223771",
+      "28929540",
+      "28630037",
+      "26455762",
+      "22564332",
+      "22891486"
+    ],
+    "translationset": [
+      {
+        "from": "diabetes",
+        "to": "\"diabete\"[All Fields] OR \"diabetes mellitus\"[MeSH Terms] OR (\"diabetes\"[All Fields] AND \"mellitus\"[All Fields]) OR \"diabetes mellitus\"[All Fields] OR \"diabetes\"[All Fields] OR \"diabetes insipidus\"[MeSH Terms] OR (\"diabetes\"[All Fields] AND \"insipidus\"[All Fields]) OR \"diabetes insipidus\"[All Fields] OR \"diabetic\"[All Fields] OR \"diabetics\"[All Fields] OR \"diabets\"[All Fields]"
+      }
+    ],
+    "querytranslation": "(\"diabete\"[All Fields] OR \"diabetes mellitus\"[MeSH Terms] OR (\"diabetes\"[All Fields] AND \"mellitus\"[All Fields]) OR \"diabetes mellitus\"[All Fields] OR \"diabetes\"[All Fields] OR \"diabetes insipidus\"[MeSH Terms] OR (\"diabetes\"[All Fields] AND \"insipidus\"[All Fields]) OR \"diabetes insipidus\"[All Fields] OR \"diabetic\"[All Fields] OR \"diabetics\"[All Fields] OR \"diabets\"[All Fields]) AND (\"bant\"[Title/Abstract] OR \"Diactive\"[Title/Abstract] OR \"Diabetes Journey\"[Title/Abstract])"
+  }
+}

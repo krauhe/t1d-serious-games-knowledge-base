@@ -1,0 +1,55 @@
+{
+  "date": "2026-10-15",
+  "build": "Public-safe default build completed after final canonical import",
+  "canonical_physiology_sha256": "e0636ff1becbb997d719f2b0be56013db0fc10b4c460d91d3d4f72c1a0bd0171",
+  "checks": [
+    {
+      "name": "validate",
+      "exit_code": 0,
+      "output": "Physiology source and generated chapters unchanged; snapshot verified.\nScientific regression checks: OK (53 games, 24 study/report records). Incomplete appraisal remains explicitly labelled.\nPDF export: print lifecycle, fallback, contents, profiles, anchors and public-image separation passed (no browser rendering test).\nKnowledge-base validation: OK\n  - 53 structured game records checked.\n  - 60 rendered HTML pages checked for headings, markup, links, and assets.\n  - 56 navigable source pages checked.\n"
+    },
+    {
+      "name": "reading-interface",
+      "exit_code": 0,
+      "output": "Reading interface: filters, compound filters, empty results, both year-sort directions, unknown dates, expansion, deep links, menu persistence, tablet defaults, denied storage and Escape passed.\nStatic output checks passed. No browser rendering or visual inspection performed.\n"
+    },
+    {
+      "name": "physiology-sync-regression",
+      "exit_code": 0,
+      "output": "Physiology sync: source updates, snapshot integrity, idempotence, no-overwrite, late failures and offline/CI passed.\n"
+    },
+    {
+      "name": "study-summaries",
+      "exit_code": 0,
+      "output": "Construct-labelled outcome summaries: 24 report records checked.\n"
+    },
+    {
+      "name": "source-html-parity",
+      "exit_code": 0,
+      "output": "{\n  \"checked\": 56,\n  \"matches\": 56,\n  \"mismatches\": []\n}\n"
+    },
+    {
+      "name": "diff-whitespace",
+      "exit_code": 0,
+      "output": "",
+      "configuration": "Repository default line-ending settings; temporary core.autocrlf=false check was invalid for this Windows working copy."
+    }
+  ],
+  "counts": {
+    "products": 53,
+    "report_records": 24,
+    "html_pages_checked": 60,
+    "navigable_source_bodies": 56,
+    "matching_html_bodies": 56
+  },
+  "browser_visual_check": {
+    "status": "not_completed",
+    "reason": "CUA runtime initialization failed with Windows sandbox helper_unknown_error. No browser rendering or visual inspection is claimed."
+  },
+  "source_appraisal": "Claim-specific only; extraction/risk-of-bias backlog remains disclosed",
+  "archive_refresh": {
+    "status": "not_completed",
+    "reason": "Broad refresh rejected by automatic approval review; read-only preflight found configured extraction runtime missing. Specific original copies were retained without running the broad refresh."
+  },
+  "publication": "No commit, push or public deployment performed"
+}

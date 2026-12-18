@@ -1,13 +1,13 @@
 ---
 title: "Alcohol — ethanol metabolism, gluconeogenesis, and delayed hypoglycemia"
 description: "Detailed physiological reference: mechanisms, quantitative evidence and limitations."
-source-version: "2026-10-03-v2"
+source-version: "2026-10-16-v1"
 status: "Canonical physiology reference; source appraisal varies by claim"
 ---
 
 <!-- Generated from BG-SCIENCE.md; make scientific changes in the canonical source. -->
 
-[Physiology contents and evidence scope](../index.qmd) · Source version 2026-10-03-v2.
+[Physiology contents and evidence scope](../index.qmd) · Source version 2026-10-16-v1.
 
 <a id="alcohol"></a>
 
@@ -53,10 +53,10 @@ The contrast with placebo and the within-condition change are different comparis
 
 ### T1D-specific aspects
 
-1. **Insulin exposure persists during falling glucose.** Exogenous insulin cannot be rapidly switched off through β-cell feedback. The implications of inhibited glucose production therefore differ from those in healthy volunteers.
-2. **Counterregulation varies between individuals.** Loss of the glucagon response to hypoglycaemia and impaired awareness can increase vulnerability, but neither is universal in the same form or at a fixed duration of T1D.
-3. **Glucose and symptom trajectories are not interchangeable.** Intoxication can complicate recognition of altered cognition; the glucose response nevertheless requires measurement rather than inference from symptoms or from the carbohydrate content of a drink.
-4. **Acute and habitual exposure answer different questions.** A short metabolic experiment cannot establish the alcohol-attributable fraction of severe events, the causes of nocturnal deaths or the effects of habitual intake on HbA1c. Such estimates require separately appraised T1D outcome studies.
+1. Insulin exposure persists during falling glucose. Exogenous insulin cannot be rapidly switched off through β-cell feedback. The implications of inhibited glucose production therefore differ from those in healthy volunteers.
+2. Counterregulation varies between individuals. Loss of the glucagon response to hypoglycaemia and impaired awareness can increase vulnerability, but neither is universal in the same form or at a fixed duration of T1D.
+3. Glucose and symptom trajectories are not interchangeable. Intoxication can complicate recognition of altered cognition; the glucose response nevertheless requires measurement rather than inference from symptoms or from the carbohydrate content of a drink.
+4. Acute and habitual exposure answer different questions. A short metabolic experiment cannot establish the alcohol-attributable fraction of severe events, the causes of nocturnal deaths or the effects of habitual intake on HbA1c. Such estimates require separately appraised T1D outcome studies.
 
 ### Sources
 

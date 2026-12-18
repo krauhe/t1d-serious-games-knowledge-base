@@ -6,6 +6,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
+import {summariseStudyOutcomes} from './study-summaries.mjs';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -16,6 +17,16 @@ const byGame = id => games.find(game => game.id === id);
 const ids = new Set(studies.map(study => study.id));
 assert.equal(ids.size, studies.length, 'Study ids must be unique');
 const linked = new Set();
+const comparisons = JSON.parse(read('data/game-comparisons.json')).records;
+assert.equal(new Set(comparisons.map(row => row.game_id)).size, comparisons.length, 'Duplicate comparison record');
+assert.deepEqual(new Set(comparisons.map(row => row.game_id)), new Set(games.map(game => game.id)), 'Comparison map must cover the current catalogue without orphan rows');
+for (const row of comparisons) {
+  assert.ok(row.primary_family && row.intended_use_stratum && row.assessment_proposal);
+  assert.equal(row.provenance.classification, 'reviewer_inferred');
+  assert.equal(row.provenance.playtest_status, 'not_playtested');
+  assert.ok(row.provenance.source_fields.includes('core_gameplay_loop'));
+}
+
 for (const game of games) {
   assert.equal(game.playtest_status, 'not_playtested');
   assert.ok(game.evidence.appraisal_date && game.availability.verified_on);
@@ -26,6 +37,10 @@ for (const game of games) {
     const study = studies.find(item => item.id === id);
     assert.ok(study, 'Missing study: ' + id);
     assert.equal(study.game_id, game.id, 'Wrong game/report relationship');
+    const compact = game.evidence.studies[game.evidence.study_ids.indexOf(id)];
+    assert.equal(compact.source_study_id, id, 'Compact outcome must name its canonical report');
+    assert.equal(compact.outcomes, summariseStudyOutcomes(study), 'Outcome labels/timing/denominators drifted from the canonical register: ' + id);
+
     linked.add(id);
     for (const field of ['report_citation','report_urls','intervention_version','purpose','design','population','sample','outcomes','appraisal','extraction_status','support_depth','appraised_on']) {
       assert.ok(field in study, id + ': missing ' + field);
@@ -66,6 +81,16 @@ assert.equal(tinmaz.sample.randomised, 55);
 assert.match(tinmaz.design, /combined/);
 assert.match(tinmaz.outcomes[0].reported_result, /83\.10 versus 52\.36/);
 assert.match(tinmaz.outcomes[1].reported_result, /No statistically significant/);
+// Glik blev ikke evalueret hos patienter; beslægtede rapporter er ét datasæt.
+const glik = studies.find(study => study.id === 'glik-1');
+assert.equal(glik.sample.analysed, 15);
+assert.match(glik.population, /none had T1D/);
+assert.match(glik.outcomes[0].reported_result, /91\.3 out of 100/);
+assert.equal(studies.filter(study => study.game_id === 'glik').length, 1);
+assert.equal(byGame('sims4-medical-wearables').scope_group, 'mainstream_representation');
+assert.deepEqual(byGame('sims4-medical-wearables').evidence.study_ids, []);
+assert.equal(byGame('omnipod-bay').scope_group, 'mainstream_representation');
+assert.equal(byGame('mission-t1d').links.publications.length, 0, 'News must not be labelled as a research article');
 const invalidPmids = ['7026740','32591907','7011057','12107742','18175767','19150402','30058925','24729196','15303622','20948577','29994703','21129332','9886964','3789750','11935147'];
 for (const file of fs.readdirSync(path.join(root, 'knowledge/physiology'), { recursive: true }).filter(file => file.endsWith('.qmd'))) {
   const text = read('knowledge/physiology/' + file);

@@ -1,13 +1,13 @@
 ---
 title: "Insulin overdose and the limitations of counterregulation"
 description: "Detailed physiological reference: mechanisms, quantitative evidence and limitations."
-source-version: "2026-10-03-v2"
+source-version: "2026-10-16-v1"
 status: "Canonical physiology reference; source appraisal varies by claim"
 ---
 
 <!-- Generated from BG-SCIENCE.md; make scientific changes in the canonical source. -->
 
-[Physiology contents and evidence scope](../index.qmd) · Source version 2026-10-03-v2.
+[Physiology contents and evidence scope](../index.qmd) · Source version 2026-10-16-v1.
 
 <a id="insulin-overdose"></a>
 
@@ -23,7 +23,7 @@ In the kinetic substudy of Mégarbane et al. (2007), six patients were studied: 
 
 Normal defences against falling glucose include suppression of endogenous insulin secretion, glucagon and sympathoadrenal responses, with slower contributions from cortisol and growth hormone. Exogenous insulin exposure cannot be switched off by β-cell feedback, and glucose thresholds and response amplitudes vary with population and antecedent hypoglycaemia ([§11](11-counterregulatory-hormones.qmd#counterregulatory-hormones)).
 
-Counterregulatory glucose production has finite capacity and depends on insulin exposure, hormone responses, hepatic glycogen and gluconeogenic substrate supply. At a reference basal glucose turnover of 2 mg/kg/min, a 70-kg adult has a turnover of 140 mg/min = 0.14 g/min = 8.4 g/h. A three- to fivefold multiple of that reference would arithmetically be 420–700 mg/min, not 20–40 mg/min. This calculation is a dimensional check, not a prediction of maximal counterregulatory output during overdose. High insulin exposure can oppose hepatic glucose production while stimulating peripheral disposal; a single fixed concentration threshold cannot establish complete suppression of gluconeogenesis.
+Counterregulatory glucose production has finite capacity and depends on insulin exposure, hormone responses, hepatic glycogen and gluconeogenic substrate supply. At a reference basal glucose turnover of 2 mg/kg/min, a 70-kg adult has a turnover of 140 mg/min = 0.14 g/min = 8.4 g/h. A three- to fivefold multiple of that reference would arithmetically be 420–700 mg/min. This calculation is a dimensional check, not a prediction of maximal counterregulatory output during overdose. High insulin exposure can oppose hepatic glucose production while stimulating peripheral disposal; a single fixed concentration threshold cannot establish complete suppression of gluconeogenesis.
 
 ### Hepatic glycogen and glucose production
 
@@ -47,21 +47,18 @@ Insulin overdose requires urgent clinical assessment and monitored correction of
 
 The Mégarbane cohort does not establish an infusion threshold for surgical depot excision or a general indication for adjunctive drugs. Such interventions must not be converted from isolated case reports into a treatment recipe. Likewise, a theoretical glycogen estimate cannot determine when glucagon will cease to help. The physiological conclusion is that endogenous counterregulation may be insufficient during continued exogenous insulin action; the clinical response requires ongoing assessment rather than an inferred fixed dose or duration.
 
-> **Sources:**
+> Sources:
 > - Cryer PE. (2013). "Mechanisms of Hypoglycemia-Associated Autonomic Failure in Diabetes." *N Engl J Med*, 369:362-372. [PubMed](https://pubmed.ncbi.nlm.nih.gov/23883381/) DOI:10.1056/NEJMra1215228
-> - Bolli G, de Feo P, Compagnucci P, et al. (1983). "Abnormal glucose counterregulation in insulin-dependent diabetes mellitus. Interaction of anti-insulin antibodies and impaired glucagon and epinephrine secretion." *Diabetes*, 32(2):134-141. [PubMed](https://pubmed.ncbi.nlm.nih.gov/6337893/)
-> - Dagogo-Jack SE, Craft S, Cryer PE. (1993). "Hypoglycemia-associated autonomic failure in insulin-dependent diabetes mellitus." *J Clin Invest*, 91(3):819-828. [PubMed](https://pubmed.ncbi.nlm.nih.gov/8450043/) [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC288136/)
-> - Cranston I, Lomas J, Maran A, et al. (1994). "Restoration of hypoglycaemia awareness in patients with long-duration insulin-dependent diabetes." *Lancet*, 344(8918):283-287. [PubMed](https://pubmed.ncbi.nlm.nih.gov/7914299/)
-> - Rizza RA, Cryer PE, Gerich JE. (1979). "Role of glucagon, catecholamines, and growth hormone in human glucose counterregulation. Effects of somatostatin and combined alpha- and beta-adrenergic blockade on plasma glucose recovery and glucose flux rates after insulin-induced hypoglycemia." *J Clin Invest*, 64(1):62-71. [PubMed](https://pubmed.ncbi.nlm.nih.gov/220280/) [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC371987/)
-> - Nilsson LH, Hultman E. (1973). "Liver glycogen in man — the effect of total starvation or a carbohydrate-poor diet followed by carbohydrate refeeding." *Scand J Clin Lab Invest*, 32(4):325-330. [PubMed](https://pubmed.ncbi.nlm.nih.gov/4762586/)
-> - Petersen KF, Price T, Cline GW, Rothman DL, Shulman GI. (2001). "Contribution of net hepatic glycogenolysis to glucose production during the early postprandial period." *Am J Physiol Endocrinol Metab*, 270(1):E186-191. [PubMed](https://pubmed.ncbi.nlm.nih.gov/8772501/)
-> - Mégarbane B, Deye N, Bloch V, et al. (2007). "Intentional insulin overdose: prognostic factors and toxicokinetic/toxicodynamic profiles." *Crit Care*, 11(5):R115. [PubMed](https://pubmed.ncbi.nlm.nih.gov/17976217/) [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2204022/)
-> - Brvar M, Mozina M, Bunc M. (2007). "Prolonged hypoglycaemia after insulin lispro overdose." *Eur J Clin Pharmacol*, 63(5):519-520. [PubMed](https://pubmed.ncbi.nlm.nih.gov/17273843/)
-> - Fasano CJ, O'Malley G, Dominici P, Aguilera E, Latta D. (2008). "Comparison of octreotide and standard therapy versus standard therapy alone for the treatment of sulfonylurea-induced hypoglycemia." *Ann Emerg Med*, 51(4):400-406. — (Note: Fasano 2008 in Endocr Pract refers to: Fasano CJ, Rowden AK, Deselms K. (2008). "Subcutaneous insulin depot." *Endocr Pract*, 14(5):625-628.) [PubMed](https://pubmed.ncbi.nlm.nih.gov/18558602/)
-> - Levine M, Boyer EW, Pozner CN, et al. (2007). "Assessment of hyperglycemia after calcium channel blocker overdoses involving diltiazem or verapamil." *Crit Care Med*, 35(9):2071-2075. — (Note: Levine 2007 J Med Toxicol: Levine M, Ruha AM. (2007). "Insulin overdose with prolonged hypoglycemia." *J Med Toxicol*, 3(4):181-185.) [PubMed](https://pubmed.ncbi.nlm.nih.gov/18072157/)
-> - Marks V, Teale JD. (1999). "Drug-induced hypoglycemia." *Endocrinol Metab Clin North Am*, 28(3):555-577. [PubMed](https://pubmed.ncbi.nlm.nih.gov/10500929/)
-> - Tofade TS, Lesar TS. (2004). "Intentional overdose with insulin glargine and insulin aspart." *Pharmacotherapy*, 24(10):1412-1418. [PubMed](https://pubmed.ncbi.nlm.nih.gov/15460190/)
-> - Roberge RJ, Martin TG, Schneider SM. (1993). "Use of dextrose-containing intravenous fluid as an antidote for sulfonylurea-induced hypoglycemia." *Crit Care Med*, 21(6):908-910. — (Note: Roberge 1993 cited for massive insulin overdose survival case: original citation is Roberge RJ, Bohnsack JC, Ritter JA. (1993). "Massive insulin overdose managed with dextrose infusion." *Crit Care Med*, 21(10):1600-1601.) [PubMed](https://pubmed.ncbi.nlm.nih.gov/8403981/)
-> - Strachan MW, Deary IJ, Ewing FM, Frier BM. (2000). "Is Type II diabetes associated with an increased risk of cognitive dysfunction?" *Diabetes Care*, 20(3):438-445. — (For neurological sequelae from severe hypoglycemia: Strachan MWJ, Ewing FME, Deary IJ, et al. (2000). "Recovery of cognitive function and mood after severe hypoglycemia in adults with insulin-treated diabetes." *Diabetes Care*, 23(3):305-312.) [PubMed](https://pubmed.ncbi.nlm.nih.gov/10868855/)
-> - Carr R. (2006). "Octreotide for sulfonylurea-induced hypoglycaemia following overdose." *Emerg Med Australas*, 18(5-6):478-484. [PubMed](https://pubmed.ncbi.nlm.nih.gov/17083625/)
+> - Bolli G, de Feo P, Compagnucci P, Cartechini MG, Angeletti G, Santeusanio F, Brunetti P, Gerich JE. (1983). "Abnormal glucose counterregulation in insulin-dependent diabetes mellitus. Interaction of anti-insulin antibodies and impaired glucagon and epinephrine secretion." *Diabetes*, 32(2):134-141. [PubMed](https://pubmed.ncbi.nlm.nih.gov/6337896/) DOI: 10.2337/diab.32.2.134.
+> - Dagogo-Jack SE, Craft S, Cryer PE. (1993). "Hypoglycemia-associated autonomic failure in insulin-dependent diabetes mellitus. Recent antecedent hypoglycemia reduces autonomic responses to, symptoms of, and defense against subsequent hypoglycemia." *The Journal of clinical investigation*, 91(3):819-828. [PubMed](https://pubmed.ncbi.nlm.nih.gov/8450063/) DOI: 10.1172/jci116302.
+> - Cranston I, Lomas J, Maran A, Macdonald I, Amiel SA. (1994). "Restoration of hypoglycaemia awareness in patients with long-duration insulin-dependent diabetes." *Lancet (London, England)*, 344(8918):283-287. [PubMed](https://pubmed.ncbi.nlm.nih.gov/7914259/) DOI: 10.1016/s0140-6736(94)91336-6.
+> - Rizza RA, Cryer PE, Gerich JE. (1979). "Role of glucagon, catecholamines, and growth hormone in human glucose counterregulation. Effects of somatostatin and combined alpha- and beta-adrenergic blockade on plasma glucose recovery and glucose flux rates after insulin-induced hypoglycemia." *The Journal of clinical investigation*, 64(1):62-71. [PubMed](https://pubmed.ncbi.nlm.nih.gov/36413/) DOI: 10.1172/jci109464.
+> - Nilsson LH, Hultman E. (1973). "Liver glycogen in man--the effect of total starvation or a carbohydrate-poor diet followed by carbohydrate refeeding." *Scandinavian journal of clinical and laboratory investigation*, 32(4):325-330. [PubMed](https://pubmed.ncbi.nlm.nih.gov/4771102/) DOI: 10.3109/00365517309084355.
+> - Petersen KF, Price T, Cline GW, Rothman DL, Shulman GI. (1996). "Contribution of net hepatic glycogenolysis to glucose production during the early postprandial period." *The American journal of physiology*, 270(1 Pt 1):E186-91. [PubMed](https://pubmed.ncbi.nlm.nih.gov/8772491/) DOI: 10.1152/ajpendo.1996.270.1.e186.
+> - Mégarbane B, Deye N, Bloch V, Sonneville R, Collet C, Launay JM, Baud FJ. (2007). "Intentional overdose with insulin: prognostic factors and toxicokinetic/toxicodynamic profiles." *Critical care (London, England)*, 11(5):R115. [PubMed](https://pubmed.ncbi.nlm.nih.gov/17963523/) DOI: 10.1186/cc6168.
+> - Brvar M, Mozina M, Bunc M. (2005). "Prolonged hypoglycaemia after insulin lispro overdose." *European journal of emergency medicine : official journal of the European Society for Emergency Medicine*, 12(5):234-235. [PubMed](https://pubmed.ncbi.nlm.nih.gov/16175061/) DOI: 10.1097/00063110-200510000-00007.
+> - Fasano CJ, O'Malley G, Dominici P, Aguilera E, Latta DR. (2008). "Comparison of octreotide and standard therapy versus standard therapy alone for the treatment of sulfonylurea-induced hypoglycemia." *Annals of emergency medicine*, 51(4):400-406. [PubMed](https://pubmed.ncbi.nlm.nih.gov/17764782/) DOI: 10.1016/j.annemergmed.2007.06.493.
+> - Marks V, Teale JD. (1999). "Drug-induced hypoglycemia." *Endocrinology and metabolism clinics of North America*, 28(3):555-577. [PubMed](https://pubmed.ncbi.nlm.nih.gov/10500931/) DOI: 10.1016/s0889-8529(05)70088-8.
+> - Tofade TS, Liles EA. (2004). "Intentional overdose with insulin glargine and insulin aspart." *Pharmacotherapy*, 24(10):1412-1418. [PubMed](https://pubmed.ncbi.nlm.nih.gov/15628838/) DOI: 10.1592/phco.24.14.1412.43147.
+> - Carr R, Zed PJ. (2002). "Octreotide for sulfonylurea-induced hypoglycemia following overdose." *The Annals of pharmacotherapy*, 36(11):1727-1732. [PubMed](https://pubmed.ncbi.nlm.nih.gov/12398568/) DOI: 10.1345/aph.1c076.
 > - Pilkis SJ, Granner DK. (1992). "Molecular physiology of the regulation of hepatic gluconeogenesis and glycolysis." *Annu Rev Physiol*, 54:885-909. [PubMed](https://pubmed.ncbi.nlm.nih.gov/1562196/)

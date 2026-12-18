@@ -1,0 +1,1072 @@
+{
+  "schema_version": 1,
+  "updated": "2026-10-16",
+  "scope": "Provisional desk classification for comparison; categories are not regulatory classes or effectiveness ratings. Primary families are navigation aids; goals and activities overlap. No independent double coding or playtesting.",
+  "codebook": "docs/reviews/2026-10-15_synthesis-implementation/coding-manual.md",
+  "records": [
+    {
+      "game_id": "glik",
+      "intended_use_stratum": "Education",
+      "primary_family": "Causal system",
+      "assessment_proposal": "Independent prediction/explanation on unpractised cases; delayed learning; misconception assessment.",
+      "note": "Arcade movement and glucose concepts; evaluated non-T1D sample differs from intended T1D audience.",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "heroic-diabetes",
+      "intended_use_stratum": "Education",
+      "primary_family": "Supported learning",
+      "assessment_proposal": "Objective-specific independent assessment plus facilitator effort and contribution of the complete support package.",
+      "note": "",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "mission-t1d",
+      "intended_use_stratum": "Education",
+      "primary_family": "Knowledge practice",
+      "assessment_proposal": "Independent knowledge/retrieval and misconception assessment; delay and unfamiliar items if claimed.",
+      "note": "",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "breakthrough-t1d-world",
+      "intended_use_stratum": "Experience/awareness",
+      "primary_family": "Experience/representation",
+      "assessment_proposal": "Interpretation, understanding or representation experience appropriate to purpose; do not assume an instructional effect.",
+      "note": "",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "123sugar",
+      "intended_use_stratum": "Education",
+      "primary_family": "Knowledge practice",
+      "assessment_proposal": "Independent knowledge/retrieval and misconception assessment; delay and unfamiliar items if claimed.",
+      "note": "",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "sims4-medical-wearables",
+      "intended_use_stratum": "Experience/awareness",
+      "primary_family": "Experience/representation",
+      "assessment_proposal": "Interpretation, understanding or representation experience appropriate to purpose; do not assume an instructional effect.",
+      "note": "Representation; no instructional objective or management mechanic documented.",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "omnipod-bay",
+      "intended_use_stratum": "Experience/awareness",
+      "primary_family": "Experience/representation",
+      "assessment_proposal": "Interpretation, understanding or representation experience appropriate to purpose; do not assume an instructional effect.",
+      "note": "",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "level-one",
+      "intended_use_stratum": "Education",
+      "primary_family": "Causal system",
+      "assessment_proposal": "Independent prediction/explanation on unpractised cases; delayed learning; misconception assessment.",
+      "note": "",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "ava-type-1",
+      "intended_use_stratum": "Education",
+      "primary_family": "Causal system",
+      "assessment_proposal": "Independent prediction/explanation on unpractised cases; delayed learning; misconception assessment.",
+      "note": "",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "flightglucose",
+      "intended_use_stratum": "Education",
+      "primary_family": "Causal system",
+      "assessment_proposal": "Independent prediction/explanation on unpractised cases; delayed learning; misconception assessment.",
+      "note": "",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "mydiabetic",
+      "intended_use_stratum": "Education",
+      "primary_family": "Character care",
+      "assessment_proposal": "Routine understanding, sequencing and explanation; emotional response measured separately.",
+      "note": "Also procedural and knowledge learning. Distinct design phases must not be pooled; newly diagnosed use is not established by recruited T1D sample.",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "rufus",
+      "intended_use_stratum": "Education",
+      "primary_family": "Character care",
+      "assessment_proposal": "Routine understanding, sequencing and explanation; emotional response measured separately.",
+      "note": "",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "glucozor",
+      "intended_use_stratum": "Education",
+      "primary_family": "Character care",
+      "assessment_proposal": "Routine understanding, sequencing and explanation; emotional response measured separately.",
+      "note": "",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "novi-chek",
+      "intended_use_stratum": "Education",
+      "primary_family": "Knowledge practice",
+      "assessment_proposal": "Independent knowledge/retrieval and misconception assessment; delay and unfamiliar items if claimed.",
+      "note": "",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "sweet-strategy",
+      "intended_use_stratum": "Education",
+      "primary_family": "Food learning",
+      "assessment_proposal": "New food/portion tasks; distinguish classification, recognition and estimation.",
+      "note": "",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "eddii",
+      "intended_use_stratum": "Continuing support",
+      "primary_family": "Real-data/routine support",
+      "assessment_proposal": "Meaningful routine performance, burden and data quality; clinical outcomes only where intended.",
+      "note": "Current product scope is broader than the studied paediatric T1D/Dexcom version. No withdrawal learning test.",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "captain-novolin",
+      "intended_use_stratum": "Education",
+      "primary_family": "Knowledge practice",
+      "assessment_proposal": "Independent knowledge/retrieval and misconception assessment; delay and unfamiliar items if claimed.",
+      "note": "",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "packy-and-marlon",
+      "intended_use_stratum": "Education",
+      "primary_family": "Knowledge practice",
+      "assessment_proposal": "Independent knowledge/retrieval and misconception assessment; delay and unfamiliar items if claimed.",
+      "note": "Adventure with self-care decisions and communication; primary family is a navigation convenience.",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "monster-manor",
+      "intended_use_stratum": "Continuing support",
+      "primary_family": "Real-data/routine support",
+      "assessment_proposal": "Meaningful routine performance, burden and data quality; clinical outcomes only where intended.",
+      "note": "",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "koodak-e-tavana",
+      "intended_use_stratum": "Education",
+      "primary_family": "Procedural preparation",
+      "assessment_proposal": "Procedural familiarity, distress and independently observed competence assessed separately.",
+      "note": "Also coping; recorded distress outcome is not independent injection competence.",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "ar-food-game",
+      "intended_use_stratum": "Education",
+      "primary_family": "Food learning",
+      "assessment_proposal": "New food/portion tasks; distinguish classification, recognition and estimation.",
+      "note": "Do not merge knowledge, usability and task-time outcomes.",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "food-quiz",
+      "intended_use_stratum": "Education",
+      "primary_family": "Food learning",
+      "assessment_proposal": "New food/portion tasks; distinguish classification, recognition and estimation.",
+      "note": "",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "social-diabetes-platform",
+      "intended_use_stratum": "Education",
+      "primary_family": "Supported learning",
+      "assessment_proposal": "Objective-specific independent assessment plus facilitator effort and contribution of the complete support package.",
+      "note": "",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "pal",
+      "intended_use_stratum": "Mixed education/support",
+      "primary_family": "Supported learning",
+      "assessment_proposal": "Objective-specific independent assessment plus facilitator effort and contribution of the complete support package.",
+      "note": "Robot/avatar learning plus care-team support; package and human contribution matter.",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "diaquarium",
+      "intended_use_stratum": "Continuing support",
+      "primary_family": "Real-data/routine support",
+      "assessment_proposal": "Meaningful routine performance, burden and data quality; clinical outcomes only where intended.",
+      "note": "",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "diabetic-mario",
+      "intended_use_stratum": "Education",
+      "primary_family": "Knowledge practice",
+      "assessment_proposal": "Independent knowledge/retrieval and misconception assessment; delay and unfamiliar items if claimed.",
+      "note": "General diabetes/health pilot; diagnosis was not required.",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "virtual-coach",
+      "intended_use_stratum": "Mixed education/support",
+      "primary_family": "Supported learning",
+      "assessment_proposal": "Objective-specific independent assessment plus facilitator effort and contribution of the complete support package.",
+      "note": "",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "tako-dojo",
+      "intended_use_stratum": "Mixed education/support",
+      "primary_family": "Knowledge practice",
+      "assessment_proposal": "Independent knowledge/retrieval and misconception assessment; delay and unfamiliar items if claimed.",
+      "note": "Knowledge, diary rewards and social features; T1D-only study composition not established.",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "qare-and-qure",
+      "intended_use_stratum": "Unresolved concept",
+      "primary_family": "Insufficiently characterised",
+      "assessment_proposal": "Clarify intended activity and role from primary documentation before proposing an outcome evaluation.",
+      "note": "Caregiver role, linked play and detailed mechanics remain unverified.",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "sparapani-prototype",
+      "intended_use_stratum": "Design requirements",
+      "primary_family": "Insufficiently characterised",
+      "assessment_proposal": "Clarify intended activity and role from primary documentation before proposing an outcome evaluation.",
+      "note": "Requirements framework; no stable game loop established.",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "tangbao-superman",
+      "intended_use_stratum": "Education",
+      "primary_family": "Knowledge practice",
+      "assessment_proposal": "Independent knowledge/retrieval and misconception assessment; delay and unfamiliar items if claimed.",
+      "note": "",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "diaped",
+      "intended_use_stratum": "Education",
+      "primary_family": "Knowledge practice",
+      "assessment_proposal": "Independent knowledge/retrieval and misconception assessment; delay and unfamiliar items if claimed.",
+      "note": "",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "wecan",
+      "intended_use_stratum": "Continuing support",
+      "primary_family": "Real-data/routine support",
+      "assessment_proposal": "Meaningful routine performance, burden and data quality; clinical outcomes only where intended.",
+      "note": "Two-arm feasibility study; abstract-supported extraction. The family label does not establish a real-data connection.",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "emoticare",
+      "intended_use_stratum": "Education",
+      "primary_family": "Emotion/communication",
+      "assessment_proposal": "Relevant coping/communication constructs and unfamiliar social situations; burden and acceptability.",
+      "note": "",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "norlev-smartphone-prototype",
+      "intended_use_stratum": "Design requirements",
+      "primary_family": "Insufficiently characterised",
+      "assessment_proposal": "Clarify intended activity and role from primary documentation before proposing an outcome evaluation.",
+      "note": "Co-design/prototype evidence; no stable public game loop established.",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "turkish-game-video-rct",
+      "intended_use_stratum": "Education",
+      "primary_family": "Supported learning",
+      "assessment_proposal": "Objective-specific independent assessment plus facilitator effort and contribution of the complete support package.",
+      "note": "Game plus video and study support; a package effect cannot isolate the game ingredient.",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "glucoboy-didget",
+      "intended_use_stratum": "Continuing support",
+      "primary_family": "Real-data/routine support",
+      "assessment_proposal": "Meaningful routine performance, burden and data quality; clinical outcomes only where intended.",
+      "note": "",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "mundo-carakuato",
+      "intended_use_stratum": "Education",
+      "primary_family": "Knowledge practice",
+      "assessment_proposal": "Independent knowledge/retrieval and misconception assessment; delay and unfamiliar items if claimed.",
+      "note": "",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "xugarhero",
+      "intended_use_stratum": "Education",
+      "primary_family": "Knowledge practice",
+      "assessment_proposal": "Independent knowledge/retrieval and misconception assessment; delay and unfamiliar items if claimed.",
+      "note": "",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "jerry-the-bear",
+      "intended_use_stratum": "Education",
+      "primary_family": "Character care",
+      "assessment_proposal": "Routine understanding, sequencing and explanation; emotional response measured separately.",
+      "note": "",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "diabetes-spel",
+      "intended_use_stratum": "Education",
+      "primary_family": "Knowledge practice",
+      "assessment_proposal": "Independent knowledge/retrieval and misconception assessment; delay and unfamiliar items if claimed.",
+      "note": "",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "diabetes-academy",
+      "intended_use_stratum": "Education",
+      "primary_family": "Knowledge practice",
+      "assessment_proposal": "Independent knowledge/retrieval and misconception assessment; delay and unfamiliar items if claimed.",
+      "note": "",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "diabetics-diner",
+      "intended_use_stratum": "Education",
+      "primary_family": "Food learning",
+      "assessment_proposal": "New food/portion tasks; distinguish classification, recognition and estimation.",
+      "note": "",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "i-got-this",
+      "intended_use_stratum": "Experience/awareness",
+      "primary_family": "Experience/representation",
+      "assessment_proposal": "Interpretation, understanding or representation experience appropriate to purpose; do not assume an instructional effect.",
+      "note": "T2D protagonist; explicitly adjacent to T1D scope.",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "hell-hath-no-insulin",
+      "intended_use_stratum": "Experience/awareness",
+      "primary_family": "Experience/representation",
+      "assessment_proposal": "Interpretation, understanding or representation experience appropriate to purpose; do not assume an instructional effect.",
+      "note": "",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "permanence",
+      "intended_use_stratum": "Experience/awareness",
+      "primary_family": "Experience/representation",
+      "assessment_proposal": "Interpretation, understanding or representation experience appropriate to purpose; do not assume an instructional effect.",
+      "note": "",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "holesome",
+      "intended_use_stratum": "Experience/awareness",
+      "primary_family": "Experience/representation",
+      "assessment_proposal": "Interpretation, understanding or representation experience appropriate to purpose; do not assume an instructional effect.",
+      "note": "",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "stable-t1d",
+      "intended_use_stratum": "Continuing support",
+      "primary_family": "Real-data/routine support",
+      "assessment_proposal": "Meaningful routine performance, burden and data quality; clinical outcomes only where intended.",
+      "note": "",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "wst",
+      "intended_use_stratum": "Education",
+      "primary_family": "Causal system",
+      "assessment_proposal": "Independent prediction/explanation on unpractised cases; delayed learning; misconception assessment.",
+      "note": "Personalised scenario context differs from fixed fictional characters.",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "exert1d",
+      "intended_use_stratum": "Physical activity/support",
+      "primary_family": "Physical activity",
+      "assessment_proposal": "Actual activity, confidence, feasibility and relevant health outcomes; do not substitute a simulated exercise task.",
+      "note": "Actual physical activity, not merely a glucose simulation.",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "insuonline",
+      "intended_use_stratum": "Professional training",
+      "primary_family": "Clinical cases",
+      "assessment_proposal": "Professional decision quality on unpractised cases; appropriateness and transfer to the professional setting.",
+      "note": "Professional, mixed-diabetes adjacent example; do not pool with patient education.",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "t1d-simulator",
+      "intended_use_stratum": "Education",
+      "primary_family": "Causal system",
+      "assessment_proposal": "Independent prediction/explanation on unpractised cases; delayed learning; misconception assessment.",
+      "note": "Affiliated project; same evidence standard as external entries.",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "dextro-dash-2000",
+      "intended_use_stratum": "Education",
+      "primary_family": "Causal system",
+      "assessment_proposal": "Independent prediction/explanation on unpractised cases; delayed learning; misconception assessment.",
+      "note": "Developer intentions and fictional mechanics; no demonstrated learning effect.",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-15",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "diabetes-journey",
+      "intended_use_stratum": "Education",
+      "primary_family": "Supported learning",
+      "assessment_proposal": "Independent problem-solving/coping performance, barriers and burden; distinguish programme from component effects.",
+      "note": "Therapist-supported coping/planning programme with game-like modules; registry descriptives do not establish adjusted treatment benefit.",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-16",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "diactive-1",
+      "intended_use_stratum": "Physical activity/support",
+      "primary_family": "Physical activity",
+      "assessment_proposal": "Training participation, strength/body composition and specified glycaemic outcomes; assess learning separately and do not infer gamification attribution.",
+      "note": "Actual resistance training; original trial reports overlap, and v2.0 is distinct.",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-16",
+        "playtest_status": "not_playtested"
+      }
+    },
+    {
+      "game_id": "bant",
+      "intended_use_stratum": "Continuing support",
+      "primary_family": "Real-data/routine support",
+      "assessment_proposal": "Randomised clinical and behavioural effects, use and burden; preserve primary versus exploratory subgroup contrasts.",
+      "note": "Real monitoring data, rewards and trend reflection; RCT version differs from earlier pilot and later products.",
+      "provenance": {
+        "classification": "reviewer_inferred",
+        "source": "data/games.json",
+        "source_fields": [
+          "genre",
+          "learning_objectives",
+          "core_gameplay_loop",
+          "target_population"
+        ],
+        "checked_on": "2026-10-16",
+        "playtest_status": "not_playtested"
+      }
+    }
+  ]
+}

@@ -1,14 +1,14 @@
 ---
 title: "Discussion and Conclusions"
 description: "Integrated findings on educational value, adoption, physiological representation, regulation and continuity, with appraisal of the working hypotheses."
-date: "2026-10-03"
+date: "2026-10-15"
 ---
 
 ## What would make a T1D game worth using?
 
 This review examines what serious games contribute to ==type 1 diabetes (T1D)== education and why they may remain unavailable or unused. Limited use could reflect a lack of benefit over other educational approaches, not only difficulties with funding, recommendation or access.
 
-A simulation can let learners predict a response, make a decision and observe the result. They can then change one factor, repeat the situation and examine why the outcome differs. This is the proposed learning opportunity: repeated investigation of situations that cannot be reset in everyday life.
+The learning opportunity depends on what the player does. A simulation can let a learner predict a response, change one factor and compare consequences. A care activity can rehearse a routine; a narrative can make an emotional or social situation available for reflection. These are different routes to capability, not substitutes for one another. The [cross-game comparison](comparisons/comparative-analysis.qmd) organises them by learner role, target capability, repeated action, feedback and assessed outcome.
 
 Research outside diabetes education helps identify features to test. Studies comparing different versions of the same educational game found that changes intended to support learning—such as tailored assistance or restructuring learning tasks—improved test performance on average. These findings support testing specific instructional features; they do not identify a generally superior game design ([Clark et al., 2016](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4748544/fullTextXML)).
 
@@ -16,7 +16,7 @@ Guidance is particularly relevant to experimentation. Research on inquiry learni
 
 ## What benefits have T1D studies demonstrated?
 
-The T1D studies address several purposes, from understanding self-management to reducing distress. Their results are considered separately below because improvement in one does not establish improvement in another.
+The T1D studies address several purposes, from understanding self-management to reducing distress. Education can also target people around the person with T1D: parents, other caregivers, friends, teachers and colleagues. For these learners, understanding needs and providing appropriate support are distinct objectives, to be assessed through relevant knowledge and actions rather than their own glucose outcomes. The [evaluation chapter](design/evaluation.qmd) sets out this role-based approach; the findings below retain the populations and outcomes actually studied.
 
 ### Distress and quality of life
 
@@ -26,7 +26,7 @@ A longer trial found different results for quality of life and glucose control. 
 
 ### Knowledge and its use in unfamiliar situations
 
-For self-management education, the intended achievement extends beyond remembering an explanation. It includes **transfer**: applying that understanding to an unfamiliar situation. A knowledge-score increase alone does not establish this capability. The appraised studies leave retained, transferable self-management capability unresolved, particularly after diagnosis; the [evidence map](games/evidence-map.qmd) presents the individual study assessments.
+For self-management education, the intended achievement extends beyond remembering an explanation. It includes transfer: applying that understanding to an unfamiliar situation. A knowledge-score increase alone does not establish this capability. The appraised studies leave retained, transferable self-management capability unresolved, particularly after diagnosis; the [evidence map](games/evidence-map.qmd) presents the individual study assessments.
 
 The intended learners must also be represented in the study. MyDiabetic's six-person beta evaluation reported a one-week knowledge-score increase, but participants had lived with T1D for at least a year, although the intended audience included newly diagnosed children ([Novak, 2024](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11109855/fullTextXML)). Testing unfamiliar scenarios in those participants could assess transfer, but would still not establish how children without prior diabetes experience learn from the activity.
 
@@ -36,9 +36,17 @@ Satisfaction is different from sustained use or clinical benefit. In the 92-part
 
 A meta-analysis across diabetes types likewise found a pooled HbA1c difference compatible with no effect: −0.09 percentage points (95% confidence interval −0.29 to 0.10; seven studies, 607 participants; [Yao et al., 2024](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10897792/fullTextXML)). The interval includes both a reduction and a small increase. Together, these findings do not establish a general HbA1c benefit. Because HbA1c is not a learning measure, they cannot resolve whether learners understood more or became better able to handle unfamiliar tasks.
 
+## What can the design comparison be used for?
+
+The catalogue contributes a repertoire of activities, while the studies constrain the claims that can be made for them. This distinction is productive: educators can select an activity that rehearses a specific capability, developers can compare competing ways to teach it, and researchers can identify the outcome and comparator that would test the choice. A narrowly focused procedure or communication activity need not become a comprehensive physiology simulator.
+
+Three comparisons are especially consequential. First, a useful interface must let the learner act without necessarily supplying the subject answer. Second, progress through repeated game items must be distinguished from performance on an unfamiliar task. Third, learning intended to persist after a short programme differs from support intended to remain available during everyday management. Continued use can be appropriate for the latter; completing and leaving can be appropriate for the former. The [human-factors](human-factors/onboarding-and-accessibility.qmd) and [learning-science](design/learning-science.qmd) chapters connect these distinctions to measurements and bounded examples.
+
+The resulting design hypotheses require direct tests. More realistic physiology, more rewards or longer participation are not self-justifying improvements. The relevant question is whether each addition improves the intended capability or support function enough to justify its burden and delivery requirements.
+
 ## Could other education work just as well?
 
-**No added educational benefit is a competing hypothesis, not an explanation to exclude in advance.** For a specified task and group of learners, a game could produce better, similar or worse outcomes than suitable education without a game. The relevant alternative might be guided case discussion, worked examples or structured practical training—not necessarily an unattended leaflet. The [evaluation chapter](design/evaluation.qmd) explains how the choice of comparison determines what a study can establish.
+No added educational benefit is a competing hypothesis, not an explanation to exclude in advance. For a specified task and group of learners, a game could produce better, similar or worse outcomes than suitable education without a game. The relevant alternative might be guided case discussion, worked examples or structured practical training—not necessarily an unattended leaflet. The [evaluation chapter](design/evaluation.qmd) explains how the choice of comparison determines what a study can establish.
 
 The evidence above does not settle that comparison for retained understanding and its application. Positive psychosocial findings and nonsignificant HbA1c differences answer other questions. A statistically nonsignificant difference also cannot establish equal effectiveness: the comparison must be precise enough to rule out differences that would matter for the intended outcome.
 
@@ -72,10 +80,10 @@ The evidence on why programmes stop is less direct. Broader healthcare sustainab
 
 | Working hypothesis | What the evidence shows | What would test the explanation |
 |---|---|---|
-| **H1 — Development and maintenance burden** | The appraised sources do not quantify how much more or less work a game requires than static materials. | Compare development, review, delivery and maintenance for the same educational objective, including unpaid work and staff support. |
-| **H2 — Funding and key contributors** | Continued development is documented, but how often funding loss or contributor departure ends a T1D game remains unknown. | Follow projects through funding and staffing changes, including release history, ownership and handover. |
-| **H3 — Professional familiarity** | Whether trying a game changes clinicians' recommendations was not directly tested in the appraised sources. | Compare subsequent recommendations after hands-on use versus product information, with comparable evidence, access and delivery conditions. |
-| **H4 — Learner and care-delivery fit** | Clinic-linked play is described in T1D; the type 2 diabetes study reports time and facilitation constraints. Their effect on digital T1D-game uptake remains unquantified. | Record who is offered the game, who starts and finishes, and why others do not; include educators and non-users. |
+| H1 — Development and maintenance burden | The appraised sources do not quantify how much more or less work a game requires than static materials. | Compare development, review, delivery and maintenance for the same educational objective, including unpaid work and staff support. |
+| H2 — Funding and key contributors | Continued development is documented, but how often funding loss or contributor departure ends a T1D game remains unknown. | Follow projects through funding and staffing changes, including release history, ownership and handover. |
+| H3 — Professional familiarity | Whether trying a game changes clinicians' recommendations was not directly tested in the appraised sources. | Compare subsequent recommendations after hands-on use versus product information, with comparable evidence, access and delivery conditions. |
+| H4 — Learner and care-delivery fit | Clinic-linked play is described in T1D; the type 2 diabetes study reports time and facilitation constraints. Their effect on digital T1D-game uptake remains unquantified. | Record who is offered the game, who starts and finishes, and why others do not; include educators and non-users. |
 
 These explanations can overlap and must also be open to contrary evidence. Continued use after funding ends would challenge a simple funding-dependence explanation; little change in recommendations after hands-on use would question whether unfamiliarity was the main obstacle. Planned retirement after a completed experiment is not necessarily a failure. Improving uptake is worthwhile only in relation to the purpose and comparative value of the intervention.
 
@@ -91,7 +99,7 @@ Maintenance must also preserve the link between a product and its evidence. Repl
 
 ## Limits of this synthesis
 
-Historical search records are incomplete, several primary reports remain abstract-only, and appraisal depth varies across chapters. The September and October revisions are targeted reappraisals, not a new comprehensive search. The hypotheses were formulated during development of this resource, not prospectively tested as a set. No playtesting, clinician interviews, comparative costing or longitudinal product-survival study was conducted. [Methods](../methods.qmd) and source records identify the remaining gaps.
+Historical search records are incomplete, several primary reports remain abstract-only, and appraisal depth varies across chapters. The September and October revisions combine targeted reappraisals with a separately logged, bounded October search update; they are not a reconstructed or new comprehensive systematic search. The hypotheses were formulated during development of this resource, not prospectively tested as a set. No playtesting, clinician interviews, comparative costing or longitudinal product-survival study was conducted. [Methods](../methods.qmd) and source records identify the remaining gaps.
 
 ## Conclusions
 
@@ -122,12 +130,12 @@ Repository links labelled `/fullTextXML` provide complete article text in XML ra
 
 ## Abbreviation glossary
 
-**T1D — Type 1 diabetes:** the principal disease context of the knowledge base.
+T1D — Type 1 diabetes: the principal disease context of the knowledge base.
 
-**HbA1c — Glycated haemoglobin:** a marker of average glycaemia, distinct from an educational outcome.
+HbA1c — Glycated haemoglobin: a marker of average glycaemia, distinct from an educational outcome.
 
-**PedsQL — Pediatric Quality of Life Inventory:** the Diabetes Module measures diabetes-related quality of life, not practical self-management competence.
+PedsQL — Pediatric Quality of Life Inventory: the Diabetes Module measures diabetes-related quality of life, not practical self-management competence.
 
-**FDA — Food and Drug Administration:** the United States regulator cited for its device-software guidance.
+FDA — Food and Drug Administration: the United States regulator cited for its device-software guidance.
 
-**MDCG — Medical Device Coordination Group:** the European group issuing the cited software-qualification guidance.
+MDCG — Medical Device Coordination Group: the European group issuing the cited software-qualification guidance.

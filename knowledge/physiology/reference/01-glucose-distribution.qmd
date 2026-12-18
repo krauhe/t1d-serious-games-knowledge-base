@@ -1,13 +1,13 @@
 ---
 title: "How glucose moves through the body"
 description: "Detailed physiological reference: mechanisms, quantitative evidence and limitations."
-source-version: "2026-10-03-v2"
+source-version: "2026-10-16-v1"
 status: "Canonical physiology reference; source appraisal varies by claim"
 ---
 
 <!-- Generated from BG-SCIENCE.md; make scientific changes in the canonical source. -->
 
-[Physiology contents and evidence scope](../index.qmd) · Source version 2026-10-03-v2.
+[Physiology contents and evidence scope](../index.qmd) · Source version 2026-10-16-v1.
 
 <a id="glucose-distribution"></a>
 
@@ -15,21 +15,21 @@ Glucose reaches peripheral cells through the circulation and interstitial fluid 
 
 ### Mechanism
 
-**Transmembrane transport is tissue-specific.** Facilitative glucose transporters (GLUT; the SLC2 family) mediate glucose movement across many cell membranes; sodium-coupled transport in intestinal and renal epithelia is addressed in §[§3](03-renal-glucose-handling.qmd) and 5. Four extensively studied GLUT isoforms differ in tissue distribution and regulation ([Chadt and Al-Hasani, 2020](https://pubmed.ncbi.nlm.nih.gov/32591906/)):
+Transmembrane transport is tissue-specific. Facilitative glucose transporters (GLUT; the SLC2 family) mediate glucose movement across many cell membranes; sodium-coupled transport in intestinal and renal epithelia is addressed in §§3 and 5. Four extensively studied GLUT isoforms differ in tissue distribution and regulation ([Chadt and Al-Hasani, 2020](https://pubmed.ncbi.nlm.nih.gov/32591906/)):
 
-- **GLUT1** (erythrocytes, blood–brain-barrier endothelium and many other tissues) supports basal uptake; reported transport affinity is approximately 1–2 mmol/L.
-- **GLUT2** (hepatocytes and intestinal/renal basolateral membranes) has lower affinity, approximately 17 mmol/L, and supports transport in either direction according to the glucose gradient. Its prominent glucose-sensing role in rodent pancreatic β-cells should not be assigned unchanged to human β-cells ([Holman, 2020](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7462842/fullTextXML)).
-- **GLUT3**, prominent in neurons, has high affinity, approximately 1–2 mmol/L. Affinity measured in transport systems does not imply that neuronal uptake remains saturated during hypoglycaemia: glucose must first cross the blood–brain barrier, and plasma glucose is not the concentration at the neuronal membrane ([Holman, 2020](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7462842/fullTextXML)).
-- **GLUT4** in skeletal and cardiac muscle and adipose tissue has reported affinity near 5 mmol/L. Insulin promotes movement of intracellular GLUT4 vesicles to the cell surface through phosphatidylinositol 3-kinase (PI3K), protein kinase B (Akt) and vesicle-regulatory proteins including TBC1D4. Muscle contraction recruits partly distinct signalling, involving AMP-activated protein kinase (AMPK) and the cytoskeletal regulator Rac1. Transport capacity therefore changes through transporter recruitment as well as substrate concentration ([Chadt and Al-Hasani, 2020](https://pubmed.ncbi.nlm.nih.gov/32591906/); [Sylow et al., 2017](https://pubmed.ncbi.nlm.nih.gov/27739515/)).
+- GLUT1 (erythrocytes, blood–brain-barrier endothelium and many other tissues) supports basal uptake; reported transport affinity is approximately 1–2 mmol/L.
+- GLUT2 (hepatocytes and intestinal/renal basolateral membranes) has lower affinity, approximately 17 mmol/L, and supports transport in either direction according to the glucose gradient. Its prominent glucose-sensing role in rodent pancreatic β-cells should not be assigned unchanged to human β-cells ([Holman, 2020](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7462842/fullTextXML)).
+- GLUT3, prominent in neurons, has high affinity, approximately 1–2 mmol/L. Affinity measured in transport systems does not imply that neuronal uptake remains saturated during hypoglycaemia: glucose must first cross the blood–brain barrier, and plasma glucose is not the concentration at the neuronal membrane ([Holman, 2020](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7462842/fullTextXML)).
+- GLUT4 in skeletal and cardiac muscle and adipose tissue has reported affinity near 5 mmol/L. Insulin promotes movement of intracellular GLUT4 vesicles to the cell surface through phosphatidylinositol 3-kinase (PI3K), protein kinase B (Akt) and vesicle-regulatory proteins including TBC1D4. Muscle contraction recruits partly distinct signalling, involving AMP-activated protein kinase (AMPK) and the cytoskeletal regulator Rac1. Transport capacity therefore changes through transporter recruitment as well as substrate concentration ([Chadt and Al-Hasani, 2020](https://pubmed.ncbi.nlm.nih.gov/32591906/); [Sylow et al., 2017](https://pubmed.ncbi.nlm.nih.gov/27739515/)).
 
 These affinity estimates are apparent Michaelis constants (*K*m) from experimental transport systems, not universal in vivo tissue-clearance constants. They depend on transport direction, assay conditions and the expression system; tissue uptake additionally depends on perfusion, transporter abundance and glucose phosphorylation ([Holman, 2020](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7462842/fullTextXML)).
 
-**Phosphorylation traps glucose intracellularly — except in liver and kidney.** Once across the membrane, glucose is phosphorylated to glucose-6-phosphate (G6P) by hexokinase II (muscle, adipose) or glucokinase (hexokinase IV; hepatocytes, β-cells). G6P is anionic and cannot exit through any GLUT isoform. Whether glucose can return to the circulation therefore depends on whether the cell expresses **glucose-6-phosphatase (G6Pase)**, the gluconeogenic enzyme that hydrolyzes G6P back to free glucose. G6Pase is robustly expressed in hepatocytes and renal proximal tubule cells, but is essentially absent from skeletal muscle and adipose tissue. As a consequence:
+Phosphorylation traps glucose intracellularly — except in liver and kidney. Once across the membrane, glucose is phosphorylated to glucose-6-phosphate (G6P) by hexokinase II (muscle, adipose) or glucokinase (hexokinase IV; hepatocytes, β-cells). G6P is anionic and cannot exit through any GLUT isoform. Whether glucose can return to the circulation therefore depends on whether the cell expresses glucose-6-phosphatase (G6Pase), the gluconeogenic enzyme that hydrolyzes G6P back to free glucose. G6Pase is robustly expressed in hepatocytes and renal proximal tubule cells, but is essentially absent from skeletal muscle and adipose tissue. As a consequence:
 
 - In muscle and adipose tissue, the GLUT4-hexokinase couple constitutes a near-unidirectional glucose sink under physiological conditions. Glucose imported via GLUT4 commits to local glycolysis, glycogen synthesis, or lipogenesis. There is no significant counterflux of free glucose to plasma.
 - In liver and kidney, GLUT2-mediated transport is bidirectional and the G6Pase pathway permits net glucose release. The liver thus alternates between net uptake (postprandial, high portal-vein glucose and insulin) and net release (fasting, low insulin, counterregulatory hormone activation).
 
-**Interstitial glucose is a separate measurement compartment.** Exchange with plasma and local cellular uptake determine interstitial glucose; a subcutaneous sensor consequently measures neither plasma nor intracellular glucose directly. Physiological transport delay, sensor response and signal processing are separate contributors to a displayed continuous glucose monitoring (CGM) trace ([Cengiz and Tamborlane, 2009](https://pubmed.ncbi.nlm.nih.gov/19469670/)).
+Interstitial glucose is a separate measurement compartment. Exchange with plasma and local cellular uptake determine interstitial glucose; a subcutaneous sensor consequently measures neither plasma nor intracellular glucose directly. Physiological transport delay, sensor response and signal processing are separate contributors to a displayed continuous glucose monitoring (CGM) trace ([Cengiz and Tamborlane, 2009](https://pubmed.ncbi.nlm.nih.gov/19469670/)).
 
 ### Quantitative characterization
 
@@ -41,21 +41,21 @@ These affinity estimates are apparent Michaelis constants (*K*m) from experiment
 | GLUT3 apparent *K*m | ~1–2 mmol/L | High affinity does not remove dependence on cerebral glucose delivery | [Holman, 2020](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7462842/fullTextXML) |
 | GLUT4 apparent *K*m | ~5 mmol/L | Does not establish linear whole-body disposal across physiological glucose concentrations | [Chadt and Al-Hasani, 2020](https://pubmed.ncbi.nlm.nih.gov/32591906/) |
 | Plasma → subcutaneous interstitial glucose lag (healthy adults, fasting) | mean 5.3–6.2 min (95th-percentile upper bound ~9.8 min) | Microdialysis with 6,6-²H₂ and 1-¹³C glucose tracers | [Basu et al., 2013](https://pubmed.ncbi.nlm.nih.gov/24009261/) |
-| Plasma → abdominal subcutaneous interstitial tracer appearance, fasting T1D | Tracer-specific means 7.1 ± 0.8 and 8.1 ± 1.0 min (SE) | Six adults on intravenous insulin; first detectable enrichment after correction for catheter transit. Not total CGM delay; see [§27](27-cgm-technology.qmd) for inconsistent maximum-delay reporting | [Basu et al., 2015](https://pubmed.ncbi.nlm.nih.gov/25305282/) |
+| Plasma → abdominal subcutaneous interstitial tracer appearance, fasting T1D | Tracer-specific means 7.1 ± 0.8 and 8.1 ± 1.0 min (SE) | Six adults on intravenous insulin; first detectable enrichment after correction for catheter transit. Not total CGM delay; see §27 for inconsistent maximum-delay reporting | [Basu et al., 2015](https://pubmed.ncbi.nlm.nih.gov/25305282/) |
 
 ### T1D-specific aspects
 
 Insulin deficiency affects disposal and production through different mechanisms. The relevant physiological distinctions are:
 
-1. **Reduced insulin-stimulated disposal.** Inadequate insulin stimulation limits GLUT4 recruitment and muscle glucose uptake. The effect depends on insulin availability and tissue sensitivity rather than following inevitably from the diagnostic label ([Chadt and Al-Hasani, 2020](https://pubmed.ncbi.nlm.nih.gov/32591906/)).
+1. Reduced insulin-stimulated disposal. Inadequate insulin stimulation limits GLUT4 recruitment and muscle glucose uptake. The effect depends on insulin availability and tissue sensitivity rather than following inevitably from the diagnostic label ([Chadt and Al-Hasani, 2020](https://pubmed.ncbi.nlm.nih.gov/32591906/)).
 
-2. **Uptake without insulin-stimulated GLUT4 recruitment.** GLUT1- and GLUT3-mediated transport continues, including delivery to the brain. These pathways still require an adequate glucose supply; transporter affinity alone does not define a universal plasma threshold for neuroglycopenia ([Holman, 2020](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7462842/fullTextXML); see [§4](04-brain-glucose-consumption.qmd)).
+2. Uptake without insulin-stimulated GLUT4 recruitment. GLUT1- and GLUT3-mediated transport continues, including delivery to the brain. These pathways still require an adequate glucose supply; transporter affinity alone does not define a universal plasma threshold for neuroglycopenia ([Holman, 2020](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7462842/fullTextXML); see §4).
 
-3. **Continued endogenous production.** Reduced insulin restraint can coexist with reduced disposal, increasing net glucose accumulation. In human T1D studies, improved insulin treatment and glycaemic control can bring hepatic fluxes towards control values; elevated production is not an invariant property of T1D ([Kacerovsky et al., 2011](https://pubmed.ncbi.nlm.nih.gov/21562079/); see [§2](02-hepatic-glucose-production.qmd)).
+3. Continued endogenous production. Reduced insulin restraint can coexist with reduced disposal, increasing net glucose accumulation. In human T1D studies, improved insulin treatment and glycaemic control can bring hepatic fluxes towards control values; elevated production is not an invariant property of T1D ([Kacerovsky et al., 2011](https://pubmed.ncbi.nlm.nih.gov/21562079/); see §2).
 
-4. **Contraction-stimulated uptake.** Muscle contraction can increase GLUT4-mediated transport without initiating the insulin-signalling pathway. Its contribution to glucose lowering depends on simultaneous glucose production and circulating insulin; transport recruitment alone does not predict the direction or magnitude of the blood-glucose response ([Sylow et al., 2017](https://pubmed.ncbi.nlm.nih.gov/27739515/); see §[§8](08-aerobic-exercise.qmd)–9).
+4. Contraction-stimulated uptake. Muscle contraction can increase GLUT4-mediated transport without initiating the insulin-signalling pathway. Its contribution to glucose lowering depends on simultaneous glucose production and circulating insulin; transport recruitment alone does not predict the direction or magnitude of the blood-glucose response ([Sylow et al., 2017](https://pubmed.ncbi.nlm.nih.gov/27739515/); see §§8–9).
 
-5. **Measurement delay.** Tracer studies quantify the appearance of labelled glucose in sampled interstitial fluid. The healthy-adult experiment and the six-person T1D experiment support a physiological delay of several minutes under fasting conditions, not a universal offset applicable during meals or exercise. Basu's T1D analysis subtracts 6.2 minutes of catheter dead-space transit; this sampling delay must not be added to the physiological estimate. Device filtering and calibration require separate evaluation when interpreting rapid excursions ([Basu et al., 2013](https://pubmed.ncbi.nlm.nih.gov/24009261/); [Basu et al., 2015](https://pubmed.ncbi.nlm.nih.gov/25305282/); see [§27](27-cgm-technology.qmd)).
+5. Measurement delay. Tracer studies quantify the appearance of labelled glucose in sampled interstitial fluid. The healthy-adult experiment and the six-person T1D experiment support a physiological delay of several minutes under fasting conditions, not a universal offset applicable during meals or exercise. Basu's T1D analysis subtracts 6.2 minutes of catheter dead-space transit; this sampling delay must not be added to the physiological estimate. Device filtering and calibration require separate evaluation when interpreting rapid excursions ([Basu et al., 2013](https://pubmed.ncbi.nlm.nih.gov/24009261/); [Basu et al., 2015](https://pubmed.ncbi.nlm.nih.gov/25305282/); see §27).
 
 ### Sources
 

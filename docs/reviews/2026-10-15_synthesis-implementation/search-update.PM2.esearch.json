@@ -1,0 +1,36 @@
+{
+  "header": {
+    "type": "esearch",
+    "version": "0.3"
+  },
+  "esearchresult": {
+    "count": "21",
+    "retmax": "21",
+    "retstart": "0",
+    "idlist": [
+      "42666156",
+      "42323588",
+      "42388292",
+      "42207974",
+      "41773664",
+      "41339733",
+      "41113700",
+      "40685667",
+      "40677251",
+      "40599715",
+      "40248752",
+      "38935014",
+      "38713496",
+      "35348466",
+      "36278247",
+      "33628230",
+      "32590404",
+      "28630037",
+      "26440963",
+      "25791276",
+      "22564332"
+    ],
+    "translationset": [],
+    "querytranslation": "(\"type 1 diabetes\"[Title/Abstract] OR \"T1D\"[Title/Abstract]) AND (\"serious game\"[Title/Abstract] OR \"gamif*\"[Title/Abstract]) AND (\"feasib*\"[Title/Abstract] OR \"adheren*\"[Title/Abstract] OR \"engagement\"[Title/Abstract] OR \"implement*\"[Title/Abstract] OR \"null\"[Title/Abstract])"
+  }
+}

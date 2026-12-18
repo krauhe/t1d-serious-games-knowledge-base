@@ -5,7 +5,7 @@
   if (!table) return;
   const entries = [...table.querySelectorAll('.game-entry')];
   const search = document.getElementById('game-search');
-  const controls = ['availability', 'evidence', 'platform', 'language'].map(key => document.getElementById(key + '-filter'));
+  const controls = ['availability', 'evidence', 'platform', 'language', 'family', 'use'].map(key => document.getElementById(key + '-filter'));
   let sortKey = 'title';
   let direction = 1;
 
@@ -87,6 +87,11 @@
     row.scrollIntoView({ block: 'start' });
   }
   window.addEventListener('hashchange', openLinkedGame);
+  const query = new URLSearchParams(window.location.search);
+  for (const control of controls) {
+    const requested = query.get(control.id.replace('-filter', ''));
+    if (requested && [...control.options].some(option => option.value === requested)) control.value = requested;
+  }
   filter();
   openLinkedGame();
 }());
